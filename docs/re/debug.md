@@ -1,0 +1,49 @@
+# Debug tool: game flow and warp (phase 2)
+
+All addresses verified on this EXE (`SLPS_020.15`, original disc) on 2026-11-22.
+
+## Game flow
+
+- **gp = 0x801068D0** (set at 0x800B662C). Game state struct pointer at **0x80108234** (`lui 0x8011; lw -0x7DCC`):
+  `+0x72` scenario part (u8), `+0x34` chapter (u8, scenario file number - 1).
+- **Scenario loader 0x8006B4AC** (called from mode-0 init 0x8006AA40): part < 0x5F -> `\DATA2\EX\S%s.ARC`, else
+  `\DATA2\EX2\S%s.ARC`; name = table 0x800FD778[part - 0x48] (`27_1` .. `36_3`, 37 slots, 14/17/20 empty).
+  Mode-0 update 0x8006AA80 increments `+0x72` when a part ends (27_4 -> 28_1 etc.).
+- **Main loop 0x80020B0C**. Mode `gp+0x16BC` (0x80107F8C): init table 0x80010D04, update table 0x80010D6C
+  (18 modes). Mode 0 = scenario. The hub (school map) runs inside the loop, not as a mode.
+- **Hub**: `gp+0x34` (0x80106904) = room under the cursor / entered: 0 3-C, 1 生物室, 2 講堂, 3 奏楽堂, 4 弓道場,
+  5 旧校舎 (down from 3-C), 6 オカルト研 (right), 7 職員室 (right, down). Room menu option -> `gp+0x1690`.
+- **Hub dispatcher 0x800211AC** (`lw v1, 0x34(gp)`, table 0x80010D4C, rooms 0-6):
+  - 0 -> part 0x5D (34_1), chapter 0x21 (桜之杜; needs a Kenpuuchou save in game)
+  - 1 -> `gp+0x1690` != 0: mode 3 (ロード); else `gp+0x40` story: 0 -> call 0x80049658 (new-game init), part 0x48
+    (27_1), chapter 0x1A; k = 1..5 -> part 0x4B + 3k (29_1, 30_1, 31_1, 32_1, 33_1), chapter 0x1B + k
+  - 2 -> mode 8 (観る), 3 -> mode 7 (聴く)
+  - 4 -> part 0x6A + `gp+0x3C` (36_1..36_3), chapter 0x23
+  - 5 -> `gp+0x1690` 0: mode 0x11 (旧校舎), 1: mode 0xB + `gp+0x16D4` = 1 (螺旋洞), else nothing (セーブ is in room)
+  - 6 -> mode 0xC (占う)
+  - `gp+0x34 == 8` is handled before the dispatcher (0x8002106C, calls 0x80024730).
+- **Modes seen** (by entering each through the patched dispatcher, `MODE=`): 0 scenario, 1 剣風帖ロード
+  (Kenpuuchou save), 2 battle, 3 load / between-part save board, 4 party screen + message, 5 shop (如月骨董品店),
+  6 旧校舎 list screen, 7 聴く, 8 観る, 9 per-character CG grid, 10 真神新聞, 11 螺旋洞, 12 占う, 13 black (needs
+  context), 14/15 save board steps, 16 魔人學園 list screen, 17 旧校舎.
+- **Movies**: table 0x800F9284 (stride 0x1C: MAJINKOU, TOMA2, TOMA1), played by 0x80022570. The title (0x80025E08)
+  times out after ~3600 frames; then the main loop plays movie `gp+0x16C8` (0x80107F98) if system data
+  +0xEB+idx is set, trying the next one otherwise. A fresh game has none unlocked, so the title just waits.
+- **Ending**: 34_2 ends on the 東京魔人學園剣風帖 完 card, then a system-data save prompt. No credits roll was seen
+  in S34; the TOMA movies carry the staff credits.
+- The S35 parts (0x5F-0x69) are set by the dungeon code (`sb 0x72` at 0x80021BE0 / 0x80021C68 ...), not by the hub.
+
+## Warp (`tools/debug/warp.lua`, driven by `warp.py` + `scenes.tsv`)
+
+The route boots cold to the hub (`tools/routes/hub.txt`), opens 講堂 and confirms 観る. warp.lua rewrites the
+dispatcher's loads in RAM once the EXE is loaded (checks the original words first, fails if they differ):
+`0x800211AC lw v1,0x34(gp)` -> `addiu v1,zero,ACT`, and likewise the `gp+0x40`, `gp+0x3C`, `gp+0x1690` loads at
+0x80021238 / 0x8002128C / 0x800212D8 / 0x80021218 / 0x80021300. The game then sets part, chapter and mode itself, so a
+chapter enters the way it does in game (27_1 plays its red vertical prologue). Optional PART/CHAPTER replace
+`+0x72`/`+0x34` the frame the dispatcher writes them (~280 frames before the loader reads them) for later parts.
+
+- Why a code patch: writing `gp+0x34` every frame breaks the room menu (the room code reads it), and an exec hook
+  (`L.on_exec`) needs `--debugger` (interpreter, ~6x slower; a cold boot to the hub is ~12,900 frames). The patched
+  block is first compiled when the dispatcher first runs, after the patch, so the dynarec sees the new code.
+- Dialogue advances with R1 (circle does not); `warp.py` mashes R1 after the route for scenario scenes.
+- Lua bit ops in PCSX-Redux are signed 32-bit: compare words after normalising to unsigned.

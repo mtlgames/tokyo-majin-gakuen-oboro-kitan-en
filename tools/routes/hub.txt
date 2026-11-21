@@ -1,0 +1,17 @@
+# Cold boot, no memory card: boot.txt, then the title (press-start from ~f9000) to the hub (school map, ~f11900).
+1800 -
+6 circle        # dismiss 御注意 notice
+300 -
+6 left          # 警告: start without system data? -> はい
+30 -
+6 circle
+900 -
+6 start         # logos do not skip; these presses are harmless
+600 -
+6 circle
+900 -
+6 start
+900 -
+4300 -
+6 start         # title: スタートボタンを押して下さい
+2100 -

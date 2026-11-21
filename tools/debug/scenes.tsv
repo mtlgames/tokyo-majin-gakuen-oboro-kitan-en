@@ -1,0 +1,66 @@
+scene	vars	keys	frames	mash	expect	card	note
+title	-	-	9700	-	-	-	title screen (press start); boot only
+hub	-	-	12400	-	room 0	-	school map hub, cursor on 3-C
+room_3c	-	circle w900	13400	-	room 0	-	3-C 京一: 桜之杜 (Kenpuuchou save load) / 戻る
+room_bio	-	down circle w900	13400	-	room 1	-	生物室 犬神: 綺譚 / ロード / 戻る
+room_hall	-	down down circle w900	13400	-	room 2	-	講堂 杏子: 観る / 戻る
+room_music	-	down down down circle w900	13400	-	room 3	-	奏楽堂 葵: 聴く / 戻る
+room_kyudo	-	down down down down circle w900	13400	-	room 4	-	弓道場 小蒔: 問題 / 遊ぶ / 戻る
+room_old	-	down down down down down circle w900	13400	-	room 5	-	旧校舎 醍醐: 旧校舎 / 螺旋洞 / セーブ / 戻る
+room_occult	-	right circle w900	13400	-	room 6	-	オカルト研 裏密: 占う / 戻る
+room_staff	-	right down circle w900	13400	-	room 7	-	職員室 マリア: 設定 / 戻る
+config	-	right down circle w900 circle w900	14400	-	room 7	-	職員室 設定 (settings screen)
+save_sys	-	down down down down down circle w900 down down circle w600 circle w600 circle w600 circle w600	15600	-	room 5	-	旧校舎 セーブ: writes system data (BISLPS-02015_S) to <out>/memcard1.mcd
+s27_1	ACT=1 G40=0	warp	16200	r1	part 48	-	第零話 龍之刻: red vertical prologue, then the part
+s27_2	ACT=1 G40=0 PART=0x49 CHAPTER=0x1A	warp	16000	r1	part 49	-
+s27_3	ACT=1 G40=0 PART=0x4A CHAPTER=0x1A	warp	16000	r1	part 4A	-
+s27_4	ACT=1 G40=0 PART=0x4B CHAPTER=0x1A	warp	16000	r1	part 4B	-
+s28_1	ACT=1 G40=0 PART=0x4C CHAPTER=0x1B	warp	16000	r1	part 4C	-	reached in game by finishing 27_4
+s28_2	ACT=1 G40=0 PART=0x4D CHAPTER=0x1B	warp	16000	r1	part 4D	-
+s29_1	ACT=1 G40=1	warp	16500	r1	part 4E	-	外伝参 真心
+s29_2	ACT=1 G40=1 PART=0x4F	warp	16000	r1	part 4F	-
+s29_3	ACT=1 G40=1 PART=0x50	warp	16000	r1	part 50	-
+s30_1	ACT=1 G40=2	warp	16500	r1	part 51	-	外伝四 雨月
+s30_2	ACT=1 G40=2 PART=0x52	warp	16000	r1	part 52	-
+s30_3	ACT=1 G40=2 PART=0x53	warp	16000	r1	part 53	-
+s31_1	ACT=1 G40=3	warp	16500	r1	part 54	-	外伝伍 月下之花
+s31_2	ACT=1 G40=3 PART=0x55	warp	16000	r1	part 55	-
+s32_1	ACT=1 G40=4	warp	16500	r1	part 57	-	外伝六 厄日
+s32_2	ACT=1 G40=4 PART=0x58	warp	16000	r1	part 58	-
+s33_1	ACT=1 G40=5	warp	16500	r1	part 5A	-	外伝七 痕
+s33_2	ACT=1 G40=5 PART=0x5B	warp	16000	r1	part 5B	-
+s34_1	ACT=0	warp	16500	r1	part 5D	-	桜之杜 (3-C), graduation / epilogue
+s34_2	ACT=0 PART=0x5E	warp	16000	r1	part 5E	-
+ending	ACT=0 PART=0x5E	warp	17200	r1	part 5E	-	end of 34_2: 東京魔人學園剣風帖 完 card (f17000-17300), then part 5F and the system-data save prompt
+s35_1	ACT=1 G40=0 PART=0x5F CHAPTER=0x22	warp	16000	r1	part 5F	-	spiral cave floor scripts, played in scenario mode
+s35_2	ACT=1 G40=0 PART=0x60 CHAPTER=0x22	warp	16000	r1	part 60	-
+s35_3	ACT=1 G40=0 PART=0x61 CHAPTER=0x22	warp	16000	r1	part 61	-
+s35_4	ACT=1 G40=0 PART=0x62 CHAPTER=0x22	warp	16000	r1	part 62	-
+s35_5	ACT=1 G40=0 PART=0x63 CHAPTER=0x22	warp	16000	r1	part 63	-
+s35_6	ACT=1 G40=0 PART=0x64 CHAPTER=0x22	warp	16000	r1	part 64	-
+s35_7	ACT=1 G40=0 PART=0x65 CHAPTER=0x22	warp	16000	r1	part 65	-
+s35_8	ACT=1 G40=0 PART=0x66 CHAPTER=0x22	warp	16000	r1	part 66	-
+s35_9	ACT=1 G40=0 PART=0x67 CHAPTER=0x22	warp	16000	r1	part 67	-
+s35_10	ACT=1 G40=0 PART=0x68 CHAPTER=0x22	warp	16000	r1	part 68	-
+s35_11	ACT=1 G40=0 PART=0x69 CHAPTER=0x22	warp	16000	r1	part 69	-
+s36_1	ACT=4 G3C=0	warp	16000	r1	part 6A	-	弓道場 問題 (quiz / crossover skits)
+s36_2	ACT=4 G3C=1	warp	16000	r1	part 6B	-
+s36_3	ACT=4 G3C=2	warp	16000	r1	part 6C	-
+part_end	ACT=1 G40=0 PART=0x49 CHAPTER=0x1A	warp	26000	r1+circle	mode 15	-	end of 27_2: save board (mode 3/15/14) with the 第零話 龍之刻 chapter card
+gallery	ACT=2	warp	15000	-	mode 8	-	講堂 観る
+gallery_char	ACT=6 MODE=9	warp	15000	-	mode 9	-	per-character CG grid (蓬莱寺 京一 ..)
+newspaper	ACT=6 MODE=10	warp	15000	-	mode 10	-	真神新聞 page
+sound	ACT=3	warp	15000	-	mode 7	-	奏楽堂 聴く
+oldbldg	ACT=5 G1690=0	warp	15000	-	mode 17	-	旧校舎 (dungeon)
+oldbldg_list	ACT=5 G1690=0	warp	15500	circle	mode 6	-	旧校舎 -> mode 6 list screen
+spiral	ACT=5 G1690=1	warp	15000	-	mode 11	-	螺旋洞 (spiral cave) party screen
+battle	ACT=5 G1690=1	warp	17000	circle	mode 2	-	螺旋洞 -> 闘技之間 card, then a battle map (mode 2)
+battle_prep	ACT=6 MODE=4	warp	15000	-	mode 4	-	mode 4: party screen with a message
+shop	ACT=6 MODE=5	warp	15000	-	mode 5	-	如月骨董品店 (shop: buy / sell)
+records	ACT=6 MODE=16	warp	15000	-	mode 16	-	mode 16: 魔人學園 list screen
+fortune	ACT=6	warp	15000	-	mode 12	-	オカルト研 占う
+load	ACT=1 G1690=1	warp	15000	-	mode 3	-	生物室 ロード (memory card load)
+kenpuu_load	ACT=6 MODE=1	warp	15000	-	mode 1	-	剣風帖ロード: no Kenpuuchou save -> warning
+movie_majinkou	-	boot	14400	-	-	0xEB=1	title idle (~f12600) plays MAJINKOU.STR (unlock flag sys+0xEB); ~16k frames long
+movie_toma2	-	boot	14400	-	movie idx 1	0xEC=1	title idle plays TOMA2.STR (sys+0xEC)
+movie_toma1	-	boot	14400	-	movie idx 2	0xED=1	title idle plays TOMA1.STR (sys+0xED)

@@ -6,7 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/tmgok_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds disc/emulator tests)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgok_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgok_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/debug/warp.py <scene>[,<scene>..] [--cue build/tmgok_en.cue]` (`all` = every scene + `work/states/`; scenes: `tools/debug/scenes.tsv`; notes `docs/re/debug.md`; never ask the user to play to a scene)
+- Saves:    `python -X utf8 tools/debug/save.py info|set|blank` (system-data editor; layout `tools/debug/save_layout.md`)
 - Release:  `python -X utf8 tools/release.py` (xdelta3 against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

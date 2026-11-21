@@ -17,6 +17,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise. Same engi
 | `disc.md` | disc layout, ARC container, scenario archives and counts | verified (roundtrip) |
 | `text.md` | encoding, script dialect, flow/choices, font location, text inventory, pointers, free space | encoding/scripts verified; font and EXE addresses guessed |
 | `graphics.md` | picture-text survey: TIMs not shared with Kenpuuchou, STR videos, SYSTEM.TIM, battle maps, sprite sets | survey done (2026-11-22) |
+| `debug.md` | game flow (modes, hub dispatcher, scenario loader, movies) and the warp tool | verified (`warp.py all`) |
+| `../../tools/debug/save_layout.md` | memory-card files, system data layout and check bytes | verified (`tests/test_debug.py`) |
 
 Helpers: `tools/arc.py` (ARC), `tools/scenario.py` (scripts, roundtrip), `tools/jpinv.py` (SJIS inventory),
 `tools/tim.py` (TIM scan/render/sweep minus Kenpuuchou), `tools/timsheet.py` (compact numbered sheets),
