@@ -26,6 +26,24 @@ def test_arc_roundtrip():
     assert n >= 40
 
 
+def test_cell_map_layout():
+    """CELL header sizes match the entry; its layer count and size match the @MAP after it (tools/cellmap.py)."""
+    import struct
+    import arc
+    ents = arc.parse((TREE / 'MAP.ARC').read_bytes())[0]
+    n = 0
+    for i, e in enumerate(ents):
+        if e[:4] != b'CELL':
+            continue
+        tw, th, count, nclut, map_size = struct.unpack_from('<4HI', e, 4)
+        assert 16 + 512 * nclut + count * tw * th <= len(e) < 16 + 512 * nclut + count * tw * th + 0x800, i
+        layers, cols, rows = struct.unpack_from('<I2H', ents[i + 1], 4)
+        assert ents[i + 1][:4] == b'@MAP' and layers == nclut, i
+        assert map_size == 8 + 4 * layers + layers * cols * rows * 2, i
+        n += 1
+    assert n == 66
+
+
 def test_scenario_roundtrip():
     import scenario
     n = 0

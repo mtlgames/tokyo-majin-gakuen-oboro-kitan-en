@@ -18,7 +18,9 @@ scenario scripts byte-identically. `jp_left.py --sjis` applies.
 - Flow (second-last entry): u16 BE count, 6-byte records (u16 BE id, u32 BE offset). **Guess** (as sister):
   keyed by label, so text may change length. The sister shipped grown text (S01_1 1.9x plays), so likely safe here.
 - Choices sit in the flow: `00 02 00 nn` + NUL-padded SJIS in a 36-byte slot (`scenario.CHOICE`, max 34 bytes).
-  581 hits here; S36_1-3 alone give 376: verify these are real menu options before translating (phase 4).
+  581 hits here; S36_1-3 alone give 376, and they are real: S36 is the quiz mode (問題 menu), its hits are the
+  multiple-choice answers (character names, chapter titles, counts like ７回, colour pairs 夏が青で、冬が赤). Some
+  repeat across questions (same text, separate slots).
 - Message counts per script: `disc.md`.
 
 ## Font - found by byte match (guess until hooked)

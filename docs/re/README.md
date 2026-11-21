@@ -16,8 +16,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise. Same engi
 | `prior-work.md` | earlier patches, sister repos, which data is shared with Kenpuuchou | verified (hash compare) |
 | `disc.md` | disc layout, ARC container, scenario archives and counts | verified (roundtrip) |
 | `text.md` | encoding, script dialect, flow/choices, font location, text inventory, pointers, free space | encoding/scripts verified; font and EXE addresses guessed |
-| `graphics.md` | picture-text survey of TIMs not shared with Kenpuuchou | survey done for TIMs; STR/VRAM-only pending |
+| `graphics.md` | picture-text survey: TIMs not shared with Kenpuuchou, STR videos, SYSTEM.TIM, battle maps, sprite sets | survey done (2026-11-22) |
 
 Helpers: `tools/arc.py` (ARC), `tools/scenario.py` (scripts, roundtrip), `tools/jpinv.py` (SJIS inventory),
 `tools/tim.py` (TIM scan/render/sweep minus Kenpuuchou), `tools/timsheet.py` (compact numbered sheets),
-`tools/mscd.py` (MSCD message sets).
+`tools/mscd.py` (MSCD message sets), `tools/cellmap.py` (battle-map renders), `tools/strframes.py` (STR -> PNG frames).

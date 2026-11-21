@@ -6,8 +6,8 @@ Method (2026-11-22): `tools/tim.py sweep work/gfx/sweep <Kenpuuchou disc1 DATA> 
 DATA2 whose pixels are **not** on the Kenpuuchou discs (1,472 TIMs, 62 sheets; numbers below are its `index.tsv`
 numbers). TIMs shared with Kenpuuchou are already surveyed and redrawn in the sister repo (its `docs/re/graphics.md`,
 `script/bgtext.json`, build): reuse those by pixel hash. Sheets 000-011 and 060-061 viewed at 208x160 tiles; the
-gallery range 270-1439 viewed at 104x80 (`tools/timsheet.py`, `work/gfx/compact/`). Not yet surveyed: STR videos
-(TOMA1/TOMA2), VRAM-only UI (SYSTEM.TIM sheet, EXE 8-px font), MAP.ARC CELL entries.
+gallery range 270-1439 viewed at 104x80 (`tools/timsheet.py`, `work/gfx/compact/`). STR videos, SYSTEM.TIM, battle
+maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22).
 
 ## New picture text (sweep number, file)
 
@@ -45,3 +45,47 @@ company logos 1451-1452 (English). **Character profile plates** (256x256 4bpp: 3
 634 648 662 688 718 746 758 767 779 791 809 823 832 843 848 861 900 936 972 994 1010 1025 1231): vertical kanji
 name with the romaji already on the plate (e.g. "Kyouichi Houraiji") and a kanji numeral strip (壱..拾 = gallery page
 digits). Decide in the graphics phase whether the romaji suffices (NDS repo kept plates with romaji).
+
+## STR videos (`tools/strframes.py`, 1 fps frames in `work/str/`)
+
+Both new videos are promo trailers with text baked into the MDEC frames (not TIM overlays). Where the game plays
+them is not traced yet (likely the hub's 観る "watch" menu or attract mode). `MAJINKOU.STR` is shared with Kenpuuchou
+(the sister repo left it as is).
+
+| Video | Length | Text |
+|---|---|---|
+| TOMA1.STR | 227 s | Gehouchou (外法帖) preview: vertical red 風水―― narration over a book (f25-f40, 8 columns); credits アスミック・エース エンタテインメント, シャウト・デザインワークス, 魔人プロジェクト; tagline 陽と陰のジュヴナイル; captions 幕末の世に吹き荒れる / 剣戟の嵐 / 宿星に導かれ / 江戸に集う / 《魔人》たち / 今語られる真神に眠る《力》の謎 / 壮大なる 東京魔人學園 伝奇絵巻 その源たる物語―― / 遙き幕末の世へ――; 監督 今井秋芳; character names with ruby (蓬莱寺京梧, 桜井小鈴, 美里藍, 醍醐雄慶); 東京魔人學園外法帖 logo; すべては、此処から始まる―― |
+| TOMA2.STR | 267 s | Kenpuuchou promo: live-action Tokyo night; credits line (f5-f13); long vertical red narration, ~10 columns (f17-f60); character names with ruby (蓬莱寺京一, 桜井小蒔, 醍醐雄矢, 美里葵); kanji terms 外法 宿星 陰陽 菩薩眼 黄龍 龍脈 鬼道 真神; 東京魔人學園剣風帖 logo |
+
+Translating them means re-encoding the STR (jPSXdec can replace frames) or leaving them; see status "Waiting on the
+user" (default: try English re-encodes in the graphics phase, logos stay per D5).
+
+## SYSTEM.TIM (VRAM UI sheet, 256x256 4bpp)
+
+Byte-identical to Kenpuuchou's `DATA/SYSTEM.TIM`, which the sister build leaves unchanged. Holds: two ASCII fonts,
+the 8-px hiragana/katakana font (unit card names etc.), digit sets, 月 日 date glyphs, AP / Lv. / EXP. labels,
+window frames, arrows and status icons. No label text to redraw beyond what the sister handled in its EXE/font work
+(its D22/D24/D29 on 8-px names).
+
+## Battle maps (MAP.ARC CELL + @MAP, `tools/cellmap.py`, renders in `work/gfx/maps/`)
+
+66 maps (54 not byte-identical to Kenpuuchou's). Format in `docs/re/disc.md`. Mostly scenery. Japanese seen:
+
+| Map (CELL entry) | Text |
+|---|---|
+| 4 boxing gym | wall banner 打倒！○○高校!! (legible) |
+| 32 construction site | banner 黒竜建設 (large), wall 安全第一, 工事 sign, small notice boards |
+| 28, 192 dojo | small framed plaques / calligraphy |
+| 36, 180, 196 abandoned room | graffiti scrawl (mixed kana / Roman letters) |
+| 100, 132, 148 night streets | shop signs (クリーニング, カラオケ, 2000円 ...) |
+| 76 rooftop / heliport | vertical building-name sign |
+| 16, 228 ... alley | Roman-letter graffiti (no change) |
+
+Default (matching the sister and NDS repos, which left environment print): translate the two legible story
+banners (4, 32) if their tiles redraw cleanly, leave ambient shop signs and graffiti.
+
+## EFFECT.ARC / UNIT.ARC
+
+`1MTA` / `0MTA` sprite-animation sets, no TIMs and no SJIS. EFFECT: 159 of 162 entries differ from Kenpuuchou's by
+under 1% of bytes (3 extra). UNIT: character battle sprites (its one TIM was in the sweep). No text expected;
+confirm in the battle QA tour.

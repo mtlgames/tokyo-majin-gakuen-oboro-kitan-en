@@ -19,6 +19,15 @@ Kenpuuchou: `SE.ARC` (2 entries, rebuild differs) and `SKILL.ARC` (last offset 0
 Entry kinds by first word: `10 00 00 00` TIM; `0MTA`/`1MTA` sprite/anim sets; `MSCD` message sets; `CELL`;
 offset-table sub-archives (u32 list).
 
+MAP.ARC battle maps, a CELL then its @MAP, every 4th entry (verified by `tests/test_disc.py::test_cell_map_layout`,
+renders checked by eye): **CELL** = `CELL`, u16 tile w (16), u16 tile h (16), u16 tile count, u16 layers, u32 @MAP
+size; one 256-colour 15-bit CLUT per layer; tiles 8bpp. **@MAP** = `@MAP`, u32 layers, u16 cols, u16 rows,
+(layers-1) u32 (0), then per layer rows x cols u16 tile indices (index 0 on upper layers = empty). Redrawing a sign
+= editing its tiles' 8bpp pixels with that layer's CLUT; check whether a tile is reused elsewhere first.
+
+Videos: dumpsxiso writes STR files as 2336-byte MODE2 sectors; `tools/strframes.py` adds sync + MSF headers so
+ffmpeg's `psxstr` demuxer reads them.
+
 ## Scenario archives - verified (decode + roundtrip)
 
 `DATA2/EX/S27_1..S34_2` (20 files) and `DATA2/EX2/S35_1..S35_11, S36_1..S36_3` (14 files): 34 scripts.
