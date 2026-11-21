@@ -209,7 +209,8 @@ def changes(tree) -> dict:
             out[mod.PATH] = mod.rebuild(ents, new_t)
 
     if errors:
-        print(f'{len(errors)} messages left Japanese (overflow):', *errors[:20], sep='\n  ')
+        print(f'{len(errors)} messages left Japanese (overflow, full list work/overflow.txt):', *errors[:20], sep='\n  ')
+    (ROOT / 'work/overflow.txt').write_text(''.join(e + '\n' for e in errors), 'utf-8')
     # pair-pool glyphs no pair took this build hold relocated strings (sister: the EXE string pools are full)
     runs = []
     for c in glyphs.POOL[len(glyphs.PAIRS):]:

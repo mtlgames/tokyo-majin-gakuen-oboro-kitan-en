@@ -448,7 +448,7 @@ Speaker tags as the Japanese tag names them.
 | 白蛾翁 | Hakuga-ou |  |
 | 須佐乃男命 | Susanoo-no-Mikoto | 熊野 = Kumano |
 | 諸手上段 | Morote Joudan / Two-Hand Overhead | technique list: Two-Hand Overhead (D26) |
-| 骨董屋 | antique shop | Kisaragi's |
+| 骨董屋 | antique shop | Kisaragi's; Yukino's nickname for Kisaragi = "Antique Shop" (capitalised) |
 | 北区 | Kita Ward |  |
 | 鬼道五人衆 | Kidou Five | "the Kidou Five" |
 | 鬼道門 | Kidou Gate | 《鬼道門》 = <Kidou Gate>; 《門》 = <Gate> |
@@ -625,6 +625,15 @@ Speaker tags as the Japanese tag names them.
 | 櫻之杜 | Cherry Blossom Grove | also 桜之杜 (3-C mode, song title) |
 | 橘朱日 | Akebi Tachibana |  |
 | 秋月薫 | Kaoru Akizuki |  |
+| 温室 | greenhouse | caption S31_1-0443 keeps "Sakuragaoka Central Hospital Hothouse" (19-cell caption; the check's note is expected) |
+| 異端審問会 | the Inquisition | Ｍ＋Ｍ機関 (ruby エムツー) = M+M Agency |
+| 夜魔族 | Midian | ruby ミディアン; 《夜魔族》 = <Midian>; 浄火 = Need-fire |
+| 《奇跡認定》 | <Benedict Phenomena> | ruby ベネディクト・フェノメナ; first use may gloss "(miracle recognition)" |
+| 《人ならざる者》 | <those who are not human> |  |
+| 《虚》 | <Kyo> | 《実》 = <Jitsu>; Kisaragi's 虚=空 (emptiness), 実=充 (fullness) explanation glosses them |
+| 八相の構え | eightfold stance | matches the Eightfold technique names |
+| 都内総合病院 | Tokyo General Hospital |  |
+| 勝海舟 | Kaishuu Katsu |  |
 
 ## Decisions from earlier batches
 
@@ -675,6 +684,11 @@ Speaker tags as the Japanese tag names them.
   (妖刀 = cursed blade). Item cures: "Cures X" / "Cures X for allies", X = the equipment status name (Poison,
   Paralyze, Petrify, Sleep, Confuse, Charm, Blind, Curse).
   Dropped g ("stayin'", "somethin'") is allowed for Ryuu and Akai only; everyone else: "gonna"/"ain't" at most.
+- Phase 6 reviews (2026-11-22): Kurusu's Ｍｉｓｓ．¦吸血鬼«ウヒ゜ールチカ» = "Miss Vampire" (the meaning; the Slavic
+  word would read as noise). TECHDESC uses the EVENT god names (Ahriman / Ormuzd, not Angra Mainyu / Ahura Mazda) and
+  the EVENT term "Bite" for 喰付. 最大奥義 = ultimate art (never "Top secret"). Alan keeps off-English throughout
+  ("yes!", dropped articles, "You think same, I think!"), not correct formal prose. フフフ (Maria) = "Fufufu".
+  Caption separator is always " -- "; 夕刻 = Evening, 早朝 = Early Morning, 深夜 = Late Night.
 
 ## Name variables
 
