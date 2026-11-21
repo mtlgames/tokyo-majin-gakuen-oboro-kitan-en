@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started (phase 5 done 2026-11-22: width gate closed, `docs/re/windows.md`). Last
+- **Phase:** 6. Translate in progress (2026-11-22): `tools/batches.py reuse` filled 5,225 lines from the sister repo
+  (identical JP; ITEM 631/654, COMBO 193/196, EXE 772, EVENT 657, scenario 2,713 lines >= 6 chars same speaker);
+  the rest split into work/tl/b001-b104 (tables b001-b023, choices b024-b027, scenario b028-b104) and dispatched to
+  `translate-retro-game:translator` agents (codex exec out of quota until 2026-11-26). EXE strings and EVENT
+  names/places are JP-bound fields: their English keeps the full glossary form and a fit failure is a WIDEN note,
+  not an error (D4: engine work in phase 7; the build leaves them Japanese until then). Phase 5 done 2026-11-22. Last
   build: `build.py --marker` + EVENT stress `--qa` 2026-11-22 (plain marker SHA-1 bc27c89cf8ff27be4515f2cfc97ac76d5bddc570,
   432 pairs, smoke ok). work/states/battle_prep.sstate + battle.sstate were re-made on a marker/stress build; the
   rest predate it (older font in RAM: docs/skill-gotchas.md); `warp.py all` regenerates them.
@@ -54,9 +59,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1. Phase 6: reuse Kenpuuchou English for shared entries (ITEM 341/362, SYSTEM/BATTLE shared, entry-hash compare);
      add the 47 missing speaker tags to the glossary; then batch-translate per `references/translation.md` within the
      `docs/re/windows.md` budgets (encoders enforce them).
-  2. Phase 7 items found in phase 5: blank kana readings (D10, EVENT *-kana + EXE `kana`), status header full name
+  2. Phase 7 items from the phase 6 EXE batch (b001/b002): strings that look like several labels joined but are not
+     in exe.PACKED (80010CD0, 80013D68, 80013E00, 80013E84, 80013E9C, 80013DE4: translated padded per label like the
+     sister's "TeamStatDown"; verify on screen or add to PACKED); 80013EEC digit table + 問 (probably KEEP_JP);
+     quiz numbering 801078F4/FC, 80107900/04, 80106D5C (★ dropped); hub-room 【name】 greetings 800106E4-80010C84
+     written "[Kyouichi] ..." (check the renderer); 149 WIDEN notes (EXE fields JP-bound).
+     Phase 7 items found in phase 5: blank kana readings (D10, EVENT *-kana + EXE `kana`), status header full name
      given-first (sister D27), speaker-tag pad glyph for odd-length names.
-  3. Phase 8 checks for JP-bound boxes: SHOUT / COMBO in a real battle (drive one with play.py: move into range
+  3. Phase 8: TRIAL-03/04/06/10/17/22/40 rows 13+ have blank cells where the game draws button icons; the English
+     keeps 2-space gaps that may not sit under the icons: check on screen (warp a 修行 screen). TRIAL cast rows that
+     wrap onto a blank row 3 (TRIAL-07/08/15/45/47). Phase 8 checks for JP-bound boxes: SHOUT / COMBO in a real battle (drive one with play.py: move into range
      first; the warped battle's technique cursor reaches enemies but they are out of range, `work/play/f2`), credits.
   Phase 5 notes kept for reference:
      - ITEM: 17 cells x 3 rows (`item.ROW_CELLS`). Shop stock: `tools/debug/poke.lua`

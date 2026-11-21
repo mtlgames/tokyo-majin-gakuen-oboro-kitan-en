@@ -15,7 +15,7 @@ text): `明日香学園正門前｜｜｜放課後` = "Asuka Academy Gate -- Aft
 ## Episodes
 
 - **S27 Higa (Asuka Academy, 明日香学園高校, before the main game):** Takumi Higa and his childhood friend Satomi
-  Aoba in class 2-C; Satoru Sanokusa, a classmate whose Power awakens; Tougo Narutaki, head of the Kenbukan (拳武館,
+  Aoba in class 2-A (the hero and the victim girl are in 2-C); Satoru Sanokusa, a classmate whose Power awakens; Tougo Narutaki, head of the Kenbukan (拳武館,
   an assassins' martial-arts school with branch dojos) watches over Higa; Kamui and Genma (the hero's father, 弦麻;
   Kayo, 迦代, is the hero's mother) appear in the past. Night fight in an abandoned house; dawn at the Kenbukan dojo.
 - **S28 Magami 3-C daily life:** a comedy day in class 3-C (Kyouichi, Kyouko, Urami, Komaki, Maria-sensei); part 2

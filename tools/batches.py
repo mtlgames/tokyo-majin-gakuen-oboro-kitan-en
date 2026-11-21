@@ -284,6 +284,7 @@ def term_in(term, jp):
         if rx.fullmatch(term):
             return term in rx.findall(jp)
     if KANJI.fullmatch(term):
+        jp = jp.replace('東京都', '東京')     # 京都 (Kyoto) inside 東京都内 is not a term
         return any(term in run for run in KANJI.findall(jp))
     return term in jp
 
@@ -416,17 +417,19 @@ def pairs(name, rows=None, out=None, dest=None):
     out = out if out is not None else read_out(name)[0]
     msgs = all_msgs({file_of(r[0]) for r in rows})
     pos = {m['id']: k for k, m in enumerate(msgs)}
-    lines = []
-    for r in rows:
+    lines, mine, shown = [], {r[0] for r in rows}, set()
+    for r in rows:         # each message once, in order: batch lines '>>', +-2 context lines unmarked
         k = pos[r[0]]
-        for j in range(k - 2, k + 3):
-            if 0 <= j < len(msgs):
-                c = msgs[j]
-                en = out.get(c['id']) or english(c['file']).get(c['id'], '')
-                mark = '>>' if j == k else '  '
-                lines.append(f'{mark} {c["id"]} | {c["speaker"]} | {c["jp"].replace(chr(10), " / ")} | '
-                             f'{en.replace(chr(10), " / ")}')
-        lines.append('')
+        js = [j for j in range(k - 2, k + 3) if 0 <= j < len(msgs) and j not in shown]
+        if js and js[0] - 1 not in shown and lines:
+            lines.append('')
+        for j in js:
+            shown.add(j)
+            c = msgs[j]
+            en = out.get(c['id']) or english(c['file']).get(c['id'], '')
+            mark = '>>' if c['id'] in mine else '  '
+            lines.append(f'{mark} {c["id"]} | {c["speaker"]} | {c["jp"].replace(chr(10), " / ")} | '
+                         f'{en.replace(chr(10), " / ")}')
     dest = dest or TL / f'{name}.pairs.txt'
     dest.write_text('\n'.join(lines), 'utf-8', newline='\n')
     print(dest)

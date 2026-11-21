@@ -306,7 +306,7 @@ Speaker tags as the Japanese tag names them.
 | 白髪の老人 | White-haired Old Man |
 | 剃髪の老人 | Shaven-headed Old Man |
 | 中年の男 | Middle-aged Man |
-| 細身に少年 | Slender Boy |
+| 細身に少年 | Thin Boy |
 | 運転手 | Driver |
 | 子供 | Child |
 | 別の下忍 | Another Genin |
@@ -594,6 +594,37 @@ Speaker tags as the Japanese tag names them.
 | 飛水家 | Hisui clan | Kisaragi's family line; 飛水流 = Hisui style |
 | 明日香学園 | Asuka Academy | 明日香学園高校 = Asuka Academy High |
 | 明日香 | Asuka |  |
+| 運命の糸 | Thread of Fate / Threads of Fate | 赤い糸 = red string of fate |
+| 橘 | Tachibana | Akebi's surname |
+| 無住心剣術 | Mujuushin Kenjutsu | 《》 form: <Mujuushin Kenjutsu> |
+| 心法の剣 | Sword of the Mind |  |
+| 真理谷円四郎 | Enshirou Mariya |  |
+| 三山国王 | Sanzan Kokuou |  |
+| 外法師 | Gehou Sorcerer |  |
+| 大宇宙賛歌 | Oozora Anthem | Cosmo Rangers theme (song title, credits + quiz) |
+| 今井秋芳 | Akiyoshi Imai | series director (credits) |
+| 体育館裏 | Behind the Gym |  |
+| 螺旋洞 | Spiral Cave |  |
+| 那雲明 | Akira Nagumo |  |
+| 那雲摩紀 | Maki Nagumo |  |
+| 王蘭学院高校 | Ouran Academy | also 王蘭高校 |
+| 第N話 | Chapter N | chapter titles as the sister's bgtext (胎動 = Stirrings, 龍脈 = Dragon Vein) |
+| 龍蔵院 | Ryuuzouin |  |
+| 龍山老師 | Master Ryuuzan |  |
+| 魔人 | majin | standalone noun, lower case; 魔人学園 stays Majin Academy |
+| 《人ならざる力》 | <Power beyond humans> |  |
+| 浜離宮 | Hama-rikyuu |  |
+| 呪禁道士 | Jugon Taoists |  |
+| 式役・水龍 | Familiar: Water Dragon | technique names in dialogue = their EVENT English (script/en/EVENT.json) |
+| 札術・紅葉 | Card Art: Crimson Leaves | Murasame |
+| 《視る力》 | <Power to See> |  |
+| コスモホワイト | Cosmo White | like Cosmo Red/Black/Pink/Green |
+| 気脈 | ki flow |  |
+| 東京魔人学園 | Tokyo Majin Gakuen | the series title (titles, credits); in dialogue 魔人学園 stays Majin Academy |
+| 朧綺譚 | Oboro Kitan | 東京魔人学園朧綺譚 = Tokyo Majin Gakuen: Oboro Kitan |
+| 櫻之杜 | Cherry Blossom Grove | also 桜之杜 (3-C mode, song title) |
+| 橘朱日 | Akebi Tachibana |  |
+| 秋月薫 | Kaoru Akizuki |  |
 
 ## Decisions from earlier batches
 

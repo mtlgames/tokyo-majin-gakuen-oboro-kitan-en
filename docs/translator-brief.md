@@ -58,6 +58,12 @@ later: keep the full glossary form, do not abbreviate).
   surname-first names; summarising a rambling Urami line instead of translating it; one character's slang leaking
   into another's voice (Aoi and Hinano never speak rough).
 
+## Notes from earlier batches (this repo)
+- Technique names in dialogue = their in-game English in script/en/EVENT.json (grep the Japanese name there):
+  式役・水龍 = "Familiar: Water Dragon". Not romanized.
+- Emphasis dots (`¦勝«・»¦手«・»`) = CAPS on the stressed word, or nothing. No asterisks.
+- Captions and ruby: the script decides facts (class names etc.) over docs/synopsis.md.
+
 ## Notes from earlier batches (reviewer findings, sister repo)
 - Answers to negative questions: 「行かないのか？」「ええ」 = "No, I'm not." (agrees with the negative), never "Yes".
 - American English: "you guys"/"you kids", never "you lot"; spell out small numbers in dialogue ("two months").
