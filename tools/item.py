@@ -64,7 +64,7 @@ def rebuild(ents, new):
     return arc.build(ents, arc.SECTOR)
 
 
-ROW_CELLS = 18          # widest Japanese row (36 bytes); shortcut until the window is measured (docs/re/windows.md)
+ROW_CELLS = 17          # measured (docs/re/windows.md): the 18th cell is clipped; JP 18-char rows end on a hanging 。
 MAX_ROWS = 3
 
 

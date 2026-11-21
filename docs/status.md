@@ -2,9 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption, choice
-  and 修行 widths measured; item / battle / credits / EXE-menu / EVENT widths still guesses). Last build: `build.py --marker` 2026-11-22, SHA-1
-  35f56a2a7f6282d27131e6d0f941a46813d57e3f, 438 pairs, smoke ok.
+- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption, choice,
+  修行 and item widths measured; battle / credits / EXE-menu / EVENT widths still guesses). Last build: `build.py
+  --marker` 2026-11-22, SHA-1 bc27c89cf8ff27be4515f2cfc97ac76d5bddc570, 432 pairs, smoke ok. States in work/states/
+  predate it (older font in RAM: see docs/skill-gotchas.md).
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -47,14 +48,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1. Finish the width gate (every **guess** row in `docs/re/windows.md`). DONE 2026-11-22: choices (17 cells fit),
      修行/TRIAL (rows 0-8 16 cells, 9-12 20 cells; `system.TRIAL_PANEL`). Overflow builds:
      `tools/debug/stress_build.py`. Findings for the rest:
-     - ITEM descriptions: the shop (warp `shop`, then play.py from `work/states/shop.sstate`: circle = buy,
-       circle on the bag) lists nothing on the fresh save (no stock, no items, 0 yen). Need an inventory / stock poke
-       (find the item array in RAM) or a later-chapter state.
+     - ITEM: DONE 2026-11-22, 17 cells x 3 rows (`item.ROW_CELLS` 18 -> 17). Shop stock: `tools/debug/poke.lua`
+       on bag 8 (GS+0xFEC.., `play.py SESSION --state work/states/shop.sstate --script tools/debug/poke.lua --var
+       POKE='"GS+0xfec:1:1;GS+0xfed:1:1;..."' --var POKE_FROM=5 --var POKE_ONCE=1`, then circle, circle, down):
+       the top box shows the description (`work/play/shop3`). Game state GS = [0x80108234] (0x138D3C on these states).
      - Battle (warp `battle --state-out`, play.py `work/play/w_battle`): taps ignored, hold ~20 frames. `cross*20`
-       opens the technique window (top box: kana reading + EVENT tech name, stat cards); `circle*20` there did not
-       fire a technique (it closed back to the map). `right` turns the unit. TECHDESC / COMBO / SHOUT not seen yet:
-       find how to target (sister brief: d-pad cursor, circle unit, circle target).
-     - Credits: no roll in S34; CREDITS-02..06 look like a cast profile table (gallery / records?).
+       opens the technique window (tech name box + two stat cards, no description); `circle*20 x3` targets
+       (`work/play/wb2`). l1 r1 l2 r2 start select up triangle in that window show nothing more. TECHDESC / COMBO /
+       SHOUT not seen yet. Ruled out: x 0x1C0-0x1EC immediates near 0x80035C60 are draw coordinates, not SYSTEM
+       entry ids (SYSTEM 477/496 loaders not found by immediate). Next try: fire a technique (combo lines / shouts play
+       on hit), and the party status screen (warp `battle_prep`: circle dismisses 18A8, menu 編成/状態/戻る, right =
+       状態; circle there just returned to the list on the warped state, `work/play/bp`).
+     - Credits: no roll in S34 (part 5F after 34_2 stays black for 59k frames, `work/qa/long_s34_2`); CREDITS-00/01
+       are a cast list per chapter + companies, 02..06 a staff profile table (fav character / song / birthday /
+       blood type). Probably needs the real ending (3-C 桜之杜 after all 外伝).
      Then: EXE menus per screen (config, shop, load, records, fortune, oldbldg list, battle prep: marker
      shots from the 2026-11-22 tour in `work/qa/warp_marker1/`), EVENT field sizes (re-trace the strcpy sizes at this
      EXE; sister 0x8004D130 / 0x8004D390 / 0x8004C68C, map with a masked code match like `docs/re/text.md` §Font).

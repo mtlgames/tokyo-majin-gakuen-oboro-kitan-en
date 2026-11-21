@@ -17,7 +17,7 @@ COMBO / TECHDESC / ITEM marker then fills the raised width too).
 | Torture line | all printable ASCII renders; runs of spaces collapse (wrap splits words) | glyphs | measured: S29_1-0002 |
 | JP calibration | every Japanese dialogue/narration row fits 20 cells (tag = name + 2); 31 rows over only by counting prNN as 7 cells | - | checked over all 16,488 rows |
 | Choices (flow slots) | 34 bytes = 17 cells (the slot); centred, the bar is ~21 cells | `scenario.CHOICE_MAX` | measured: S36_1-C01..C03 (34 letters incl. 34 W's, all shown, centred; warp s36_1, 2026-11-22) |
-| Item descriptions (ITEM) | 18 cells x 3 rows | `item.ROW_CELLS` | guess |
+| Item descriptions (ITEM) | 17 cells x 3 rows (x 90-304 in the shop's top box) | `item.ROW_CELLS` | measured: ITEM-008-02 stress (46 digits/row), shop buy list, 2026-11-22: the 18th cell is half under the frame. The 19 JP 18-char rows end on a hanging 。. Bag stocked with `tools/debug/poke.lua` (bags at GS+0xEAC, 40 B each, 20 two-byte slots; reader 0x80095250) |
 | Technique descriptions (TECHDESC) | 17 cells x 2 rows | `system.FIT` | guess |
 | Combo lines (COMBO) | 21 cells x 3 rows | `system.FIT` | guess |
 | Battle shouts (SHOUT) | 21 cells, 1 row (42-byte record) | `system.FIT` | guess |
