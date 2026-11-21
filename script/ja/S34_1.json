@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "S34_1-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "３｜Ｃ教室｜｜｜卒業式当日",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "男子生徒の声",
+  "text": "おいッ、{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0003",
+  "kind": "dialog",
+  "first": 8,
+  "last": 8,
+  "speaker": "京一",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 9,
+  "speaker": "京一",
+  "text": "俺たちも、いよいよ卒業か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0005",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "京一",
+  "text": "この学園とも、おさらばだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0006",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "京一",
+  "text": "なんだか、この一年は",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "京一",
+  "text": "あッという間に\n終わっちまった気がするぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "京一",
+  "text": "・・・ところで{pr00}。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0009",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "京一",
+  "text": "お前―――、\n式の後、何か予定あんのか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0010",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "京一",
+  "text": "おーおー、\nいってくれるじゃねェか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0011",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "京一",
+  "text": "何だか知らねェが、\n¦首尾よく«うまいコト»やりやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0012",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "京一",
+  "text": "寂しいヤツだな・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0013",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "京一",
+  "text": "へェ・・・。\nお前って、結構義理堅いんだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0014",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "京一",
+  "text": "なんだそりゃ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0015",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "京一",
+  "text": "・・・まぁ、詳しくは\n聞かねェけどよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0016",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "京一",
+  "text": "で？\n誰と待ち合わせてんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0017",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "京一",
+  "text": "そうか。\nじゃ、この中か？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0018",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "京一",
+  "text": "そうか。\nじゃ、この中か？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0019",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "京一",
+  "text": "へェ・・・。\nじゃあ、この中かよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0020",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "京一",
+  "text": "¦本気«マシ゛»かよ！？\nじゃあ、ひょっとして・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0021",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "京一",
+  "text": "あのなァ、\nさっさと選べ、さっさと。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0022",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "京一",
+  "text": "で？\n誰と待ち合わせてんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0023",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "京一",
+  "text": "そうか。\nじゃ、この中か？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0024",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "京一",
+  "text": "へェ・・・。\nじゃあ、この中かよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "京一",
+  "text": "へェ・・・。\nじゃあ、この中かよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0026",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "京一",
+  "text": "¦本気«マシ゛»かよ！？\nじゃあ、ひょっとして・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0027",
+  "kind": "dialog",
+  "first": 56,
+  "last": 57,
+  "speaker": "京一",
+  "text": "¦本気«マシ゛»かよ！？\nじゃあ、ひょっとして・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0028",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "京一",
+  "text": "あのなァ、\nさっさと選べ、さっさと。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0029",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "京一",
+  "text": "俺・・・？\nお前とそんな約束してたか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0030",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "京一",
+  "text": "へェ、お前ら\nそんな約束してたのかよ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0031",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "京一",
+  "text": "へェ、お前にとっちゃ\nカワイイ後輩ってわけか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0032",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "京一",
+  "text": "どうせ道場で手合わせ―――、\nとかいうんだろ？　物好きだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0033",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "京一",
+  "text": "お前がそんなに¦骨董«こっとう»好きとは\n知らなかったけどよ、",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0034",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "京一",
+  "text": "・・・物好きだな、お前・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0035",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "京一",
+  "text": "よくわかんねェヤツだな、\nお前って・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0036",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "京一",
+  "text": "そうくるかよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0037",
+  "kind": "dialog",
+  "first": 74,
+  "last": 75,
+  "speaker": "京一",
+  "text": "お前がアイツのコト、\nそんな風に想ってたとはね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0038",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "京一",
+  "text": "まァ、アイツも色々と\nワケありみてェだしな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0039",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "京一",
+  "text": "そっか・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0040",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "京一",
+  "text": "へェ・・・。\nま、別にいいんじゃねェの。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0041",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "京一",
+  "text": "マジかよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0042",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "京一",
+  "text": "へへッ！　そうくると思ったぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0043",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "京一",
+  "text": "そッか―――。\nお前がそう言うんなら―――な。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0044",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "京一",
+  "text": "へェ、なるほど\nそうきたかッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0045",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "京一",
+  "text": "へへッ、まァ\n気持ちはわからなくもないぜ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0046",
+  "kind": "dialog",
+  "first": 91,
+  "last": 91,
+  "speaker": "京一",
+  "text": "{pr00}、お前―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0047",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "京一",
+  "text": "もっと、自分を大切にした方が\nいいんじゃないか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0048",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "京一",
+  "text": "ヘェ。あんなガサツなのが\nいいとはねェ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0049",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "京一",
+  "text": "ふーん、なるほどねェ。\nま、気持ちはわかるけどなッ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0050",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "京一",
+  "text": "―――ッて、オイオイ、\nお前ってもしかして―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0051",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "京一",
+  "text": "あ、でも、一応１７才だし、\nまァ、大丈夫・・・なのか。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0052",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "京一",
+  "text": "お前、¦あ«・»¦あ«・»¦い«・»¦う«・»¦の«・»が\n好みだったのか・・・？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0053",
+  "kind": "dialog",
+  "first": 108,
+  "last": 109,
+  "speaker": "京一",
+  "text": "なァにィィイ！！\nさやかちゃんだとォオ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0054",
+  "kind": "dialog",
+  "first": 111,
+  "last": 112,
+  "speaker": "京一",
+  "text": "くゥ～ッ、俺は複雑な\n心境だぜッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0055",
+  "kind": "dialog",
+  "first": 113,
+  "last": 114,
+  "speaker": "京一",
+  "text": "{pr00}―――、\nお前、物好きだなァ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0056",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "京一",
+  "text": "なにィ！？\nエリちゃんだとォオ～！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0057",
+  "kind": "dialog",
+  "first": 118,
+  "last": 119,
+  "speaker": "京一",
+  "text": "なんて身の程知らずな\nヤツだッ！！",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0058",
+  "kind": "dialog",
+  "first": 120,
+  "last": 121,
+  "speaker": "京一",
+  "text": "そッか。\nまァ―――そうだろうな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0059",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "京一",
+  "text": "で、誰に挨拶するんだ？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0060",
+  "kind": "dialog",
+  "first": 124,
+  "last": 125,
+  "speaker": "京一",
+  "text": "犬神だァ～！？\n・・・マジかよ・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0061",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "京一",
+  "text": "ふ～ん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0062",
+  "kind": "dialog",
+  "first": 127,
+  "last": 128,
+  "speaker": "京一",
+  "text": "ま、しっかり\n挨拶してくるんだな。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0063",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "京一",
+  "text": "まッ、卒業しちまッたら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0064",
+  "kind": "dialog",
+  "first": 132,
+  "last": 133,
+  "speaker": "京一",
+  "text": "今までみたいに会うのは\n難しくなるかもしれねェしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0065",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "京一",
+  "text": "そういやァ、お前知ってるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0066",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "京一",
+  "text": "美里は¦教員免許«きょういんめんきょ»を\n取るとかで、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0067",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "京一",
+  "text": "大学に¦進学«い　く»、ッていってたぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0068",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "京一",
+  "text": "醍醐の奴は、プロレスの\n団体に入るとかいってたし、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0069",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "京一",
+  "text": "・・・小蒔のヤツは、\nどーすんだか聞いてねェけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0070",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0071",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "京一",
+  "text": "俺はよォ、少し旅に出ようと\nおもってんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0072",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "京一",
+  "text": "昔は、俺の師匠と田舎の山ん中に\n¦篭«こも»ったりしたコトもあんだぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0073",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "京一",
+  "text": "今回の事件が―――って\nワケでもねェんだが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0074",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "京一",
+  "text": "久し振りに剣の修業でも\nしようとおもってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0075",
+  "kind": "dialog",
+  "first": 152,
+  "last": 153,
+  "speaker": "京一",
+  "text": "まッ、とりあえず、中国に\n渡ろうとおもってんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0076",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "京一",
+  "text": "それより、{pr00}。\nお前は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0077",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "女子生徒の声",
+  "text": "おみやげ、期待してる\nからねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   8
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0078",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "京一",
+  "text": "げッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0079",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "小蒔",
+  "text": "へへへッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0080",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "小蒔",
+  "text": "いーコト、聞いちゃったなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0081",
+  "kind": "dialog",
+  "first": 169,
+  "last": 169,
+  "speaker": "小蒔",
+  "text": "そっか、中国に行くんだァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0082",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "京一",
+  "text": "お前なァ、俺は、遊びに\n行くんじゃねェんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0083",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "小蒔",
+  "text": "でも、似たようなもんだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0084",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "京一",
+  "text": "う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0085",
+  "kind": "dialog",
+  "first": 174,
+  "last": 174,
+  "speaker": "小蒔",
+  "text": "おみやげ、なんにしよっかなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0086",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0087",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "小蒔",
+  "text": "あッ―――。ボク、\nパンダがいいやッ、パンダ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0088",
+  "kind": "dialog",
+  "first": 181,
+  "last": 182,
+  "speaker": "京一",
+  "text": "お前、俺を犯罪者に\nするつもりか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0089",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "京一",
+  "text": "第一、パンダなんて、どーやって\n連れて来いってんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0090",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "小蒔",
+  "text": "なんだよ、ケチッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0091",
+  "kind": "dialog",
+  "first": 187,
+  "last": 187,
+  "speaker": "京一",
+  "text": "あのな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0092",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "男子生徒の声",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0093",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "醍醐",
+  "text": "桜井に聴かれたのが、\n運のつきだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0094",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0095",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "小蒔",
+  "text": "あッ、醍醐クンに葵ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0096",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "美里",
+  "text": "でも、しばらく会えないなんて\n寂しくなるわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0097",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "小蒔",
+  "text": "そォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0098",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0099",
+  "kind": "dialog",
+  "first": 210,
+  "last": 211,
+  "speaker": "杏子",
+  "text": "よォー、皆の衆、\n揃ってるわねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0100",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "美里",
+  "text": "あ・・・アン子ちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0101",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "京一",
+  "text": "ちッ・・・、\nうるせェのが来たぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0102",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "京一",
+  "text": "ぐはッ！！",
+  "end": "c",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0103",
+  "kind": "dialog",
+  "first": 251,
+  "last": 251,
+  "speaker": "杏子",
+  "text": "ふぅー、パンパンっと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0104",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "京一",
+  "text": "うぅ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0105",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "京一",
+  "text": "てめェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0106",
+  "kind": "dialog",
+  "first": 254,
+  "last": 255,
+  "speaker": "京一",
+  "text": "おもいっきり、\nやりやがって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0107",
+  "kind": "dialog",
+  "first": 257,
+  "last": 258,
+  "speaker": "杏子",
+  "text": "だってェ、もう、こんな風に\nできるのも、最後じゃなァい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0108",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0109",
+  "kind": "dialog",
+  "first": 263,
+  "last": 264,
+  "speaker": "不気味な声",
+  "text": "エロイムエッサイム、\nエロイムエッサイム・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0110",
+  "kind": "dialog",
+  "first": 265,
+  "last": 265,
+  "speaker": "京一",
+  "text": "どわァーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0111",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "裏密",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0112",
+  "kind": "dialog",
+  "first": 269,
+  "last": 270,
+  "speaker": "裏密",
+  "text": "この地こそ、¦要素«エレメンツ»の錯覚的な\n相互作用が¦生«しょう»じるところ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0113",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "裏密",
+  "text": "精神的な領域が¦特性記号«シク゛ニチャー»を通して\nのみ¦認知«にんち»されるところの領域～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0114",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0115",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "小蒔",
+  "text": "ミサちゃんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0116",
+  "kind": "dialog",
+  "first": 277,
+  "last": 277,
+  "speaker": "裏密",
+  "text": "もう～、式が始まるよ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0117",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "小蒔",
+  "text": "あッ、ホントだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0118",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "裏密",
+  "text": "うふふふ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0119",
+  "kind": "dialog",
+  "first": 282,
+  "last": 282,
+  "speaker": "小蒔",
+  "text": "みんな、急ごうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0120",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "醍醐",
+  "text": "あ・・・ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0121",
+  "kind": "dialog",
+  "first": 285,
+  "last": 285,
+  "speaker": "京一",
+  "text": "ちッ、面倒臭ェなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0122",
+  "kind": "dialog",
+  "first": 286,
+  "last": 286,
+  "speaker": "美里",
+  "text": "うふふ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0123",
+  "kind": "dialog",
+  "first": 288,
+  "last": 289,
+  "speaker": "美里",
+  "text": "{pr01}―――、\n行きましょうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0124",
+  "kind": "dialog",
+  "first": 290,
+  "last": 290,
+  "speaker": "美里",
+  "text": "私たち―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0125",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "美里",
+  "text": "真神学園の卒業式に――――――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0126",
+  "kind": "dialog",
+  "first": 327,
+  "last": 328,
+  "speaker": "京一",
+  "text": "おっと―――、\n式が始まっちまう！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0127",
+  "kind": "dialog",
+  "first": 329,
+  "last": 330,
+  "speaker": "京一",
+  "text": "いくら俺でも、¦卒業式«こんなとき»まで\n遅刻はごめんだからなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S34_1-0128",
+  "kind": "dialog",
+  "first": 332,
+  "last": 332,
+  "speaker": "京一",
+  "text": "急ごうぜ、{pr00}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

@@ -1,0 +1,8746 @@
+[
+ {
+  "id": "EXE-80010154",
+  "text": "楼桜友花方陣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010164",
+  "text": "ビッグバンアタック・Ｉ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001017C",
+  "text": "フレイム・スナイパー",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010194",
+  "text": "黄泉迷符陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101A0",
+  "text": "呪言降霊陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101AC",
+  "text": "紫龍黎光方陣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101BC",
+  "text": "春雷の舞",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101C8",
+  "text": "六芒魔法陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101D4",
+  "text": "陰陽符術・十二神将",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800101E8",
+  "text": "アポカリプス・ケルブ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010200",
+  "text": "双龍螺旋脚",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001020C",
+  "text": "Ｍ・ビッグバンアタック",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010224",
+  "text": "黄龍菩薩陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010230",
+  "text": "桃源極楽陣（アラン）",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010248",
+  "text": "霊宝五色方陣（雛乃）",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010260",
+  "text": "妖魔折伏方陣（雪乃）",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010278",
+  "text": "桃源極楽陣（京一）",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001028C",
+  "text": "武神龍撃陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010298",
+  "text": "裏秘占魔方陣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800102A8",
+  "text": "秘占魔方陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800102B4",
+  "text": "ドラゴンプラチナス",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800102C8",
+  "text": "真・阿修羅活殺陣",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800102DC",
+  "text": "アッシュストーム",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800102F0",
+  "text": "霊宝五色方陣（雪乃）",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010308",
+  "text": "霊歌・剣乃舞",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010318",
+  "text": "サハスラーラ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010328",
+  "text": "陰陽霊符陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010334",
+  "text": "ビックバンアタック",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010348",
+  "text": "不動禁仁宮陣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010358",
+  "text": "歌仙・桜吹雪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010368",
+  "text": "阿修羅活殺陣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010378",
+  "text": "草薙龍殺陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010384",
+  "text": "妖華三方陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010390",
+  "text": "里見八方陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001039C",
+  "text": "妖魔折伏方陣（雛乃）",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103B4",
+  "text": "四神方陣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103C0",
+  "text": "鳴瀧冬吾",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103CC",
+  "text": "青葉さとみ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103D8",
+  "text": "比嘉焚実",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103E4",
+  "text": "来須狩夜",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103F0",
+  "text": "盲目の者",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800103FC",
+  "text": "手下木刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010408",
+  "text": "手下ナイフ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010414",
+  "text": "阿師谷導摩",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010420",
+  "text": "ヘビ男帯脇",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001042C",
+  "text": "帯脇斬己",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010438",
+  "text": "火怒呂丑光",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010444",
+  "text": "深き者水岐",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010450",
+  "text": "九角天童",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001045C",
+  "text": "武蔵山太一",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010468",
+  "text": "八剣右近",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010474",
+  "text": "六道世羅",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010480",
+  "text": "阿師谷伊周",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001048C",
+  "text": "イワン・ニコラス",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104A0",
+  "text": "トニー・ワシントン",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104B4",
+  "text": "サラ・トート",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104C4",
+  "text": "ジルＲ・Ｈ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104D0",
+  "text": "凶津煉児",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104DC",
+  "text": "死蝋影二",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104E8",
+  "text": "嵯峨野麗司",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800104F4",
+  "text": "唐栖亮一",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010500",
+  "text": "柳生宗崇",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001050C",
+  "text": "鬼佐久間",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010518",
+  "text": "佐久間猪三",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010524",
+  "text": "那雲摩紀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010530",
+  "text": "楢崎道心",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001053C",
+  "text": "新井龍山",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010548",
+  "text": "岩山たか子",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010554",
+  "text": "秋月マサキ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010560",
+  "text": "犬神杜人",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001056C",
+  "text": "天野絵莉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010578",
+  "text": "マリア・アルカード",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001058C",
+  "text": "遠野杏子",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010598",
+  "text": "比良坂紗夜",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105A4",
+  "text": "御門晴明",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105B0",
+  "text": "村雨祇孔",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105BC",
+  "text": "壬生紅葉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105C8",
+  "text": "舞園さやか",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105D4",
+  "text": "霧島諸羽",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105E0",
+  "text": "本郷桃香",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105EC",
+  "text": "黒崎隼人",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800105F8",
+  "text": "マリィ・クレア",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010608",
+  "text": "織部雛乃",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010614",
+  "text": "織部雪乃",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010620",
+  "text": "アラン蔵人",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001062C",
+  "text": "如月翡翠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010638",
+  "text": "紫暮兵庫",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010644",
+  "text": "裏密ミサ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010650",
+  "text": "藤咲亜里沙",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001065C",
+  "text": "高見沢舞子",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010668",
+  "text": "雨紋雷人",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010674",
+  "text": "桜井小蒔",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010680",
+  "text": "醍醐雄矢",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001068C",
+  "text": "蓬莱寺京一",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800106E4",
+  "text": "【京一】へへへッ、\r　　　　後で、ラーメンでも食いに行こうぜ。",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010724",
+  "text": "【京一】今日もいい天気だな。\r　　　　こんな日は、昼寝でもしててェぜ。",
+  "slot": 72,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001076C",
+  "text": "【京一】よォ、どこ行ってたんだ？\r　　　　お前の事、捜してたんだぜ。",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800107B0",
+  "text": "【犬神】俺と話をしたいのか？\r　　　　やれやれ・・・。",
+  "slot": 56,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800107E8",
+  "text": "【犬神】また来たのか・・・。\r　　　　おかしな奴だな。",
+  "slot": 56,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010820",
+  "text": "【犬神】生物室に、何の用だ？",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010840",
+  "text": "【杏子】あたしのコレクション見る？\r　　　　後で、ちゃんとお金払ってよね。",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001088C",
+  "text": "【杏子】あら？\r　　　　講堂で会うなんて奇遇ね。",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800108BC",
+  "text": "【杏子】なァに？\r　　　　あたしのコレクションが見たいの？",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800108F8",
+  "text": "【美里】うふふ。\r　　　　何か音楽でも聴きましょうか。",
+  "slot": 56,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010930",
+  "text": "【美里】わたし、奏楽堂が好き・・・。\r　　　　音楽は人の心を癒してくれるもの。",
+  "slot": 80,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010980",
+  "text": "【美里】どうしたの？こんな所へ来て。\r　　　　音楽でも聴きに来たの？",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800109C4",
+  "text": "【小蒔】よーしッ、じゃ、問題いっくよーッ！！",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800109F4",
+  "text": "【小蒔】へへへッ、\r　　　　ボクの問題難しいよォ。",
+  "slot": 52,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010A28",
+  "text": "【小蒔】弓道場で会うなんて奇遇だねェ。\r　　　　そうだッ、クイズでもやらない？",
+  "slot": 80,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010A78",
+  "text": "【醍醐】また、潜りに来たのか？\r　　　　くれぐれも無理はするなよ。",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010ABC",
+  "text": "【醍醐】お前も物好きだな。\r　　　　こんな所によく来るなんて。",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010AFC",
+  "text": "【醍醐】この旧校舎の地下には、いったい\r　　　　何があるというのだろう・・・。",
+  "slot": 80,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010B4C",
+  "text": "【裏密】うふふふふ～。今日は、\r　　　　どれを占って欲しいの～？",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010B8C",
+  "text": "【裏密】うふふふふ～。\r　　　　あたしに占って欲しいの～？",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010BC8",
+  "text": "【裏密】うふふふふ～。\r　　　　オカルト研へようこそ～。",
+  "slot": 56,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010C00",
+  "text": "【マリア】アナタの方から、相談に\r　　　　　来てくれるなんて、嬉しいわ。",
+  "slot": 72,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010C48",
+  "text": "【マリア】フフフッ、\r　　　　　空いている椅子にでも座って。",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010C84",
+  "text": "【マリア】どうしたの？勉強でわからない\r　　　　　トコロでもあるのかしら？",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010CD0",
+  "text": "再生戻るデモ有無セーブ",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80010CE8",
+  "text": "真旧校舎",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80010CF4",
+  "text": "地下%s階",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80010EC8",
+  "text": "東京魔人学園剣風帖外伝　外伝データ　メイン画面で２コンのＬ１",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F08",
+  "text": "東京魔人学園剣風帖外伝　外伝データ　講堂のキャラ選択でスタート",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F48",
+  "text": "剣風帖ロード",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F58",
+  "text": "剣風帖セーブ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F68",
+  "text": "朧綺譚ロード",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F78",
+  "text": "朧綺譚セーブ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010F88",
+  "text": "システムデータを上書きしますか？",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010FAC",
+  "text": "システムデータのあるメモリーカードを\r差し込んで下さい！",
+  "slot": 56,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80010FE4",
+  "text": "システムデータを読み込まずに始めますか？",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011010",
+  "text": "櫻之杜は外伝壱以降の剣風帖データ\rでしかプレイできません！",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001104C",
+  "text": "旧校舎は第参話以降の剣風帖データ\rでしかプレイできません！",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011088",
+  "text": "空きブロックが不足しています！\rデータ保存には１ブロック必要です！",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800110CC",
+  "text": "東京魔人学園朧綺譚の\r外伝データがありません！",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800110FC",
+  "text": "最後に保存したデータがありません！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011120",
+  "text": "システムデータをセーブしますか？",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011144",
+  "text": "空きブロックが不足しています！\rデータ保存には２ブロック必要です！",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011188",
+  "text": "空きブロックが不足しています！\rシステムデータは１ブロック必要です！",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800111CC",
+  "text": "正常に書き込みができませんでした！\rデータが破損している可能性があります！",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011218",
+  "text": "正常に読み込みができませんでした！\rデータが破損している可能性があります！",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011264",
+  "text": "新規メモリーカードです！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011280",
+  "text": "システムデータ書き込み中です。\rメモリーカードを\r抜き差ししないで下さい！",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800112CC",
+  "text": "最後に保存したデータを読み込み中です。\rメモリーカードを\r抜き差ししないで下さい！",
+  "slot": 84,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011320",
+  "text": "システムデータ読み込み中です。\rメモリーカードを\r抜き差ししないで下さい！",
+  "slot": 76,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001136C",
+  "text": "データが破損している可能性があります！",
+  "slot": 40,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011394",
+  "text": "\rメモリーカード初期化中です。",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800113B4",
+  "text": "新規メモリーカードです。初期化しますか？",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800113E0",
+  "text": "空きブロックが不足しています！\rデータ保存には３ブロック必要です！",
+  "slot": 68,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011424",
+  "text": "東京魔人学園剣風帖の\rシナリオデータがありません！",
+  "slot": 52,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011458",
+  "text": "メモリーカードが抜けています！",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011478",
+  "text": "セーブデータがありません！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011494",
+  "text": "読み込み中です。\rメモリーカードを\r抜き差ししないで下さい！",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800114D0",
+  "text": "上書きしてもよろしいですか？",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800114F0",
+  "text": "書き込み中です。\rメモリーカードを\r抜き差ししないで下さい！",
+  "slot": 60,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001152C",
+  "text": "\rメモリーカード認識中です。",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011548",
+  "text": "ゲームを続ける",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011558",
+  "text": "コンフィグ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011564",
+  "text": "戦闘開始",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011570",
+  "text": "地下に潜る",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001157C",
+  "text": "旧校舎を脱出",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001158C",
+  "text": "如月骨董品店",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001159C",
+  "text": "状態／装備",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800115A8",
+  "text": "これで旧校舎は終了です。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800115C4",
+  "text": "セーブをして旧校舎を脱出して下さい。",
+  "slot": 40,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800115EC",
+  "text": "本当に終了してもよろしいですか？",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011610",
+  "text": "所持金￥",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-8001161C",
+  "text": "回方陣技",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011628",
+  "text": "種類習得未習得",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011638",
+  "text": "回戦闘やり直し",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011868",
+  "text": "戦闘に参加させるキャラクターを\r自由に１０人まで選択可能です。",
+  "slot": 64,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800118A8",
+  "text": "戦闘に参加させるキャラクターを\rあと？人選択可能です。\rは強制参加です。",
+  "slot": 72,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800118F0",
+  "text": "日本舞踊同好会",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011900",
+  "text": "ひよこ研究会",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011910",
+  "text": "フェンシング部",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011920",
+  "text": "サッカー部",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001192C",
+  "text": "オカルト研究会",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001193C",
+  "text": "ソフトボール部",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001194C",
+  "text": "レスリング部",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001195C",
+  "text": "編成状態地下",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001196C",
+  "text": "編成状態戻る",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001197C",
+  "text": "強制参加ユニットです！",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011994",
+  "text": "選択不可ユニットです！",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800119AC",
+  "text": "人までしか参加できません！",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800119D4",
+  "text": "装備変更",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800119E0",
+  "text": "装備説明",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800119EC",
+  "text": "装備できるものがありません",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A08",
+  "text": "ボタンで装飾品をはずせます。",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A28",
+  "text": "武器は変更のみ可能です。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A44",
+  "text": "　ボタンで説明を閉じます。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A60",
+  "text": "ボタンで説明を表示します。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A7C",
+  "text": "決定取り消し",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011A8C",
+  "text": "ボタンで音程を変更できます。",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011AAC",
+  "text": "編成時に音程変更ができます。",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011ACC",
+  "text": "【属性】【種別】なし",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011AE4",
+  "text": "装備袋が一杯です！",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011AF8",
+  "text": "倒した敵の数が足りません！\rあと",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011B18",
+  "text": "人の敵を倒してください。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011B34",
+  "text": "発動条件】",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011B40",
+  "text": "【属性】【種別】",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011B54",
+  "text": "参加ユニットが選択されていません！",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011BAC",
+  "text": "　武器　　　　　　装飾品１　　　　装飾品２",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011BD8",
+  "text": "　総合攻撃力　総合防御力　総合精神力　倒した数",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011C08",
+  "text": "　筋力　装備攻　　耐力　装備防　　精神　装備精",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011C38",
+  "text": "ＬＶ　経験値　　生命力／最大　　行動力／最大",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011C68",
+  "text": "敵味方切り替え並び替え終了",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011C84",
+  "text": "詳細表示閉じるユニット選択",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011CA0",
+  "text": "並び替え閉じる",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011CB0",
+  "text": "ギブアップ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CBC",
+  "text": "条件確認",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CC8",
+  "text": "やり直し",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CD4",
+  "text": "コンフィグ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CE0",
+  "text": "ターン終了",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CEC",
+  "text": "ユニット一覧",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011CFC",
+  "text": "援軍を配置して下さい。",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011D14",
+  "text": "操作説明",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011D20",
+  "text": "キャラクターの状態",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011D34",
+  "text": "技ウインドウ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011D44",
+  "text": "キャラクターウインドウ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80011D5C",
+  "text": "ターンを終了してもよろしいですか？",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011D80",
+  "text": "この問題をやり直しますか？",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011D9C",
+  "text": "このマップをやり直しますか？",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011DBC",
+  "text": "この問題をギブアップしますか？",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011DDC",
+  "text": "この位置でよろしいですか？",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011DF8",
+  "text": "移動ルートが複数ありました。\r移動ルートを選択してください。",
+  "slot": 60,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011E34",
+  "text": "移動できる場所はありません！",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011E54",
+  "text": "再挑戦しますか？",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011E68",
+  "text": "オカルト研で\rエピローグフラグの変更が\r可能になりました！",
+  "slot": 60,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80011EA4",
+  "text": "ボタンでヒントを表示します。",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80012158",
+  "text": "変身技はすでに使用中です！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012174",
+  "text": "？？？？のユニットは\r操作できません！",
+  "slot": 40,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001219C",
+  "text": "呪詛状態のユニットは\r技使用ができません！",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800121C8",
+  "text": "\r集合位置を決定してください。",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800121E8",
+  "text": "敵ユニットの道具使用はできません！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001220C",
+  "text": "敵ユニットの技使用はできません！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012230",
+  "text": "敵ユニットの仮操作を行います。",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012250",
+  "text": "見切り技では攻撃できません！",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012270",
+  "text": "行動力が足りないので\r向きの変更はできません！",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800122A0",
+  "text": "使用できる道具がありません！",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800122C0",
+  "text": "\r使用位置を決定してください。",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800122E0",
+  "text": "\r技使用位置を決定してください。",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012300",
+  "text": "\r向きを決定してください。",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001231C",
+  "text": "移動先を指定してください。\r画面左上にその移動先で\r使える技番号が表示されます。",
+  "slot": 80,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001236C",
+  "text": "道具を使用するには\r行動力が　５必要です！",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012398",
+  "text": "この技を使用するには\r行動力が　　必要です！",
+  "slot": 44,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800123C4",
+  "text": "この方陣技は１度使用したので\r使用できません！",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800123F4",
+  "text": "行動力がありません！",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001240C",
+  "text": "魅了状態",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012418",
+  "text": "混乱状態",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012424",
+  "text": "睡眠状態",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012430",
+  "text": "麻痺状態",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001243C",
+  "text": "石化状態",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012448",
+  "text": "戦闘不能",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012454",
+  "text": "真旧校舎　最下層",
+  "slot": 20,
+  "fixed": true,
+  "copy": 12
+ },
+ {
+  "id": "EXE-80012468",
+  "text": "真旧校舎　Ｂ",
+  "slot": 16,
+  "fixed": true,
+  "copy": 8
+ },
+ {
+  "id": "EXE-80012478",
+  "text": "　計測不可",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80012484",
+  "text": "ビニール",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012490",
+  "text": "コンクリート",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800124A0",
+  "text": "アスファルト",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800124B0",
+  "text": "進入不可",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800124BC",
+  "text": "移動不可",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012554",
+  "text": "伏姫の刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012560",
+  "text": "クトネシリカ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012570",
+  "text": "ｾｲｼｭｳﾑﾗﾏｻ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001257C",
+  "text": "勢州村正",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012588",
+  "text": "ﾍｲｼｼｮｳﾘﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012594",
+  "text": "丙子椒林",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800125A0",
+  "text": "ﾄﾞｳｼﾞｷﾘﾔｽﾂﾅ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800125AC",
+  "text": "童子切安綱",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800125B8",
+  "text": "ﾎﾝｼﾞｮｳﾏｻﾑﾈ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800125C4",
+  "text": "本庄正宗",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800125D0",
+  "text": "ｼﾞｭｽﾞﾏﾙﾂﾈﾂｸﾞ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800125E0",
+  "text": "数珠丸恒次",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800125EC",
+  "text": "ｵﾆﾏﾙｸﾆﾂﾅ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800125F8",
+  "text": "鬼丸国綱",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012604",
+  "text": "ﾔﾏﾄﾉｶﾐﾔｽｻﾀﾞ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012610",
+  "text": "大和守安定",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001261C",
+  "text": "無銘の刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012628",
+  "text": "鞍馬の木刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012634",
+  "text": "樫の木刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012640",
+  "text": "ｱﾏﾉ ﾏ ｶ ｺ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001264C",
+  "text": "天之麻迦古の弓",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001265C",
+  "text": "伏姫の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012668",
+  "text": "ﾎ ｵ ﾘﾉﾐｺﾄ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012674",
+  "text": "火遠理命",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012680",
+  "text": "花栄の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001268C",
+  "text": "与一の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012698",
+  "text": "陰陽の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126A4",
+  "text": "板額の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126B0",
+  "text": "丹塗りの弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126BC",
+  "text": "蟇目の弓",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126C8",
+  "text": "幻の青龍刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126D4",
+  "text": "ｻﾞﾝｾﾝﾋﾄｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800126E0",
+  "text": "斬仙飛刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800126EC",
+  "text": "ﾌｾﾋﾒ  ﾀ ﾁ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800126F8",
+  "text": "伏姫の太刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012704",
+  "text": "ｼ ｼ ｺｳｹﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012710",
+  "text": "獅子咬剣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001271C",
+  "text": "伍子胥の剣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012728",
+  "text": "ｶﾝｼｮｳ ﾀﾞｲﾄｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012734",
+  "text": "関勝の大刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012740",
+  "text": "幻の薙刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001274C",
+  "text": "ｶﾝｺｳﾋﾞｾﾝﾄｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012758",
+  "text": "関公眉尖刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012764",
+  "text": "蛭巻柄の薙刀",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012774",
+  "text": "ﾀﾝｼｭｳﾎｳｼﾞｮｳｼﾞ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012784",
+  "text": "但州法城寺",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012790",
+  "text": "ｼﾗｴ   ﾅｷﾞﾅﾀ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001279C",
+  "text": "白柄の薙刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800127A8",
+  "text": "グングニール",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800127B8",
+  "text": "ﾋﾞｼｬﾓﾝﾃﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800127C4",
+  "text": "毘沙門天の槍",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800127D4",
+  "text": "聖ゲオルギウス",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800127E4",
+  "text": "ゲイボルグ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800127F0",
+  "text": "ｶﾐｲｽﾞﾐｲｾﾉｶﾐ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800127FC",
+  "text": "上泉伊勢守の槍",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001280C",
+  "text": "日本号の槍",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012818",
+  "text": "ｹﾞﾝｳｴ ﾓﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012824",
+  "text": "源右衛門の槍",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012834",
+  "text": "赤穂浪士の槍",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012844",
+  "text": "エクス力リバー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012854",
+  "text": "エクスカリバー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012864",
+  "text": "バルムンク",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012870",
+  "text": "伏姫の剣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001287C",
+  "text": "カラドボルグ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001288C",
+  "text": "不敗の剣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012898",
+  "text": "_ｲｽｹﾝﾃﾞﾙﾍﾞｲ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800128A4",
+  "text": "デュランダル",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800128B4",
+  "text": "_ﾗｲｵﾝﾊｰﾄ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800128C0",
+  "text": "獅子心王の剣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800128D0",
+  "text": "ジャックナイフ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800128E0",
+  "text": "ｺﾞｶ ｼﾝｴﾝｾﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800128EC",
+  "text": "五火神焔扇",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800128F8",
+  "text": "ｺﾞｶ ﾅﾅｷﾝｾﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012904",
+  "text": "五火七禽扇",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012910",
+  "text": "ｼｽﾞｶｵｳｷﾞ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001291C",
+  "text": "かわの鞭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012928",
+  "text": "九龍の鞭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012934",
+  "text": "ｲﾁｶﾞﾝﾎﾞｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012940",
+  "text": "一眼房の鞭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001294C",
+  "text": "薔薇の鞭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012958",
+  "text": "魅惑の鞭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012964",
+  "text": "幻の手甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012970",
+  "text": "ヒヒイロカネ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012980",
+  "text": "オリハルコン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012990",
+  "text": "リストバンド",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129A0",
+  "text": "メリケンサック",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129B0",
+  "text": "忍び甲輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129BC",
+  "text": "鷲ノ巣甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129C8",
+  "text": "魯智深甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129D4",
+  "text": "ﾛｸﾄﾞｳﾘﾝﾈ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800129E0",
+  "text": "六道輪廻",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129EC",
+  "text": "ドレイク",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800129F8",
+  "text": "エル・コンドル",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A08",
+  "text": "五雷神機",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A14",
+  "text": "ナポレオン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A20",
+  "text": "ジェーン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A2C",
+  "text": "ＰＫブラスター",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A3C",
+  "text": "幻の忍び刀",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A48",
+  "text": "ﾊﾞﾝｾﾝｼｭｳｶｲ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012A54",
+  "text": "万川集海",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A60",
+  "text": "ｼﾝﾚｲｶ ｸﾞﾗ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012A6C",
+  "text": "神鈴神楽",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A78",
+  "text": "白塗の鈴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A84",
+  "text": "ﾜﾆｸﾞﾁｽｽﾞ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012A90",
+  "text": "天宇受売",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012A9C",
+  "text": "ｼｽﾞｶｺﾞｾﾞﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012AA8",
+  "text": "ｶ ｼﾝｺ ｼﾞ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012AB4",
+  "text": "果心居士",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012AC0",
+  "text": "幻のバット",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012ACC",
+  "text": "黒崎商店バット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012ADC",
+  "text": "スターバット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012AEC",
+  "text": "英雄養成バット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012AFC",
+  "text": "物干し竿バット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B0C",
+  "text": "スパイクバット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B1C",
+  "text": "カラバット",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B28",
+  "text": "ワンダーボーイ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B38",
+  "text": "無銘のバット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B48",
+  "text": "金属バット",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B54",
+  "text": "木製バット",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B60",
+  "text": "幻のシューズ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B70",
+  "text": "９本刃スパイク",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B80",
+  "text": "幸魂の靴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B8C",
+  "text": "ヘルメスの靴",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012B9C",
+  "text": "ＰＫシューズ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BAC",
+  "text": "ナイスシューズ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BBC",
+  "text": "Ｊシューズ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BC8",
+  "text": "伏姫の靴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BD4",
+  "text": "ニケの靴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BE0",
+  "text": "黒崎商店の靴",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012BF0",
+  "text": "ジーコシューズ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C00",
+  "text": "ペレシューズ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C10",
+  "text": "幻のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C1C",
+  "text": "虹のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C28",
+  "text": "黒崎商店リボン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C38",
+  "text": "絹のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C44",
+  "text": "紫のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C50",
+  "text": "藍のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C5C",
+  "text": "青のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C68",
+  "text": "緑のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C74",
+  "text": "黄のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C80",
+  "text": "橙のリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C8C",
+  "text": "赤いリボン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012C98",
+  "text": "ｴﾁｺﾞｼﾞｭｶ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012CA4",
+  "text": "越後呪歌",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012CB0",
+  "text": "ﾊﾅ  ｸﾆｻﾀﾞ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012CBC",
+  "text": "華・国定",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012CC8",
+  "text": "ｶﾁｮｳﾌｳｹﾞﾂ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012CD4",
+  "text": "花鳥風月",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012CE0",
+  "text": "意美豆怒の帯",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012CF0",
+  "text": "ﾀｹﾐ ﾅ ｶﾀﾉｶﾐ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012CFC",
+  "text": "建御名方神",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D08",
+  "text": "奇魂の帯",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D14",
+  "text": "荒魂の帯",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D20",
+  "text": "神籬の帯",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D2C",
+  "text": "ﾀﾁﾞｶﾗ ｵﾉｶﾐ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012D38",
+  "text": "天手力男神",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D44",
+  "text": "伏姫の帯",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D50",
+  "text": "風林火山",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D5C",
+  "text": "幻の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D68",
+  "text": "聖母の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D74",
+  "text": "弟橘の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D80",
+  "text": "エッチな白衣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D90",
+  "text": "天女の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012D9C",
+  "text": "伏姫の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DA8",
+  "text": "レースの白衣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DB8",
+  "text": "ナースの白衣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DC8",
+  "text": "ナイチンゲール",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DD8",
+  "text": "ピンクの白衣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DE8",
+  "text": "天使の白衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012DF4",
+  "text": "幻の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E00",
+  "text": "ドラウプニル",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E10",
+  "text": "伏姫の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E1C",
+  "text": "鷹眼石の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E2C",
+  "text": "菫青石の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E3C",
+  "text": "紅石英の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E4C",
+  "text": "ソロモンの指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E5C",
+  "text": "天金石の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E6C",
+  "text": "翠玉の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E78",
+  "text": "藍玉の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E84",
+  "text": "琥珀の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E90",
+  "text": "青玉の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012E9C",
+  "text": "紅玉の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012EA8",
+  "text": "血石の指輪",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012EB4",
+  "text": "紫光石の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012EC4",
+  "text": "黒曜石の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012ED4",
+  "text": "ﾘｮｸｷﾞｮｸｽﾞｲ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012EE0",
+  "text": "緑玉髄の指輪",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012EF0",
+  "text": "幻の足甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012EFC",
+  "text": "ｹｲｺｳｱｼﾏｷ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012F08",
+  "text": "挂甲足纏",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F14",
+  "text": "安全ブーツ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F20",
+  "text": "編み上げブーツ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F30",
+  "text": "鋼の足甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F3C",
+  "text": "革の足甲",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F48",
+  "text": "ｵｵｶﾐ ﾓﾝｼｮｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012F54",
+  "text": "狼の紋章",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F60",
+  "text": "銀のロケット",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F70",
+  "text": "ファティマの手",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F80",
+  "text": "叡者の石",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F8C",
+  "text": "エメラルド板",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012F9C",
+  "text": "ｱﾏﾉ ﾊ ｺﾞﾛﾓ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012FA8",
+  "text": "天之羽衣",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012FB4",
+  "text": "_ﾊｲﾊﾟｰｺｽﾓﾏｼｰﾝ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012FC4",
+  "text": "養成ギプス",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012FD0",
+  "text": "饕餮の像",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012FDC",
+  "text": "ｺﾝｺﾞｳｶｲﾏﾝﾀﾞﾗ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80012FEC",
+  "text": "金剛界曼荼羅",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80012FFC",
+  "text": "ﾀｲｿﾞｳｶｲﾏﾝﾀﾞﾗ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001300C",
+  "text": "胎蔵界曼荼羅",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001301C",
+  "text": "Ｈな雑誌",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013028",
+  "text": "     ｼﾝｼﾞｭｳｷｮｳ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013038",
+  "text": "三角縁神獣鏡",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013048",
+  "text": "ｼｬｺｳｷ ﾄﾞｸﾞｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013054",
+  "text": "遮光器土偶",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013060",
+  "text": "処女の鏡",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001306C",
+  "text": "ネクロノミコン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001307C",
+  "text": "ｳﾁﾃﾞ  ｺｽﾞﾁ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013088",
+  "text": "打手の小槌",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013094",
+  "text": "      ﾄﾞｸﾛ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800130A0",
+  "text": "運命の髑髏",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800130AC",
+  "text": "パレンケの仮面",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800130BC",
+  "text": "ｵｵｶﾐﾄﾞｸﾛ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800130C8",
+  "text": "ﾊｯｹ ｼ ｼﾞｭｾﾝｲ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800130D8",
+  "text": "八卦紫寿仙衣",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800130E8",
+  "text": "張天師符",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800130F4",
+  "text": "ﾊﾝｺﾞﾝｼﾞｭﾌ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013100",
+  "text": "反魂咒符",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001310C",
+  "text": "ﾛ ﾊﾝｼﾞｬｸ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013118",
+  "text": "さやかの生写真",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013128",
+  "text": "さやかのＣＤ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013138",
+  "text": "コスモロボ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013144",
+  "text": "サインボール",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013154",
+  "text": "ﾔｻｶﾆﾉﾏｶﾞﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013160",
+  "text": "八尺瓊曲玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001316C",
+  "text": "追儺の面",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013178",
+  "text": "真神新聞１５号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013188",
+  "text": "真神新聞１４号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013198",
+  "text": "真神新聞１３号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131A8",
+  "text": "真神新聞１２号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131B8",
+  "text": "真神新聞１１号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131C8",
+  "text": "真神新聞１０号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131D8",
+  "text": "真神新聞９号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131E8",
+  "text": "真神新聞８号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800131F8",
+  "text": "真神新聞７号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013208",
+  "text": "真神新聞６号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013218",
+  "text": "真神新聞５号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013228",
+  "text": "真神新聞４号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013238",
+  "text": "真神新聞３号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013248",
+  "text": "真神新聞２号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013258",
+  "text": "真神新聞１号",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013268",
+  "text": "福袋（白虎）",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013278",
+  "text": "福袋（青龍）",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013288",
+  "text": "福袋（玄武）",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013298",
+  "text": "福袋（朱雀）",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800132A8",
+  "text": "ｶﾐﾑ ｽ ﾋ ﾉ ﾀﾏ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800132B8",
+  "text": "神産巣日之玉",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800132C8",
+  "text": "ｻﾝﾁｭｳｼﾝﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800132D4",
+  "text": "三柱神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800132E0",
+  "text": "ﾂｸﾖﾐﾉ ﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800132EC",
+  "text": "月読之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800132F8",
+  "text": "ﾖﾓﾂ ｶﾐﾉ ﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013304",
+  "text": "黄泉神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013310",
+  "text": "ｱﾏﾃﾗｽﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001331C",
+  "text": "天照之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013328",
+  "text": "ｱﾏﾂ ｶﾐﾉ ﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013334",
+  "text": "天津神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013340",
+  "text": "ﾀｹﾐｶﾂﾞﾁﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001334C",
+  "text": "建御雷之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013358",
+  "text": "ﾗｲｼﾞﾝﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013364",
+  "text": "雷神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013370",
+  "text": "ｱﾏﾂﾐｶﾎﾞｼﾉ ﾀﾏ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013380",
+  "text": "天津甕星之玉",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013390",
+  "text": "ﾎｼｶﾞﾐﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001339C",
+  "text": "星神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800133A8",
+  "text": "ｽ ｻ ﾉ ｵ ﾉ ﾀﾏ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800133B8",
+  "text": "須佐之男之玉",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800133C8",
+  "text": "ｱﾗｶﾞﾐﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800133D4",
+  "text": "荒神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800133E0",
+  "text": "ｸﾗｵ ｶ ﾐ ﾉ ﾀﾏ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800133F0",
+  "text": "闇淤加美之玉",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013400",
+  "text": "ｽｲｼﾞﾝﾉﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001340C",
+  "text": "水神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013418",
+  "text": "ﾋ ﾉ ｶ ｸﾞﾂﾁﾉ ﾀﾏ",
+  "slot": 16,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013428",
+  "text": "火之迦具土之玉",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013438",
+  "text": "ﾋﾉｶﾐﾉ ﾀﾏ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013444",
+  "text": "火神之玉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013450",
+  "text": "ｿｼｮｸｳﾝｶｲｷ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001345C",
+  "text": "素色雲界旗",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013468",
+  "text": "ｼﾁﾎｳｷﾝﾚﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013474",
+  "text": "七宝金蓮",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013480",
+  "text": "青葉の笛",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001348C",
+  "text": "蝉丸の琵琶",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013498",
+  "text": "栄光の手",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800134A4",
+  "text": "枯野の琴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800134B0",
+  "text": "ﾊｸﾒﾝｴﾝｺｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800134BC",
+  "text": "白面猿猴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800134C8",
+  "text": "ｺｳｷﾝｼﾞｮｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800134D4",
+  "text": "      ｺｳﾕ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800134E0",
+  "text": "人魚の膏油",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800134EC",
+  "text": "ｼﾝﾍﾞﾝｷﾄﾞｸｼｭ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800134F8",
+  "text": "神便鬼毒酒",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013504",
+  "text": "賢者の石",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013510",
+  "text": "少彦の酒",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001351C",
+  "text": "里見の笛",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013528",
+  "text": "ﾔ ﾀ ｶﾞﾗｽ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013534",
+  "text": "八咫鴉の羽",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013540",
+  "text": "ピコ２ハンマー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013550",
+  "text": "_ｱﾋﾞｼｪｰｶ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001355C",
+  "text": "灌頂の水",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013568",
+  "text": "ｼﾞｬｺｳｶﾞﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013574",
+  "text": "布袋の神水",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013580",
+  "text": "寿老人の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013590",
+  "text": "福禄寿の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135A0",
+  "text": "大黒天の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135B0",
+  "text": "毘沙門天の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135C0",
+  "text": "弁財天の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135D0",
+  "text": "恵比須の神水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135E0",
+  "text": "布袋の霊水",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800135EC",
+  "text": "ｼﾞｭﾛｳｼﾞﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800135F8",
+  "text": "寿老人の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013608",
+  "text": "福禄寿の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013618",
+  "text": "大黒天の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013628",
+  "text": "毘沙門天の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013638",
+  "text": "ﾍﾞﾝｻﾞｲﾃﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013644",
+  "text": "弁財天の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013654",
+  "text": "恵比須の霊水",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013664",
+  "text": "ﾅﾏﾔﾂ  ﾊｼ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013670",
+  "text": "生八つ橋",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001367C",
+  "text": "      ｱﾒ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013688",
+  "text": "りんご飴",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013694",
+  "text": "イチゴショート",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800136A4",
+  "text": "ﾁｬﾏﾝｼﾞｭｳ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-800136B0",
+  "text": "ポップコーン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800136C0",
+  "text": "ポテトチップス",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800136D0",
+  "text": "野菜ジュース",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800136E0",
+  "text": "ぶどうジュース",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800136F0",
+  "text": "りんごジュース",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013700",
+  "text": "みかんジュース",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013710",
+  "text": "コンビニ弁当",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013720",
+  "text": "      ﾘﾝﾌﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8001372C",
+  "text": "妖精の鱗粉",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013738",
+  "text": "手作りクッキー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013748",
+  "text": "手づくり弁当",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013758",
+  "text": "たい焼き",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013764",
+  "text": "バブルガム",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013770",
+  "text": "小蒔のガム",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001377C",
+  "text": "玉家の茶碗蒸し",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001378C",
+  "text": "カレーまん",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013798",
+  "text": "地鶏まん",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137A4",
+  "text": "栄養ドリンクＧ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137B4",
+  "text": "栄養ドリンク",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137C4",
+  "text": "舞子のドリンク",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137D4",
+  "text": "やきそばパン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137E4",
+  "text": "シーフードピザ",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800137F4",
+  "text": "和風ピザ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013800",
+  "text": "チーズピザ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001380C",
+  "text": "クリームパン",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001381C",
+  "text": "あんパン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013828",
+  "text": "知能パン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013834",
+  "text": "照焼きバーガー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013844",
+  "text": "ハンバーガー",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013854",
+  "text": "ﾀｲｾｲｼﾝﾀﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013860",
+  "text": "太清神丹",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001386C",
+  "text": "ｷﾞｭｳｵｳﾀﾝ",
+  "slot": 12,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80013958",
+  "text": "」を覚えた！！",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013A20",
+  "text": "警　告はいいいえ",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013A34",
+  "text": "用＞　　効果力　",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013A48",
+  "text": "装備袋が一杯です！　この装備を捨てるか、\r\n装備袋の中身を捨ててください。",
+  "slot": 76,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013A94",
+  "text": "拾った装備を捨ててもよろしいですか？",
+  "slot": 40,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013ABC",
+  "text": "この装備を捨ててもよろしいですか？",
+  "slot": 40,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013B28",
+  "text": "プレイ時間",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B34",
+  "text": "ダメージによる振動",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B48",
+  "text": "初心者用説明",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B58",
+  "text": "敵の演出",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B64",
+  "text": "味方の演出",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B70",
+  "text": "【リピート速度】",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B84",
+  "text": "カーソル移動速度",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013B98",
+  "text": "ステレオ",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013BA4",
+  "text": "モノラル",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013BB0",
+  "text": "フレーム",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013BD4",
+  "text": "黄泉国詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013BE0",
+  "text": "修羅之道行～邪之章",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013BF4",
+  "text": "修羅之道行～陰之章",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C08",
+  "text": "修羅之道行～陽之章",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C1C",
+  "text": "常世之篝火",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C28",
+  "text": "無常之院",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C34",
+  "text": "羅生法師",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C40",
+  "text": "外道之群",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C4C",
+  "text": "悲恋之杜唄",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C58",
+  "text": "大宇宙讃歌",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C64",
+  "text": "花園音頭",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C70",
+  "text": "呪言月読",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C7C",
+  "text": "御宮胡蝶",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C88",
+  "text": "暁之祝詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013C94",
+  "text": "犬追ひ詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CA0",
+  "text": "夜桜遊山",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CAC",
+  "text": "冬黄昏之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CB8",
+  "text": "冬曙之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CC4",
+  "text": "秋黄昏之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CD0",
+  "text": "秋曙之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CDC",
+  "text": "夏黄昏之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CE8",
+  "text": "夏曙之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013CF4",
+  "text": "宵闇之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D00",
+  "text": "春黄昏之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D0C",
+  "text": "春曙之詠",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D18",
+  "text": "幕上げ～外伝",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D28",
+  "text": "幕上げ～魔人学園編",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D3C",
+  "text": "幕上げ～鬼道衆編",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013D50",
+  "text": "／　３８",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013D5C",
+  "text": "／１４５",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013D68",
+  "text": "自動演奏中停止戻る再生ランダム演奏中",
+  "slot": 44,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013DE4",
+  "text": "エピローグフラグ　なし☆★",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013E00",
+  "text": "フラグ切替セーブ戻る感情変更",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013E3C",
+  "text": "総合之部　＜櫻之杜＞",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013E54",
+  "text": "　第弐部　　＜陰＞　",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013E6C",
+  "text": "　第壱部　　＜陽＞　",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013E84",
+  "text": "正解数正解率連続正解数",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013E9C",
+  "text": "今までの最高今回の結果問％○×",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013EBC",
+  "text": "０１２３４５６７８９",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013ED4",
+  "text": "　１２３４５６７８９",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013EEC",
+  "text": "０１２３４５６７８９問",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013F04",
+  "text": "　１２３４５６７８９．",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013F1C",
+  "text": "講堂で閲覧できる画像が\r追加されました。",
+  "slot": 40,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80013F6C",
+  "text": "ちーくん",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013F78",
+  "text": "御主人様",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013F84",
+  "text": "お兄チャン",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013F90",
+  "text": "アミーゴ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013F9C",
+  "text": "{pn}く～ん",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013FA8",
+  "text": "{pm}く～ん",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013FB4",
+  "text": "ダーリン",
+  "slot": 12,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-80013FC0",
+  "text": "センパイ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80013FCC",
+  "text": "無愛悩喜友同悲冷怒",
+  "slot": 24,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800143CC",
+  "text": "愛同喜友悩悲怒冷無",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-800143E0",
+  "text": "自動遅速ログ",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014534",
+  "text": "出身地　　　　　　　　　　",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014550",
+  "text": "　　月　　日生まれ　　　型",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001456C",
+  "text": "あだ名　　　　　　　　　　",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014588",
+  "text": "苗字　　　　　名前　　　　",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145A4",
+  "text": "　終了　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145B0",
+  "text": "英数記号",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145BC",
+  "text": "カタカナ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145C8",
+  "text": "ひらがな",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145D4",
+  "text": "　漢字　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800145E0",
+  "text": "はひふへほ　ぁぃぅぇぉ　　　　　ー",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014604",
+  "text": "なにぬねの　んっゃゅょ　ぱぴぷぺぽ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014628",
+  "text": "たちつてと　わ　　　を　ばびぶべぼ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001464C",
+  "text": "さしすせそ　らりるれろ　だぢづでど",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014670",
+  "text": "かきくけこ　や　ゆ　よ　ざじずぜぞ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014694",
+  "text": "あいうえお　まみむめも　がぎぐげご",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800146B8",
+  "text": "ハヒフヘホ　ァィゥェォ　ヴヵヶヮー",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800146DC",
+  "text": "ナニヌネノ　ンッャュョ　パピプペポ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014700",
+  "text": "タチツテト　ワヰ　ヱヲ　バビブベボ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014724",
+  "text": "サシスセソ　ラリルレロ　ダヂヅデド",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014748",
+  "text": "カキクケコ　ヤ　ユ　ヨ　ザジズゼゾ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001476C",
+  "text": "アイウエオ　マミムメモ　ガギグゲゴ",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014790",
+  "text": "Ｚ　　　　　ｚ　　　　　○●☆★　",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800147B4",
+  "text": "ＵＶＷＸＹ　ｕｖｗｘｙ　＋－×÷々",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800147D8",
+  "text": "ＰＱＲＳＴ　ｐｑｒｓｔ　＃＄％＆＊",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800147FC",
+  "text": "ＫＬＭＮＯ　ｋｌｍｎｏ　￥＝・？！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014820",
+  "text": "ＦＧＨＩＪ　ｆｇｈｉｊ　５６７８９",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014844",
+  "text": "ＡＢＣＤＥ　ａｂｃｄｅ　０１２３４",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014868",
+  "text": "はひふへほ　難しい漢字",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014880",
+  "text": "なにぬねの　　　　　　",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014898",
+  "text": "たちつてと　わ　　　　",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800148B0",
+  "text": "さしすせそ　らりるれろ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800148C8",
+  "text": "かきくけこ　や　ゆ　よ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800148E0",
+  "text": "あいうえお　まみむめも",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800148F8",
+  "text": "はひふへほ　　　　　　",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014910",
+  "text": "なにぬねの　ゃゅょっぃ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014928",
+  "text": "たちつてと　わんー°゛",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014940",
+  "text": "沖縄県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001494C",
+  "text": "長崎県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014958",
+  "text": "佐賀県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014964",
+  "text": "熊本県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014970",
+  "text": "鹿児島県",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001497C",
+  "text": "宮崎県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014988",
+  "text": "大分県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014994",
+  "text": "福岡県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149A0",
+  "text": "香川県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149AC",
+  "text": "愛媛県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149B8",
+  "text": "高知県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149C4",
+  "text": "徳島県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149D0",
+  "text": "島根県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149DC",
+  "text": "山口県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149E8",
+  "text": "鳥取県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800149F4",
+  "text": "広島県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A00",
+  "text": "岡山県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A0C",
+  "text": "三重県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A18",
+  "text": "和歌山県",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A24",
+  "text": "奈良県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A30",
+  "text": "大阪府　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A3C",
+  "text": "兵庫県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A48",
+  "text": "京都府　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A54",
+  "text": "滋賀県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A60",
+  "text": "福井県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A6C",
+  "text": "石川県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A78",
+  "text": "富山県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A84",
+  "text": "新潟県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A90",
+  "text": "山梨県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014A9C",
+  "text": "長野県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AA8",
+  "text": "岐阜県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AB4",
+  "text": "愛知県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AC0",
+  "text": "静岡県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014ACC",
+  "text": "神奈川県",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AD8",
+  "text": "東京都　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AE4",
+  "text": "埼玉県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AF0",
+  "text": "群馬県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014AFC",
+  "text": "栃木県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B08",
+  "text": "千葉県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B14",
+  "text": "茨城県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B20",
+  "text": "山形県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B2C",
+  "text": "秋田県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B38",
+  "text": "福島県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B44",
+  "text": "宮城県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B50",
+  "text": "岩手県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B5C",
+  "text": "青森県　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B68",
+  "text": "北海道　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B74",
+  "text": "　　　　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B80",
+  "text": "出身地　",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B8C",
+  "text": "　　終了",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014B98",
+  "text": "　血液型",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014BA4",
+  "text": "　誕生日",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014BB0",
+  "text": "　誕生月",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014BBC",
+  "text": "　７　８　９１０１１１２",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014BD8",
+  "text": "　１　２　３　４　５　６",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014BF4",
+  "text": "３１　　　　　　　　　　",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014C10",
+  "text": "２５２６２７２８２９３０",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014C2C",
+  "text": "１９２０２１２２２３２４",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014C48",
+  "text": "１３１４１５１６１７１８",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014C64",
+  "text": "　Ａ　Ｂ　ＯＡＢ",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014CEC",
+  "text": "日付が存在しません",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014D00",
+  "text": "これでいいですか？",
+  "slot": 20,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014D14",
+  "text": "こ",
+  "slot": 4,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-80014E90",
+  "text": "福袋の中身は・以上の通りでした。",
+  "slot": 36,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014EB4",
+  "text": "下取購入",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014EC0",
+  "text": "現在の武器",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014ECC",
+  "text": "現在の装飾品",
+  "slot": 16,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80014EDC",
+  "text": "売却個数を左右で入力してください！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014F00",
+  "text": "売却する商品がありません！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014F1C",
+  "text": "購入する商品がありません！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014F38",
+  "text": "これ以上購入できません！",
+  "slot": 28,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014F54",
+  "text": "購入個数を左右で入力してください！",
+  "slot": 36,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014F78",
+  "text": "所持金が足りません！\r\n下取購入してください。",
+  "slot": 48,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014FA8",
+  "text": "所持金が足りません！",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80014FC0",
+  "text": "装備袋が一杯です！　下取購入するか、\r\n装備袋の中身を売却してください。",
+  "slot": 72,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80015008",
+  "text": "倒した敵の数が足りません！\rあと",
+  "slot": 32,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80015028",
+  "text": "人の敵を倒してください。",
+  "slot": 28,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80015044",
+  "text": "売却しますが、よろしいですか？",
+  "slot": 32,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80015154",
+  "text": "如月骨董品店",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80015164",
+  "text": "個数限定商品です。",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80015178",
+  "text": "個持っています。",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8001518C",
+  "text": "０１２３４５６７８９",
+  "slot": 24,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800151A4",
+  "text": "あと個持てます。",
+  "slot": 20,
+  "fixed": false
+ },
+ {
+  "id": "EXE-800151B8",
+  "text": "シューズ",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80018000",
+  "text": "畸",
+  "slot": 3,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106900",
+  "text": "｜",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106914",
+  "text": "炎の剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010691C",
+  "text": "橘朱日",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106924",
+  "text": "宝玉",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010692C",
+  "text": "竜",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106930",
+  "text": "吸血鬼",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106938",
+  "text": "剣鬼",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106940",
+  "text": "若頭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106948",
+  "text": "蛙憑き",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106950",
+  "text": "人形",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106958",
+  "text": "ザコ鬼",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106960",
+  "text": "下忍雷",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106968",
+  "text": "下忍炎",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106970",
+  "text": "下忍土",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106978",
+  "text": "下忍風",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106980",
+  "text": "下忍水",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106988",
+  "text": "猫憑き",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106990",
+  "text": "狐憑き",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106998",
+  "text": "深き者",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069A0",
+  "text": "亡者",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069A8",
+  "text": "死霊",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069B0",
+  "text": "死神",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069B8",
+  "text": "カラス",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069C0",
+  "text": "野犬",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069C8",
+  "text": "大蝙蝠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069D0",
+  "text": "蝙蝠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069D8",
+  "text": "不良",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069E0",
+  "text": "用心棒",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069E8",
+  "text": "水岐涼",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069F0",
+  "text": "鬼岩角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801069F8",
+  "text": "岩角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A00",
+  "text": "鬼風角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A08",
+  "text": "風角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A10",
+  "text": "鬼雷角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A18",
+  "text": "雷角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A20",
+  "text": "鬼水角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A28",
+  "text": "水角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A30",
+  "text": "鬼炎角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A38",
+  "text": "炎角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A40",
+  "text": "鬼九角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A48",
+  "text": "鬼ジル",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A50",
+  "text": "腐童",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A58",
+  "text": "渦王須",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A60",
+  "text": "その他",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A68",
+  "text": "那雲明",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A70",
+  "text": "朋子",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A78",
+  "text": "隆",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A7C",
+  "text": "芙蓉",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A84",
+  "text": "劉弦月",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A8C",
+  "text": "紅井猛",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A94",
+  "text": "美里葵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106A9C",
+  "text": "主人公",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B14",
+  "text": "旧校舎",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106B24",
+  "text": "終了",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B2C",
+  "text": "ロード",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80106B34",
+  "text": "セーブ",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80106B3C",
+  "text": "編成",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B44",
+  "text": "ＬＶ　",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80106B4C",
+  "text": "　　　",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106B54",
+  "text": "：",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106B58",
+  "text": "名前　",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80106B60",
+  "text": "　",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106B6C",
+  "text": "出身地",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80106B74",
+  "text": "回",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106B78",
+  "text": "シ",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B7C",
+  "text": "ラ",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B80",
+  "text": "ソ",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B84",
+  "text": "ファ",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B8C",
+  "text": "ミ",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B90",
+  "text": "レ",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B94",
+  "text": "ド",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106B98",
+  "text": "園芸部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BA0",
+  "text": "電脳部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BA8",
+  "text": "華道部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BB0",
+  "text": "手芸部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BB8",
+  "text": "演劇部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BC0",
+  "text": "体操部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BC8",
+  "text": "野球部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BD0",
+  "text": "声楽部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BD8",
+  "text": "長刀部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BE0",
+  "text": "水泳部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BE8",
+  "text": "茶道部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BF0",
+  "text": "空手部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106BF8",
+  "text": "陸上部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C00",
+  "text": "軽音部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C08",
+  "text": "弓道部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C10",
+  "text": "生徒会",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C18",
+  "text": "剣道部",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C44",
+  "text": "方陣技",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C4C",
+  "text": "技一覧",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106C58",
+  "text": "射\r界",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106C60",
+  "text": "強弱点",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106C68",
+  "text": "耐\r性",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106C84",
+  "text": "なし",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106C8C",
+  "text": "回",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106C94",
+  "text": "%1d_ﾏｽ",
+  "slot": 8,
+  "fixed": true,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106CB0",
+  "text": "？",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106CB4",
+  "text": "女性",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106CC4",
+  "text": "敵",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106CC8",
+  "text": "仲間",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106CD0",
+  "text": "全て",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106CD8",
+  "text": "なし",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106CE0",
+  "text": "／",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106CEC",
+  "text": "集合し",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106CF4",
+  "text": "待　機",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106CFC",
+  "text": "状　態",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D04",
+  "text": "道　具",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D0C",
+  "text": "方陣技",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D14",
+  "text": "　技　",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D1C",
+  "text": "移　動",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D24",
+  "text": "戻る",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106D50",
+  "text": "%1d_ﾏｽ",
+  "slot": 8,
+  "fixed": true,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106D58",
+  "text": "　",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106D5C",
+  "text": "第",
+  "slot": 4,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-80106D60",
+  "text": "ターン",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106D68",
+  "text": "Ｆ",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106D6C",
+  "text": "　Ｂ",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106D74",
+  "text": "異空間",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D7C",
+  "text": "土砂",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D84",
+  "text": "石床",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D8C",
+  "text": "瓦礫",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D94",
+  "text": "溶岩",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106D9C",
+  "text": "鉄骨",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DA4",
+  "text": "マット",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DAC",
+  "text": "結界",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DB4",
+  "text": "竜脈泉",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DBC",
+  "text": "大理石",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DC4",
+  "text": "毒沼",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DCC",
+  "text": "氷",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DD0",
+  "text": "雪",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DD4",
+  "text": "タール",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DDC",
+  "text": "荒地",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DE4",
+  "text": "岩場",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DEC",
+  "text": "草地",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DF4",
+  "text": "砂地",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106DFC",
+  "text": "沼地",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E04",
+  "text": "木床",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E10",
+  "text": "【",
+  "slot": 4,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-80106E14",
+  "text": "】",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80106E18",
+  "text": "幻の刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E20",
+  "text": "ｱ ｼｭﾗ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E28",
+  "text": "阿修羅",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E30",
+  "text": "ｱﾒﾉﾑﾗｸﾓ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E38",
+  "text": "天叢雲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E40",
+  "text": "ﾌｾﾋﾒ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E48",
+  "text": "ｼﾁｼ ﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E50",
+  "text": "七支刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E58",
+  "text": "ｺｶﾞﾗｽﾏﾙ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E60",
+  "text": "小烏丸",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E68",
+  "text": "ｽｲﾘｭｳﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E70",
+  "text": "水龍刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E78",
+  "text": "ﾋｹﾞｷﾘﾏﾙ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E80",
+  "text": "髭切丸",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E8C",
+  "text": "ｸﾗﾏ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E90",
+  "text": "ｶｼ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106E94",
+  "text": "幻の弓",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106E9C",
+  "text": "ｶ ｴｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EA4",
+  "text": "ﾖ ｲﾁ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EAC",
+  "text": "ﾊﾝｶﾞｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EB4",
+  "text": "ﾊ ﾏ ﾕﾐ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EBC",
+  "text": "破魔弓",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106EC4",
+  "text": "ﾋｷﾒ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EC8",
+  "text": "ｱｽﾞｻﾕﾐ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106ED0",
+  "text": "梓弓",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106ED8",
+  "text": "ｼﾗﾏ ﾕﾐ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EE0",
+  "text": "白真弓",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106EE8",
+  "text": "ｼﾁｾｲｹﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106EF0",
+  "text": "七星剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106EF8",
+  "text": "ｻﾞﾝﾖｳｹﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F00",
+  "text": "斬妖剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F08",
+  "text": "ｼﾞﾛｳﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F10",
+  "text": "二郎刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F18",
+  "text": "ｺﾞｼ ｼｮ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F20",
+  "text": "ｼｮｳﾎｳｹﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F28",
+  "text": "尚方剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F30",
+  "text": "ﾀｲﾍｲﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F38",
+  "text": "太平刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F40",
+  "text": "ﾌ ﾂ ﾇｼ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F48",
+  "text": "経津主",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F50",
+  "text": "ｵﾆﾀｹﾙ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F58",
+  "text": "鬼武",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F60",
+  "text": "ﾋﾙﾏｷｴ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F68",
+  "text": "ｶﾒﾂｸﾞ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F70",
+  "text": "亀次",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F78",
+  "text": "ﾍﾞﾝｹｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F80",
+  "text": "弁慶",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F88",
+  "text": "ﾖｼｻﾀﾞ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F90",
+  "text": "義貞",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106F98",
+  "text": "ﾁｸｼ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106F9C",
+  "text": "筑紫",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FA4",
+  "text": "幻の槍",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FAC",
+  "text": "ｱ ｺｳﾛｳｼ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106FB4",
+  "text": "ﾎｳｿﾞｳｲﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106FBC",
+  "text": "宝蔵院",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FC4",
+  "text": "ｽ ﾔﾘ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80106FCC",
+  "text": "素槍",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FD4",
+  "text": "幻の剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FE4",
+  "text": "黒の剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FEC",
+  "text": "魂の剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FF4",
+  "text": "幻の扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80106FFC",
+  "text": "ﾊﾞｼｮｳｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107004",
+  "text": "芭蕉扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010700C",
+  "text": "ｾｲﾒｲｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107014",
+  "text": "晴明扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010701C",
+  "text": "静扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107024",
+  "text": "ﾊｸｳ ｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010702C",
+  "text": "白羽扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107034",
+  "text": "ﾃｯｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010703C",
+  "text": "鉄扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107044",
+  "text": "孔雀扇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010704C",
+  "text": "幻の鞭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107054",
+  "text": "ｸｻﾘ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107058",
+  "text": "鎖の鞭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107060",
+  "text": "ﾀ ｾﾂﾍﾞﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107068",
+  "text": "多節鞭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107070",
+  "text": "ﾊﾞｸﾖｳｻｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107078",
+  "text": "縛妖索",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107080",
+  "text": "ﾔ ﾄ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107084",
+  "text": "夜刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010708C",
+  "text": "ﾎｳﾍﾞﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107094",
+  "text": "法鞭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010709C",
+  "text": "ｸﾘｭｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070A4",
+  "text": "ﾊﾞﾗ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070A8",
+  "text": "皮の鞭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070B0",
+  "text": "ｼﾉｺｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070B8",
+  "text": "篠甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070C0",
+  "text": "ｶｽｶﾞｺｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070C8",
+  "text": "春日甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070D0",
+  "text": "ｼ ｼﾞﾝｺｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070D8",
+  "text": "四神甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070E0",
+  "text": "ｺｳﾘｭｳｺｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070E8",
+  "text": "黄龍甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070F0",
+  "text": "ｽｸﾈ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801070F4",
+  "text": "宿禰甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801070FC",
+  "text": "ﾜｼ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107100",
+  "text": "ﾛ ﾁ ｼﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107108",
+  "text": "ﾌﾞｼｮｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107110",
+  "text": "武松甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107118",
+  "text": "ｴﾝｾｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107120",
+  "text": "燕青甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107128",
+  "text": "幻の銃",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107130",
+  "text": "ｺﾞﾗｲｼﾝｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107138",
+  "text": "ビリー",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107140",
+  "text": "青龍",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107148",
+  "text": "ｺﾞｳﾃﾝﾗｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107150",
+  "text": "轟天雷",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107158",
+  "text": "ｹﾞﾝﾌﾞ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107160",
+  "text": "玄武",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107168",
+  "text": "ﾊﾝｿﾞｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107170",
+  "text": "半蔵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107178",
+  "text": "ｼﾞﾗｲﾔ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107180",
+  "text": "我来也",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107188",
+  "text": "ｻｲｿﾞｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107190",
+  "text": "才蔵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107198",
+  "text": "ｻ ｽｹ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071A0",
+  "text": "左助",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071A8",
+  "text": "ﾀﾞﾝｿﾞｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071B0",
+  "text": "段蔵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071B8",
+  "text": "ﾌｳﾏ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071BC",
+  "text": "風魔",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071C4",
+  "text": "ｸﾛﾊﾊﾞｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071CC",
+  "text": "黒脛巾",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071D4",
+  "text": "幻の杖",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071DC",
+  "text": "ｵﾆｲﾁ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071E4",
+  "text": "鬼一",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071EC",
+  "text": "ｾｲﾒｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801071F4",
+  "text": "晴明",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801071FC",
+  "text": "ﾄﾞｳﾏﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107204",
+  "text": "道満",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010720C",
+  "text": "ｵﾂﾞﾇ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107214",
+  "text": "小角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010721C",
+  "text": "ﾄﾞｳｹﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107224",
+  "text": "道賢",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010722C",
+  "text": "ﾃﾝｼﾞｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107234",
+  "text": "天竺",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010723C",
+  "text": "ｸｽﾞﾉﾊ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107244",
+  "text": "葛葉",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010724C",
+  "text": "幻の鈴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107254",
+  "text": "ｼﾛﾇﾘ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010725C",
+  "text": "鰐口鈴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107264",
+  "text": "ｷ ﾚｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010726C",
+  "text": "鬼鈴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107274",
+  "text": "ｱﾏﾉｳｽﾞﾒ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010727C",
+  "text": "静御前",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107284",
+  "text": "ｺﾝｺﾞｳﾚｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010728C",
+  "text": "金剛鈴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107294",
+  "text": "ﾎｳﾘﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010729C",
+  "text": "法鈴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801072A4",
+  "text": "ｽ ｻﾞｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072AC",
+  "text": "朱雀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801072B4",
+  "text": "_ﾋｰﾛｰ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072BC",
+  "text": "ｻｷﾐﾀﾏ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072C4",
+  "text": "幻の札",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801072CC",
+  "text": "ﾀﾞｲﾛｸﾃﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072D4",
+  "text": "第六天",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801072DC",
+  "text": "幻の帯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801072E4",
+  "text": "ｵ ﾐ ｽﾞﾇ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072EC",
+  "text": "ｸｼﾐﾀﾏ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072F4",
+  "text": "ｱﾗﾐﾀﾏ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801072FC",
+  "text": "ﾋﾓﾛｷﾞ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107304",
+  "text": "黒帯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010730C",
+  "text": "茶帯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107314",
+  "text": "ｵﾄﾀﾁﾊﾞﾅ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010731C",
+  "text": "ﾃﾝﾆｮ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107324",
+  "text": "ﾀｶﾒ ｲｼ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010732C",
+  "text": "ｷﾝｾｲｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107334",
+  "text": "ﾍﾞﾆｾｷｴｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010733C",
+  "text": "ﾃﾝｷﾝｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107344",
+  "text": "ｽｲｷﾞｮｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010734C",
+  "text": "ｱｲｷﾞｮｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107354",
+  "text": "ｺ ﾊｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010735C",
+  "text": "ｾｲｷﾞｮｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107364",
+  "text": "ｺｳｷﾞｮｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010736C",
+  "text": "ｹｯｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107374",
+  "text": "ｼｺｳｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010737C",
+  "text": "ｺｸﾖｳｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107384",
+  "text": "宿禰",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010738C",
+  "text": "ｹ ﾊﾔ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107394",
+  "text": "蹶速",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010739C",
+  "text": "ﾀﾞｲﾗｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073A4",
+  "text": "大羅仙",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801073AC",
+  "text": "ｼｮｳｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073B4",
+  "text": "鐘馗",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801073BC",
+  "text": "ﾋﾞｬｯｺ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073C4",
+  "text": "白虎",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801073CC",
+  "text": "ｺﾞｳﾏｼｮｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073D4",
+  "text": "降魔杵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801073DC",
+  "text": "ｷﾞﾝ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073E0",
+  "text": "ﾄﾝｺｳﾊﾞﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073E8",
+  "text": "遁甲盤",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801073F0",
+  "text": "ｴｲｼﾞｬ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801073F8",
+  "text": "ｼﾞｯｶｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107400",
+  "text": "十戒",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107408",
+  "text": "ﾊｸﾚﾝｶ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107410",
+  "text": "白蓮花",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107418",
+  "text": "ｼｭｳｶﾝｼ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107420",
+  "text": "週刊誌",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107428",
+  "text": "ｲﾝﾛｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107430",
+  "text": "印篭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107438",
+  "text": "ﾄｳﾃﾂ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107440",
+  "text": "ﾌｳｶ ﾘﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107448",
+  "text": "風火輪",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107450",
+  "text": "ｶﾂﾏ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107454",
+  "text": "羯麿",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010745C",
+  "text": "ﾄﾞｯｺｼｮ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107464",
+  "text": "独鈷杵",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010746C",
+  "text": "ｶｲﾃﾝｼﾞｭ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107474",
+  "text": "開天珠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010747C",
+  "text": "ｿｳｾｲｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107484",
+  "text": "創世記",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010748C",
+  "text": "ﾈﾝｼﾞｭ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107494",
+  "text": "念珠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010749C",
+  "text": "ｷﾝｶ ｶﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801074A4",
+  "text": "金霞冠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074AC",
+  "text": "鏡の楯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074B4",
+  "text": "ｼ ﾒ ﾅﾜ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801074BC",
+  "text": "注連縄",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074C4",
+  "text": "ｾｲｼｭｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801074CC",
+  "text": "醒酒氈",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074D4",
+  "text": "聖杯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074DC",
+  "text": "ﾏｷｮｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801074E4",
+  "text": "魔鏡",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074EC",
+  "text": "ｺﾝﾍﾞｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801074F4",
+  "text": "金箆",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801074FC",
+  "text": "狼髑髏",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107504",
+  "text": "ｼ ﾅﾝｼｬ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010750C",
+  "text": "指南車",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107514",
+  "text": "ﾃﾝﾁｮｳｼﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010751C",
+  "text": "ｲﾝﾖｳｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107524",
+  "text": "陰陽石",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010752C",
+  "text": "ｸｻﾋﾄｶﾀ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107534",
+  "text": "草人形",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010753C",
+  "text": "ﾊｯｶ ﾋ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107544",
+  "text": "八卦牌",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010754C",
+  "text": "魯班尺",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107554",
+  "text": "ﾗ ﾊﾞﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010755C",
+  "text": "羅盤",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107564",
+  "text": "ｺﾞﾗｲﾋ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010756C",
+  "text": "五雷牌",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107574",
+  "text": "ｺｳﾃﾝﾀｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010757C",
+  "text": "後天袋",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107584",
+  "text": "ｺﾝｺﾞｳﾀｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010758C",
+  "text": "金剛琢",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107594",
+  "text": "ﾔﾀﾉｶｶﾞﾐ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010759C",
+  "text": "八咫鏡",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075A4",
+  "text": "ﾎｸﾄ ﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075AC",
+  "text": "北斗符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075B4",
+  "text": "ﾄｳｴﾝﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075BC",
+  "text": "桃園符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075C4",
+  "text": "ﾎｳﾗｲﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075CC",
+  "text": "蓬莱符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075D4",
+  "text": "ｺﾞﾘｭｳﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075DC",
+  "text": "五龍符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075E4",
+  "text": "ﾂｲﾅ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075E8",
+  "text": "ﾋ ﾌﾞｾﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801075F0",
+  "text": "火伏符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801075F8",
+  "text": "ｺﾞﾏ ﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107600",
+  "text": "護摩符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107608",
+  "text": "ﾋ ﾒ ﾌ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107610",
+  "text": "比売符",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107618",
+  "text": "ｷﾝｾﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107620",
+  "text": "金磚",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107628",
+  "text": "ｹｯｾﾝｻﾂ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107630",
+  "text": "血仙殺",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107638",
+  "text": "ｺﾝｹﾞﾝｻﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107640",
+  "text": "混元傘",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107648",
+  "text": "玉手箱",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107650",
+  "text": "ﾃｲｶｲｼﾞｭ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107658",
+  "text": "定海珠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107660",
+  "text": "ﾀｲﾖｳｼﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107668",
+  "text": "太陽針",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107670",
+  "text": "ｾﾐﾏﾙ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107678",
+  "text": "ｺﾞﾎｳﾀｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107680",
+  "text": "蜈蜂袋",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107688",
+  "text": "ｾｯｼｮｳｾｷ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107690",
+  "text": "殺生石",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107698",
+  "text": "ｶﾗﾉ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-8010769C",
+  "text": "幌金縄",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076A4",
+  "text": "ﾏ ﾌﾂｻﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076AC",
+  "text": "麻沸散",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076B4",
+  "text": "ﾊﾝﾆｬﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076BC",
+  "text": "般若湯",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076C4",
+  "text": "ﾊﾞﾝﾄｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076CC",
+  "text": "蟠桃",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076D4",
+  "text": "ﾎｳﾗ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076D8",
+  "text": "法螺",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076E0",
+  "text": "ｽｸﾅﾋｺ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076E8",
+  "text": "ｵｵﾇｻ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801076F0",
+  "text": "大麻",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801076F8",
+  "text": "ﾀｲｷｮｸｽﾞ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107700",
+  "text": "太極図",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107708",
+  "text": "ｹｲﾓｸ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107710",
+  "text": "磬木",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107718",
+  "text": "ｻｲｶｸｶﾞﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107720",
+  "text": "犀角丸",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107728",
+  "text": "麝香丸",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107730",
+  "text": "ﾎ ﾃｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107738",
+  "text": "ﾌｸﾛｸｼﾞｭ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107740",
+  "text": "ﾀﾞｲｺｸﾃﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107748",
+  "text": "ｴ ﾋﾞｽ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107750",
+  "text": "ﾜﾀｱﾒ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107758",
+  "text": "綿飴",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107760",
+  "text": "茶饅頭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107768",
+  "text": "ﾔ ｻｲ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107770",
+  "text": "ﾄ ｿ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107774",
+  "text": "屠蘇",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010777C",
+  "text": "ﾅﾅｸｻｶﾞﾕ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107784",
+  "text": "七草粥",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010778C",
+  "text": "_ｿｰﾏ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-80107794",
+  "text": "月草",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010779C",
+  "text": "ﾀﾏﾔ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801077A0",
+  "text": "ﾁ ﾉｳ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801077A8",
+  "text": "ﾃﾘﾔ",
+  "slot": 4,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801077AC",
+  "text": "ﾁ ｿｸﾀﾝ",
+  "slot": 8,
+  "fixed": false,
+  "kana": true
+ },
+ {
+  "id": "EXE-801077B4",
+  "text": "地息丹",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077BC",
+  "text": "牛黄丹",
+  "slot": 12,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077DC",
+  "text": "精神力",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077E4",
+  "text": "防御力",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077EC",
+  "text": "攻撃力",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077F4",
+  "text": "生命力",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801077FC",
+  "text": "　",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107800",
+  "text": "「",
+  "slot": 4,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-8010781C",
+  "text": "＜味方",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-80107824",
+  "text": "＜攻撃",
+  "slot": 8,
+  "fixed": true,
+  "copy": 7
+ },
+ {
+  "id": "EXE-8010783C",
+  "text": "音響",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107844",
+  "text": "時間",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-8010784C",
+  "text": "分",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107850",
+  "text": "秒",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107854",
+  "text": "なし",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-8010785C",
+  "text": "あり",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107864",
+  "text": "祝詠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-8010786C",
+  "text": "讃",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107870",
+  "text": "螺旋抄",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107878",
+  "text": "鬼哭",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107880",
+  "text": "妖夜行",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107888",
+  "text": "写楽天",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107890",
+  "text": "雅之舞",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107898",
+  "text": "葵之舞",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801078A0",
+  "text": "菩薩抄",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801078A8",
+  "text": "口上",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-801078B8",
+  "text": "ＢＧＭ",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078C0",
+  "text": "音　声",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078C8",
+  "text": "セリフ",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078D0",
+  "text": "戻　る",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078D8",
+  "text": "／",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078F4",
+  "text": "　第",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-801078FC",
+  "text": "問",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107900",
+  "text": "第",
+  "slot": 4,
+  "fixed": true,
+  "copy": 3
+ },
+ {
+  "id": "EXE-80107904",
+  "text": "問★",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107A34",
+  "text": "{pn}君",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A3C",
+  "text": "力バグ",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A44",
+  "text": "斉藤",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A4C",
+  "text": "先生",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A54",
+  "text": "アニキ",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A5C",
+  "text": "{pn}先輩",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A64",
+  "text": "{pm}さん",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A6C",
+  "text": "師匠",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A74",
+  "text": "{pn}ッち",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A7C",
+  "text": "{pn}さん",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A84",
+  "text": "{pn}様",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A8C",
+  "text": "{pm}様",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A94",
+  "text": "{pm}君",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107A9C",
+  "text": "{pn}サン",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107AA4",
+  "text": "{pn}クン",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107AAC",
+  "text": "{pm}クン",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107AB4",
+  "text": "{pn}くん",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107ABC",
+  "text": "{pm}くん",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107AD0",
+  "text": "【",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107B50",
+  "text": "道心",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B58",
+  "text": "龍山",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B60",
+  "text": "岩山",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B68",
+  "text": "天野",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B70",
+  "text": "九角",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B78",
+  "text": "秋月",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B80",
+  "text": "柳生",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B88",
+  "text": "過王須",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B90",
+  "text": "犬神",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107B98",
+  "text": "佐久間",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BA0",
+  "text": "マリア",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BA8",
+  "text": "杏子",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BB0",
+  "text": "比良坂",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BB8",
+  "text": "芙蓉",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BC0",
+  "text": "御門",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BC8",
+  "text": "村雨",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BD0",
+  "text": "壬生",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BD8",
+  "text": "劉",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BDC",
+  "text": "舞園",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BE4",
+  "text": "霧島",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BEC",
+  "text": "本郷",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BF4",
+  "text": "黒崎",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107BFC",
+  "text": "紅井",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C04",
+  "text": "マリィ",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C0C",
+  "text": "雛乃",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C14",
+  "text": "雪乃",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C1C",
+  "text": "アラン",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C24",
+  "text": "如月",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C2C",
+  "text": "紫暮",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C34",
+  "text": "裏密",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C3C",
+  "text": "藤咲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C44",
+  "text": "高見沢",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C4C",
+  "text": "雨紋",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C54",
+  "text": "小蒔",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C5C",
+  "text": "醍醐",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C64",
+  "text": "美里",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C6C",
+  "text": "京一",
+  "slot": 16,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107C7C",
+  "text": "＿",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107C84",
+  "text": "＿",
+  "slot": 4,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107C88",
+  "text": "削除",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107C90",
+  "text": "取消",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107C98",
+  "text": "決定",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CA0",
+  "text": "終了",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CA8",
+  "text": "はい",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CB0",
+  "text": "いいえ",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CB8",
+  "text": "装備",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CC0",
+  "text": "道具",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CCC",
+  "text": "購入",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CD4",
+  "text": "取消",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CDC",
+  "text": "売却",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CE4",
+  "text": "閉じる",
+  "slot": 8,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107CF4",
+  "text": "福袋・",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107CFC",
+  "text": "白虎",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D04",
+  "text": "青龍",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D0C",
+  "text": "玄武",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D14",
+  "text": "朱雀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D1C",
+  "text": "なし",
+  "slot": 12,
+  "fixed": true
+ },
+ {
+  "id": "EXE-80107D28",
+  "text": "装備",
+  "slot": 16,
+  "fixed": true,
+  "copy": 8
+ },
+ {
+  "id": "EXE-80107D38",
+  "text": "所持",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D40",
+  "text": "戻る",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D48",
+  "text": "売却",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D50",
+  "text": "購入",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D58",
+  "text": "全員",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D64",
+  "text": "．",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D68",
+  "text": "／",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D6C",
+  "text": "合計",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D74",
+  "text": "所持金",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D7C",
+  "text": "倒数",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D84",
+  "text": "装飾品",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D8C",
+  "text": "足甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D94",
+  "text": "指輪",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107D9C",
+  "text": "白衣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DA4",
+  "text": "帯",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DA8",
+  "text": "花札",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DB0",
+  "text": "リボン",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DB8",
+  "text": "バット",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DC0",
+  "text": "鈴",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DC4",
+  "text": "杖",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DC8",
+  "text": "忍び刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DD0",
+  "text": "銃",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DD4",
+  "text": "手甲",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DDC",
+  "text": "鞭",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DE0",
+  "text": "扇",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DE4",
+  "text": "西洋剣",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DEC",
+  "text": "槍",
+  "slot": 4,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DF0",
+  "text": "薙刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107DF8",
+  "text": "青龍刀",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107E00",
+  "text": "弓矢",
+  "slot": 8,
+  "fixed": false
+ },
+ {
+  "id": "EXE-80107E08",
+  "text": "日本刀",
+  "slot": 8,
+  "fixed": false
+ }
+]

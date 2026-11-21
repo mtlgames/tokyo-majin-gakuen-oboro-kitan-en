@@ -1,0 +1,164 @@
+[
+ {
+  "id": "S35_7-0001",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "頭に響く声",
+  "text": "¦彷徨«さまよ»えし者よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0002",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "頭に響く声",
+  "text": "天を¦翔«かけ»る、\n¦蒼«あお»き疾風の¦如«こ゛と»く・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0003",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心をこの風の中に\n¦晒«さら»すがよい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0004",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心に問う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0005",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "頭に響く声",
+  "text": "もし、汝の命が、\n明日尽きるとしたら",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0006",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "頭に響く声",
+  "text": "最期の¦刻«とき»を\n如何にして過ごすか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0007",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "頭に響く声",
+  "text": "¦応«こた»えよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0008",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0009",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0010",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0011",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_7-0012",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ }
+]

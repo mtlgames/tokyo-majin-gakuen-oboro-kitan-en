@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started (phase 3 identity build done 2026-11-22). Last build: build/tmgok_en.bin
-  2026-11-22, no changes, SHA-1 7573423e91e91bcc39e2d5a9b1f79433a9f0651c (= original), smoke ok (title).
+- **Phase:** 5. Engine spike and marker build, not started (phase 4 extract done 2026-11-22). Last build:
+  build/tmgok_en.bin 2026-11-22, no changes, SHA-1 7573423e91e91bcc39e2d5a9b1f79433a9f0651c (= original), smoke ok.
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -28,12 +28,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tests/test_identity.py` (slow): identity build, layout redirect (+ unknown path refused), redirected copies of
     EXE/SYSTEM.CNF/S27_1.ARC still identical. Files are loaded by path, so they may grow (`docs/re/disc.md`).
     Smoke needs `--frames 10000` (boot.txt ends inside the unskippable logos; AGENTS.md updated).
+  - Phase 4 (2026-11-22): `script/ja/` 18 files besides the 34 scenarios: scenario 11,320 + CHOICE 581, ITEM 654,
+    EVENT 1,285, COMBO 196, SHOUT 1,399, TECHDESC 290, TRIAL 50, CREDITS 7, EXE 1,412 (256 half-kana readings flagged
+    `kana`). Tools `item.py event.py system.py exe.py` (ported from the sister, re-found: MSCD v3 header + stale padding,
+    EVENT field ids 33-37/75/76, EXE GP 0x801068D0, CRLF dialogs, delay-slot lui). `tools/textcov.py`: every kana run
+    on the disc is extracted or waived (images, DUMMY, 2 memory-card titles). `tests/test_extract.py` gates commits.
+    Table + notes: `docs/re/text.md` §Extraction. TALK/tm.py/talk.py don't apply (no TALK.ARC).
 - **Next:**
-  1. Phase 4 extract to `script/` JSON: scenario scripts (34, `tools/scenario.py`), MSCD message sets
-     (`tools/mscd.py`), EXE strings (sister `tools/exe.py` / `jpinv.py`; addresses re-found, font at sister+0x3358),
-     plus the sister's other text kinds (event.py, item.py, talk.py, tm.py: check which apply). Roundtrip test over
-     every block + coverage of text ranges. Reuse Kenpuuchou English for shared entries (entry-hash compare, phase 1).
-  2. Then phase 5 marker build + width gate.
+  1. Phase 5 marker build + width gate. Port the sister's insertion (glyphs.py letter pairs on borrowed level-2 kanji,
+     font.py, build.py EXE_PATCH, scenario/item/event/combo encode_en) one kind at a time; re-find the EXE draw routine
+     and SJIS->glyph lookup (sister 0x8002281C / 0x80022478) and the sister's EXE tables (PACKED, PADDED, KEEP_JP,
+     SPEAKERS, FIELDS: sister exe.py top) at this EXE's addresses. New here: SHOUT/TECHDESC/TRIAL/CREDITS widths, the
+     `kana` readings (drawn? marker build shows), EVENT field sizes (re-trace the strcpy sizes).
+  2. Reuse Kenpuuchou English for shared entries (ITEM 341/362 entries, SYSTEM/BATTLE shared, entry-hash compare).
 - **Open bugs:** none.
 - **Debug-tool gaps (phase 8):** game over not reached: the spiral-cave battle (scene `battle`) ignores mashed
   circle/start/triangle/square, so drive a battle with `play.py` or find the party HP in RAM. Unmapped: the

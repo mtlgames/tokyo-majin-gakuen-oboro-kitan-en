@@ -1,0 +1,484 @@
+[
+ {
+  "id": "S35_11-0001",
+  "kind": "narration",
+  "first": 34,
+  "last": 34,
+  "speaker": null,
+  "text": "　　　　　¦不死之山真名縁起之碑«ふしのやままなえんき゛のひ»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0002",
+  "kind": "narration",
+  "first": 35,
+  "last": 35,
+  "speaker": null,
+  "text": "　　　　¦我«われ»、星に巡りて¦彼«か»の地に至る",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0003",
+  "kind": "narration",
+  "first": 36,
+  "last": 36,
+  "speaker": null,
+  "text": "　　　　　我、風に巡りて¦洞«ほら»に¦臥«ふ»す",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0004",
+  "kind": "narration",
+  "first": 37,
+  "last": 37,
+  "speaker": null,
+  "text": "　　　　　　　¦是«こ»は、¦龍«りゅう»なる¦也«や»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0005",
+  "kind": "narration",
+  "first": 38,
+  "last": 38,
+  "speaker": null,
+  "text": "　　　　　　　¦是«こ»は、¦力«ちから»なる¦也«や»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0006",
+  "kind": "narration",
+  "first": 39,
+  "last": 40,
+  "speaker": null,
+  "text": "　　　　　道を示して、¦太極«たいきょく»を知り\n¦相生相克«そうし゛ょうそうこく»の¦理«ことわり»を示すもの¦也«なり»",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0007",
+  "kind": "narration",
+  "first": 41,
+  "last": 41,
+  "speaker": null,
+  "text": "　　　我、¦呪«しゅ»を¦以«も»って、¦其«そ»を行うべし",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0008",
+  "kind": "narration",
+  "first": 42,
+  "last": 42,
+  "speaker": null,
+  "text": "　　　　―――¦慈眼大師天海«し゛け゛んた゛いしてんかい»　¦銘«めい»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0009",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "頭に響く声",
+  "text": "汝、この¦陽«ひかり»を\n求めるか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0010",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "頭に響く声",
+  "text": "汝、この¦陰«かけ゛»を\n求めるか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0011",
+  "kind": "dialog",
+  "first": 65,
+  "last": 66,
+  "speaker": "頭に響く声",
+  "text": "汝、この《力》を\n欲するか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0012",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "頭に響く声",
+  "text": "《力》を求めし者よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0013",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "頭に響く声",
+  "text": "《力》を求めし者よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0014",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "頭に響く声",
+  "text": "《力》を求めし者よ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0015",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "犬神",
+  "text": "どうやら、無事のようだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0016",
+  "kind": "dialog",
+  "first": 206,
+  "last": 206,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0017",
+  "kind": "dialog",
+  "first": 207,
+  "last": 208,
+  "speaker": "犬神",
+  "text": "¦あ«・»¦れ«・»はお前らの手に負える\n¦代物«しろもの»じゃない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0018",
+  "kind": "dialog",
+  "first": 209,
+  "last": 210,
+  "speaker": "犬神",
+  "text": "無事、救い出せたから\nよかったが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0019",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "犬神",
+  "text": "もう少し遅れていたら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0020",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "犬神",
+  "text": "お前はあの《力》に\n取り込まれていただろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0021",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0022",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "犬神",
+  "text": "礼くらいいったらどうだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0023",
+  "kind": "dialog",
+  "first": 220,
+  "last": 221,
+  "speaker": "犬神",
+  "text": "思ったよりは\n素直なようだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0024",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0025",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "犬神",
+  "text": "まあいい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0026",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "犬神",
+  "text": "これでわかったろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0027",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "犬神",
+  "text": "もう¦旧校舎«こ　こ»へは近づくな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0028",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "犬神",
+  "text": "お前達が\nここへ来る必要はないんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0029",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "犬神",
+  "text": "わかったな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0030",
+  "kind": "dialog",
+  "first": 234,
+  "last": 234,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0031",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "犬神",
+  "text": "じゃあ、¦地«う»¦上«え»までは\n俺が送ろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0032",
+  "kind": "dialog",
+  "first": 239,
+  "last": 240,
+  "speaker": "犬神",
+  "text": "しかし、人の力でよく\nここまで来れたものだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0033",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0034",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "犬神",
+  "text": "そうだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0035",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "犬神",
+  "text": "お前達にこれを渡しておこう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0036",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "犬神",
+  "text": "真神の視聴覚室の鍵だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0037",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "犬神",
+  "text": "お前たちなら、そこで何かを\n視ることができるかもしれない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_11-0038",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "犬神",
+  "text": "この地に眠る《力》に¦纏«まつ»わる\n何かをな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

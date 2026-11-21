@@ -15,11 +15,12 @@ SIZE = {0: 4, 5: 8, 7: 12, 9: 12, 10: 4, 11: 4, 12: 4}
 BODY = 16
 
 
-def parse(block):
-    """[(op, id, payload)]: text without NUL/padding; a jump's payload is the index of its target record."""
+def parse(block, raw=False):
+    """[(op, id, payload)]: text without NUL/padding; a jump's payload is the index of its target record.
+    raw: (op, id, payload, record bytes) instead; text padding holds stale bytes on this disc (EVENT.ARC 0)."""
     assert block[:4] == b'MSCD', block[:4]
     size = struct.unpack_from('<I', block, 8)[0]
-    out, starts, p = [], {}, BODY
+    out, raws, starts, p = [], [], {}, BODY
     while p < size:
         op, rid = struct.unpack_from('<2H', block, p)
         starts[p - BODY] = len(out)
@@ -28,26 +29,33 @@ def parse(block):
             body = block[p + 6:p + 6 + n]
             assert body[-1:] == b'\0', (hex(p), body)
             out.append((op, rid, body[:-1]))
-            p += -(-(6 + n) // 4) * 4
+            q = p + -(-(6 + n) // 4) * 4
         else:
             assert op in SIZE, (hex(p), op)
             out.append((op, rid, block[p + 4:p + SIZE[op]]))
-            p += SIZE[op]
+            q = p + SIZE[op]
+        raws.append(block[p:q])
+        p = q
     assert p == size, (p, size)
     for i, (op, rid, pay) in enumerate(out):
         if op == 5:
             out[i] = (op, rid, starts[struct.unpack('<I', pay)[0]])
-    return out
+    return [r + (w,) for r, w in zip(out, raws)] if raw else out
 
 
-def build(records):
+def build(records, like=None):
+    """like: the original block, whose header words 1 and 3 are kept (this disc: 3 and 0x5E; the sister's 2 and 0)
+    and whose text records are reused byte for byte (stale padding included) where record i is unchanged."""
+    old = parse(like, raw=True) if like else []
     offs, p = [], 0
     for op, rid, pay in records:
         offs.append(p)
         p += -(-(6 + len(pay) + 1) // 4) * 4 if op == 8 else SIZE[op]
     body = b''
-    for op, rid, pay in records:
-        if op == 8:
+    for i, (op, rid, pay) in enumerate(records):
+        if op == 8 and i < len(old) and old[i][:3] == (op, rid, pay):
+            r = old[i][3]
+        elif op == 8:
             r = struct.pack('<3H', op, rid, len(pay) + 1) + pay + b'\0'
             r = r.ljust(-(-len(r) // 4) * 4, b'\0')
         elif op == 5:
@@ -55,7 +63,8 @@ def build(records):
         else:
             r = struct.pack('<2H', op, rid) + pay
         body += r
-    return b'MSCD' + struct.pack('<3I', 2, BODY + len(body), 0) + body
+    ver, tail = struct.unpack_from('<I4xI', like, 4) if like else (2, 0)
+    return b'MSCD' + struct.pack('<3I', ver, BODY + len(body), tail) + body
 
 
 def blocks(entry):

@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py [--identity]` -> build/tmgok_en.bin + .cue (~10 s; checks `rom.sha1`, unpacks to work/disc once; `--identity` = no changes, asserts the original SHA-1)
+- Extract:  `python -X utf8 tools/<scenario|item|event|system|exe>.py extract|roundtrip` -> script/ja/*.json; `tools/textcov.py` = disc coverage (table: docs/re/text.md §Extraction)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds disc/emulator tests)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgok_en.cue --out work/qa/smoke --route tools/routes/boot.txt --frames 10000 --smoke` (title ~f9700; logos can't be skipped)
 - Warp:     `python -X utf8 tools/debug/warp.py <scene>[,<scene>..] [--cue build/tmgok_en.cue]` (`all` = every scene + `work/states/`; scenes: `tools/debug/scenes.tsv`; notes `docs/re/debug.md`; never ask the user to play to a scene)

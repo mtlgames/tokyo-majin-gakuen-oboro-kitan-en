@@ -1,0 +1,68 @@
+"""Battle and character data strings (DATA2/EVENT.ARC, MSCD bytecode; docs/re/text.md). From the sister repo's
+tools/event.py; the record ids differ on this disc.
+
+Entry 0 = character table (33-37: surname, given name, their half-width-kana readings, nickname) and the technique
+table (75 name, 76 reading); entries 1-189 = one battle each (3 goal, 4 place, 33-37 unit names, 75/76 techniques
+again). The same string recurs in many battles, so the text is keyed by (field, Japanese): one message per
+distinct pair, applied to every occurrence.
+
+    python -X utf8 tools/event.py extract      # -> script/ja/EVENT.json
+    python -X utf8 tools/event.py roundtrip    # rebuilding every block from the Japanese gives the original
+"""
+import json
+import sys
+from pathlib import Path
+
+import arc
+import mscd
+
+ROOT = Path(__file__).resolve().parents[1]
+PATH = 'DATA2/EVENT.ARC'
+FIELD = {3: 'goal', 4: 'place', 33: 'surname', 34: 'given', 35: 'surname-kana', 36: 'given-kana', 37: 'nickname',
+         75: 'tech', 76: 'tech-kana'}
+
+
+def load(tree=ROOT / 'work/disc/tree'):
+    return arc.parse((tree / PATH).read_bytes())
+
+
+def parse(ents):
+    """[{id, field, text, count}] in order of first use; empty strings left out."""
+    seen = {}
+    for e in ents:
+        for op, rid, pay in mscd.parse(e):
+            if op == 8 and pay:
+                key = (FIELD[rid], pay.decode('cp932'))
+                seen[key] = seen.get(key, 0) + 1
+    return [{'id': f'EVENT-{k:04d}', 'field': f, 'text': t, 'count': n} for k, ((f, t), n) in enumerate(seen.items())]
+
+
+def rebuild(ents, new, force=False):
+    """new: {message id: bytes} -> the EVENT.ARC bytes. force: re-encode unchanged blocks too (roundtrip)."""
+    new = {(m['field'], m['text']): new[m['id']] for m in parse(ents) if m['id'] in new}
+    out = []
+    for e in ents:
+        recs = mscd.parse(e)
+        nr = [(op, rid, new.get((FIELD.get(rid), pay.decode('cp932')), pay) if op == 8 and pay else pay)
+              for op, rid, pay in recs]
+        out.append(mscd.build(nr, e) if force or nr != recs else e)
+    return arc.build(out, arc.SECTOR)
+
+
+def roundtrip(tree=ROOT / 'work/disc/tree'):
+    ents, hs = load(tree)
+    assert hs == arc.SECTOR
+    new = {m['id']: m['text'].encode('cp932') for m in parse(ents)}
+    return rebuild(ents, new, force=True) == (tree / PATH).read_bytes()
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'extract':
+        msgs = parse(load()[0])
+        (ROOT / 'script/ja/EVENT.json').write_text(json.dumps(msgs, ensure_ascii=False, indent=1), 'utf-8',
+                                                   newline='\n')
+        print('wrote script/ja/EVENT.json', len(msgs), 'strings')
+    elif sys.argv[1] == 'roundtrip':
+        ok = roundtrip()
+        print('roundtrip', 'ok' if ok else 'FAIL')
+        sys.exit(0 if ok else 1)

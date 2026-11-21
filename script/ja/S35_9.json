@@ -1,0 +1,136 @@
+[
+ {
+  "id": "S35_9-0001",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "頭に響く声",
+  "text": "¦彷徨«さまよ»えし者よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0002",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "頭に響く声",
+  "text": "¦巨木«きょほ゛く»に宿る\n¦猛々«たけた゛け»しい力の¦如«こ゛と»く・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0003",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心をこの光の中に\n¦晒«さら»すがよい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0004",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心に問う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0005",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "頭に響く声",
+  "text": "次の内、汝が最も\n恐れるものは何か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0006",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "頭に響く声",
+  "text": "¦応«こた»えよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0007",
+  "kind": "dialog",
+  "first": 40,
+  "last": 41,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0008",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0009",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_9-0010",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ }
+]

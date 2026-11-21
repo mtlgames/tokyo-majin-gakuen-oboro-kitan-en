@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "S30_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "下忍",
+  "text": "ば・・・馬鹿な・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "下忍",
+  "text": "こ・・・¦九角«こつ゛ぬ»・・・様。\nお¦赦«ゆる»しを・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "下忍",
+  "text": "お赦しを・・・、\n九角様・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0004",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "醍醐",
+  "text": "大丈夫か、如月。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "如月",
+  "text": "あァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0007",
+  "kind": "dialog",
+  "first": 16,
+  "last": 16,
+  "speaker": "朱日",
+  "text": "如月君ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0008",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "如月",
+  "text": "橘さん・・・。\n怖い思いをさせてすまなかった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "朱日",
+  "text": "それより、怪我は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0010",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "如月",
+  "text": "大丈夫だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0011",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "朱日",
+  "text": "良かった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0012",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0013",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "醍醐",
+  "text": "如月・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0014",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "醍醐",
+  "text": "お前が、今までどんな人生を送って\n来たのか、俺にはわからない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0015",
+  "kind": "dialog",
+  "first": 32,
+  "last": 32,
+  "speaker": "醍醐",
+  "text": "だが、今、お前の周りには、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0016",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "醍醐",
+  "text": "お前の事を心配してくれる\n友がいる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0017",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "醍醐",
+  "text": "お前と共に闘ってくれる\n仲間がいる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0019",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "醍醐",
+  "text": "{pr02}が、どんな想いで、\nお前を仲間にしたかを想い出せ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0020",
+  "kind": "dialog",
+  "first": 40,
+  "last": 40,
+  "speaker": "如月",
+  "text": "{pr09}が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0021",
+  "kind": "dialog",
+  "first": 41,
+  "last": 41,
+  "speaker": "醍醐",
+  "text": "如月・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0022",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "醍醐",
+  "text": "差し出された手も握れない\nような奴には、なってくれるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0023",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "如月",
+  "text": "醍醐君・・・。\n僕は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0024",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0025",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "朱日",
+  "text": "如月君・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0026",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0027",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "如月",
+  "text": "僕は・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0028",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "如月",
+  "text": "僕は、ひとりだけで\n生きていこうと思っていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0029",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "如月",
+  "text": "ずっと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0030",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0031",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "如月",
+  "text": "今までも、そうやって、\n生きて来たから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0032",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0033",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "如月",
+  "text": "僕には、使命がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0034",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "如月",
+  "text": "この東京を護る―――という\n大切な使命が。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0035",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0036",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "如月",
+  "text": "僕は、その使命を果たすために\n心を開く訳にはいかない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0037",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "如月",
+  "text": "そう・・・思っていた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0038",
+  "kind": "dialog",
+  "first": 73,
+  "last": 73,
+  "speaker": "如月",
+  "text": "彼に会うまでは―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0039",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "如月",
+  "text": "待つんだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0040",
+  "kind": "dialog",
+  "first": 81,
+  "last": 82,
+  "speaker": "如月",
+  "text": "水の中では、人間は到底\n¦奴«・»¦ら«・»に及ばない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0041",
+  "kind": "dialog",
+  "first": 83,
+  "last": 84,
+  "speaker": "如月",
+  "text": "今、プールに入れば、\n君たちも二の舞だぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0042",
+  "kind": "dialog",
+  "first": 85,
+  "last": 85,
+  "speaker": "小蒔",
+  "text": "でもッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0043",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0044",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "如月",
+  "text": "どのみち、今から行っても\n間に合わない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0045",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "小蒔",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0046",
+  "kind": "dialog",
+  "first": 92,
+  "last": 92,
+  "speaker": "如月",
+  "text": "また、何人か¦攫«さら»われた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0047",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "如月",
+  "text": "どうやら、¦増上寺«そ゛うし゛ょうし゛»も\n奴らの手に落ちたか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0048",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "美里",
+  "text": "また・・・って、\nいったい・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0049",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "如月",
+  "text": "¦縁«えにし»とは、不思議なものだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0050",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "美里",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0051",
+  "kind": "dialog",
+  "first": 100,
+  "last": 101,
+  "speaker": "如月",
+  "text": "この¦東京«ま　ち»には、¦異形«いき゛ょう»の氣を\nもった者たちが¦集«つと゛»う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0052",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "如月",
+  "text": "{pr09}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0053",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0054",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "如月",
+  "text": "僕は―――また、\n昔の僕に戻るところだった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0055",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "如月",
+  "text": "ひとりきりで闘っていた\nあの頃に・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0056",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0057",
+  "kind": "dialog",
+  "first": 117,
+  "last": 117,
+  "speaker": "如月",
+  "text": "僕は、また失うところだった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0058",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0059",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "如月",
+  "text": "仲間と・・・友人を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0060",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "朱日",
+  "text": "如月君・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0061",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "如月",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0062",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "朱日",
+  "text": "そんな・・・私の方こそ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0063",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0064",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "朱日",
+  "text": "・・・ありがとう。\n救けてくれて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0065",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "如月",
+  "text": "いや・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0066",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "如月",
+  "text": "・・・家まで送るよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0067",
+  "kind": "dialog",
+  "first": 132,
+  "last": 132,
+  "speaker": "朱日",
+  "text": "大丈夫。ひとりで平気。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0068",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "如月",
+  "text": "だが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0069",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "朱日",
+  "text": "・・・¦家«うち»、近いから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0070",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0071",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "如月",
+  "text": "そういえば、\n僕に頼みがあるって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0072",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "朱日",
+  "text": "え・・・えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0073",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "朱日",
+  "text": "文化祭の委員を―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0074",
+  "kind": "dialog",
+  "first": 141,
+  "last": 141,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0075",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "朱日",
+  "text": "いえ・・・何でもないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0076",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "如月",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0077",
+  "kind": "dialog",
+  "first": 146,
+  "last": 147,
+  "speaker": "朱日",
+  "text": "あッ・・・。\n明日から、ちゃんと学校来てね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0078",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "朱日",
+  "text": "クラス委員として、\nそれだけが心配だから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0079",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "如月",
+  "text": "あァ、すまない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0080",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "朱日",
+  "text": "それじゃ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0081",
+  "kind": "caption",
+  "first": 164,
+  "last": 164,
+  "speaker": null,
+  "text": "北区王蘭高校｜｜｜三年四組",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0082",
+  "kind": "dialog",
+  "first": 166,
+  "last": 167,
+  "speaker": "朱日の声",
+  "text": "―――では、\n朝のＨＲを始めます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0083",
+  "kind": "dialog",
+  "first": 170,
+  "last": 171,
+  "speaker": "朱日の声",
+  "text": "文化祭まで、\nあと２ヶ月ですが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0084",
+  "kind": "dialog",
+  "first": 172,
+  "last": 173,
+  "speaker": "朱日の声",
+  "text": "各クラスから\n実行委員を選出して、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0085",
+  "kind": "dialog",
+  "first": 174,
+  "last": 175,
+  "speaker": "朱日の声",
+  "text": "今後の日程を決めて\nいきたいと思っています。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0086",
+  "kind": "dialog",
+  "first": 177,
+  "last": 178,
+  "speaker": "朱日の声",
+  "text": "その実行委員を決める\n訳ですが―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0087",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "朱日の声",
+  "text": "女子は、立候補者が\nいなかったので、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0088",
+  "kind": "dialog",
+  "first": 181,
+  "last": 181,
+  "speaker": "朱日の声",
+  "text": "私が、やる事にしますが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0089",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "朱日の声",
+  "text": "男子で立候補する人は\nいませんか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0090",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "朱日の声",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0091",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "朱日の声",
+  "text": "誰かいませんか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0092",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "朱日の声",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0093",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "少年の声",
+  "text": "僕が、立候補しよう―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0094",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "女生徒Ａ",
+  "text": "うっわーッ、如月君だッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0095",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "女生徒Ｂ",
+  "text": "うそォ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0096",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "女生徒Ｃ",
+  "text": "めっずらしーッ！！\n朝から如月君見れるなんて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0097",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "男生徒Ａ",
+  "text": "よォ―――、\n久し振りじゃねェか、如月ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0098",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "男生徒Ｂ",
+  "text": "ハハハッ。\n天然記念物扱いだなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0099",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "如月",
+  "text": "おはよう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0100",
+  "kind": "dialog",
+  "first": 203,
+  "last": 204,
+  "speaker": "女生徒Ｄ",
+  "text": "ホントに久し振りだね。\n出て来ない間、何してたの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0101",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "女生徒Ｅ",
+  "text": "病気―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0102",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "朱日",
+  "text": "如月・・・君。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0103",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "如月",
+  "text": "やァ、¦委«・»¦員«・»¦長«・»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0104",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "朱日",
+  "text": "おはよう、如月君・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0105",
+  "kind": "dialog",
+  "first": 212,
+  "last": 213,
+  "speaker": "朱日",
+  "text": "ちゃんと―――、\n¦登校«て゛て»きてくれたのね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0106",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "如月",
+  "text": "あァ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0107",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "如月",
+  "text": "君との約束だから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0108",
+  "kind": "dialog",
+  "first": 218,
+  "last": 219,
+  "speaker": "如月",
+  "text": "降り続いていた雨も\n止んだしね―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0109",
+  "kind": "dialog",
+  "first": 220,
+  "last": 220,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0110",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "如月",
+  "text": "立候補するよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0111",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "朱日",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0112",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "如月",
+  "text": "文化祭の実行委員。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0113",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "如月",
+  "text": "僕に、頼むつもりだったんだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0114",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0115",
+  "kind": "dialog",
+  "first": 227,
+  "last": 228,
+  "speaker": "如月",
+  "text": "やった事はないが、\nいろいろ教えてくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0116",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "朱日",
+  "text": "如月君・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0117",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0118",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "朱日",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0119",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "如月",
+  "text": "ははは。\n礼をいう程の事でもないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0120",
+  "kind": "dialog",
+  "first": 235,
+  "last": 235,
+  "speaker": "朱日",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0121",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "如月",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0122",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "朱日",
+  "text": "よろしくね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0123",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "如月",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_3-0124",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "如月",
+  "text": "よろしく―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

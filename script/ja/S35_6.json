@@ -1,0 +1,234 @@
+[
+ {
+  "id": "S35_6-0001",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "頭に響く声",
+  "text": "¦彷徨«さまよ»えし者よ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0002",
+  "kind": "dialog",
+  "first": 30,
+  "last": 31,
+  "speaker": "頭に響く声",
+  "text": "大地を¦巡«めく゛»る\n¦金色«こんし゛き»の龍の¦如«こ゛と»く・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0003",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心をこの《力》の前に\n¦晒«さら»すがよい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0004",
+  "kind": "dialog",
+  "first": 34,
+  "last": 34,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»の心に問う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0005",
+  "kind": "dialog",
+  "first": 35,
+  "last": 36,
+  "speaker": "頭に響く声",
+  "text": "汝は強き者か、\nそれとも弱き者か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0006",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0007",
+  "kind": "dialog",
+  "first": 50,
+  "last": 51,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0008",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "頭に響く声",
+  "text": "汝は善人か、\nそれとも悪人か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0009",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0010",
+  "kind": "dialog",
+  "first": 77,
+  "last": 78,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0011",
+  "kind": "dialog",
+  "first": 89,
+  "last": 90,
+  "speaker": "頭に響く声",
+  "text": "汝は創造者か、\nそれとも破壊者か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0012",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0013",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0014",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "頭に響く声",
+  "text": "では、汝の望みは何か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0015",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0016",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_6-0017",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "頭に響く声",
+  "text": "汝の心・・・\n¦確«しか»と聴いた・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ }
+]

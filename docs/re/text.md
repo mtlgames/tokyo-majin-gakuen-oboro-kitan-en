@@ -48,6 +48,39 @@ found verbatim in `SLPS_020.15`). Draw routine and SJIS -> glyph lookup: not yet
 | `DATA2/MAP.ARC` | 5.2k | mostly false hits in images | |
 | TALK.ARC | - | **absent** on this disc (no schedule chats) | |
 
+## Extraction (phase 4, 2026-11-22) - verified (roundtrip + coverage)
+
+`script/ja/<FILE>.json` (indent 1, UTF-8). Each tool: `extract` writes it, `roundtrip` re-encodes the Japanese and
+compares the original bytes. `tests/test_extract.py` (not slow, ~4 s, gates commits): every roundtrip, script/ja equals
+a fresh extract, `tools/textcov.py` coverage, and a self-check that coverage catches a dropped extractor.
+
+| File | Tool | Messages | JP chars | Source |
+|---|---|---|---|---|
+| `S27_1`..`S36_3` (34) | scenario.py | 11,320 | 185k | scenario text entries |
+| CHOICE | scenario.py | 581 | 2.9k | flow choice slots (36 bytes) |
+| ITEM | item.py | 654 | 18.6k | ITEM.ARC descriptions (flat + sub-archives), CR/CRLF rows |
+| EVENT | event.py | 1,285 | 6.8k | EVENT.ARC MSCD, keyed by (field, text). **Ids differ from the sister**: 3 goal, 4 place, 33-37 surname/given/their kana/nickname, 75/76 tech/kana |
+| COMBO | system.py | 196 | 2.9k | SYSTEM 82-118 (sister 80-116) |
+| SHOUT | system.py | 1,399 | 12.5k | SYSTEM 471, 42-byte space-padded records + CRLF (fixed stride) |
+| TECHDESC | system.py | 290 | 8.4k | SYSTEM 477, NUL-separated (314 slots, 24 empty), CR rows |
+| TRIAL | system.py | 50 | 10.1k | SYSTEM 481, 修行 screens, u32 offset table, end 0x1A |
+| CREDITS | system.py | 7 | 7.1k | SYSTEM 496, staff roll, u32 offset table |
+| EXE | exe.py | 1,412 | 9.1k | EXE pools 0x800-0xA000, 0xF0000-; BASE 0x8000F800, GP 0x801068D0 |
+
+- MSCD headers here are version 3 with 0x5E in the last header word (sister: 2, 0); text records' padding holds stale
+  bytes (EVENT entry 0), so `mscd.build(records, like)` keeps the header and reuses unchanged records byte for byte.
+- EXE: CRLF rows are on-screen text (装備袋が一杯です！ dialogs; the sister parser dropped any string with LF). A `lui`
+  in a branch delay slot serves both paths, so `exe._paths` also scans the branch target (日付が存在しません, ＜攻撃
+  inline copies). 並び替え閉じる is reached by an addiu chain from s7 (`exe.EXTRA_REFS`). 256 half-width-kana
+  strings (item/technique readings ｾｲｼｭｳﾑﾗﾏｻ, `%1d_ﾏｽ`) are extracted flagged `kana: true`: the sister draws readings
+  on the status screen; the marker build shows which appear. 16 strings are inline `char buf[] = "..."` copies
+  (`copy`: bytes copied, English must fit inside).
+- Not text (waived in `tools/textcov.py`): every TIM / CLUT / CELL / 0MTA / 1MTA entry and containers of only those
+  (SYSTEM 478/479 gallery, EX non-script entries, MAP, EFFECT, ADV_SYS 3/5), DUMMY, and the EXE memory-card titles
+  `exe.DATA`: 東京魔人学園剣風帖　ファイル？　第？？話　レベル：？？ (Kenpuuchou save-title template, for the
+  crossover's card read) and 東京魔人学園剣風帖外伝　システムデータ (this game's system-data title). Both stay byte-exact.
+- Graphics text (newspaper, cards, banners) is phase 8 (`graphics.md`).
+
 ## Pointers
 
 - Scenario text: none to fix (flow keyed by label, guess above).

@@ -1,0 +1,2808 @@
+[
+ {
+  "id": "S27_2-0001",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "比嘉",
+  "text": "{pr00}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0002",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "男生徒Ｂ",
+  "text": "くッ、こいつ¦強«つえ»ェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "男生徒Ａ",
+  "text": "うゥ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0004",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "比嘉",
+  "text": "お前ら・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0005",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "男生徒Ａ",
+  "text": "¦痛«い»つつ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0006",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "男生徒Ａ",
+  "text": "これ以上、俺たちに\n関わるな、比嘉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0007",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "比嘉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0008",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "男生徒Ａ",
+  "text": "お前のためを思って\nいってるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0009",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "男生徒Ａ",
+  "text": "これ以上、\n莎草に―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0010",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "比嘉",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0011",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "男生徒Ａ",
+  "text": "うおッ、\nくッ、首が絞まる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0012",
+  "kind": "dialog",
+  "first": 18,
+  "last": 18,
+  "speaker": "比嘉",
+  "text": "おッ、おいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0013",
+  "kind": "dialog",
+  "first": 19,
+  "last": 20,
+  "speaker": "少年の声",
+  "text": "余計な事いうんじゃ\nねェよ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0014",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0015",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "比嘉",
+  "text": "さの・・・くさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0016",
+  "kind": "dialog",
+  "first": 25,
+  "last": 25,
+  "speaker": "莎草",
+  "text": "よォ、比嘉―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0017",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "莎草",
+  "text": "¦人形劇«ハ゜ヘ゜ットショウ»へようこそ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0018",
+  "kind": "dialog",
+  "first": 27,
+  "last": 27,
+  "speaker": "比嘉",
+  "text": "お前・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0019",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "男生徒Ａ",
+  "text": "ひ・・・が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0020",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "比嘉",
+  "text": "莎草・・・お前は、\nいったい何者なんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0021",
+  "kind": "dialog",
+  "first": 31,
+  "last": 31,
+  "speaker": "莎草",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0022",
+  "kind": "dialog",
+  "first": 32,
+  "last": 33,
+  "speaker": "男生徒Ａ",
+  "text": "ひ・・・が・・・、\n助け・・・て・・・くれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0023",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "比嘉",
+  "text": "莎草ァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0024",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。\nもうすぐ開演だよ・・・比嘉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0025",
+  "kind": "dialog",
+  "first": 39,
+  "last": 39,
+  "speaker": "比嘉",
+  "text": "何だと・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0026",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "莎草",
+  "text": "もうすぐ、この学園が―――\nこの街が、俺に支配される。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0027",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0028",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "比嘉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0029",
+  "kind": "dialog",
+  "first": 46,
+  "last": 46,
+  "speaker": "莎草",
+  "text": "裏切り者には、死あるのみだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0030",
+  "kind": "dialog",
+  "first": 50,
+  "last": 50,
+  "speaker": "男生徒Ａ",
+  "text": "うおォォォッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0031",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "莎草",
+  "text": "ほらほら・・・、\n絞まれ絞まれ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0032",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "比嘉",
+  "text": "止めろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0033",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。\nひゃーははははッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0034",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "比嘉",
+  "text": "さのくさァッッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0035",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "莎草",
+  "text": "・・・俺を殴るのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0036",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0037",
+  "kind": "dialog",
+  "first": 59,
+  "last": 59,
+  "speaker": "比嘉",
+  "text": "なッ、何が¦嘲笑«お　か»しいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0038",
+  "kind": "dialog",
+  "first": 60,
+  "last": 60,
+  "speaker": "莎草",
+  "text": "いや・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0039",
+  "kind": "dialog",
+  "first": 61,
+  "last": 61,
+  "speaker": "男生徒",
+  "text": "ひ・・・が・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0040",
+  "kind": "dialog",
+  "first": 62,
+  "last": 63,
+  "speaker": "莎草",
+  "text": "果たして、お前に\n俺を殴る事ができるのかな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0041",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "莎草",
+  "text": "臆病者の・・・お前に。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0042",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "比嘉",
+  "text": "ふんッ、訳のわからない\n事ばかり、いうなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0043",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "比嘉",
+  "text": "これでも、食ら―――ッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0044",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "莎草",
+  "text": "どうしたんだ？\nくくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0045",
+  "kind": "dialog",
+  "first": 76,
+  "last": 77,
+  "speaker": "比嘉",
+  "text": "かッ・・・身体が、\nまた、身体が動かないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0046",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "莎草",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0047",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "比嘉",
+  "text": "ぐッ・・・馬鹿なッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0048",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "莎草",
+  "text": "・・・比嘉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0049",
+  "kind": "dialog",
+  "first": 83,
+  "last": 83,
+  "speaker": "莎草",
+  "text": "それは、本当に¦動«・»¦か«・»¦な«・»¦い«・»のか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0050",
+  "kind": "dialog",
+  "first": 84,
+  "last": 84,
+  "speaker": "比嘉",
+  "text": "何だと・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0051",
+  "kind": "dialog",
+  "first": 85,
+  "last": 86,
+  "speaker": "莎草",
+  "text": "動かないんじゃなくて、\n¦動«・»¦か«・»¦せ«・»¦な«・»¦い«・»んじゃないのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0052",
+  "kind": "dialog",
+  "first": 87,
+  "last": 87,
+  "speaker": "比嘉",
+  "text": "な・・・ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0053",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "莎草",
+  "text": "お前の本能が、恐怖を感じている\nだけじゃないのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0054",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "莎草",
+  "text": "細胞に刻み込まれた\n原始的な習性が",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0055",
+  "kind": "dialog",
+  "first": 92,
+  "last": 93,
+  "speaker": "莎草",
+  "text": "俺と闘うのを拒絶している\nだけじゃないのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0056",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "莎草",
+  "text": "え・・・¦比«・»¦嘉«・»¦く«・»¦ん«・»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0057",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "比嘉",
+  "text": "そッ、そんな事は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0058",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "莎草",
+  "text": "正直になれよ、比嘉。\n逃げてもいいんだぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0059",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "莎草",
+  "text": "尻尾を巻いて―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0060",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "莎草",
+  "text": "なりふり構わず―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0061",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "比嘉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0062",
+  "kind": "dialog",
+  "first": 101,
+  "last": 102,
+  "speaker": "莎草",
+  "text": "友達を見捨てて逃げた所で、\n誰もお前を責めやしないさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0063",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "莎草",
+  "text": "誰も、お前の弱さを\n責める事などできやしない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0064",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "莎草",
+  "text": "たかが、人間のお前をな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0065",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0066",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "比嘉",
+  "text": "うおッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0067",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "莎草",
+  "text": "ここで、死ね・・・比嘉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0068",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "比嘉",
+  "text": "{pr00}・・・、\nお前は逃げろ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0069",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "比嘉",
+  "text": "こいつには、\n勝てない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0070",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0071",
+  "kind": "dialog",
+  "first": 119,
+  "last": 119,
+  "speaker": "少女の声",
+  "text": "誰か―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0072",
+  "kind": "dialog",
+  "first": 122,
+  "last": 122,
+  "speaker": "莎草",
+  "text": "何ッ―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0073",
+  "kind": "dialog",
+  "first": 123,
+  "last": 123,
+  "speaker": "少女の声",
+  "text": "誰か、来て―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0074",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "莎草",
+  "text": "くッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0075",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "比嘉",
+  "text": "うッ・・・ハァハァハァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0076",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "さとみ",
+  "text": "{pr01}ッ！！\n比嘉くんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0077",
+  "kind": "dialog",
+  "first": 133,
+  "last": 134,
+  "speaker": "比嘉",
+  "text": "ハァハァ・・・、\nさと・・・み。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0078",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "莎草",
+  "text": "青葉・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0079",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "さとみ",
+  "text": "大丈夫？\nふたりとも―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0080",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "さとみ",
+  "text": "今、先生が来るから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0081",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "比嘉",
+  "text": "さとみ、逃げろ・・・、\nこいつは・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0082",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "莎草",
+  "text": "こいつは、\n丁度いい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0083",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "比嘉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0084",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "莎草",
+  "text": "おいッ、青葉を連れて来い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0085",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "男生徒Ｂ",
+  "text": "はい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0086",
+  "kind": "dialog",
+  "first": 151,
+  "last": 152,
+  "speaker": "比嘉",
+  "text": "やッ、止めろッ、\n莎草ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0087",
+  "kind": "dialog",
+  "first": 153,
+  "last": 153,
+  "speaker": "莎草",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0088",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "比嘉",
+  "text": "野郎ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0089",
+  "kind": "dialog",
+  "first": 156,
+  "last": 157,
+  "speaker": "莎草",
+  "text": "おっと、ふたりとも、\n動くんじゃねェ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0090",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "莎草",
+  "text": "動けば・・・わかってるよな？\nくくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0091",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "比嘉",
+  "text": "莎草ァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0092",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "莎草",
+  "text": "やれッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0093",
+  "kind": "dialog",
+  "first": 163,
+  "last": 164,
+  "speaker": "さとみ",
+  "text": "あッ、比嘉くん、\n危ないッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0094",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "比嘉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0095",
+  "kind": "dialog",
+  "first": 173,
+  "last": 173,
+  "speaker": "比嘉",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0096",
+  "kind": "dialog",
+  "first": 175,
+  "last": 175,
+  "speaker": "男生徒Ｃ",
+  "text": "けッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0097",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "比嘉",
+  "text": "ぐはッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0098",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "男生徒Ｃ",
+  "text": "ふんッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0099",
+  "kind": "dialog",
+  "first": 185,
+  "last": 185,
+  "speaker": "さとみ",
+  "text": "比嘉くんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0100",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "比嘉",
+  "text": "{pr00}・・・、\n後ろだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0101",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "男生徒Ｄ",
+  "text": "お前も、おねんね\nしてな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0102",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "さとみ",
+  "text": "比嘉くんッ！！\n{pr01}ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0103",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "比嘉",
+  "text": "くッ、くそ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0104",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "さとみ",
+  "text": "{pr01}・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0105",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "男生徒Ｂ",
+  "text": "くッ、こいつ¦強«つえ»ェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0106",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "男生徒Ａ",
+  "text": "うゥ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0107",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "少年の声",
+  "text": "{pr00}―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0108",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "比嘉",
+  "text": "さとみ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0109",
+  "kind": "dialog",
+  "first": 216,
+  "last": 216,
+  "speaker": "さとみ",
+  "text": "比嘉くんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0110",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "比嘉",
+  "text": "大丈夫か？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0111",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "さとみ",
+  "text": "比嘉くん、\nこの人たち・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0112",
+  "kind": "dialog",
+  "first": 221,
+  "last": 221,
+  "speaker": "比嘉",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0113",
+  "kind": "dialog",
+  "first": 222,
+  "last": 223,
+  "speaker": "少年の声",
+  "text": "こいつは、\n丁度いい・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0114",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "莎草",
+  "text": "くくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0115",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "比嘉",
+  "text": "さの・・・くさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0116",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "さとみ",
+  "text": "莎草くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0117",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "莎草",
+  "text": "おいッ、青葉を連れて来い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0118",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "男生徒Ｂ",
+  "text": "はい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0119",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "さとみ",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0120",
+  "kind": "dialog",
+  "first": 236,
+  "last": 237,
+  "speaker": "比嘉",
+  "text": "やッ、止めろッ、\n莎草ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0121",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "莎草",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0122",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "比嘉",
+  "text": "野郎ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0123",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "莎草",
+  "text": "おっと、ふたりとも、\n動くんじゃねェ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0124",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "莎草",
+  "text": "動けば・・・わかってるよな？\nくくくッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0125",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "比嘉",
+  "text": "莎草ァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0126",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "莎草",
+  "text": "やれッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0127",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "さとみ",
+  "text": "あッ、比嘉くん、\n危ないッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0128",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "比嘉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0129",
+  "kind": "dialog",
+  "first": 258,
+  "last": 258,
+  "speaker": "比嘉",
+  "text": "うッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0130",
+  "kind": "dialog",
+  "first": 260,
+  "last": 260,
+  "speaker": "男生徒Ｃ",
+  "text": "けッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0131",
+  "kind": "dialog",
+  "first": 268,
+  "last": 268,
+  "speaker": "比嘉",
+  "text": "ぐはッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0132",
+  "kind": "dialog",
+  "first": 269,
+  "last": 269,
+  "speaker": "男生徒Ｃ",
+  "text": "ふんッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0133",
+  "kind": "dialog",
+  "first": 270,
+  "last": 270,
+  "speaker": "さとみ",
+  "text": "比嘉くんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0134",
+  "kind": "dialog",
+  "first": 271,
+  "last": 272,
+  "speaker": "比嘉",
+  "text": "{pr00}・・・、\n後ろだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0135",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "男生徒Ｄ",
+  "text": "お前も、おねんね\nしてな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0136",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "さとみ",
+  "text": "比嘉くんッ！！\n{pr01}ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0137",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "比嘉",
+  "text": "くッ、くそ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0138",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "男の声",
+  "text": "{pn}―――、\n強く生きろ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0139",
+  "kind": "dialog",
+  "first": 302,
+  "last": 302,
+  "speaker": "男の声",
+  "text": "誰よりも強く―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0140",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "男の声",
+  "text": "誰よりもやさしく―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0141",
+  "kind": "dialog",
+  "first": 304,
+  "last": 305,
+  "speaker": "男の声",
+  "text": "そして、¦叶«かな»うのなら、\n平凡な一生を送ってくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0142",
+  "kind": "dialog",
+  "first": 307,
+  "last": 307,
+  "speaker": "男の声",
+  "text": "{pn}よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0143",
+  "kind": "dialog",
+  "first": 308,
+  "last": 309,
+  "speaker": "男の声",
+  "text": "お前の成長を見届けられない\n¦不甲斐«ふか゛い»ない父を許せ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0144",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "男の声",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0145",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "男の声",
+  "text": "だが・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0146",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "男の声",
+  "text": "だが、もしも―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0147",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "男の声",
+  "text": "¦宿星«しゅくせい»がお前を闘いに\n導くのなら―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0148",
+  "kind": "dialog",
+  "first": 315,
+  "last": 315,
+  "speaker": "男の声",
+  "text": "友のために闘え・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0149",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "男の声",
+  "text": "かけがえのない友のために\nその¦拳«こふ゛し»を¦振«ふ»るえ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0150",
+  "kind": "dialog",
+  "first": 318,
+  "last": 319,
+  "speaker": "男の声",
+  "text": "護るべきもののために\nその技を使うがいい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0151",
+  "kind": "dialog",
+  "first": 320,
+  "last": 321,
+  "speaker": "男の声",
+  "text": "¦赤子«あかこ゛»のお前に、この父の声は\n届かないかもしれない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0152",
+  "kind": "dialog",
+  "first": 322,
+  "last": 322,
+  "speaker": "男の声",
+  "text": "だが、忘れるな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0153",
+  "kind": "dialog",
+  "first": 324,
+  "last": 325,
+  "speaker": "男の声",
+  "text": "《力》というものは、何かを\n護ろうとする心から生まれる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0154",
+  "kind": "dialog",
+  "first": 326,
+  "last": 326,
+  "speaker": "男の声",
+  "text": "その心が《力》になる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0155",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "男の声",
+  "text": "それを、忘れるな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0156",
+  "kind": "dialog",
+  "first": 328,
+  "last": 328,
+  "speaker": "男の声",
+  "text": "{pn}よ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0157",
+  "kind": "caption",
+  "first": 334,
+  "last": 334,
+  "speaker": null,
+  "text": "拳武館｜｜｜支部道場",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0158",
+  "kind": "dialog",
+  "first": 336,
+  "last": 336,
+  "speaker": "男の声",
+  "text": "・・・目が覚めたかね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0159",
+  "kind": "dialog",
+  "first": 340,
+  "last": 341,
+  "speaker": "鳴瀧",
+  "text": "ずいぶんと¦手酷«てひと゛»く\nやられたものだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0160",
+  "kind": "dialog",
+  "first": 342,
+  "last": 343,
+  "speaker": "鳴瀧",
+  "text": "あれほど、今回の件に関わるなと\n忠告したはずだが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0161",
+  "kind": "dialog",
+  "first": 344,
+  "last": 345,
+  "speaker": "鳴瀧",
+  "text": "君たちが、どうにかできる\n問題ではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0162",
+  "kind": "dialog",
+  "first": 346,
+  "last": 346,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0163",
+  "kind": "dialog",
+  "first": 347,
+  "last": 348,
+  "speaker": "鳴瀧",
+  "text": "私が、あの場所に着いた時には\n君だけだった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0164",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "鳴瀧",
+  "text": "そのさとみとかいう\n少女の事は知らないが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0165",
+  "kind": "dialog",
+  "first": 351,
+  "last": 352,
+  "speaker": "鳴瀧",
+  "text": "部下からの報告だと、明日香学園の\n少女がひとり、¦攫«さら»われたそうだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0166",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "鳴瀧",
+  "text": "今、行方を追っている。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0167",
+  "kind": "dialog",
+  "first": 354,
+  "last": 355,
+  "speaker": "鳴瀧",
+  "text": "いや・・・その少年の姿は\nなかった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0168",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "鳴瀧",
+  "text": "連れ去られたのではないとすると、\n後を追ったのかもしれない。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0169",
+  "kind": "dialog",
+  "first": 361,
+  "last": 362,
+  "speaker": "鳴瀧",
+  "text": "・・・それよりも、\n君は、少し休む事だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0170",
+  "kind": "dialog",
+  "first": 363,
+  "last": 364,
+  "speaker": "鳴瀧",
+  "text": "¦後頭部«こうとうふ゛»に¦打撲«た゛ほ゛く»と\n身体に複数の¦裂傷«れっしょう»がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0171",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "鳴瀧",
+  "text": "手当てはしたが、まだ、激しく\n動いていいものではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0172",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "鳴瀧",
+  "text": "いいね。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0173",
+  "kind": "dialog",
+  "first": 370,
+  "last": 370,
+  "speaker": "鳴瀧",
+  "text": "フッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0174",
+  "kind": "dialog",
+  "first": 371,
+  "last": 372,
+  "speaker": "鳴瀧",
+  "text": "肉親以外にも、君を心配している\n者はいるという事だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0175",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0176",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "鳴瀧",
+  "text": "友・・・か。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0177",
+  "kind": "dialog",
+  "first": 376,
+  "last": 377,
+  "speaker": "鳴瀧",
+  "text": "君の友人の事は、\n私に任せておくといい。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0178",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "鳴瀧",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0179",
+  "kind": "dialog",
+  "first": 381,
+  "last": 382,
+  "speaker": "鳴瀧",
+  "text": "元気があるのは結構だが、\n無理はしない事だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0180",
+  "kind": "dialog",
+  "first": 383,
+  "last": 384,
+  "speaker": "鳴瀧",
+  "text": "・・・変な考えは起こさず、\n今は、休む事だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0181",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0182",
+  "kind": "dialog",
+  "first": 386,
+  "last": 387,
+  "speaker": "鳴瀧",
+  "text": "・・・変な考えは起こさず、\n今は、休む事だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0183",
+  "kind": "dialog",
+  "first": 389,
+  "last": 390,
+  "speaker": "鳴瀧",
+  "text": "気持ちはわかるが、今の\n君では、どうしようもない。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0184",
+  "kind": "dialog",
+  "first": 392,
+  "last": 393,
+  "speaker": "鳴瀧",
+  "text": "気持ちはわかるが、今の\n君では、どうしようもない。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0185",
+  "kind": "dialog",
+  "first": 396,
+  "last": 397,
+  "speaker": "鳴瀧",
+  "text": "闘ってみて、\n十分わかったはずだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0186",
+  "kind": "dialog",
+  "first": 400,
+  "last": 401,
+  "speaker": "鳴瀧",
+  "text": "普通の高校生相手になら、¦互角«こ゛かく»以上\nに闘えるかもしれないが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0187",
+  "kind": "dialog",
+  "first": 402,
+  "last": 403,
+  "speaker": "鳴瀧",
+  "text": "¦斃«たお»すべき相手は、\n人ではない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0188",
+  "kind": "dialog",
+  "first": 404,
+  "last": 404,
+  "speaker": "鳴瀧",
+  "text": "いわば、¦魔«・»¦人«・»だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0189",
+  "kind": "dialog",
+  "first": 405,
+  "last": 406,
+  "speaker": "鳴瀧",
+  "text": "人が―――しかも、¦一介«いっかい»の\n高校生が勝てる相手ではない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0190",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "鳴瀧",
+  "text": "《人ならざる力》をもった者に\n人間が勝てる¦道理«と゛うり»はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0191",
+  "kind": "dialog",
+  "first": 410,
+  "last": 410,
+  "speaker": "鳴瀧",
+  "text": "・・・現実は、非情だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0192",
+  "kind": "dialog",
+  "first": 411,
+  "last": 412,
+  "speaker": "鳴瀧",
+  "text": "ただ、¦悪戯«いたす゛ら»に犠牲者を\n増やす訳にはいかない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0193",
+  "kind": "dialog",
+  "first": 413,
+  "last": 414,
+  "speaker": "鳴瀧",
+  "text": "君にも、それは\nわかっているはずだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0194",
+  "kind": "dialog",
+  "first": 415,
+  "last": 415,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0195",
+  "kind": "dialog",
+  "first": 417,
+  "last": 417,
+  "speaker": "鳴瀧",
+  "text": "そんなに、友達が大事か？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0196",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "鳴瀧",
+  "text": "わかっているなら、\n大人しく、ここにいる事だ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0197",
+  "kind": "dialog",
+  "first": 420,
+  "last": 420,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0198",
+  "kind": "dialog",
+  "first": 422,
+  "last": 422,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0199",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "鳴瀧",
+  "text": "さらわれた君の仲間の事は、\n放っておくんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0200",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "鳴瀧",
+  "text": "行けば、間違いなく\n命を落とすだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0201",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "鳴瀧",
+  "text": "自分を犠牲にして、誰かを救けよう\nなどと、思わない事だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0202",
+  "kind": "dialog",
+  "first": 431,
+  "last": 431,
+  "speaker": "鳴瀧",
+  "text": "死んでどうなる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0203",
+  "kind": "dialog",
+  "first": 432,
+  "last": 433,
+  "speaker": "鳴瀧",
+  "text": "死んで何かを¦為«な»せると\n思っているのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0204",
+  "kind": "dialog",
+  "first": 434,
+  "last": 434,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0205",
+  "kind": "dialog",
+  "first": 436,
+  "last": 437,
+  "speaker": "鳴瀧",
+  "text": "君は、生き続けるんだ。\n弦麻と¦迦代«か　よ»さんの分まで―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0206",
+  "kind": "dialog",
+  "first": 438,
+  "last": 438,
+  "speaker": "鳴瀧",
+  "text": "どんな事があっても・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0207",
+  "kind": "dialog",
+  "first": 439,
+  "last": 439,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0208",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0209",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "鳴瀧",
+  "text": "（これも、¦血筋«ちすし゛»か―――）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0210",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "鳴瀧",
+  "text": "どうしても、行くというのなら、\nひとつ条件がある。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0211",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0212",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "鳴瀧",
+  "text": "私の部下と闘ってもらおう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0213",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "鳴瀧",
+  "text": "いずれも―――、鍛え抜かれた\n¦武闘家«ふ゛とうか»ばかりだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0214",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "鳴瀧",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0215",
+  "kind": "dialog",
+  "first": 452,
+  "last": 452,
+  "speaker": "鳴瀧",
+  "text": "君の¦力«・»を私に見せてもらおう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0216",
+  "kind": "dialog",
+  "first": 453,
+  "last": 453,
+  "speaker": "鳴瀧",
+  "text": "もし―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0217",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "鳴瀧",
+  "text": "君がもし、大切な者を\n護りたいのなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0218",
+  "kind": "dialog",
+  "first": 456,
+  "last": 457,
+  "speaker": "鳴瀧",
+  "text": "その¦想«おも»いの強さを\n私に見せてくれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S27_2-0219",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "鳴瀧",
+  "text": "君の・・・友を想う\n力と覚悟を―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

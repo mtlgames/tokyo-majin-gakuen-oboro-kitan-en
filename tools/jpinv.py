@@ -53,7 +53,7 @@ if __name__ == '__main__':
             chars |= {c for m in json.loads(f.read_text('utf-8')) for c in m['text'] + (m['speaker'] or '')}
         name = re.compile(rb'\0((?:[\x81-\x84\x88-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]){1,12})\0')
         for tree in a.roots:
-            for p in [Path(tree) / 'SLPS_014.32'] + [Path(tree) / f'DATA/{n}.ARC' for n in
+            for p in [Path(tree) / 'SLPS_020.15'] + [Path(tree) / f'DATA2/{n}.ARC' for n in
                                                       ('TALK', 'ITEM', 'EVENT', 'SYSTEM', 'S_SYS', 'N_SYS', 'UNIT')]:
                 if not p.is_file():
                     continue

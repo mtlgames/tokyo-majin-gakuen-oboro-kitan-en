@@ -1,0 +1,398 @@
+[
+ {
+  "id": "S35_1-0001",
+  "kind": "narration",
+  "first": 28,
+  "last": 28,
+  "speaker": null,
+  "text": "　　　　　　¦四氣開山縁起之碑«しきかいさ゛んえんき゛のひ»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0002",
+  "kind": "narration",
+  "first": 29,
+  "last": 29,
+  "speaker": null,
+  "text": "　　　　　　東に¦流水«りゅうすい»あるを¦青龍«せいりゅう»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0003",
+  "kind": "narration",
+  "first": 30,
+  "last": 30,
+  "speaker": null,
+  "text": "　　　　　　南に¦沢畔«たくはん»あるを¦朱雀«すさ゛く»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0004",
+  "kind": "narration",
+  "first": 31,
+  "last": 31,
+  "speaker": null,
+  "text": "　　　　　　西に¦大道«たいと゛う»あるを¦白虎«ひ゛ゃっこ»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0005",
+  "kind": "narration",
+  "first": 32,
+  "last": 32,
+  "speaker": null,
+  "text": "　　　　　　北に¦高山«こうさ゛ん»あるを¦玄武«け゛んふ゛»",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0006",
+  "kind": "narration",
+  "first": 33,
+  "last": 33,
+  "speaker": null,
+  "text": "　　東に九なる¦柳«やなき゛»もって¦少陽«しょうよう»とし―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0007",
+  "kind": "narration",
+  "first": 34,
+  "last": 34,
+  "speaker": null,
+  "text": "　　南に七なる¦桐«きり»もって¦老陽«ろうよう»とし―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0008",
+  "kind": "narration",
+  "first": 35,
+  "last": 35,
+  "speaker": null,
+  "text": "　　西に八なる¦梅«うめ»もって¦少陰«しょういん»とし―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0009",
+  "kind": "narration",
+  "first": 36,
+  "last": 36,
+  "speaker": null,
+  "text": "　　北に六なる¦槐«えんし゛ゅ»もって¦老陰«ろういん»とし―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0010",
+  "kind": "narration",
+  "first": 37,
+  "last": 38,
+  "speaker": null,
+  "text": "　　　　その¦四印«しいん»もって¦相応«そうおう»と¦為«な»し、\n天地自然の¦理«ことわり»を示すもの¦也«なり»",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0011",
+  "kind": "dialog",
+  "first": 95,
+  "last": 96,
+  "speaker": "頭に響く声",
+  "text": "ここより先は、¦刻«とき»も空も\n¦容«かたち»持たぬ場所・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0012",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "頭に響く声",
+  "text": "¦汝«なんし゛»、¦何故«なにゆえ»に¦此処«ここ»へ\n立入らんとする・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0013",
+  "kind": "dialog",
+  "first": 101,
+  "last": 101,
+  "speaker": "頭に響く声",
+  "text": "その愚かな¦欲«も»¦求«の»の為、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0014",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "頭に響く声",
+  "text": "汝は、¦闇之神«やみのもの»達の\n¦格好«かっこう»の¦供物«くもつ»となろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0015",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "頭に響く声",
+  "text": "¦陽«ひかり»ある場所で\n生きていたくば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0016",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "頭に響く声",
+  "text": "早々に立ち去るがいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0017",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "頭に響く声",
+  "text": "¦身«しん»の強さに溺れるなかれ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0018",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "頭に響く声",
+  "text": "身よりも心を鍛えよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0019",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "頭に響く声",
+  "text": "心弱き強さは、\n強さに在らず・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0020",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "頭に響く声",
+  "text": "¦陽«ひかり»ある場所で、生きて\nいたくば早々に立ち去れい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0021",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "頭に響く声",
+  "text": "汝に問う。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0022",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "頭に響く声",
+  "text": "自らの欲望の為、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0023",
+  "kind": "dialog",
+  "first": 193,
+  "last": 194,
+  "speaker": "頭に響く声",
+  "text": "他を傷つけることに、\n何の¦躊躇«ためら»いも無いのか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0024",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "頭に響く声",
+  "text": "心に¦躊躇«ためら»いを持つ者よ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0025",
+  "kind": "dialog",
+  "first": 198,
+  "last": 199,
+  "speaker": "頭に響く声",
+  "text": "汝の¦道行«みちゆき»これより更に\n¦苛酷«かこく»なものとなろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0026",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "頭に響く声",
+  "text": "¦屍«し»への覚悟が無くば\n立ち去るがいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0027",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "頭に響く声",
+  "text": "汝、¦闇之神«やみのもの»達の\n¦格好«かっこう»の¦供物«くもつ»となろう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0028",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "頭に響く声",
+  "text": "¦陽«ひかり»ある場所で、生きて\nいたくば早々に立ち去れい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0029",
+  "kind": "dialog",
+  "first": 271,
+  "last": 271,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0030",
+  "kind": "dialog",
+  "first": 275,
+  "last": 275,
+  "speaker": "犬神",
+  "text": "やれやれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S35_1-0031",
+  "kind": "dialog",
+  "first": 276,
+  "last": 276,
+  "speaker": "犬神",
+  "text": "困ったものだな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

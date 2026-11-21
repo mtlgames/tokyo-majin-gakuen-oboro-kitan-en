@@ -1,0 +1,9894 @@
+[
+ {
+  "id": "S32_1-0001",
+  "kind": "caption",
+  "first": 2,
+  "last": 2,
+  "speaker": null,
+  "text": "新宿区｜｜｜新宿通り",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0002",
+  "kind": "dialog",
+  "first": 6,
+  "last": 6,
+  "speaker": "舞園",
+  "text": "¦霧島«きりしま»くん―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 8,
+  "speaker": "舞園",
+  "text": "今日は¦祭日«やすみ»なのに、付き合わせ\nちゃって、ゴメンなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0004",
+  "kind": "dialog",
+  "first": 9,
+  "last": 10,
+  "speaker": "舞園",
+  "text": "用事があるって\nいってたのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0005",
+  "kind": "dialog",
+  "first": 12,
+  "last": 12,
+  "speaker": "舞園",
+  "text": "荷物、重いでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0006",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "霧島",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0007",
+  "kind": "dialog",
+  "first": 14,
+  "last": 15,
+  "speaker": "霧島",
+  "text": "これぐらい平気だよ、\nさやかちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0008",
+  "kind": "dialog",
+  "first": 17,
+  "last": 17,
+  "speaker": "舞園",
+  "text": "少し、休みましょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0009",
+  "kind": "dialog",
+  "first": 18,
+  "last": 19,
+  "speaker": "霧島",
+  "text": "やだなァ、さやかちゃん。\n僕なら、本当に平気だよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0010",
+  "kind": "dialog",
+  "first": 21,
+  "last": 22,
+  "speaker": "舞園",
+  "text": "それならいいけど、今日は\n少し顔色が良くないから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0011",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "舞園",
+  "text": "カゼでもひいたんじゃないかな\nって、心配になってたの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0012",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "霧島",
+  "text": "さやかちゃん・・・、\n心配してくれてありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 28,
+  "speaker": "舞園",
+  "text": "ううん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0014",
+  "kind": "dialog",
+  "first": 29,
+  "last": 30,
+  "speaker": "霧島",
+  "text": "確かに、ちょっとカゼ気味だけど\n熱はないし、体調もいいんだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0015",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "霧島",
+  "text": "今日は、コスモレンジャー\nさんたちのショーを",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0016",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "霧島",
+  "text": "手伝う予定があるだけだから、\n心配ないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0017",
+  "kind": "dialog",
+  "first": 36,
+  "last": 36,
+  "speaker": "舞園",
+  "text": "コスモさんの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0018",
+  "kind": "dialog",
+  "first": 37,
+  "last": 37,
+  "speaker": "霧島",
+  "text": "うん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0019",
+  "kind": "dialog",
+  "first": 38,
+  "last": 39,
+  "speaker": "霧島",
+  "text": "¦劉«りゅう»さんとアランさんに誘われて。\n¦人手«ひとて゛»が足りないみたいなんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0020",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "舞園",
+  "text": "そう・・・。\nそれなら、いいんだけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0021",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "霧島",
+  "text": "僕の事より、さやかちゃんの\n仕事の方が大変じゃないか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0022",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "霧島",
+  "text": "新宿のスタジオで、撮影が\nふたつも連続だよね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0023",
+  "kind": "dialog",
+  "first": 47,
+  "last": 47,
+  "speaker": "霧島",
+  "text": "終わったら、迎えに行くよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0024",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "舞園",
+  "text": "わかったわ。\nありがとう、霧島くんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0025",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "少女の声",
+  "text": "霧島く～んッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0026",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "舞園",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0027",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "少女の声",
+  "text": "霧島く～んッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0028",
+  "kind": "dialog",
+  "first": 58,
+  "last": 58,
+  "speaker": "霧島",
+  "text": "あの声は・・・¦高見沢«たかみさ゛わ»さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0029",
+  "kind": "dialog",
+  "first": 64,
+  "last": 65,
+  "speaker": "高見沢",
+  "text": "わァい、霧島くんだァ。\n¦舞子«まいこ»ォ、嬉し～いッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0030",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "高見沢",
+  "text": "えェいッ。嬉しいから、\n腕を組んじゃお～うッと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0031",
+  "kind": "dialog",
+  "first": 69,
+  "last": 70,
+  "speaker": "霧島",
+  "text": "・・・ちょッ、\nちょっと、高見沢さんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0032",
+  "kind": "dialog",
+  "first": 71,
+  "last": 72,
+  "speaker": "高見沢",
+  "text": "だってェ～、霧島くんに\n会ったのってェ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0033",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "高見沢",
+  "text": "久しぶりだからァ～、\n舞子ォ、嬉しくってェ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0034",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "霧島",
+  "text": "たッ、高見沢さんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0035",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "舞園",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0036",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "高見沢",
+  "text": "霧島く～んッ。今日はァ、\nどうして¦新宿«しんし゛ゅく»にいるのォ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0037",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "霧島",
+  "text": "あッ、さッ、さやかちゃんの\n買い物に付き合って―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0038",
+  "kind": "dialog",
+  "first": 82,
+  "last": 82,
+  "speaker": "高見沢",
+  "text": "ふ～ん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0039",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "高見沢",
+  "text": "舞子もねェ～、お友達と\nお買い物してたんだァ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0040",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "霧島",
+  "text": "そうなんですか。\n今日は、いい天気ですからね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0041",
+  "kind": "dialog",
+  "first": 89,
+  "last": 89,
+  "speaker": "高見沢",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0042",
+  "kind": "dialog",
+  "first": 90,
+  "last": 90,
+  "speaker": "舞園",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0043",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "舞園",
+  "text": "・・・ふーん。\n二人とも、仲いいんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0044",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "霧島",
+  "text": "え・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0045",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "舞園",
+  "text": "手伝ってくれて、\nどうもありがとう、霧島くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0046",
+  "kind": "dialog",
+  "first": 99,
+  "last": 100,
+  "speaker": "霧島",
+  "text": "ちょッ、ちょっと、\nさやかちゃんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0047",
+  "kind": "dialog",
+  "first": 102,
+  "last": 103,
+  "speaker": "舞園",
+  "text": "じゃあ、私は仕事に\n向かうから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0048",
+  "kind": "dialog",
+  "first": 104,
+  "last": 105,
+  "speaker": "舞園",
+  "text": "さようなら、\nき・り・し・まくんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0049",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0050",
+  "kind": "dialog",
+  "first": 110,
+  "last": 110,
+  "speaker": "高見沢",
+  "text": "じゃあねェ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0051",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "霧島",
+  "text": "さやかちゃーんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0052",
+  "kind": "dialog",
+  "first": 112,
+  "last": 113,
+  "speaker": "霧島",
+  "text": "仕事が終わったら、\n迎えに行くからッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0053",
+  "kind": "dialog",
+  "first": 115,
+  "last": 116,
+  "speaker": "高見沢",
+  "text": "舞子ォ～、なにかヘンなコト\nしちゃったのかなァ～？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0054",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "霧島",
+  "text": "あッ、いえ。高見沢さんの\nせいじゃないですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0055",
+  "kind": "dialog",
+  "first": 120,
+  "last": 120,
+  "speaker": "高見沢",
+  "text": "ほんとォ～？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0056",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0057",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "高見沢",
+  "text": "あははッ\n霧島くん、だ～い好きィ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0058",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "霧島",
+  "text": "あッ、ちょっとッ、高見沢さんッ。\n抱きつかないで下さいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0059",
+  "kind": "dialog",
+  "first": 129,
+  "last": 129,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0060",
+  "kind": "dialog",
+  "first": 133,
+  "last": 133,
+  "speaker": "少女の声",
+  "text": "見たわよ、見たわよォ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0061",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "霧島",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0062",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "杏子",
+  "text": "ふッふッふッふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0063",
+  "kind": "dialog",
+  "first": 138,
+  "last": 139,
+  "speaker": "高見沢",
+  "text": "あァ～、アン子ちゃ～ん。\nこんにちはァ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0064",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "霧島",
+  "text": "とッ、¦遠野«とおの»さん―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0065",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "杏子",
+  "text": "へへへッ。こんちわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0066",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "霧島",
+  "text": "何で、こんな所に・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0067",
+  "kind": "dialog",
+  "first": 144,
+  "last": 145,
+  "speaker": "杏子",
+  "text": "何で―――って、新宿は、\nあたしのホームグラウンドよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0068",
+  "kind": "dialog",
+  "first": 147,
+  "last": 148,
+  "speaker": "杏子",
+  "text": "・・・それより、\n見たわよォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0069",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "霧島",
+  "text": "なッ、何ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0070",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "杏子",
+  "text": "¦特ダネ«スクーフ゜»よ、¦特ダネ«スクーフ゜»ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0071",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "霧島",
+  "text": "スクープ・・・ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0072",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "杏子",
+  "text": "そッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0073",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "杏子",
+  "text": "現役女子高生アイドルと\n看護婦見習いとの三角関係！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0074",
+  "kind": "dialog",
+  "first": 158,
+  "last": 159,
+  "speaker": "杏子",
+  "text": "Ｋ島を巡って、繰り広げられる\n嫉妬に燃える女心ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0075",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "霧島",
+  "text": "なッ―――！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0076",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "杏子",
+  "text": "今度の真神新聞の¦一面«トッフ゜»は\nこれで、決まりだわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0077",
+  "kind": "dialog",
+  "first": 165,
+  "last": 166,
+  "speaker": "杏子",
+  "text": "それとも、どこぞの写真週刊誌\nにでも、売りとばそうかしら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0078",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "霧島",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0079",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "杏子",
+  "text": "ふふふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0080",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "霧島",
+  "text": "そッ、そんな事、\n僕がさせませんよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0081",
+  "kind": "dialog",
+  "first": 171,
+  "last": 172,
+  "speaker": "霧島",
+  "text": "遠野さんには、記者としての\nモラルはないんですかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0082",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "霧島",
+  "text": "第一、いちばん困るのは、\nさやかちゃんじゃないですかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0083",
+  "kind": "dialog",
+  "first": 176,
+  "last": 176,
+  "speaker": "杏子",
+  "text": "霧島君―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0084",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "霧島",
+  "text": "なッ、何です・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0085",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "杏子",
+  "text": "よくそんな事がいえるわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0086",
+  "kind": "dialog",
+  "first": 179,
+  "last": 179,
+  "speaker": "霧島",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0087",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "杏子",
+  "text": "そもそも、霧島君が¦優柔不断«ゆうし゛ゅうふた゛ん»\nなのが、いけないんでしょッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0088",
+  "kind": "dialog",
+  "first": 182,
+  "last": 183,
+  "speaker": "杏子",
+  "text": "¦舞園«まいそ゛の»ちゃんと一緒にいながら\n高見沢ちゃんにもデレデレしてッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0089",
+  "kind": "dialog",
+  "first": 184,
+  "last": 184,
+  "speaker": "霧島",
+  "text": "僕は、そんな事―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0090",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "杏子",
+  "text": "ふ～ん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0091",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "杏子",
+  "text": "じゃ、この撮った写真を、\n舞園ちゃんに見せても、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0092",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "杏子",
+  "text": "そういってられるのかしらァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0093",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "霧島",
+  "text": "う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0094",
+  "kind": "dialog",
+  "first": 192,
+  "last": 193,
+  "speaker": "杏子",
+  "text": "自分の行いを棚に上げて、\nあたしの記者としてのプライドを",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0095",
+  "kind": "dialog",
+  "first": 194,
+  "last": 195,
+  "speaker": "杏子",
+  "text": "傷つけた罪―――\n¦万死«は゛んし»に¦値«あたい»するわッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0096",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0097",
+  "kind": "dialog",
+  "first": 200,
+  "last": 201,
+  "speaker": "杏子",
+  "text": "あたしだって、一流の記者を\n夢見て、頑張っているのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0098",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "杏子",
+  "text": "うううッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0099",
+  "kind": "dialog",
+  "first": 204,
+  "last": 204,
+  "speaker": "霧島",
+  "text": "・・・とッ、遠野さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0100",
+  "kind": "dialog",
+  "first": 205,
+  "last": 206,
+  "speaker": "杏子",
+  "text": "¦酷«ひと゛»いわ・・・霧島君・・・。\nよよよッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0101",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0102",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "霧島",
+  "text": "・・・すいません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0103",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "杏子",
+  "text": "しくしく・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0104",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "霧島",
+  "text": "・・・僕が、浅はかでした。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0105",
+  "kind": "dialog",
+  "first": 211,
+  "last": 212,
+  "speaker": "霧島",
+  "text": "自分の未熟さを¦省«かえり»みず、\n遠野さんを非難するなんて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0106",
+  "kind": "dialog",
+  "first": 213,
+  "last": 214,
+  "speaker": "霧島",
+  "text": "くッ、僕は、何て\n駄目な奴なんだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0107",
+  "kind": "dialog",
+  "first": 215,
+  "last": 215,
+  "speaker": "杏子",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0108",
+  "kind": "dialog",
+  "first": 216,
+  "last": 217,
+  "speaker": "霧島",
+  "text": "どうしたら、許して\nもらえるでしょうか・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0109",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "杏子",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0110",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "霧島",
+  "text": "遠野さんッ。どうしたら、\n僕を許してくれますかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0111",
+  "kind": "dialog",
+  "first": 223,
+  "last": 223,
+  "speaker": "杏子",
+  "text": "・・・許して欲しい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0112",
+  "kind": "dialog",
+  "first": 224,
+  "last": 224,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0113",
+  "kind": "dialog",
+  "first": 225,
+  "last": 225,
+  "speaker": "杏子",
+  "text": "・・・何でもする？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0114",
+  "kind": "dialog",
+  "first": 226,
+  "last": 226,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0115",
+  "kind": "dialog",
+  "first": 227,
+  "last": 227,
+  "speaker": "杏子",
+  "text": "・・・絶対？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0116",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "霧島",
+  "text": "僕にできる事ならッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0117",
+  "kind": "dialog",
+  "first": 231,
+  "last": 232,
+  "speaker": "杏子",
+  "text": "じゃ、今日一日、あたしの\n助手になって貰うわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0118",
+  "kind": "dialog",
+  "first": 233,
+  "last": 233,
+  "speaker": "霧島",
+  "text": "はいッ！！―――え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0119",
+  "kind": "dialog",
+  "first": 234,
+  "last": 235,
+  "speaker": "杏子",
+  "text": "何でも、いう事聞くんでしょ？\nキリキリ働いて貰うからねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0120",
+  "kind": "dialog",
+  "first": 236,
+  "last": 236,
+  "speaker": "霧島",
+  "text": "えッ、でも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0121",
+  "kind": "dialog",
+  "first": 238,
+  "last": 238,
+  "speaker": "杏子",
+  "text": "男に¦二言«にこ゛ん»はなァ―いッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0122",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "霧島",
+  "text": "はッ、はいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0123",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "杏子",
+  "text": "よろしい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0124",
+  "kind": "dialog",
+  "first": 243,
+  "last": 244,
+  "speaker": "杏子",
+  "text": "じゃ、高見沢ちゃんも\n霧島君の隣に並んで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0125",
+  "kind": "dialog",
+  "first": 246,
+  "last": 246,
+  "speaker": "高見沢",
+  "text": "はァ～い。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0126",
+  "kind": "dialog",
+  "first": 247,
+  "last": 248,
+  "speaker": "杏子",
+  "text": "じゃ、撮るわよ。\n１¦＋«たす»１は―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0127",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "高見沢",
+  "text": "にィ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0128",
+  "kind": "caption",
+  "first": 266,
+  "last": 266,
+  "speaker": null,
+  "text": "新宿区真神学園｜｜｜正門",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0129",
+  "kind": "dialog",
+  "first": 268,
+  "last": 269,
+  "speaker": "杏子",
+  "text": "―――さッ、\n着いたわよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0130",
+  "kind": "dialog",
+  "first": 270,
+  "last": 271,
+  "speaker": "霧島",
+  "text": "ここは・・・¦真神学園«まか゛みか゛くえん»\nじゃないですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0131",
+  "kind": "dialog",
+  "first": 273,
+  "last": 274,
+  "speaker": "杏子",
+  "text": "ご名答ッ―――。\n¦校内«な　か»に入るわよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0132",
+  "kind": "dialog",
+  "first": 276,
+  "last": 277,
+  "speaker": "霧島",
+  "text": "え・・・？\nとッ、遠野さんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0133",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "女の声",
+  "text": "・・・あれェ？\n霧島クンじゃない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0134",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "霧島",
+  "text": "この声は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0135",
+  "kind": "dialog",
+  "first": 283,
+  "last": 284,
+  "speaker": "小蒔",
+  "text": "オッスッ、久しぶりッ。\n元気にしてた？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0136",
+  "kind": "dialog",
+  "first": 285,
+  "last": 286,
+  "speaker": "霧島",
+  "text": "あッ、ハイッ。\n¦桜井«さくらい»さんは、お元気でしたか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0137",
+  "kind": "dialog",
+  "first": 287,
+  "last": 288,
+  "speaker": "小蒔",
+  "text": "うんッ。ほら、ボクは\n元気だけが取り柄だからさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0138",
+  "kind": "dialog",
+  "first": 289,
+  "last": 289,
+  "speaker": "霧島",
+  "text": "そんな事ないですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0139",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "小蒔",
+  "text": "へへへッ。でも、霧島クン。\nあんまり、顔色が良くないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0140",
+  "kind": "dialog",
+  "first": 294,
+  "last": 294,
+  "speaker": "霧島",
+  "text": "そうですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0141",
+  "kind": "dialog",
+  "first": 295,
+  "last": 295,
+  "speaker": "小蒔",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0142",
+  "kind": "dialog",
+  "first": 296,
+  "last": 296,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0143",
+  "kind": "dialog",
+  "first": 298,
+  "last": 298,
+  "speaker": "小蒔",
+  "text": "あッ、そうだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0144",
+  "kind": "dialog",
+  "first": 299,
+  "last": 300,
+  "speaker": "小蒔",
+  "text": "この前、高見沢サンからもらった\n栄養剤、まだあったかなァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0145",
+  "kind": "dialog",
+  "first": 303,
+  "last": 303,
+  "speaker": "小蒔",
+  "text": "えェっと―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0146",
+  "kind": "dialog",
+  "first": 305,
+  "last": 305,
+  "speaker": "小蒔",
+  "text": "あった、あった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0147",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "小蒔",
+  "text": "これ、あげるよ。\nスゴク良く効くらしいから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0148",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "霧島",
+  "text": "ありがとうございます、桜井さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0149",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "小蒔",
+  "text": "へへへッ、いいよ、お礼なんて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0150",
+  "kind": "dialog",
+  "first": 313,
+  "last": 314,
+  "speaker": "霧島",
+  "text": "あッ、そうだ。\n¦京一«きょういち»先輩は、お元気ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0151",
+  "kind": "dialog",
+  "first": 316,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "あー、何とかは風邪ひかないって\nいうしね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0152",
+  "kind": "dialog",
+  "first": 318,
+  "last": 318,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0153",
+  "kind": "dialog",
+  "first": 319,
+  "last": 320,
+  "speaker": "小蒔",
+  "text": "それよりも、霧島クン。\n¦真神«こ　こ»で何やってるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0154",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "霧島",
+  "text": "いえ・・・あの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0155",
+  "kind": "dialog",
+  "first": 322,
+  "last": 323,
+  "speaker": "小蒔",
+  "text": "しかも、アン子も\n一緒だし・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0156",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "杏子",
+  "text": "へへへッ、企業秘密よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0157",
+  "kind": "dialog",
+  "first": 325,
+  "last": 325,
+  "speaker": "小蒔",
+  "text": "怪しいなァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0158",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "少女の声",
+  "text": "うふふッ。小蒔ったら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0159",
+  "kind": "dialog",
+  "first": 329,
+  "last": 329,
+  "speaker": "小蒔",
+  "text": "あッ、¦葵«あおい»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0160",
+  "kind": "dialog",
+  "first": 333,
+  "last": 334,
+  "speaker": "美里",
+  "text": "おはよう、¦小蒔«こまき»。\nアン子ちゃんも、おはよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0161",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "杏子",
+  "text": "おはよッ、¦美里«みさと»ちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0162",
+  "kind": "dialog",
+  "first": 336,
+  "last": 337,
+  "speaker": "霧島",
+  "text": "あッ、美里さん。\nこんにちは―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0163",
+  "kind": "dialog",
+  "first": 338,
+  "last": 338,
+  "speaker": "美里",
+  "text": "こんにちは、霧島くん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0164",
+  "kind": "dialog",
+  "first": 341,
+  "last": 342,
+  "speaker": "杏子",
+  "text": "どしたの、ふたりとも。\n今日は祭日なのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0165",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "美里",
+  "text": "ちょっと、進路相談にね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0166",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "霧島",
+  "text": "なるほど。進路相談ですか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0167",
+  "kind": "dialog",
+  "first": 345,
+  "last": 346,
+  "speaker": "霧島",
+  "text": "そうですよね、おふたりとも\n三年生ですからね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0168",
+  "kind": "dialog",
+  "first": 347,
+  "last": 347,
+  "speaker": "美里",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0169",
+  "kind": "dialog",
+  "first": 349,
+  "last": 350,
+  "speaker": "杏子",
+  "text": "ちょっとォ、霧島くんッ。\nおふたりとも―――ッて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0170",
+  "kind": "dialog",
+  "first": 351,
+  "last": 352,
+  "speaker": "杏子",
+  "text": "あたしも三年生だってコト、\n忘れてるんじゃない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0171",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "霧島",
+  "text": "あッ、そうですよねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0172",
+  "kind": "dialog",
+  "first": 356,
+  "last": 357,
+  "speaker": "小蒔",
+  "text": "あははッ。アン子は、学生なのに\n学生らしいコトしてないもんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0173",
+  "kind": "dialog",
+  "first": 358,
+  "last": 359,
+  "speaker": "杏子",
+  "text": "桜井ちゃん・・・、\nそれ、どういう意味ィ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0174",
+  "kind": "dialog",
+  "first": 361,
+  "last": 361,
+  "speaker": "小蒔",
+  "text": "だって、さァ―――ねェ、葵。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0175",
+  "kind": "dialog",
+  "first": 364,
+  "last": 364,
+  "speaker": "美里",
+  "text": "うふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0176",
+  "kind": "dialog",
+  "first": 367,
+  "last": 367,
+  "speaker": "杏子",
+  "text": "いいのよ、あたしは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0177",
+  "kind": "dialog",
+  "first": 368,
+  "last": 369,
+  "speaker": "杏子",
+  "text": "卒業したら、天野さんに弟子入り\nしようと思ってるんだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0178",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "小蒔",
+  "text": "天野サンにィ？\nオッケーしてくれたの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0179",
+  "kind": "dialog",
+  "first": 373,
+  "last": 374,
+  "speaker": "杏子",
+  "text": "うッ・・・、\nそれは、まだだけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0180",
+  "kind": "dialog",
+  "first": 375,
+  "last": 375,
+  "speaker": "小蒔",
+  "text": "じゃ、望み薄だね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0181",
+  "kind": "dialog",
+  "first": 377,
+  "last": 377,
+  "speaker": "杏子",
+  "text": "何でよォ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0182",
+  "kind": "dialog",
+  "first": 378,
+  "last": 378,
+  "speaker": "霧島",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0183",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "小蒔",
+  "text": "あッ、そろそろ行かないと―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0184",
+  "kind": "dialog",
+  "first": 385,
+  "last": 386,
+  "speaker": "小蒔",
+  "text": "霧島クン、\nそれじゃ、またねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0185",
+  "kind": "dialog",
+  "first": 390,
+  "last": 390,
+  "speaker": "美里",
+  "text": "それじゃ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0186",
+  "kind": "dialog",
+  "first": 393,
+  "last": 393,
+  "speaker": "霧島",
+  "text": "はいッ、さようなら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0187",
+  "kind": "dialog",
+  "first": 398,
+  "last": 399,
+  "speaker": "杏子",
+  "text": "じゃ、あたしたちも行きましょ。\nこっちよ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0188",
+  "kind": "caption",
+  "first": 406,
+  "last": 406,
+  "speaker": null,
+  "text": "真神学園｜｜｜新聞部部室",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0189",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "杏子",
+  "text": "そこらへんの椅子に\n適当に座って―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0190",
+  "kind": "dialog",
+  "first": 411,
+  "last": 411,
+  "speaker": "霧島",
+  "text": "・・・はァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0191",
+  "kind": "dialog",
+  "first": 412,
+  "last": 413,
+  "speaker": "杏子",
+  "text": "あははッ。\n何、固まってるのよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0192",
+  "kind": "dialog",
+  "first": 414,
+  "last": 415,
+  "speaker": "杏子",
+  "text": "安心してよッ。別に、\n取って喰やしないんだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0193",
+  "kind": "dialog",
+  "first": 416,
+  "last": 416,
+  "speaker": "霧島",
+  "text": "ははは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0194",
+  "kind": "dialog",
+  "first": 417,
+  "last": 418,
+  "speaker": "霧島",
+  "text": "あの・・・それで、僕は、\n何をしたらいいんでしょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0195",
+  "kind": "dialog",
+  "first": 420,
+  "last": 420,
+  "speaker": "杏子",
+  "text": "霧島君。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0196",
+  "kind": "dialog",
+  "first": 421,
+  "last": 421,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0197",
+  "kind": "dialog",
+  "first": 424,
+  "last": 425,
+  "speaker": "杏子",
+  "text": "もう、いくつ寝ると\n卒業式がやってくるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0198",
+  "kind": "dialog",
+  "first": 426,
+  "last": 426,
+  "speaker": "霧島",
+  "text": "はァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0199",
+  "kind": "dialog",
+  "first": 427,
+  "last": 428,
+  "speaker": "霧島",
+  "text": "でも、まだ、遠野さんたちの\n卒業式まで、何ヶ月も―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0200",
+  "kind": "dialog",
+  "first": 430,
+  "last": 430,
+  "speaker": "杏子",
+  "text": "甘いわッ、霧島くんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0201",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "杏子",
+  "text": "時間なんて、¦瞬«またた»く¦間«ま»に過ぎて\nしまうものなのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0202",
+  "kind": "dialog",
+  "first": 433,
+  "last": 433,
+  "speaker": "霧島",
+  "text": "は・・・はァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0203",
+  "kind": "dialog",
+  "first": 435,
+  "last": 436,
+  "speaker": "杏子",
+  "text": "さて、霧島君。\nここからが問題よッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0204",
+  "kind": "dialog",
+  "first": 437,
+  "last": 438,
+  "speaker": "杏子",
+  "text": "卒業式といえば、\n何を連想する？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0205",
+  "kind": "dialog",
+  "first": 440,
+  "last": 440,
+  "speaker": "杏子",
+  "text": "何なのよ、その答えは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0206",
+  "kind": "dialog",
+  "first": 441,
+  "last": 442,
+  "speaker": "霧島",
+  "text": "でもッ、僕は真神の卒業式に\n出席したいくらいなんですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0207",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "杏子",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0208",
+  "kind": "dialog",
+  "first": 445,
+  "last": 446,
+  "speaker": "杏子",
+  "text": "でも、もしかしたら京一が卒業\nできない可能性もあるでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0209",
+  "kind": "dialog",
+  "first": 447,
+  "last": 447,
+  "speaker": "霧島",
+  "text": "そッ、そんな事ありませんよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0210",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "杏子",
+  "text": "現実は、時として、\n非情だからねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0211",
+  "kind": "dialog",
+  "first": 451,
+  "last": 452,
+  "speaker": "霧島",
+  "text": "京一先輩に限って、\nそんな事はありませんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0212",
+  "kind": "dialog",
+  "first": 454,
+  "last": 454,
+  "speaker": "杏子",
+  "text": "・・・まァ、いいわ。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0213",
+  "kind": "dialog",
+  "first": 455,
+  "last": 456,
+  "speaker": "杏子",
+  "text": "まッ、間違った答え\nじゃないけどね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0214",
+  "kind": "dialog",
+  "first": 457,
+  "last": 457,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0215",
+  "kind": "dialog",
+  "first": 459,
+  "last": 459,
+  "speaker": "杏子",
+  "text": "そうじゃなくて―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0216",
+  "kind": "dialog",
+  "first": 460,
+  "last": 461,
+  "speaker": "杏子",
+  "text": "ほら、もっと、みんなが\n楽しみにしてて―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0217",
+  "kind": "dialog",
+  "first": 462,
+  "last": 463,
+  "speaker": "杏子",
+  "text": "一生の想い出になるような、\nモノがあるでしょッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0218",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "霧島",
+  "text": "うーん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0219",
+  "kind": "dialog",
+  "first": 466,
+  "last": 467,
+  "speaker": "杏子",
+  "text": "それで、あたしが関わる\n重要なアレよ、アレ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0220",
+  "kind": "dialog",
+  "first": 468,
+  "last": 468,
+  "speaker": "霧島",
+  "text": "遠野さんが関わる・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0221",
+  "kind": "dialog",
+  "first": 471,
+  "last": 472,
+  "speaker": "杏子",
+  "text": "あーッ、じれったいわねッ。\n卒業アルバムよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0222",
+  "kind": "dialog",
+  "first": 473,
+  "last": 473,
+  "speaker": "霧島",
+  "text": "あァ、卒業アルバムですか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0223",
+  "kind": "dialog",
+  "first": 475,
+  "last": 476,
+  "speaker": "杏子",
+  "text": "そうそう。ダテに、三年間も\n新聞部やってないわよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0224",
+  "kind": "dialog",
+  "first": 477,
+  "last": 478,
+  "speaker": "杏子",
+  "text": "三年間の行事という行事は、全部\nフィルムに残してあるんだからッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0225",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "霧島",
+  "text": "全部ですか？\nすごいですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0226",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "杏子",
+  "text": "―――という訳で、\n手伝いよろしくねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0227",
+  "kind": "dialog",
+  "first": 484,
+  "last": 485,
+  "speaker": "霧島",
+  "text": "はい。でも、結局、僕は\n何をしたらいいんでしょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0228",
+  "kind": "dialog",
+  "first": 487,
+  "last": 488,
+  "speaker": "杏子",
+  "text": "写真選びよッ。\n写真選びッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0229",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "杏子",
+  "text": "自分で撮った写真って、どれも\nいい出来で、選別が難しくて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0230",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "杏子",
+  "text": "そこで、第三者の客観的な\n意見が欲しいって訳。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0231",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "杏子",
+  "text": "理解できた？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0232",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "霧島",
+  "text": "僕でよかったら、いいアルバム\n作りのために、頑張りますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0233",
+  "kind": "dialog",
+  "first": 497,
+  "last": 497,
+  "speaker": "杏子",
+  "text": "オッケー。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0234",
+  "kind": "dialog",
+  "first": 498,
+  "last": 499,
+  "speaker": "杏子",
+  "text": "ある程度は、ピックアップ\nしてあるから―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0235",
+  "kind": "dialog",
+  "first": 500,
+  "last": 501,
+  "speaker": "杏子",
+  "text": "じゃ、早速、このファイルから\nやってもらおうかしら。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0236",
+  "kind": "dialog",
+  "first": 503,
+  "last": 503,
+  "speaker": "霧島",
+  "text": "はいッ。わかりました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0237",
+  "kind": "dialog",
+  "first": 505,
+  "last": 505,
+  "speaker": "杏子",
+  "text": "あッ、懐かしいこれ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0238",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "杏子",
+  "text": "中央公園に、お花見に\n行った時のだわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0239",
+  "kind": "dialog",
+  "first": 512,
+  "last": 513,
+  "speaker": "杏子",
+  "text": "それに、こっちは、\n男子生徒に売るんで、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0240",
+  "kind": "dialog",
+  "first": 514,
+  "last": 515,
+  "speaker": "杏子",
+  "text": "下校する美里ちゃんを\n隠し撮りしたヤツだわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0241",
+  "kind": "dialog",
+  "first": 516,
+  "last": 516,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0242",
+  "kind": "dialog",
+  "first": 519,
+  "last": 519,
+  "speaker": "杏子",
+  "text": "あら？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0243",
+  "kind": "dialog",
+  "first": 520,
+  "last": 521,
+  "speaker": "杏子",
+  "text": "あッ、これは、\n歌舞伎町で撮った―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0244",
+  "kind": "dialog",
+  "first": 522,
+  "last": 523,
+  "speaker": "杏子",
+  "text": "あははッ、あの時の京一の顔、\n今、想い出しても笑えるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0245",
+  "kind": "dialog",
+  "first": 524,
+  "last": 525,
+  "speaker": "霧島",
+  "text": "えッ―――、\n京一先輩の写真ですかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0246",
+  "kind": "dialog",
+  "first": 526,
+  "last": 526,
+  "speaker": "杏子",
+  "text": "そうよ。見たい？霧島君。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0247",
+  "kind": "dialog",
+  "first": 527,
+  "last": 527,
+  "speaker": "霧島",
+  "text": "もちろん、見たいですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0248",
+  "kind": "dialog",
+  "first": 528,
+  "last": 528,
+  "speaker": "霧島",
+  "text": "勇ましい剣道着姿ですかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0249",
+  "kind": "dialog",
+  "first": 529,
+  "last": 530,
+  "speaker": "霧島",
+  "text": "それとも、体育祭で\n活躍してる写真ですかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0250",
+  "kind": "dialog",
+  "first": 531,
+  "last": 532,
+  "speaker": "杏子",
+  "text": "・・・¦美化«ひ゛か»してるわねェ。\n見たら、後悔するかもよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0251",
+  "kind": "dialog",
+  "first": 533,
+  "last": 534,
+  "speaker": "霧島",
+  "text": "後悔なんて、するはず\nないじゃないですかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0252",
+  "kind": "dialog",
+  "first": 535,
+  "last": 536,
+  "speaker": "杏子",
+  "text": "・・・じゃ、いいわよ。\nほらッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0253",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "霧島",
+  "text": "こッ、これは・・・。\nこれが、京一先輩？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0254",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "杏子",
+  "text": "どう？後悔したでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0255",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "霧島",
+  "text": "そッ、そんな事ありませんよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0256",
+  "kind": "dialog",
+  "first": 543,
+  "last": 544,
+  "speaker": "霧島",
+  "text": "京一先輩は、いつ見ても\nカッコイイですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0257",
+  "kind": "dialog",
+  "first": 545,
+  "last": 545,
+  "speaker": "杏子",
+  "text": "・・・すごいわねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0258",
+  "kind": "dialog",
+  "first": 546,
+  "last": 547,
+  "speaker": "杏子",
+  "text": "これを見て、カッコイイと\nいえるなんて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0259",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "霧島",
+  "text": "他には、京一先輩の写真、\nないんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0260",
+  "kind": "dialog",
+  "first": 552,
+  "last": 553,
+  "speaker": "杏子",
+  "text": "あるけど・・・ちゃんと、\n写真も選んでよねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0261",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0262",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "霧島",
+  "text": "あッ。これなんて、卒業アルバムに\nいいんじゃないでしょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0263",
+  "kind": "dialog",
+  "first": 557,
+  "last": 558,
+  "speaker": "杏子",
+  "text": "えーっと、どれどれ―――ッて\nこれ京一のドアップじゃないよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0264",
+  "kind": "dialog",
+  "first": 559,
+  "last": 559,
+  "speaker": "霧島",
+  "text": "ダメでしょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0265",
+  "kind": "dialog",
+  "first": 560,
+  "last": 560,
+  "speaker": "杏子",
+  "text": "霧島君・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0266",
+  "kind": "dialog",
+  "first": 561,
+  "last": 562,
+  "speaker": "杏子",
+  "text": "卒業アルバムなんだから、もっと\n高校生らしい写真を選んでくれる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0267",
+  "kind": "dialog",
+  "first": 563,
+  "last": 564,
+  "speaker": "霧島",
+  "text": "・・・そうですよね。\nすいませんでした。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0268",
+  "kind": "dialog",
+  "first": 565,
+  "last": 565,
+  "speaker": "杏子",
+  "text": "がんばってよねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0269",
+  "kind": "dialog",
+  "first": 566,
+  "last": 566,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0270",
+  "kind": "dialog",
+  "first": 567,
+  "last": 567,
+  "speaker": "霧島",
+  "text": "あッ、これはどうですッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0271",
+  "kind": "dialog",
+  "first": 568,
+  "last": 569,
+  "speaker": "杏子",
+  "text": "どれどれ―――ッて、霧島君。\nこれも、京一のアホ面じゃないの。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0272",
+  "kind": "dialog",
+  "first": 570,
+  "last": 571,
+  "speaker": "霧島",
+  "text": "京一先輩は、\nアホ面じゃありませんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0273",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "杏子",
+  "text": "はいはい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0274",
+  "kind": "dialog",
+  "first": 573,
+  "last": 574,
+  "speaker": "杏子",
+  "text": "なに面でもいいわよッ。\nアイツひとりの写真載せるほど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0275",
+  "kind": "dialog",
+  "first": 575,
+  "last": 576,
+  "speaker": "杏子",
+  "text": "スペースに余裕がある訳じゃ\nないって、いってるでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0276",
+  "kind": "dialog",
+  "first": 577,
+  "last": 577,
+  "speaker": "霧島",
+  "text": "あッ、遠野さんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0277",
+  "kind": "dialog",
+  "first": 578,
+  "last": 578,
+  "speaker": "杏子",
+  "text": "何よ―――今度は何？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0278",
+  "kind": "dialog",
+  "first": 579,
+  "last": 580,
+  "speaker": "霧島",
+  "text": "これです。この剣道着姿の\n京一先輩―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0279",
+  "kind": "dialog",
+  "first": 581,
+  "last": 582,
+  "speaker": "杏子",
+  "text": "だーかーらー、京一ひとりの写真は\n載せないっていってるでしょッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0280",
+  "kind": "dialog",
+  "first": 583,
+  "last": 584,
+  "speaker": "霧島",
+  "text": "・・・じゃなくて、遠野さん。\nこの写真、僕にくださいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0281",
+  "kind": "dialog",
+  "first": 585,
+  "last": 586,
+  "speaker": "杏子",
+  "text": "・・・・・・。\n・・・もう、好きにしてよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0282",
+  "kind": "dialog",
+  "first": 587,
+  "last": 587,
+  "speaker": "霧島",
+  "text": "やったァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0283",
+  "kind": "dialog",
+  "first": 589,
+  "last": 589,
+  "speaker": "杏子",
+  "text": "物好きねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0284",
+  "kind": "dialog",
+  "first": 590,
+  "last": 590,
+  "speaker": "霧島",
+  "text": "京一先輩は、僕の憧れですから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0285",
+  "kind": "dialog",
+  "first": 591,
+  "last": 591,
+  "speaker": "杏子",
+  "text": "憧れ・・・ねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0286",
+  "kind": "dialog",
+  "first": 592,
+  "last": 593,
+  "speaker": "霧島",
+  "text": "京一先輩は、¦真«しん»の剣士ですッ。\n強くて、勇気があって―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0287",
+  "kind": "dialog",
+  "first": 594,
+  "last": 595,
+  "speaker": "杏子",
+  "text": "まッ、あたしには、真の剣士って\nものが、よくわからないけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0288",
+  "kind": "dialog",
+  "first": 596,
+  "last": 597,
+  "speaker": "杏子",
+  "text": "あんなのが、真の剣士なら、\n時代劇なんて観れないわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0289",
+  "kind": "dialog",
+  "first": 598,
+  "last": 599,
+  "speaker": "霧島",
+  "text": "でッ、でも、京一先輩は\n¦只者«たた゛もの»じゃないんですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0290",
+  "kind": "dialog",
+  "first": 601,
+  "last": 602,
+  "speaker": "杏子",
+  "text": "確かに、只者じゃ\nないわよねェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0291",
+  "kind": "dialog",
+  "first": 603,
+  "last": 603,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0292",
+  "kind": "dialog",
+  "first": 605,
+  "last": 606,
+  "speaker": "杏子",
+  "text": "何か、霧島君と話してると、\n疲れてくるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0293",
+  "kind": "dialog",
+  "first": 607,
+  "last": 607,
+  "speaker": "霧島",
+  "text": "すいません・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0294",
+  "kind": "dialog",
+  "first": 609,
+  "last": 609,
+  "speaker": "杏子",
+  "text": "あー、そうじゃなくってさ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0295",
+  "kind": "dialog",
+  "first": 611,
+  "last": 612,
+  "speaker": "杏子",
+  "text": "いつも姿勢正しく、キリッと\nしてて、疲れない？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0296",
+  "kind": "dialog",
+  "first": 613,
+  "last": 613,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0297",
+  "kind": "dialog",
+  "first": 614,
+  "last": 614,
+  "speaker": "杏子",
+  "text": "顔色も良くないし・・・大丈夫？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0298",
+  "kind": "dialog",
+  "first": 615,
+  "last": 615,
+  "speaker": "霧島",
+  "text": "はい、大丈夫です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0299",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "杏子",
+  "text": "そう―――。ならいいけどね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0300",
+  "kind": "dialog",
+  "first": 618,
+  "last": 619,
+  "speaker": "杏子",
+  "text": "あたしも、最近、\n肩が凝って肩が凝って―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0301",
+  "kind": "dialog",
+  "first": 620,
+  "last": 620,
+  "speaker": "霧島",
+  "text": "あッ、僕、¦揉«も»みましょうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0302",
+  "kind": "dialog",
+  "first": 622,
+  "last": 622,
+  "speaker": "杏子",
+  "text": "そう？悪いわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0303",
+  "kind": "dialog",
+  "first": 624,
+  "last": 624,
+  "speaker": "霧島",
+  "text": "いえ。僕、結構得意なんですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0304",
+  "kind": "dialog",
+  "first": 625,
+  "last": 626,
+  "speaker": "霧島",
+  "text": "じゃ、ちょっと、\n失礼します―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0305",
+  "kind": "dialog",
+  "first": 627,
+  "last": 627,
+  "speaker": "杏子",
+  "text": "あーッ、もうちょっと右ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0306",
+  "kind": "dialog",
+  "first": 628,
+  "last": 628,
+  "speaker": "霧島",
+  "text": "こっちですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0307",
+  "kind": "dialog",
+  "first": 629,
+  "last": 630,
+  "speaker": "杏子",
+  "text": "もうちょっと右。\nうーん、そこそこ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0308",
+  "kind": "dialog",
+  "first": 633,
+  "last": 633,
+  "speaker": "少年の声",
+  "text": "何やってんだ？¦諸羽«もろは»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0309",
+  "kind": "dialog",
+  "first": 634,
+  "last": 635,
+  "speaker": "霧島",
+  "text": "・・・えッ？\nきょッ、京一先輩ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0310",
+  "kind": "dialog",
+  "first": 640,
+  "last": 641,
+  "speaker": "京一",
+  "text": "どっかで聞き覚えのある声が\nするとおもったら・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0311",
+  "kind": "dialog",
+  "first": 642,
+  "last": 643,
+  "speaker": "京一",
+  "text": "何で、お前が\nこんな所にいんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0312",
+  "kind": "dialog",
+  "first": 644,
+  "last": 644,
+  "speaker": "霧島",
+  "text": "えッと、その・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0313",
+  "kind": "dialog",
+  "first": 646,
+  "last": 647,
+  "speaker": "京一",
+  "text": "ははァーん。さては、\nアン子に捕まったな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0314",
+  "kind": "dialog",
+  "first": 648,
+  "last": 648,
+  "speaker": "霧島",
+  "text": "あッ、いえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0315",
+  "kind": "dialog",
+  "first": 649,
+  "last": 650,
+  "speaker": "京一",
+  "text": "アン子に、¦悪戯«いたす゛ら»されねェ\nように気をつけんだなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0316",
+  "kind": "dialog",
+  "first": 651,
+  "last": 652,
+  "speaker": "杏子",
+  "text": "ちょっとッ、人聞きの悪い事\nいわないでよね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0317",
+  "kind": "dialog",
+  "first": 654,
+  "last": 654,
+  "speaker": "京一",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0318",
+  "kind": "dialog",
+  "first": 657,
+  "last": 658,
+  "speaker": "杏子",
+  "text": "うちの部室がアホ菌で汚染される\nから、早く出てってくれる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0319",
+  "kind": "dialog",
+  "first": 661,
+  "last": 661,
+  "speaker": "京一",
+  "text": "なんだとォ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0320",
+  "kind": "dialog",
+  "first": 664,
+  "last": 664,
+  "speaker": "杏子",
+  "text": "ふんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0321",
+  "kind": "dialog",
+  "first": 665,
+  "last": 666,
+  "speaker": "霧島",
+  "text": "落ち着いてくださいッ、\n京一先輩も遠野さんも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0322",
+  "kind": "dialog",
+  "first": 667,
+  "last": 667,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0323",
+  "kind": "dialog",
+  "first": 670,
+  "last": 671,
+  "speaker": "京一",
+  "text": "諸羽。そういや、お前、今日は\nヒーローショーの手伝いじゃ―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0324",
+  "kind": "dialog",
+  "first": 672,
+  "last": 672,
+  "speaker": "霧島",
+  "text": "はい、そうです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0325",
+  "kind": "dialog",
+  "first": 673,
+  "last": 673,
+  "speaker": "京一",
+  "text": "¦醍醐«たいこ゛»や¦紫暮«しく゛れ»は、もう行ったぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0326",
+  "kind": "dialog",
+  "first": 674,
+  "last": 675,
+  "speaker": "京一",
+  "text": "時間いいのか？\n約束は四時からだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0327",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "霧島",
+  "text": "はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0328",
+  "kind": "dialog",
+  "first": 677,
+  "last": 677,
+  "speaker": "京一",
+  "text": "今は、三時半だぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0329",
+  "kind": "dialog",
+  "first": 678,
+  "last": 678,
+  "speaker": "霧島",
+  "text": "あッ、本当だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0330",
+  "kind": "dialog",
+  "first": 679,
+  "last": 680,
+  "speaker": "京一",
+  "text": "俺の気のせいかもしれねェけど、\nお前、顔色が悪くねェか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0331",
+  "kind": "dialog",
+  "first": 681,
+  "last": 682,
+  "speaker": "霧島",
+  "text": "え・・・？\n平気ですけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0332",
+  "kind": "dialog",
+  "first": 683,
+  "last": 684,
+  "speaker": "京一",
+  "text": "そっか―――。\nそれなら、いいんだけどよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0333",
+  "kind": "dialog",
+  "first": 685,
+  "last": 685,
+  "speaker": "京一",
+  "text": "あんま、無理すんなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0334",
+  "kind": "dialog",
+  "first": 686,
+  "last": 687,
+  "speaker": "霧島",
+  "text": "ありがとうございますッ。\n御心配して頂いて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0335",
+  "kind": "dialog",
+  "first": 689,
+  "last": 689,
+  "speaker": "京一",
+  "text": "まッ、いいって事よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0336",
+  "kind": "dialog",
+  "first": 690,
+  "last": 690,
+  "speaker": "霧島",
+  "text": "そういえば、京一先輩こそ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0337",
+  "kind": "dialog",
+  "first": 691,
+  "last": 692,
+  "speaker": "霧島",
+  "text": "こんな休みに登校して、\n何をしていたんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0338",
+  "kind": "dialog",
+  "first": 693,
+  "last": 693,
+  "speaker": "京一",
+  "text": "うッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0339",
+  "kind": "dialog",
+  "first": 694,
+  "last": 695,
+  "speaker": "霧島",
+  "text": "あッ、もしかして、美里さんたちと\n同じで、進路相談ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0340",
+  "kind": "dialog",
+  "first": 697,
+  "last": 698,
+  "speaker": "京一",
+  "text": "あッ、まァ、進路相談っていうか、\nヤボ用っていうか―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0341",
+  "kind": "dialog",
+  "first": 699,
+  "last": 699,
+  "speaker": "杏子",
+  "text": "つまり、補習ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0342",
+  "kind": "dialog",
+  "first": 701,
+  "last": 702,
+  "speaker": "京一",
+  "text": "なッ、なんて事いいやがるんだ、\nアン子。証拠はあんのかよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0343",
+  "kind": "dialog",
+  "first": 703,
+  "last": 703,
+  "speaker": "杏子",
+  "text": "証拠も何も―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0344",
+  "kind": "dialog",
+  "first": 704,
+  "last": 705,
+  "speaker": "霧島",
+  "text": "遠野さんッ。京一先輩は、\n補習なんて受けませんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0345",
+  "kind": "dialog",
+  "first": 707,
+  "last": 708,
+  "speaker": "京一",
+  "text": "くッ・・・。お前も、\n余計な事いいやがって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0346",
+  "kind": "dialog",
+  "first": 709,
+  "last": 709,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0347",
+  "kind": "dialog",
+  "first": 710,
+  "last": 710,
+  "speaker": "京一",
+  "text": "いッ、いや・・・なんでもねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0348",
+  "kind": "dialog",
+  "first": 711,
+  "last": 712,
+  "speaker": "霧島",
+  "text": "京一先輩はヒーローショーに\n手伝いに来ないんですかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0349",
+  "kind": "dialog",
+  "first": 714,
+  "last": 715,
+  "speaker": "京一",
+  "text": "俺が・・・？\nヒーローショーに？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0350",
+  "kind": "dialog",
+  "first": 716,
+  "last": 716,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0351",
+  "kind": "dialog",
+  "first": 717,
+  "last": 718,
+  "speaker": "霧島",
+  "text": "よかったら、京一先輩も\n一緒に行きませんかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0352",
+  "kind": "dialog",
+  "first": 720,
+  "last": 721,
+  "speaker": "京一",
+  "text": "ざッ、残念だなァ。俺は\nまだ用事が残ってんだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0353",
+  "kind": "dialog",
+  "first": 722,
+  "last": 723,
+  "speaker": "京一",
+  "text": "いやァ、行きたかったなァ。\nすげェ、悔しいなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0354",
+  "kind": "dialog",
+  "first": 724,
+  "last": 725,
+  "speaker": "杏子",
+  "text": "行きたくないのが、\nミエミエね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0355",
+  "kind": "dialog",
+  "first": 726,
+  "last": 726,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0356",
+  "kind": "dialog",
+  "first": 727,
+  "last": 727,
+  "speaker": "霧島",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0357",
+  "kind": "dialog",
+  "first": 729,
+  "last": 729,
+  "speaker": "京一",
+  "text": "いや、なんでもねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0358",
+  "kind": "dialog",
+  "first": 731,
+  "last": 732,
+  "speaker": "京一",
+  "text": "まッ、俺も時間があったら、\n顔出すようにするわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0359",
+  "kind": "dialog",
+  "first": 734,
+  "last": 734,
+  "speaker": "霧島",
+  "text": "はいッ、わかりましたッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0360",
+  "kind": "dialog",
+  "first": 735,
+  "last": 735,
+  "speaker": "霧島",
+  "text": "―――という訳なので、遠野さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0361",
+  "kind": "dialog",
+  "first": 736,
+  "last": 737,
+  "speaker": "霧島",
+  "text": "すいませんけど、\n僕これで、失礼しますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0362",
+  "kind": "dialog",
+  "first": 740,
+  "last": 741,
+  "speaker": "杏子",
+  "text": "あッ、ちょッ、ちょっと、\n霧島君ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0363",
+  "kind": "dialog",
+  "first": 742,
+  "last": 743,
+  "speaker": "霧島",
+  "text": "ショーが終わったら\n戻って来ますからッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0364",
+  "kind": "dialog",
+  "first": 744,
+  "last": 744,
+  "speaker": "杏子",
+  "text": "霧島君―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0365",
+  "kind": "caption",
+  "first": 747,
+  "last": 747,
+  "speaker": null,
+  "text": "３階廊下",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0366",
+  "kind": "dialog",
+  "first": 748,
+  "last": 749,
+  "speaker": "霧島",
+  "text": "（もう、こんな時間だ。\n急がないと―――）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0367",
+  "kind": "dialog",
+  "first": 752,
+  "last": 752,
+  "speaker": "霧島",
+  "text": "あれ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0368",
+  "kind": "dialog",
+  "first": 755,
+  "last": 755,
+  "speaker": "霧島",
+  "text": "何か・・・頭がクラクラする。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0369",
+  "kind": "dialog",
+  "first": 756,
+  "last": 756,
+  "speaker": "霧島",
+  "text": "でも、急がないと・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0370",
+  "kind": "dialog",
+  "first": 757,
+  "last": 758,
+  "speaker": "霧島",
+  "text": "確か、¦花園«はなそ゛の»神社に\n集合だっていってたな―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0371",
+  "kind": "caption",
+  "first": 765,
+  "last": 765,
+  "speaker": null,
+  "text": "新宿区｜｜｜花園神社",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0372",
+  "kind": "dialog",
+  "first": 770,
+  "last": 770,
+  "speaker": "霧島",
+  "text": "ハァハァハァ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0373",
+  "kind": "dialog",
+  "first": 771,
+  "last": 771,
+  "speaker": "霧島",
+  "text": "ハァハァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0374",
+  "kind": "dialog",
+  "first": 773,
+  "last": 773,
+  "speaker": "少年の声",
+  "text": "遅いぞ、コスモホワイトッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0375",
+  "kind": "dialog",
+  "first": 777,
+  "last": 777,
+  "speaker": "紅井",
+  "text": "約束は、四時だったはずだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0376",
+  "kind": "dialog",
+  "first": 778,
+  "last": 778,
+  "speaker": "霧島",
+  "text": "すッ、すいませんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0377",
+  "kind": "dialog",
+  "first": 779,
+  "last": 780,
+  "speaker": "紅井",
+  "text": "悪に襲われた街を救う時、\n正義のヒーローが遅れたら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0378",
+  "kind": "dialog",
+  "first": 781,
+  "last": 782,
+  "speaker": "紅井",
+  "text": "街を救えないだろッ。\n違うかッ！？コスモホワイトッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0379",
+  "kind": "dialog",
+  "first": 783,
+  "last": 784,
+  "speaker": "霧島",
+  "text": "はいッ。すいません―――。\nでも・・・あの・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0380",
+  "kind": "dialog",
+  "first": 785,
+  "last": 786,
+  "speaker": "霧島",
+  "text": "コスモホワイトって、\n僕の事ですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0381",
+  "kind": "dialog",
+  "first": 790,
+  "last": 791,
+  "speaker": "黒崎",
+  "text": "何をいうんだ、\nコスモホワイトッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0382",
+  "kind": "dialog",
+  "first": 792,
+  "last": 793,
+  "speaker": "黒崎",
+  "text": "我らコスモレンジャーの\n結束と誓いを忘れたのかッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0383",
+  "kind": "dialog",
+  "first": 794,
+  "last": 794,
+  "speaker": "霧島",
+  "text": "結束と誓いって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0384",
+  "kind": "dialog",
+  "first": 798,
+  "last": 799,
+  "speaker": "本郷",
+  "text": "あら、ホワイト。\n顔が¦青褪«あおさ゛»めてるわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0385",
+  "kind": "dialog",
+  "first": 800,
+  "last": 800,
+  "speaker": "本郷",
+  "text": "¦貧血«ひんけつ»？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0386",
+  "kind": "dialog",
+  "first": 803,
+  "last": 804,
+  "speaker": "黒崎",
+  "text": "フッ。ヒーローが\n貧血とは、情けない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0387",
+  "kind": "dialog",
+  "first": 807,
+  "last": 808,
+  "speaker": "紅井",
+  "text": "ホワイトッ！！\n¦具合«く゛あい»が悪いのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0388",
+  "kind": "dialog",
+  "first": 809,
+  "last": 810,
+  "speaker": "霧島",
+  "text": "・・・いえ、\n僕なら、平気です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0389",
+  "kind": "dialog",
+  "first": 813,
+  "last": 814,
+  "speaker": "本郷",
+  "text": "大丈夫、ホワイト？\nショーは、ちゃんと演れるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0390",
+  "kind": "dialog",
+  "first": 815,
+  "last": 816,
+  "speaker": "霧島",
+  "text": "えッ！？僕もショーに\n出演するんですかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0391",
+  "kind": "dialog",
+  "first": 817,
+  "last": 817,
+  "speaker": "本郷",
+  "text": "当たり前じゃないッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0392",
+  "kind": "dialog",
+  "first": 818,
+  "last": 819,
+  "speaker": "本郷",
+  "text": "コスモレンジャーが、\n総出演しなくって、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0393",
+  "kind": "dialog",
+  "first": 820,
+  "last": 820,
+  "speaker": "本郷",
+  "text": "悪を倒せるとおもってるのッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0394",
+  "kind": "dialog",
+  "first": 821,
+  "last": 821,
+  "speaker": "霧島",
+  "text": "・・・はァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0395",
+  "kind": "dialog",
+  "first": 824,
+  "last": 824,
+  "speaker": "黒崎",
+  "text": "むッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0396",
+  "kind": "dialog",
+  "first": 825,
+  "last": 826,
+  "speaker": "黒崎",
+  "text": "そういえば、コスモゴールドの姿も\nまだ、見ていないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0397",
+  "kind": "dialog",
+  "first": 827,
+  "last": 827,
+  "speaker": "霧島",
+  "text": "コスモゴールド・・って？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0398",
+  "kind": "dialog",
+  "first": 831,
+  "last": 832,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！！\nライトなら、休みデース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0399",
+  "kind": "dialog",
+  "first": 833,
+  "last": 834,
+  "speaker": "霧島",
+  "text": "あッ、アランさん。\nこんにちは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0400",
+  "kind": "dialog",
+  "first": 836,
+  "last": 836,
+  "speaker": "アラン",
+  "text": "Ｈｉ．モローハッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0401",
+  "kind": "dialog",
+  "first": 837,
+  "last": 838,
+  "speaker": "霧島",
+  "text": "雨紋さんが、ゴールドだったのか。\n金髪だからかな・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0402",
+  "kind": "dialog",
+  "first": 841,
+  "last": 841,
+  "speaker": "紅井",
+  "text": "雨紋の奴・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0403",
+  "kind": "dialog",
+  "first": 842,
+  "last": 843,
+  "speaker": "紅井",
+  "text": "俺っちたちには―――ヒーローには\n休んでいる暇はないんだぞッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0404",
+  "kind": "dialog",
+  "first": 846,
+  "last": 847,
+  "speaker": "アラン",
+  "text": "Ｂｕｔッ！！\nライトは、バイトの練習ネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0405",
+  "kind": "dialog",
+  "first": 848,
+  "last": 848,
+  "speaker": "紅井",
+  "text": "バイト？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0406",
+  "kind": "dialog",
+  "first": 850,
+  "last": 851,
+  "speaker": "アラン",
+  "text": "ボク、来れないってライト\nから、聞いてきたネ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0407",
+  "kind": "dialog",
+  "first": 855,
+  "last": 856,
+  "speaker": "劉",
+  "text": "・・・それをいうなら、\n¦バ«・»¦ン«・»¦ド«・»の練習やろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0408",
+  "kind": "dialog",
+  "first": 859,
+  "last": 860,
+  "speaker": "アラン",
+  "text": "そうデース。リュウのいう通り、\nボンドの練習デース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0409",
+  "kind": "dialog",
+  "first": 863,
+  "last": 863,
+  "speaker": "劉",
+  "text": "そら、接着剤や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0410",
+  "kind": "dialog",
+  "first": 866,
+  "last": 867,
+  "speaker": "アラン",
+  "text": "ＯＨッ！そうデース。\nトンボの練習デース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0411",
+  "kind": "dialog",
+  "first": 870,
+  "last": 871,
+  "speaker": "劉",
+  "text": "そうやそうや、目をクルクル\n回して・・・ッて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0412",
+  "kind": "dialog",
+  "first": 873,
+  "last": 873,
+  "speaker": "劉",
+  "text": "そら、¦蜻蛉«トンホ゛»やろッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0413",
+  "kind": "dialog",
+  "first": 877,
+  "last": 878,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！！\nリュウは、タノシーネッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0414",
+  "kind": "dialog",
+  "first": 881,
+  "last": 881,
+  "speaker": "劉",
+  "text": "くーッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0415",
+  "kind": "dialog",
+  "first": 882,
+  "last": 883,
+  "speaker": "劉",
+  "text": "なんや、あんさんにいわれると、\nごっつ悲しゅーなるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0416",
+  "kind": "dialog",
+  "first": 886,
+  "last": 887,
+  "speaker": "紅井",
+  "text": "・・・そうか、\nゴールドは欠席か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0417",
+  "kind": "dialog",
+  "first": 888,
+  "last": 889,
+  "speaker": "紅井",
+  "text": "なら、もう一度\n配置を考え直さなきゃな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0418",
+  "kind": "dialog",
+  "first": 892,
+  "last": 893,
+  "speaker": "黒崎",
+  "text": "そうだな。人数が変わると、\n立ち位置も変わるしな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0419",
+  "kind": "dialog",
+  "first": 894,
+  "last": 894,
+  "speaker": "紅井",
+  "text": "そうだなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0420",
+  "kind": "dialog",
+  "first": 897,
+  "last": 898,
+  "speaker": "本郷",
+  "text": "ここで考えてても\n仕方ないわッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0421",
+  "kind": "dialog",
+  "first": 899,
+  "last": 900,
+  "speaker": "本郷",
+  "text": "向こうで、ゆっくり\n検討しましょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0422",
+  "kind": "dialog",
+  "first": 901,
+  "last": 901,
+  "speaker": "紅井",
+  "text": "そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0423",
+  "kind": "dialog",
+  "first": 904,
+  "last": 905,
+  "speaker": "紅井",
+  "text": "行こうぜ、\nブラック、ピンクッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0424",
+  "kind": "dialog",
+  "first": 906,
+  "last": 906,
+  "speaker": "黒崎",
+  "text": "よし。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0425",
+  "kind": "dialog",
+  "first": 907,
+  "last": 907,
+  "speaker": "本郷",
+  "text": "そうね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0426",
+  "kind": "dialog",
+  "first": 914,
+  "last": 915,
+  "speaker": "霧島",
+  "text": "あッ・・・、\n行っちゃった。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0427",
+  "kind": "dialog",
+  "first": 916,
+  "last": 917,
+  "speaker": "霧島",
+  "text": "（僕は、どうすれば\nいいんだろう・・・？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0428",
+  "kind": "dialog",
+  "first": 920,
+  "last": 920,
+  "speaker": "劉",
+  "text": "なんや、せわしないなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0429",
+  "kind": "dialog",
+  "first": 921,
+  "last": 922,
+  "speaker": "アラン",
+  "text": "Ｂｕｓｙ、Ｂｕｓｙ、\nＢｕｓｙデース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0430",
+  "kind": "dialog",
+  "first": 923,
+  "last": 923,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0431",
+  "kind": "dialog",
+  "first": 924,
+  "last": 924,
+  "speaker": "霧島",
+  "text": "あッ、そういえば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0432",
+  "kind": "dialog",
+  "first": 925,
+  "last": 926,
+  "speaker": "霧島",
+  "text": "アランさんは、ブルーで、\n劉さんがイエローでしたっけ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0433",
+  "kind": "dialog",
+  "first": 928,
+  "last": 928,
+  "speaker": "劉",
+  "text": "そうや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0434",
+  "kind": "dialog",
+  "first": 929,
+  "last": 929,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0435",
+  "kind": "dialog",
+  "first": 930,
+  "last": 931,
+  "speaker": "霧島",
+  "text": "あの・・・。どうして、僕が\nコスモホワイトなんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0436",
+  "kind": "dialog",
+  "first": 933,
+  "last": 934,
+  "speaker": "劉",
+  "text": "わいに聞かれてもなァ・・・\nわいかて、突然イエローに任命やで？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0437",
+  "kind": "dialog",
+  "first": 936,
+  "last": 937,
+  "speaker": "劉",
+  "text": "わいこそ、聞きたいわ。\nなんで、イエローなんやろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0438",
+  "kind": "dialog",
+  "first": 938,
+  "last": 939,
+  "speaker": "霧島",
+  "text": "そんな・・・、\n僕に聞かれても・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0439",
+  "kind": "dialog",
+  "first": 941,
+  "last": 942,
+  "speaker": "劉",
+  "text": "そうやろ、そうやろ。\nわからんやろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0440",
+  "kind": "dialog",
+  "first": 943,
+  "last": 943,
+  "speaker": "劉",
+  "text": "そんなモンなんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0441",
+  "kind": "dialog",
+  "first": 944,
+  "last": 944,
+  "speaker": "霧島",
+  "text": "はァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0442",
+  "kind": "dialog",
+  "first": 945,
+  "last": 946,
+  "speaker": "霧島",
+  "text": "あッ、それで・・・\n僕は何をしたらいいんでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0443",
+  "kind": "dialog",
+  "first": 948,
+  "last": 949,
+  "speaker": "劉",
+  "text": "そうやなァ。\n・・・う～ん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0444",
+  "kind": "dialog",
+  "first": 952,
+  "last": 953,
+  "speaker": "男の声",
+  "text": "誰だ、こんなトコに\n落書きしたのは？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0445",
+  "kind": "dialog",
+  "first": 955,
+  "last": 955,
+  "speaker": "劉",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0446",
+  "kind": "dialog",
+  "first": 956,
+  "last": 957,
+  "speaker": "男の声",
+  "text": "ん？―――、\nここも壊れてるッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0447",
+  "kind": "dialog",
+  "first": 959,
+  "last": 959,
+  "speaker": "劉",
+  "text": "あちゃー、バレてもうた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0448",
+  "kind": "dialog",
+  "first": 960,
+  "last": 960,
+  "speaker": "霧島",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0449",
+  "kind": "dialog",
+  "first": 962,
+  "last": 963,
+  "speaker": "劉",
+  "text": "さっき、アランはんと\nふたりで遊んでる時に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0450",
+  "kind": "dialog",
+  "first": 964,
+  "last": 964,
+  "speaker": "劉",
+  "text": "セット壊してしもうたんや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0451",
+  "kind": "dialog",
+  "first": 965,
+  "last": 966,
+  "speaker": "劉",
+  "text": "ふたりで直そうおもうとったら、\n余計悪うなってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0452",
+  "kind": "dialog",
+  "first": 967,
+  "last": 967,
+  "speaker": "男の声",
+  "text": "誰なんだ、一体―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0453",
+  "kind": "dialog",
+  "first": 969,
+  "last": 970,
+  "speaker": "劉",
+  "text": "あッ、あかん。\nこっち来るで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0454",
+  "kind": "dialog",
+  "first": 971,
+  "last": 971,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0455",
+  "kind": "dialog",
+  "first": 973,
+  "last": 973,
+  "speaker": "劉",
+  "text": "しゃあない―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0456",
+  "kind": "dialog",
+  "first": 974,
+  "last": 975,
+  "speaker": "劉",
+  "text": "三十六計逃げるが勝ちや。\nいっくでー、アランはん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0457",
+  "kind": "dialog",
+  "first": 977,
+  "last": 978,
+  "speaker": "アラン",
+  "text": "Ｗｈｙ？\n突然どうしたネ、リュウ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0458",
+  "kind": "dialog",
+  "first": 979,
+  "last": 980,
+  "speaker": "劉",
+  "text": "ええから、逃げるんやッ。\n後は頼んだで、霧島はん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0459",
+  "kind": "dialog",
+  "first": 982,
+  "last": 983,
+  "speaker": "霧島",
+  "text": "えッ。\n劉さん―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0460",
+  "kind": "dialog",
+  "first": 984,
+  "last": 985,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡッ！\n新しい遊びデースカ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0461",
+  "kind": "dialog",
+  "first": 986,
+  "last": 987,
+  "speaker": "アラン",
+  "text": "鬼ゴッコにカクレーンボ、\nカタグルマに、竹とんぼデース。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0462",
+  "kind": "dialog",
+  "first": 993,
+  "last": 994,
+  "speaker": "霧島",
+  "text": "・・・・・・？\n突然、どうしたんだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0463",
+  "kind": "dialog",
+  "first": 995,
+  "last": 995,
+  "speaker": "男の声",
+  "text": "やれやれ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0464",
+  "kind": "dialog",
+  "first": 996,
+  "last": 997,
+  "speaker": "男の声",
+  "text": "ん―――？\n霧島じゃないか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0465",
+  "kind": "dialog",
+  "first": 1001,
+  "last": 1001,
+  "speaker": "醍醐",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0466",
+  "kind": "dialog",
+  "first": 1002,
+  "last": 1003,
+  "speaker": "霧島",
+  "text": "あッ、醍醐さんッ。\nお久しぶりですッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0467",
+  "kind": "dialog",
+  "first": 1005,
+  "last": 1006,
+  "speaker": "醍醐",
+  "text": "お前にしては珍しく\n随分と、遅い到着だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0468",
+  "kind": "dialog",
+  "first": 1007,
+  "last": 1008,
+  "speaker": "霧島",
+  "text": "えェ、あの・・・、\nすいません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0469",
+  "kind": "dialog",
+  "first": 1010,
+  "last": 1011,
+  "speaker": "醍醐",
+  "text": "はははッ。\n別に謝らんでもいいさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0470",
+  "kind": "dialog",
+  "first": 1012,
+  "last": 1013,
+  "speaker": "霧島",
+  "text": "醍醐さんは、昼過ぎから、\nずっと、ここにいたんですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0471",
+  "kind": "dialog",
+  "first": 1015,
+  "last": 1015,
+  "speaker": "醍醐",
+  "text": "まァ、そうだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0472",
+  "kind": "dialog",
+  "first": 1016,
+  "last": 1017,
+  "speaker": "醍醐",
+  "text": "大道具は、紫暮と二人で\n組み立てたからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0473",
+  "kind": "dialog",
+  "first": 1018,
+  "last": 1019,
+  "speaker": "霧島",
+  "text": "すッ、すいませんッ。\n僕が遅刻してしまったばかりに。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0474",
+  "kind": "dialog",
+  "first": 1021,
+  "last": 1021,
+  "speaker": "醍醐",
+  "text": "いや何、そういう訳でもないさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0475",
+  "kind": "dialog",
+  "first": 1022,
+  "last": 1023,
+  "speaker": "醍醐",
+  "text": "だが―――、\nまだ、終わってなくてな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0476",
+  "kind": "dialog",
+  "first": 1025,
+  "last": 1026,
+  "speaker": "醍醐",
+  "text": "誰がやったか知らんが、\nセットが壊れてるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0477",
+  "kind": "dialog",
+  "first": 1027,
+  "last": 1027,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0478",
+  "kind": "dialog",
+  "first": 1029,
+  "last": 1030,
+  "speaker": "醍醐",
+  "text": "おッ、\nそうだ、霧島。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0479",
+  "kind": "dialog",
+  "first": 1031,
+  "last": 1032,
+  "speaker": "醍醐",
+  "text": "手が空いてるなら、大道具の方を\n手伝ってくれないか？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0480",
+  "kind": "dialog",
+  "first": 1034,
+  "last": 1034,
+  "speaker": "醍醐",
+  "text": "そうか、助かるよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0481",
+  "kind": "dialog",
+  "first": 1035,
+  "last": 1035,
+  "speaker": "霧島",
+  "text": "いえ、お易い御用です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0482",
+  "kind": "dialog",
+  "first": 1036,
+  "last": 1037,
+  "speaker": "霧島",
+  "text": "手伝いに来たはいいけど、\n何をしていいか、わからなくて。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0483",
+  "kind": "dialog",
+  "first": 1039,
+  "last": 1039,
+  "speaker": "醍醐",
+  "text": "嫌か？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0484",
+  "kind": "dialog",
+  "first": 1040,
+  "last": 1040,
+  "speaker": "霧島",
+  "text": "いッ、いえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0485",
+  "kind": "dialog",
+  "first": 1041,
+  "last": 1041,
+  "speaker": "醍醐",
+  "text": "何か、用事があるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0486",
+  "kind": "dialog",
+  "first": 1042,
+  "last": 1042,
+  "speaker": "霧島",
+  "text": "いえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0487",
+  "kind": "dialog",
+  "first": 1044,
+  "last": 1044,
+  "speaker": "醍醐",
+  "text": "なら、問題ないだろう。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0488",
+  "kind": "dialog",
+  "first": 1045,
+  "last": 1046,
+  "speaker": "霧島",
+  "text": "・・・それじゃ、\n何からやれば―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0489",
+  "kind": "dialog",
+  "first": 1048,
+  "last": 1049,
+  "speaker": "醍醐",
+  "text": "まず、そこの壊れている所を\n直そう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0490",
+  "kind": "dialog",
+  "first": 1050,
+  "last": 1050,
+  "speaker": "霧島",
+  "text": "あッ、はい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0491",
+  "kind": "dialog",
+  "first": 1051,
+  "last": 1052,
+  "speaker": "醍醐",
+  "text": "なるべく、早くしてくれ。\n時間がないからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0492",
+  "kind": "dialog",
+  "first": 1053,
+  "last": 1053,
+  "speaker": "霧島",
+  "text": "わかりましたッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0493",
+  "kind": "dialog",
+  "first": 1054,
+  "last": 1054,
+  "speaker": "醍醐",
+  "text": "頼んだぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0494",
+  "kind": "dialog",
+  "first": 1055,
+  "last": 1055,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0495",
+  "kind": "dialog",
+  "first": 1057,
+  "last": 1057,
+  "speaker": "醍醐",
+  "text": "―――そういえば、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0496",
+  "kind": "dialog",
+  "first": 1058,
+  "last": 1059,
+  "speaker": "醍醐",
+  "text": "京一とは、一緒に\n来なかったのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0497",
+  "kind": "dialog",
+  "first": 1060,
+  "last": 1061,
+  "speaker": "霧島",
+  "text": "はい。京一先輩は、\n用事があるとかで・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0498",
+  "kind": "dialog",
+  "first": 1063,
+  "last": 1063,
+  "speaker": "醍醐",
+  "text": "あいつ・・・また補習か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0499",
+  "kind": "dialog",
+  "first": 1064,
+  "last": 1064,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0500",
+  "kind": "dialog",
+  "first": 1066,
+  "last": 1067,
+  "speaker": "醍醐",
+  "text": "残念だったな、霧島。\n京一がいなくて、淋しいだろう？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0501",
+  "kind": "dialog",
+  "first": 1069,
+  "last": 1070,
+  "speaker": "醍醐",
+  "text": "はははッ。相変わらず、\n正直な奴だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0502",
+  "kind": "dialog",
+  "first": 1071,
+  "last": 1072,
+  "speaker": "霧島",
+  "text": "でも、京一先輩がいたら、\nもっと楽しいですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0503",
+  "kind": "dialog",
+  "first": 1074,
+  "last": 1075,
+  "speaker": "醍醐",
+  "text": "まあ、確かに、あいつは\nお祭り好きだからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0504",
+  "kind": "dialog",
+  "first": 1076,
+  "last": 1077,
+  "speaker": "醍醐",
+  "text": "こういうイベントは\n大好きなはずだがな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0505",
+  "kind": "dialog",
+  "first": 1078,
+  "last": 1079,
+  "speaker": "霧島",
+  "text": "時間が空けば、来てくれる\nっていってましたけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0506",
+  "kind": "dialog",
+  "first": 1080,
+  "last": 1080,
+  "speaker": "醍醐",
+  "text": "そうか。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0507",
+  "kind": "dialog",
+  "first": 1082,
+  "last": 1083,
+  "speaker": "醍醐",
+  "text": "はははッ。\n無理をするな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0508",
+  "kind": "dialog",
+  "first": 1085,
+  "last": 1086,
+  "speaker": "醍醐",
+  "text": "お前が京一に憧れているのは\n周知の事実だからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0509",
+  "kind": "dialog",
+  "first": 1087,
+  "last": 1087,
+  "speaker": "霧島",
+  "text": "あははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0510",
+  "kind": "dialog",
+  "first": 1088,
+  "last": 1089,
+  "speaker": "霧島",
+  "text": "時間が空けば、来てくれる\nっていってましたけど。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0511",
+  "kind": "dialog",
+  "first": 1090,
+  "last": 1090,
+  "speaker": "醍醐",
+  "text": "そうか。",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0512",
+  "kind": "dialog",
+  "first": 1091,
+  "last": 1091,
+  "speaker": "男の声",
+  "text": "霧島じゃないか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0513",
+  "kind": "dialog",
+  "first": 1092,
+  "last": 1092,
+  "speaker": "霧島",
+  "text": "あッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0514",
+  "kind": "dialog",
+  "first": 1096,
+  "last": 1096,
+  "speaker": "紫暮",
+  "text": "押忍ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0515",
+  "kind": "dialog",
+  "first": 1097,
+  "last": 1097,
+  "speaker": "霧島",
+  "text": "こんにちはッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0516",
+  "kind": "dialog",
+  "first": 1098,
+  "last": 1098,
+  "speaker": "紫暮",
+  "text": "どうだ？精進してるか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0517",
+  "kind": "dialog",
+  "first": 1099,
+  "last": 1099,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0518",
+  "kind": "dialog",
+  "first": 1100,
+  "last": 1101,
+  "speaker": "霧島",
+  "text": "京一先輩に追いつくように\n頑張っていますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0519",
+  "kind": "dialog",
+  "first": 1103,
+  "last": 1104,
+  "speaker": "紫暮",
+  "text": "わははははッ。\nお前も大変だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0520",
+  "kind": "dialog",
+  "first": 1105,
+  "last": 1106,
+  "speaker": "紫暮",
+  "text": "蓬莱寺みたいになるのは\nかなり難しいぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0521",
+  "kind": "dialog",
+  "first": 1107,
+  "last": 1108,
+  "speaker": "霧島",
+  "text": "そうですね。\nもっと、頑張らないと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0522",
+  "kind": "dialog",
+  "first": 1110,
+  "last": 1111,
+  "speaker": "紫暮",
+  "text": "いや、そういう意味では、\nなくてな―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0523",
+  "kind": "dialog",
+  "first": 1114,
+  "last": 1114,
+  "speaker": "醍醐",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0524",
+  "kind": "dialog",
+  "first": 1116,
+  "last": 1117,
+  "speaker": "醍醐",
+  "text": "紫暮のいいたいのは、良くも悪くも\n¦京一«あいつ»は特殊だ・・・って事さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0525",
+  "kind": "dialog",
+  "first": 1120,
+  "last": 1120,
+  "speaker": "紫暮",
+  "text": "¦霧島«おまえ»は、真面目で純粋だからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0526",
+  "kind": "dialog",
+  "first": 1121,
+  "last": 1121,
+  "speaker": "霧島",
+  "text": "はァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0527",
+  "kind": "dialog",
+  "first": 1123,
+  "last": 1124,
+  "speaker": "紫暮",
+  "text": "まァ、目標があるのはいい事だ。\n頑張れよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0528",
+  "kind": "dialog",
+  "first": 1126,
+  "last": 1126,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0529",
+  "kind": "dialog",
+  "first": 1127,
+  "last": 1127,
+  "speaker": "霧島",
+  "text": "（あれ―――？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0530",
+  "kind": "dialog",
+  "first": 1128,
+  "last": 1128,
+  "speaker": "醍醐",
+  "text": "どうした、霧島。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0531",
+  "kind": "dialog",
+  "first": 1129,
+  "last": 1130,
+  "speaker": "醍醐",
+  "text": "顔が赤いぞ。熱でも\nあるんじゃないか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0532",
+  "kind": "dialog",
+  "first": 1131,
+  "last": 1132,
+  "speaker": "霧島",
+  "text": "えッ？\nいッ、いえ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0533",
+  "kind": "dialog",
+  "first": 1133,
+  "last": 1133,
+  "speaker": "醍醐",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0534",
+  "kind": "dialog",
+  "first": 1134,
+  "last": 1134,
+  "speaker": "本郷の声",
+  "text": "霧島くーん―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0535",
+  "kind": "dialog",
+  "first": 1135,
+  "last": 1136,
+  "speaker": "本郷の声",
+  "text": "悪いけど、これ\n運んでくれる―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0536",
+  "kind": "dialog",
+  "first": 1137,
+  "last": 1138,
+  "speaker": "霧島",
+  "text": "あッ、僕、ちょっと\n行ってきます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0537",
+  "kind": "dialog",
+  "first": 1139,
+  "last": 1139,
+  "speaker": "霧島",
+  "text": "すぐ、戻って来ますから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0538",
+  "kind": "dialog",
+  "first": 1141,
+  "last": 1141,
+  "speaker": "醍醐",
+  "text": "あッ、あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0539",
+  "kind": "dialog",
+  "first": 1142,
+  "last": 1143,
+  "speaker": "醍醐",
+  "text": "具合が悪かったら、\nあまり、無理するなよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0540",
+  "kind": "dialog",
+  "first": 1144,
+  "last": 1144,
+  "speaker": "霧島",
+  "text": "はいッ。ありがとうございますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0541",
+  "kind": "dialog",
+  "first": 1151,
+  "last": 1151,
+  "speaker": "霧島",
+  "text": "―――っと、これでいいですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0542",
+  "kind": "dialog",
+  "first": 1153,
+  "last": 1154,
+  "speaker": "本郷",
+  "text": "えェ。助かったわ。\nありがと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0543",
+  "kind": "dialog",
+  "first": 1155,
+  "last": 1155,
+  "speaker": "霧島",
+  "text": "いえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0544",
+  "kind": "dialog",
+  "first": 1156,
+  "last": 1157,
+  "speaker": "霧島",
+  "text": "それじゃ、僕、醍醐さんたちの\n所へ戻らなきゃならないので。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0545",
+  "kind": "dialog",
+  "first": 1158,
+  "last": 1158,
+  "speaker": "本郷",
+  "text": "・・・具合は、大丈夫？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0546",
+  "kind": "dialog",
+  "first": 1159,
+  "last": 1159,
+  "speaker": "霧島",
+  "text": "はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0547",
+  "kind": "dialog",
+  "first": 1160,
+  "last": 1161,
+  "speaker": "本郷",
+  "text": "・・・さっきより、顔色が\n悪い気がするけど・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0548",
+  "kind": "dialog",
+  "first": 1162,
+  "last": 1162,
+  "speaker": "霧島",
+  "text": "そうですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0549",
+  "kind": "dialog",
+  "first": 1163,
+  "last": 1163,
+  "speaker": "本郷",
+  "text": "はい、これ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0550",
+  "kind": "dialog",
+  "first": 1165,
+  "last": 1165,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0551",
+  "kind": "dialog",
+  "first": 1166,
+  "last": 1166,
+  "speaker": "本郷",
+  "text": "あげるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0552",
+  "kind": "dialog",
+  "first": 1167,
+  "last": 1168,
+  "speaker": "本郷",
+  "text": "飲めば、少し楽になると\n思うから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0553",
+  "kind": "dialog",
+  "first": 1169,
+  "last": 1169,
+  "speaker": "霧島",
+  "text": "ありがとうございますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0554",
+  "kind": "dialog",
+  "first": 1170,
+  "last": 1170,
+  "speaker": "本郷",
+  "text": "あははッ。それじゃ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0555",
+  "kind": "dialog",
+  "first": 1173,
+  "last": 1174,
+  "speaker": "霧島",
+  "text": "はいッ、本郷さんも\n頑張って下さい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0556",
+  "kind": "dialog",
+  "first": 1178,
+  "last": 1178,
+  "speaker": "霧島",
+  "text": "それじゃ、僕も戻ろ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0557",
+  "kind": "dialog",
+  "first": 1179,
+  "last": 1179,
+  "speaker": "少年の声",
+  "text": "おいッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0558",
+  "kind": "dialog",
+  "first": 1180,
+  "last": 1180,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0559",
+  "kind": "dialog",
+  "first": 1181,
+  "last": 1181,
+  "speaker": "少年の声",
+  "text": "おいッ、諸羽―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0560",
+  "kind": "dialog",
+  "first": 1182,
+  "last": 1182,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0561",
+  "kind": "dialog",
+  "first": 1183,
+  "last": 1183,
+  "speaker": "少年の声",
+  "text": "こっちだよ、こっちッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0562",
+  "kind": "dialog",
+  "first": 1184,
+  "last": 1184,
+  "speaker": "霧島",
+  "text": "・・・あッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0563",
+  "kind": "dialog",
+  "first": 1188,
+  "last": 1188,
+  "speaker": "京一",
+  "text": "よォ、やってるな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0564",
+  "kind": "dialog",
+  "first": 1189,
+  "last": 1190,
+  "speaker": "霧島",
+  "text": "京一先輩ッ！！\n来てくれたんですねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0565",
+  "kind": "dialog",
+  "first": 1192,
+  "last": 1192,
+  "speaker": "京一",
+  "text": "しッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0566",
+  "kind": "dialog",
+  "first": 1193,
+  "last": 1194,
+  "speaker": "京一",
+  "text": "（バカ野郎ッ―――、\n声がでけェよッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0567",
+  "kind": "dialog",
+  "first": 1195,
+  "last": 1195,
+  "speaker": "霧島",
+  "text": "（すッ、すいません）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0568",
+  "kind": "dialog",
+  "first": 1196,
+  "last": 1196,
+  "speaker": "霧島",
+  "text": "（でも、何で小声なんですか？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0569",
+  "kind": "dialog",
+  "first": 1197,
+  "last": 1198,
+  "speaker": "京一",
+  "text": "（そりゃ、¦コスモ«あいつら»に見つから\nねェように―――）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0570",
+  "kind": "dialog",
+  "first": 1199,
+  "last": 1199,
+  "speaker": "京一",
+  "text": "（いや、別に何でもねェ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0571",
+  "kind": "dialog",
+  "first": 1200,
+  "last": 1200,
+  "speaker": "霧島",
+  "text": "（・・・・・・？）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0572",
+  "kind": "dialog",
+  "first": 1202,
+  "last": 1203,
+  "speaker": "京一",
+  "text": "それよりも、具合は\nどうなんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0573",
+  "kind": "dialog",
+  "first": 1204,
+  "last": 1205,
+  "speaker": "霧島",
+  "text": "あッ、はい。順調です。\nあと少しで―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0574",
+  "kind": "dialog",
+  "first": 1207,
+  "last": 1208,
+  "speaker": "京一",
+  "text": "じゃなくて、お前の具合だよ、\nお前のッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0575",
+  "kind": "dialog",
+  "first": 1209,
+  "last": 1210,
+  "speaker": "霧島",
+  "text": "僕の・・・ですか？\n僕は、平気ですが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0576",
+  "kind": "dialog",
+  "first": 1212,
+  "last": 1213,
+  "speaker": "京一",
+  "text": "お前・・・俺の¦瞳«め»を\n誤魔化せると思ってるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0577",
+  "kind": "dialog",
+  "first": 1214,
+  "last": 1214,
+  "speaker": "京一",
+  "text": "体調が、良くねェんだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0578",
+  "kind": "dialog",
+  "first": 1215,
+  "last": 1216,
+  "speaker": "京一",
+  "text": "今日、アン子んトコで会った時から\n氣が弱まってたからな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0579",
+  "kind": "dialog",
+  "first": 1217,
+  "last": 1218,
+  "speaker": "京一",
+  "text": "張り切るのもいいが、\n無理はしねェこった、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0580",
+  "kind": "dialog",
+  "first": 1219,
+  "last": 1219,
+  "speaker": "京一",
+  "text": "ほら、こいつでも飲め。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0581",
+  "kind": "dialog",
+  "first": 1221,
+  "last": 1221,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0582",
+  "kind": "dialog",
+  "first": 1222,
+  "last": 1222,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0583",
+  "kind": "dialog",
+  "first": 1223,
+  "last": 1223,
+  "speaker": "京一",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0584",
+  "kind": "dialog",
+  "first": 1224,
+  "last": 1224,
+  "speaker": "霧島",
+  "text": "京一先輩・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0585",
+  "kind": "dialog",
+  "first": 1225,
+  "last": 1225,
+  "speaker": "京一",
+  "text": "ん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0586",
+  "kind": "dialog",
+  "first": 1226,
+  "last": 1226,
+  "speaker": "霧島",
+  "text": "先輩は、やっぱり凄いですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0587",
+  "kind": "dialog",
+  "first": 1228,
+  "last": 1228,
+  "speaker": "京一",
+  "text": "しッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0588",
+  "kind": "dialog",
+  "first": 1229,
+  "last": 1229,
+  "speaker": "京一",
+  "text": "（声がでけェッ）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0589",
+  "kind": "dialog",
+  "first": 1230,
+  "last": 1230,
+  "speaker": "霧島",
+  "text": "先輩ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0590",
+  "kind": "dialog",
+  "first": 1232,
+  "last": 1232,
+  "speaker": "京一",
+  "text": "おッ、おわッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0591",
+  "kind": "dialog",
+  "first": 1233,
+  "last": 1234,
+  "speaker": "京一",
+  "text": "ばッ、バカ野郎ッ！！\n抱きつくなッ、諸羽―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0592",
+  "kind": "dialog",
+  "first": 1235,
+  "last": 1236,
+  "speaker": "霧島",
+  "text": "さすが、僕が\n尊敬する先輩ですッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0593",
+  "kind": "dialog",
+  "first": 1237,
+  "last": 1237,
+  "speaker": "京一",
+  "text": "はッ、離れろッ、諸羽ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0594",
+  "kind": "dialog",
+  "first": 1241,
+  "last": 1241,
+  "speaker": "劉",
+  "text": "何やってんや？ふたりとも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0595",
+  "kind": "dialog",
+  "first": 1242,
+  "last": 1242,
+  "speaker": "京一",
+  "text": "げッ、劉ッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0596",
+  "kind": "dialog",
+  "first": 1247,
+  "last": 1248,
+  "speaker": "アラン",
+  "text": "ＨＡＨＡＨＡＨＡッ！！\nいつ来たネ、キョーチッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0597",
+  "kind": "dialog",
+  "first": 1249,
+  "last": 1249,
+  "speaker": "京一",
+  "text": "アッ、アランッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0598",
+  "kind": "dialog",
+  "first": 1252,
+  "last": 1253,
+  "speaker": "劉",
+  "text": "手伝いに来てくれたんか？\n助かったわ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0599",
+  "kind": "dialog",
+  "first": 1254,
+  "last": 1254,
+  "speaker": "京一",
+  "text": "いッ、いや、俺は―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0600",
+  "kind": "dialog",
+  "first": 1257,
+  "last": 1258,
+  "speaker": "アラン",
+  "text": "ＯＨッ！！\nサンクス、キョーチッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0601",
+  "kind": "dialog",
+  "first": 1261,
+  "last": 1262,
+  "speaker": "京一",
+  "text": "だから、違うって\nいってんだろッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0602",
+  "kind": "dialog",
+  "first": 1263,
+  "last": 1264,
+  "speaker": "京一",
+  "text": "それに、俺はキョーチ\nじゃねェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0603",
+  "kind": "dialog",
+  "first": 1265,
+  "last": 1265,
+  "speaker": "京一",
+  "text": "キョ・ウ・イ・チだッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0604",
+  "kind": "dialog",
+  "first": 1266,
+  "last": 1266,
+  "speaker": "京一",
+  "text": "キョ・ウ・イ・チ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0605",
+  "kind": "dialog",
+  "first": 1269,
+  "last": 1270,
+  "speaker": "アラン",
+  "text": "ＯＨッ、ソンナに怒ると身体に\n良くないネ、キョーチ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0606",
+  "kind": "dialog",
+  "first": 1271,
+  "last": 1271,
+  "speaker": "京一",
+  "text": "てめェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0607",
+  "kind": "dialog",
+  "first": 1272,
+  "last": 1272,
+  "speaker": "男の声",
+  "text": "おッ？蓬莱寺じゃないか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0608",
+  "kind": "dialog",
+  "first": 1273,
+  "last": 1273,
+  "speaker": "京一",
+  "text": "うッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0609",
+  "kind": "dialog",
+  "first": 1277,
+  "last": 1278,
+  "speaker": "紫暮",
+  "text": "押忍ッ！！\n遅いぞ、蓬莱寺ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0610",
+  "kind": "dialog",
+  "first": 1279,
+  "last": 1280,
+  "speaker": "紫暮",
+  "text": "手伝いに来るなら、\nもっと早く来んかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0611",
+  "kind": "dialog",
+  "first": 1281,
+  "last": 1282,
+  "speaker": "京一",
+  "text": "別に、俺は手伝いに\n来た訳じゃ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0612",
+  "kind": "dialog",
+  "first": 1284,
+  "last": 1284,
+  "speaker": "男の声",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0613",
+  "kind": "dialog",
+  "first": 1287,
+  "last": 1287,
+  "speaker": "醍醐",
+  "text": "見つかってしまったな、京一。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0614",
+  "kind": "dialog",
+  "first": 1288,
+  "last": 1288,
+  "speaker": "京一",
+  "text": "醍醐―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0615",
+  "kind": "dialog",
+  "first": 1289,
+  "last": 1290,
+  "speaker": "醍醐",
+  "text": "あきらめろ。\nもう、逃げられんぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0616",
+  "kind": "dialog",
+  "first": 1293,
+  "last": 1293,
+  "speaker": "京一",
+  "text": "くそォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0617",
+  "kind": "dialog",
+  "first": 1297,
+  "last": 1297,
+  "speaker": "本郷の声",
+  "text": "ホワイト―――ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0618",
+  "kind": "dialog",
+  "first": 1298,
+  "last": 1298,
+  "speaker": "本郷の声",
+  "text": "ホワイトッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0619",
+  "kind": "dialog",
+  "first": 1299,
+  "last": 1300,
+  "speaker": "霧島",
+  "text": "あッ、本郷さん―――、\nどうしたんですか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0620",
+  "kind": "dialog",
+  "first": 1302,
+  "last": 1302,
+  "speaker": "本郷",
+  "text": "ここにいたのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0621",
+  "kind": "dialog",
+  "first": 1303,
+  "last": 1304,
+  "speaker": "本郷",
+  "text": "そこの¦社務所«しゃむしょ»に\n電話が来てるわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0622",
+  "kind": "dialog",
+  "first": 1305,
+  "last": 1305,
+  "speaker": "霧島",
+  "text": "僕に？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0623",
+  "kind": "dialog",
+  "first": 1306,
+  "last": 1307,
+  "speaker": "本郷",
+  "text": "うふふふッ。\n出れば、わかるわよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0624",
+  "kind": "dialog",
+  "first": 1308,
+  "last": 1308,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0625",
+  "kind": "dialog",
+  "first": 1309,
+  "last": 1310,
+  "speaker": "本郷",
+  "text": "さやかちゃんよ、\nさ・や・かちゃんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0626",
+  "kind": "dialog",
+  "first": 1311,
+  "last": 1311,
+  "speaker": "京一・紫暮",
+  "text": "さやかちゃんだとォ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0627",
+  "kind": "dialog",
+  "first": 1312,
+  "last": 1313,
+  "speaker": "霧島",
+  "text": "あれ、どうしたんだろう。\nもう、撮影が終わったのかな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0628",
+  "kind": "dialog",
+  "first": 1314,
+  "last": 1315,
+  "speaker": "本郷",
+  "text": "ほら、ホワイト。\n急いで急いで。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0629",
+  "kind": "dialog",
+  "first": 1316,
+  "last": 1316,
+  "speaker": "霧島",
+  "text": "はッ、はいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0630",
+  "kind": "caption",
+  "first": 1323,
+  "last": 1323,
+  "speaker": null,
+  "text": "花園神社｜｜｜社務所内",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0631",
+  "kind": "dialog",
+  "first": 1325,
+  "last": 1325,
+  "speaker": "霧島",
+  "text": "もしもし？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0632",
+  "kind": "dialog",
+  "first": 1326,
+  "last": 1326,
+  "speaker": "霧島",
+  "text": "もしもし、さやかちゃん？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0633",
+  "kind": "dialog",
+  "first": 1328,
+  "last": 1328,
+  "speaker": "電話の声",
+  "text": "「・・・もしもし」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0634",
+  "kind": "dialog",
+  "first": 1329,
+  "last": 1330,
+  "speaker": "霧島",
+  "text": "あれ、撮影は？\n今、どこにいるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0635",
+  "kind": "dialog",
+  "first": 1331,
+  "last": 1332,
+  "speaker": "舞園の声",
+  "text": "「・・・・・・。\n撮影は終わったわ」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0636",
+  "kind": "dialog",
+  "first": 1333,
+  "last": 1333,
+  "speaker": "舞園の声",
+  "text": "「・・・今は、新宿」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0637",
+  "kind": "dialog",
+  "first": 1334,
+  "last": 1334,
+  "speaker": "舞園の声",
+  "text": "「新宿中央公園にいるの」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0638",
+  "kind": "dialog",
+  "first": 1335,
+  "last": 1335,
+  "speaker": "舞園の声",
+  "text": "「どう、そっちは・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0639",
+  "kind": "dialog",
+  "first": 1336,
+  "last": 1337,
+  "speaker": "霧島",
+  "text": "うッ、うん。\n順調だけど―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0640",
+  "kind": "dialog",
+  "first": 1338,
+  "last": 1339,
+  "speaker": "霧島",
+  "text": "どうしたの、さやかちゃん。\nなんだか、声が暗いよ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0641",
+  "kind": "dialog",
+  "first": 1340,
+  "last": 1340,
+  "speaker": "舞園の声",
+  "text": "「・・・そう？」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0642",
+  "kind": "dialog",
+  "first": 1341,
+  "last": 1341,
+  "speaker": "霧島",
+  "text": "うん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0643",
+  "kind": "dialog",
+  "first": 1342,
+  "last": 1343,
+  "speaker": "霧島",
+  "text": "仕事でイヤな事でも\n・・・あったの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0644",
+  "kind": "dialog",
+  "first": 1344,
+  "last": 1345,
+  "speaker": "舞園の声",
+  "text": "「イヤな事・・・？\nううん、別に・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0645",
+  "kind": "dialog",
+  "first": 1346,
+  "last": 1346,
+  "speaker": "舞園の声",
+  "text": "「・・・・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0646",
+  "kind": "dialog",
+  "first": 1347,
+  "last": 1347,
+  "speaker": "霧島",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0647",
+  "kind": "dialog",
+  "first": 1348,
+  "last": 1349,
+  "speaker": "舞園の声",
+  "text": "「・・・ホントは、撮影が\nうまくいかなかったの」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0648",
+  "kind": "dialog",
+  "first": 1350,
+  "last": 1351,
+  "speaker": "霧島",
+  "text": "・・・え？\nそうなんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0649",
+  "kind": "dialog",
+  "first": 1352,
+  "last": 1353,
+  "speaker": "霧島",
+  "text": "（さやかちゃんが不調なんて、\n珍しいなァ・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0650",
+  "kind": "dialog",
+  "first": 1354,
+  "last": 1355,
+  "speaker": "舞園の声",
+  "text": "「霧島くん・・・、\nあのね―――」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0651",
+  "kind": "dialog",
+  "first": 1356,
+  "last": 1356,
+  "speaker": "霧島",
+  "text": "えッ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0652",
+  "kind": "dialog",
+  "first": 1357,
+  "last": 1358,
+  "speaker": "舞園の声",
+  "text": "「・・・ううん、\nなんでもない」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0653",
+  "kind": "dialog",
+  "first": 1359,
+  "last": 1359,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0654",
+  "kind": "dialog",
+  "first": 1360,
+  "last": 1360,
+  "speaker": "霧島",
+  "text": "そっちに迎えに行こうか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0655",
+  "kind": "dialog",
+  "first": 1361,
+  "last": 1361,
+  "speaker": "舞園の声",
+  "text": "「・・・・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0656",
+  "kind": "dialog",
+  "first": 1362,
+  "last": 1363,
+  "speaker": "霧島",
+  "text": "（様子がおかしいなァ。\nさやかちゃんらしくない）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0657",
+  "kind": "dialog",
+  "first": 1364,
+  "last": 1364,
+  "speaker": "霧島",
+  "text": "（どうしたんだろう・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0658",
+  "kind": "dialog",
+  "first": 1365,
+  "last": 1365,
+  "speaker": "舞園の声",
+  "text": "「・・・・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0659",
+  "kind": "dialog",
+  "first": 1366,
+  "last": 1367,
+  "speaker": "霧島",
+  "text": "・・・さやかちゃん、\n僕、今からそっちに行くよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0660",
+  "kind": "dialog",
+  "first": 1368,
+  "last": 1369,
+  "speaker": "舞園の声",
+  "text": "「・・・うん。\n待ってる」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0661",
+  "kind": "dialog",
+  "first": 1370,
+  "last": 1370,
+  "speaker": "霧島",
+  "text": "（逢って、話を聞こう）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0662",
+  "kind": "dialog",
+  "first": 1371,
+  "last": 1372,
+  "speaker": "霧島",
+  "text": "（落ち込んでるなら、\n放っておけない・・・）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0663",
+  "kind": "dialog",
+  "first": 1373,
+  "last": 1374,
+  "speaker": "霧島",
+  "text": "今、新宿中央公園だね？\nすぐに行くから・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0664",
+  "kind": "dialog",
+  "first": 1375,
+  "last": 1376,
+  "speaker": "舞園の声",
+  "text": "「うん。\nありがとう・・・」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0665",
+  "kind": "dialog",
+  "first": 1377,
+  "last": 1377,
+  "speaker": "霧島",
+  "text": "中央公園のどの辺にいるの？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0666",
+  "kind": "dialog",
+  "first": 1378,
+  "last": 1379,
+  "speaker": "舞園の声",
+  "text": "「前に一緒に来た時に通った\n桜の―――ッ！？」",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   7
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0667",
+  "kind": "dialog",
+  "first": 1382,
+  "last": 1382,
+  "speaker": "舞園の声",
+  "text": "「いやッ・・・なにッ！？」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0668",
+  "kind": "dialog",
+  "first": 1384,
+  "last": 1384,
+  "speaker": "霧島",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0669",
+  "kind": "dialog",
+  "first": 1385,
+  "last": 1385,
+  "speaker": "舞園の声",
+  "text": "「やッ、やめてッ！！」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0670",
+  "kind": "dialog",
+  "first": 1386,
+  "last": 1386,
+  "speaker": "霧島",
+  "text": "どうしたの、さやかちゃんッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0671",
+  "kind": "dialog",
+  "first": 1388,
+  "last": 1388,
+  "speaker": "舞園の声",
+  "text": "「きッ、きゃあァァッッ！！」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0672",
+  "kind": "dialog",
+  "first": 1389,
+  "last": 1390,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！\nさやかちゃん―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0673",
+  "kind": "dialog",
+  "first": 1391,
+  "last": 1391,
+  "speaker": "舞園の声",
+  "text": "「――――――」",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0674",
+  "kind": "dialog",
+  "first": 1392,
+  "last": 1392,
+  "speaker": "霧島",
+  "text": "さやかちゃん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0675",
+  "kind": "dialog",
+  "first": 1401,
+  "last": 1401,
+  "speaker": "京一",
+  "text": "どうした、諸羽。血相変えて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0676",
+  "kind": "dialog",
+  "first": 1402,
+  "last": 1402,
+  "speaker": "霧島",
+  "text": "あッ、さやかちゃんがッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0677",
+  "kind": "dialog",
+  "first": 1404,
+  "last": 1405,
+  "speaker": "京一",
+  "text": "さやかちゃんに、\nなんかあったのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0678",
+  "kind": "dialog",
+  "first": 1406,
+  "last": 1407,
+  "speaker": "霧島",
+  "text": "突然、電話が切れて・・・、\n悲鳴が―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0679",
+  "kind": "dialog",
+  "first": 1410,
+  "last": 1411,
+  "speaker": "紫暮",
+  "text": "悲鳴だとッ！？\n場所は聞いたのかッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0680",
+  "kind": "dialog",
+  "first": 1412,
+  "last": 1413,
+  "speaker": "霧島",
+  "text": "中央公園ですッ。\n僕、ちょっと行ってみますッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0681",
+  "kind": "dialog",
+  "first": 1415,
+  "last": 1415,
+  "speaker": "紫暮",
+  "text": "待て、霧島ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0682",
+  "kind": "dialog",
+  "first": 1416,
+  "last": 1416,
+  "speaker": "霧島",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0683",
+  "kind": "dialog",
+  "first": 1418,
+  "last": 1419,
+  "speaker": "紫暮",
+  "text": "その・・・ひとりじゃ危険だッ。\n俺も行こうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0684",
+  "kind": "dialog",
+  "first": 1420,
+  "last": 1421,
+  "speaker": "霧島",
+  "text": "あッ、すいません。\n心配して頂いて。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0685",
+  "kind": "dialog",
+  "first": 1422,
+  "last": 1422,
+  "speaker": "紫暮",
+  "text": "うッ、うむ・・・いや。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0686",
+  "kind": "dialog",
+  "first": 1423,
+  "last": 1424,
+  "speaker": "霧島",
+  "text": "それじゃ行きましょう、\n紫暮さんッ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0687",
+  "kind": "dialog",
+  "first": 1427,
+  "last": 1427,
+  "speaker": "紫暮",
+  "text": "おうッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0688",
+  "kind": "dialog",
+  "first": 1429,
+  "last": 1429,
+  "speaker": "京一",
+  "text": "ちょっと待てェェェェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0689",
+  "kind": "dialog",
+  "first": 1430,
+  "last": 1430,
+  "speaker": "霧島",
+  "text": "京一先輩？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0690",
+  "kind": "dialog",
+  "first": 1432,
+  "last": 1432,
+  "speaker": "京一",
+  "text": "俺も行くぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0691",
+  "kind": "dialog",
+  "first": 1433,
+  "last": 1433,
+  "speaker": "霧島",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0692",
+  "kind": "dialog",
+  "first": 1434,
+  "last": 1435,
+  "speaker": "京一",
+  "text": "諸羽・・・。\n俺は、お前の何だ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0693",
+  "kind": "dialog",
+  "first": 1436,
+  "last": 1436,
+  "speaker": "霧島",
+  "text": "はいッ、尊敬する先輩です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0694",
+  "kind": "dialog",
+  "first": 1437,
+  "last": 1437,
+  "speaker": "京一",
+  "text": "そうだ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0695",
+  "kind": "dialog",
+  "first": 1439,
+  "last": 1440,
+  "speaker": "京一",
+  "text": "その俺が、かわいい後輩を\nひとりで行かせるような真似を",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0696",
+  "kind": "dialog",
+  "first": 1441,
+  "last": 1441,
+  "speaker": "京一",
+  "text": "するとでも思ってるのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0697",
+  "kind": "dialog",
+  "first": 1442,
+  "last": 1443,
+  "speaker": "京一",
+  "text": "困っているお前を\n見捨てておける訳ねェだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0698",
+  "kind": "dialog",
+  "first": 1444,
+  "last": 1444,
+  "speaker": "霧島",
+  "text": "京一・・・先輩。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0699",
+  "kind": "dialog",
+  "first": 1445,
+  "last": 1445,
+  "speaker": "霧島",
+  "text": "僕・・・僕・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0700",
+  "kind": "dialog",
+  "first": 1447,
+  "last": 1447,
+  "speaker": "京一",
+  "text": "いいって事よ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0701",
+  "kind": "dialog",
+  "first": 1449,
+  "last": 1450,
+  "speaker": "京一",
+  "text": "よしッ、それじゃ、\nさやかちゃんを救けに行くぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0702",
+  "kind": "dialog",
+  "first": 1451,
+  "last": 1451,
+  "speaker": "霧島",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0703",
+  "kind": "caption",
+  "first": 1459,
+  "last": 1459,
+  "speaker": null,
+  "text": "新宿区｜｜｜中央公園",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0704",
+  "kind": "dialog",
+  "first": 1460,
+  "last": 1461,
+  "speaker": "舞園",
+  "text": "いい加減に、\n離してくださいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0705",
+  "kind": "dialog",
+  "first": 1462,
+  "last": 1463,
+  "speaker": "男Ａ",
+  "text": "うへへへ、\n怒った声も可愛いねえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0706",
+  "kind": "dialog",
+  "first": 1465,
+  "last": 1466,
+  "speaker": "舞園",
+  "text": "―――いやッ！！どうして、\nこんなコトするんですかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0707",
+  "kind": "dialog",
+  "first": 1467,
+  "last": 1468,
+  "speaker": "男Ｂ",
+  "text": "それは・・・、\n君を護るためだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0708",
+  "kind": "dialog",
+  "first": 1477,
+  "last": 1477,
+  "speaker": "舞園",
+  "text": "きゃあァァァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0709",
+  "kind": "dialog",
+  "first": 1480,
+  "last": 1481,
+  "speaker": "男Ｂ",
+  "text": "あァ～、いい声だね、\nさやかちゃん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0710",
+  "kind": "dialog",
+  "first": 1482,
+  "last": 1483,
+  "speaker": "中年の男",
+  "text": "これこれ、あまり手荒な真似を\nするものではありませんよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0711",
+  "kind": "dialog",
+  "first": 1484,
+  "last": 1484,
+  "speaker": "男Ｂ",
+  "text": "はい、教祖様。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0712",
+  "kind": "dialog",
+  "first": 1485,
+  "last": 1485,
+  "speaker": "教祖",
+  "text": "ほっほっほっ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0713",
+  "kind": "dialog",
+  "first": 1486,
+  "last": 1486,
+  "speaker": "舞園",
+  "text": "あなたたち、いったい―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0714",
+  "kind": "dialog",
+  "first": 1487,
+  "last": 1488,
+  "speaker": "教祖",
+  "text": "我々は、¦貴女«あなた»の唄声を\n保護するための団体です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0715",
+  "kind": "dialog",
+  "first": 1489,
+  "last": 1489,
+  "speaker": "舞園",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0716",
+  "kind": "dialog",
+  "first": 1490,
+  "last": 1490,
+  "speaker": "教祖",
+  "text": "貴女の唄声は美しい―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0717",
+  "kind": "dialog",
+  "first": 1491,
+  "last": 1491,
+  "speaker": "教祖",
+  "text": "鳥のさえずりよりも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0718",
+  "kind": "dialog",
+  "first": 1492,
+  "last": 1492,
+  "speaker": "教祖",
+  "text": "樹々のざわめきよりも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0719",
+  "kind": "dialog",
+  "first": 1493,
+  "last": 1493,
+  "speaker": "舞園",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0720",
+  "kind": "dialog",
+  "first": 1494,
+  "last": 1495,
+  "speaker": "教祖",
+  "text": "貴女の唄声は、\n永遠であるべきなのです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0721",
+  "kind": "dialog",
+  "first": 1496,
+  "last": 1496,
+  "speaker": "舞園",
+  "text": "永遠・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0722",
+  "kind": "dialog",
+  "first": 1497,
+  "last": 1497,
+  "speaker": "教祖",
+  "text": "そうです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0723",
+  "kind": "dialog",
+  "first": 1498,
+  "last": 1499,
+  "speaker": "教祖",
+  "text": "俗人どもに汚されず、\n天上の唄声として―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0724",
+  "kind": "dialog",
+  "first": 1500,
+  "last": 1500,
+  "speaker": "舞園",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0725",
+  "kind": "dialog",
+  "first": 1501,
+  "last": 1501,
+  "speaker": "教祖",
+  "text": "貴女は召されるのです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0726",
+  "kind": "dialog",
+  "first": 1502,
+  "last": 1503,
+  "speaker": "教祖",
+  "text": "そうすれば、貴女の唄は\n永遠に美しいまま残る。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0727",
+  "kind": "dialog",
+  "first": 1504,
+  "last": 1505,
+  "speaker": "舞園",
+  "text": "やッ、やめてッ、\n離して下さいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0728",
+  "kind": "dialog",
+  "first": 1506,
+  "last": 1507,
+  "speaker": "教祖",
+  "text": "安心して下さい。\n我らも共に逝きますから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0729",
+  "kind": "dialog",
+  "first": 1508,
+  "last": 1509,
+  "speaker": "教祖",
+  "text": "さァ―――最期の唄を\n奏でてください。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0730",
+  "kind": "dialog",
+  "first": 1510,
+  "last": 1511,
+  "speaker": "教祖",
+  "text": "若く清らかな―――\n純真な姿をしている内に。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0731",
+  "kind": "dialog",
+  "first": 1512,
+  "last": 1513,
+  "speaker": "教祖",
+  "text": "我らを魅了した、\n天使のように澄んだ声で。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0732",
+  "kind": "dialog",
+  "first": 1516,
+  "last": 1517,
+  "speaker": "舞園",
+  "text": "いやァァァッ！！\n誰か、助けて―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0733",
+  "kind": "dialog",
+  "first": 1518,
+  "last": 1518,
+  "speaker": "教祖",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0734",
+  "kind": "dialog",
+  "first": 1519,
+  "last": 1520,
+  "speaker": "舞園",
+  "text": "助けてッ！！\n霧島く――んッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0735",
+  "kind": "dialog",
+  "first": 1522,
+  "last": 1522,
+  "speaker": "少年の声",
+  "text": "そこまでだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0736",
+  "kind": "dialog",
+  "first": 1524,
+  "last": 1524,
+  "speaker": "教祖",
+  "text": "ん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0737",
+  "kind": "dialog",
+  "first": 1525,
+  "last": 1525,
+  "speaker": "少年の声",
+  "text": "今すぐ、その手を放せッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0738",
+  "kind": "dialog",
+  "first": 1526,
+  "last": 1526,
+  "speaker": "舞園",
+  "text": "霧島く―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0739",
+  "kind": "dialog",
+  "first": 1528,
+  "last": 1529,
+  "speaker": "京一",
+  "text": "野郎ッ！！きたねェ手で\nさやかちゃんに触りやがってッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0740",
+  "kind": "dialog",
+  "first": 1530,
+  "last": 1530,
+  "speaker": "舞園",
+  "text": "ほッ、蓬莱寺さん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0741",
+  "kind": "dialog",
+  "first": 1533,
+  "last": 1533,
+  "speaker": "京一",
+  "text": "蓬莱寺京一ッ、見・参ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0742",
+  "kind": "dialog",
+  "first": 1537,
+  "last": 1538,
+  "speaker": "紫暮",
+  "text": "さやかちゃん、少しの辛抱だッ！！\nすぐに助けるッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0743",
+  "kind": "dialog",
+  "first": 1539,
+  "last": 1539,
+  "speaker": "舞園",
+  "text": "紫暮さんも・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0744",
+  "kind": "dialog",
+  "first": 1541,
+  "last": 1541,
+  "speaker": "霧島",
+  "text": "さやかちゃんッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0745",
+  "kind": "dialog",
+  "first": 1542,
+  "last": 1543,
+  "speaker": "舞園",
+  "text": "霧島くんッ！！\n来てくれたのね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0746",
+  "kind": "dialog",
+  "first": 1544,
+  "last": 1544,
+  "speaker": "霧島",
+  "text": "うんッ、当たり前じゃないかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0747",
+  "kind": "dialog",
+  "first": 1545,
+  "last": 1545,
+  "speaker": "舞園",
+  "text": "霧島くん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0748",
+  "kind": "dialog",
+  "first": 1547,
+  "last": 1548,
+  "speaker": "京一",
+  "text": "よしッ、紫暮ッ。\nお前は、あいつらを頼むッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0749",
+  "kind": "dialog",
+  "first": 1549,
+  "last": 1550,
+  "speaker": "京一",
+  "text": "その隙に、俺はさやかちゃんを\n救け出すッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0750",
+  "kind": "dialog",
+  "first": 1553,
+  "last": 1553,
+  "speaker": "紫暮",
+  "text": "ちょっと待てッ、蓬莱寺ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0751",
+  "kind": "dialog",
+  "first": 1554,
+  "last": 1554,
+  "speaker": "京一",
+  "text": "ん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0752",
+  "kind": "dialog",
+  "first": 1557,
+  "last": 1558,
+  "speaker": "紫暮",
+  "text": "お前の方が、木刀をもっている分、\n闘いには有利だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0753",
+  "kind": "dialog",
+  "first": 1559,
+  "last": 1560,
+  "speaker": "紫暮",
+  "text": "お前が闘っている間に、俺の\n《¦二重存在«ト゛ッへ゜ルケ゛ンカ゛ー»》で―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0754",
+  "kind": "dialog",
+  "first": 1563,
+  "last": 1563,
+  "speaker": "京一",
+  "text": "お前の方が、¦力«ハ゜ワー»あんだろがッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0755",
+  "kind": "dialog",
+  "first": 1566,
+  "last": 1566,
+  "speaker": "紫暮",
+  "text": "お前の方が、素早いだろ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0756",
+  "kind": "dialog",
+  "first": 1568,
+  "last": 1568,
+  "speaker": "京一",
+  "text": "お前の方が―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0757",
+  "kind": "dialog",
+  "first": 1569,
+  "last": 1569,
+  "speaker": "紫暮",
+  "text": "いや、お前の方が―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0758",
+  "kind": "dialog",
+  "first": 1571,
+  "last": 1572,
+  "speaker": "少年の声",
+  "text": "やれやれ・・・心配して\n来てみたら、案の定や。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   6
+  ],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0759",
+  "kind": "dialog",
+  "first": 1573,
+  "last": 1573,
+  "speaker": "霧島",
+  "text": "あッ、劉さん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0760",
+  "kind": "dialog",
+  "first": 1576,
+  "last": 1576,
+  "speaker": "劉",
+  "text": "あのふたりは、放っとこ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0761",
+  "kind": "dialog",
+  "first": 1578,
+  "last": 1578,
+  "speaker": "劉",
+  "text": "はよ、舞園はんを救けんと。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0762",
+  "kind": "dialog",
+  "first": 1579,
+  "last": 1579,
+  "speaker": "霧島",
+  "text": "はいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S32_1-0763",
+  "kind": "dialog",
+  "first": 1581,
+  "last": 1582,
+  "speaker": "劉",
+  "text": "よっしゃッ、ええ返事や。\nほな、いくでーッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   3
+  ],
+  "code": ""
+ }
+]

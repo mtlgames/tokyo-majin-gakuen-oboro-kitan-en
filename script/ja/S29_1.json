@@ -1,0 +1,3856 @@
+[
+ {
+  "id": "S29_1-0001",
+  "kind": "caption",
+  "first": 1,
+  "last": 1,
+  "speaker": null,
+  "text": "浜離宮｜｜｜邸内",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0002",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "村雨",
+  "text": "¦御門«みかと゛»ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0003",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "村雨",
+  "text": "御門ッ、いるか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0004",
+  "kind": "dialog",
+  "first": 10,
+  "last": 11,
+  "speaker": "御門",
+  "text": "何ですか、¦村雨«むらさめ»、\n¦騒々«そうそ゛う»しいですよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0005",
+  "kind": "dialog",
+  "first": 14,
+  "last": 14,
+  "speaker": "村雨",
+  "text": "何だ、いたのかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0006",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "御門",
+  "text": "ふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0007",
+  "kind": "dialog",
+  "first": 16,
+  "last": 17,
+  "speaker": "御門",
+  "text": "そろそろ来る頃だと\n思ってましたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0008",
+  "kind": "dialog",
+  "first": 20,
+  "last": 20,
+  "speaker": "村雨",
+  "text": "はァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0009",
+  "kind": "dialog",
+  "first": 21,
+  "last": 21,
+  "speaker": "御門",
+  "text": "いえ、こちらの話です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0010",
+  "kind": "dialog",
+  "first": 23,
+  "last": 24,
+  "speaker": "村雨",
+  "text": "・・・まァ、いいや。それより、\nいるなら返事ぐらいしろよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0011",
+  "kind": "dialog",
+  "first": 25,
+  "last": 26,
+  "speaker": "村雨",
+  "text": "ったく、相変わらず\n¦陰気«いんき»臭ェ奴だぜ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0012",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "芙蓉",
+  "text": "¦控«ひか»えなさい、¦村雨«むらさめ»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0013",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "芙蓉",
+  "text": "¦晴明«はるあき»様を¦侮辱«ふ゛し゛ょく»するような言動は\n許しませんよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0014",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "村雨",
+  "text": "へッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0015",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "芙蓉",
+  "text": "お前ごときが晴明様の\n¦御前«こ゛せ゛ん»に立つ事自体、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0016",
+  "kind": "dialog",
+  "first": 36,
+  "last": 37,
+  "speaker": "芙蓉",
+  "text": "本来なら、許される事では\nないのですから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0017",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "村雨",
+  "text": "嫌だねェ、ふた¦言«こと»目には\n晴明様、晴明様ってよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0018",
+  "kind": "dialog",
+  "first": 43,
+  "last": 44,
+  "speaker": "村雨",
+  "text": "そんなに御門の¦具«・»¦合«・»がいいかい、\n¦芙蓉«ふよう»¦ち«・»¦ゃ«・»¦ん«・»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0019",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "村雨",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0020",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "芙蓉",
+  "text": "無礼者・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0021",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "村雨",
+  "text": "てめェ、この¦女«アマ»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0022",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "芙蓉",
+  "text": "ほォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0023",
+  "kind": "dialog",
+  "first": 58,
+  "last": 59,
+  "speaker": "芙蓉",
+  "text": "お前のような¦下賎«け゛せん»な者でも\n腹は立ちますか・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0024",
+  "kind": "dialog",
+  "first": 60,
+  "last": 61,
+  "speaker": "芙蓉",
+  "text": "晴明様を侮辱した¦報«むく»いです。\n以後、気をつけなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0025",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "村雨",
+  "text": "ふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0026",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "村雨",
+  "text": "表へ出な。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0027",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0028",
+  "kind": "dialog",
+  "first": 73,
+  "last": 74,
+  "speaker": "村雨",
+  "text": "男に対する礼儀ってもんを\nたっぷりと教えてやるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0029",
+  "kind": "dialog",
+  "first": 75,
+  "last": 75,
+  "speaker": "芙蓉",
+  "text": "ふッ、愚かな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0030",
+  "kind": "dialog",
+  "first": 79,
+  "last": 79,
+  "speaker": "芙蓉",
+  "text": "晴明様―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0031",
+  "kind": "dialog",
+  "first": 80,
+  "last": 81,
+  "speaker": "芙蓉",
+  "text": "すぐ済みます故、\n今¦暫«しは゛ら»く御待ち下さい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0032",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "芙蓉",
+  "text": "この芙蓉―――、\n十二¦神将«し゛んしょう»の名に¦賭«か»けて",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0033",
+  "kind": "dialog",
+  "first": 86,
+  "last": 87,
+  "speaker": "芙蓉",
+  "text": "この者に、非礼の数々を\n詫びさせてごらんにいれます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0034",
+  "kind": "dialog",
+  "first": 94,
+  "last": 94,
+  "speaker": "御門",
+  "text": "フッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0035",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "芙蓉",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0036",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "御門",
+  "text": "フフフッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0037",
+  "kind": "dialog",
+  "first": 97,
+  "last": 97,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0038",
+  "kind": "dialog",
+  "first": 98,
+  "last": 98,
+  "speaker": "御門",
+  "text": "フフフフッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0039",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "村雨",
+  "text": "なッ、何が¦嘲笑«おかし»いんだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0040",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0041",
+  "kind": "dialog",
+  "first": 103,
+  "last": 104,
+  "speaker": "御門",
+  "text": "本当にふたりとも\n仲が良いですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0042",
+  "kind": "dialog",
+  "first": 105,
+  "last": 106,
+  "speaker": "村雨",
+  "text": "お前なァ、今の状況をどう取れば\nそういう結論にいくんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0043",
+  "kind": "dialog",
+  "first": 108,
+  "last": 108,
+  "speaker": "御門",
+  "text": "おや、違いましたか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0044",
+  "kind": "dialog",
+  "first": 111,
+  "last": 111,
+  "speaker": "村雨",
+  "text": "当たり前だろがッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0045",
+  "kind": "dialog",
+  "first": 114,
+  "last": 115,
+  "speaker": "芙蓉",
+  "text": "晴明様・・・、わたくしとて\nこんな¦輩«やから»と一緒にされては・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0046",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "御門",
+  "text": "フフフッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0047",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "御門",
+  "text": "そうやって、村雨と話をしていると\nとても、楽しそうに見えますよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0048",
+  "kind": "dialog",
+  "first": 121,
+  "last": 122,
+  "speaker": "芙蓉",
+  "text": "おっしゃる意味が\nよくわかりませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0049",
+  "kind": "dialog",
+  "first": 124,
+  "last": 124,
+  "speaker": "御門",
+  "text": "仲が良い―――という事です。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0050",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "村雨",
+  "text": "なッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0051",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "芙蓉",
+  "text": "晴明様・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0052",
+  "kind": "dialog",
+  "first": 128,
+  "last": 128,
+  "speaker": "御門",
+  "text": "はははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0053",
+  "kind": "dialog",
+  "first": 131,
+  "last": 132,
+  "speaker": "村雨",
+  "text": "じょッ、冗談じゃねェ、\n誰がこんな女―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0054",
+  "kind": "dialog",
+  "first": 135,
+  "last": 135,
+  "speaker": "芙蓉",
+  "text": "誠に。お¦戯«たわむ»れが過ぎます・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0055",
+  "kind": "dialog",
+  "first": 138,
+  "last": 138,
+  "speaker": "御門",
+  "text": "仲良き事は、美しき¦哉«かな»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0056",
+  "kind": "dialog",
+  "first": 139,
+  "last": 140,
+  "speaker": "御門",
+  "text": "そんな顔をする必要も\nないでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0057",
+  "kind": "dialog",
+  "first": 143,
+  "last": 144,
+  "speaker": "村雨",
+  "text": "そッ、そういう問題じゃ\nなくてだなァ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0058",
+  "kind": "dialog",
+  "first": 147,
+  "last": 147,
+  "speaker": "御門",
+  "text": "どういう問題なのです？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0059",
+  "kind": "dialog",
+  "first": 148,
+  "last": 148,
+  "speaker": "村雨",
+  "text": "うッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0060",
+  "kind": "dialog",
+  "first": 149,
+  "last": 149,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0061",
+  "kind": "dialog",
+  "first": 150,
+  "last": 150,
+  "speaker": "村雨",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0062",
+  "kind": "dialog",
+  "first": 151,
+  "last": 151,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0063",
+  "kind": "dialog",
+  "first": 154,
+  "last": 154,
+  "speaker": "村雨",
+  "text": "おッ、そうそう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0064",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "村雨",
+  "text": "そういえば、\nお前に話があったんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0065",
+  "kind": "dialog",
+  "first": 159,
+  "last": 159,
+  "speaker": "御門",
+  "text": "芙蓉―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0066",
+  "kind": "dialog",
+  "first": 162,
+  "last": 162,
+  "speaker": "芙蓉",
+  "text": "何でございましょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0067",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "村雨",
+  "text": "・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0068",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "御門",
+  "text": "すぐに、¦支度«したく»なさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0069",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "芙蓉",
+  "text": "¦御意«き゛ょい»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0070",
+  "kind": "dialog",
+  "first": 168,
+  "last": 168,
+  "speaker": "村雨",
+  "text": "おッ、おい、御門・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0071",
+  "kind": "dialog",
+  "first": 169,
+  "last": 170,
+  "speaker": "御門",
+  "text": "¦秋月«あきつ゛き»様が\nお出掛けになるのでしょう？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0072",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "村雨",
+  "text": "何だ知ってんのかよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0073",
+  "kind": "dialog",
+  "first": 175,
+  "last": 176,
+  "speaker": "御門",
+  "text": "¦式神«し　き»を放って、お前が秋月様と\n話しているのを聴いていました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0074",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "村雨",
+  "text": "お前な・・・。悪趣味な奴だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0075",
+  "kind": "dialog",
+  "first": 178,
+  "last": 179,
+  "speaker": "御門",
+  "text": "お前が¦如月«きさらき゛»さんの¦処«ところ»で\n¦博奕«は゛くえき»に¦興«きょう»じたいがために",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0076",
+  "kind": "dialog",
+  "first": 180,
+  "last": 181,
+  "speaker": "御門",
+  "text": "急用だと、用件を¦偽«いつわ»って\nお¦供«とも»を断った事も・・・ね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0077",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "村雨",
+  "text": "うッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0078",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "御門",
+  "text": "わたしは、先日の¦呪禁道士«し゛ゅこ゛んと゛うし»の\n襲撃で¦綻«ほころ»んだ¦結界«けっかい»の結び目を",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0079",
+  "kind": "dialog",
+  "first": 186,
+  "last": 187,
+  "speaker": "御門",
+  "text": "修復しなければならないので、\n¦浜離宮«こ　　こ»を動けません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0080",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "村雨",
+  "text": "だッ、だってよォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0081",
+  "kind": "dialog",
+  "first": 191,
+  "last": 192,
+  "speaker": "村雨",
+  "text": "もう２週間も前から\n¦如月«ヤ　ツ»とは約束してんだぜ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0082",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "御門",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0083",
+  "kind": "dialog",
+  "first": 196,
+  "last": 196,
+  "speaker": "御門",
+  "text": "・・・まァ、良いでしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0084",
+  "kind": "dialog",
+  "first": 197,
+  "last": 198,
+  "speaker": "御門",
+  "text": "今日は、それほど長い時間、\n¦外界«そ　と»に出る訳でもなし。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0085",
+  "kind": "dialog",
+  "first": 199,
+  "last": 199,
+  "speaker": "御門",
+  "text": "芙蓉がいれば、十分でしょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0086",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "村雨",
+  "text": "へへッ、ありがてェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0087",
+  "kind": "dialog",
+  "first": 202,
+  "last": 203,
+  "speaker": "御門",
+  "text": "芙蓉。わかりましたね。\nくれぐれも頼みましたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0088",
+  "kind": "dialog",
+  "first": 207,
+  "last": 207,
+  "speaker": "芙蓉",
+  "text": "御意。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0089",
+  "kind": "caption",
+  "first": 223,
+  "last": 223,
+  "speaker": null,
+  "text": "秋月家専用車｜｜｜車中",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0090",
+  "kind": "dialog",
+  "first": 224,
+  "last": 225,
+  "speaker": "芙蓉",
+  "text": "―――個展でのセレモニーの後に\n都庁舎にて、文部大臣と昼食、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0091",
+  "kind": "dialog",
+  "first": 226,
+  "last": 227,
+  "speaker": "芙蓉",
+  "text": "１時からは、フランスより\n来日中のリチャード氏と¦会合«かいこ゛う»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0092",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "芙蓉",
+  "text": "その後は―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0093",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0094",
+  "kind": "dialog",
+  "first": 230,
+  "last": 230,
+  "speaker": "芙蓉",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0095",
+  "kind": "dialog",
+  "first": 231,
+  "last": 231,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0096",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "芙蓉",
+  "text": "どうされました、秋月様。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0097",
+  "kind": "dialog",
+  "first": 233,
+  "last": 234,
+  "speaker": "秋月",
+  "text": "う、ううん。ごめん。\n何でもない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0098",
+  "kind": "dialog",
+  "first": 235,
+  "last": 236,
+  "speaker": "芙蓉",
+  "text": "・・・お顔の色が\nすぐれませんが。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0099",
+  "kind": "dialog",
+  "first": 237,
+  "last": 238,
+  "speaker": "秋月",
+  "text": "・・・そうかな？\n大丈夫だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0100",
+  "kind": "dialog",
+  "first": 239,
+  "last": 239,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0101",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0102",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "芙蓉",
+  "text": "ちょっと、失礼致します。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0103",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "秋月",
+  "text": "あッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0104",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0105",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0106",
+  "kind": "dialog",
+  "first": 245,
+  "last": 246,
+  "speaker": "芙蓉",
+  "text": "心拍数及び代謝機能に\n異常は見受けられません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0107",
+  "kind": "dialog",
+  "first": 247,
+  "last": 247,
+  "speaker": "芙蓉",
+  "text": "気脈に多少、乱れがありますが、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0108",
+  "kind": "dialog",
+  "first": 248,
+  "last": 249,
+  "speaker": "芙蓉",
+  "text": "精神保持と生命維持に障害が\nある程でも御座いません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0109",
+  "kind": "dialog",
+  "first": 250,
+  "last": 250,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0110",
+  "kind": "dialog",
+  "first": 251,
+  "last": 252,
+  "speaker": "芙蓉",
+  "text": "少し、疲れが溜まっておられる\nのでは、ないでしょうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0111",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "秋月",
+  "text": "そうかも・・・しれないな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0112",
+  "kind": "dialog",
+  "first": 254,
+  "last": 254,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0113",
+  "kind": "dialog",
+  "first": 255,
+  "last": 255,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0114",
+  "kind": "dialog",
+  "first": 256,
+  "last": 257,
+  "speaker": "芙蓉",
+  "text": "セレモニーには、まだ少し\n時間があります。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0115",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "芙蓉",
+  "text": "外の空気を吸われると\n良いかもしれませんね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0116",
+  "kind": "dialog",
+  "first": 260,
+  "last": 260,
+  "speaker": "秋月",
+  "text": "・・・う、うん。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0117",
+  "kind": "dialog",
+  "first": 261,
+  "last": 261,
+  "speaker": "芙蓉",
+  "text": "車を停めなさい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0118",
+  "kind": "dialog",
+  "first": 262,
+  "last": 262,
+  "speaker": "運転手",
+  "text": "かしこまりました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0119",
+  "kind": "dialog",
+  "first": 273,
+  "last": 273,
+  "speaker": "芙蓉",
+  "text": "どうぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0120",
+  "kind": "dialog",
+  "first": 274,
+  "last": 274,
+  "speaker": "秋月",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0121",
+  "kind": "caption",
+  "first": 278,
+  "last": 278,
+  "speaker": null,
+  "text": "練馬区｜｜｜石神井公園",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0122",
+  "kind": "dialog",
+  "first": 280,
+  "last": 280,
+  "speaker": "秋月",
+  "text": "うーん、気持ちいいね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0123",
+  "kind": "dialog",
+  "first": 281,
+  "last": 281,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0124",
+  "kind": "dialog",
+  "first": 283,
+  "last": 283,
+  "speaker": "秋月",
+  "text": "どうしたの、芙蓉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0125",
+  "kind": "dialog",
+  "first": 286,
+  "last": 287,
+  "speaker": "芙蓉",
+  "text": "¦賊«そ゛く»が¦何処«と゛こ»に¦潜«ひそ»んでいるか\nわかりませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0126",
+  "kind": "dialog",
+  "first": 291,
+  "last": 291,
+  "speaker": "秋月",
+  "text": "ははは、芙蓉は心配性だね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0127",
+  "kind": "dialog",
+  "first": 292,
+  "last": 293,
+  "speaker": "芙蓉",
+  "text": "秋月様に何かあれば、\n晴明様が悲しまれます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0128",
+  "kind": "dialog",
+  "first": 295,
+  "last": 296,
+  "speaker": "秋月",
+  "text": "大丈夫だよ。だって、\n芙蓉が一緒なんだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0129",
+  "kind": "dialog",
+  "first": 297,
+  "last": 297,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0130",
+  "kind": "dialog",
+  "first": 298,
+  "last": 299,
+  "speaker": "秋月",
+  "text": "見てごらん。\n花が綺麗だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0131",
+  "kind": "dialog",
+  "first": 300,
+  "last": 301,
+  "speaker": "芙蓉",
+  "text": "緑は人の¦精神«こころ»を鎮静させる\n作用があります。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0132",
+  "kind": "dialog",
+  "first": 302,
+  "last": 303,
+  "speaker": "芙蓉",
+  "text": "¦治癒促進«ちゆそくしん»にも¦優«すく゛»れているという\n研究結果も出ています。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0133",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "秋月",
+  "text": "あッ、これは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0134",
+  "kind": "dialog",
+  "first": 309,
+  "last": 309,
+  "speaker": "秋月",
+  "text": "¦紫苑«しおん»・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0135",
+  "kind": "dialog",
+  "first": 310,
+  "last": 310,
+  "speaker": "秋月",
+  "text": "もう・・・、そんな時期なんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0136",
+  "kind": "dialog",
+  "first": 311,
+  "last": 311,
+  "speaker": "秋月",
+  "text": "早いな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0137",
+  "kind": "dialog",
+  "first": 312,
+  "last": 312,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0138",
+  "kind": "caption",
+  "first": 317,
+  "last": 317,
+  "speaker": null,
+  "text": "数年前｜｜｜浜離宮",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0139",
+  "kind": "dialog",
+  "first": 319,
+  "last": 319,
+  "speaker": "青年の声",
+  "text": "―――かおる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0140",
+  "kind": "dialog",
+  "first": 320,
+  "last": 320,
+  "speaker": "青年の声",
+  "text": "薫―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0141",
+  "kind": "dialog",
+  "first": 321,
+  "last": 321,
+  "speaker": "青年の声",
+  "text": "薫。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0142",
+  "kind": "dialog",
+  "first": 324,
+  "last": 324,
+  "speaker": "少女",
+  "text": "あッ、¦兄«にい»さま。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0143",
+  "kind": "dialog",
+  "first": 325,
+  "last": 326,
+  "speaker": "青年",
+  "text": "どうしたんだい？\nこんな所で。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0144",
+  "kind": "dialog",
+  "first": 327,
+  "last": 327,
+  "speaker": "青年",
+  "text": "¦祇孔«しこう»たちが、捜していたよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0145",
+  "kind": "dialog",
+  "first": 328,
+  "last": 329,
+  "speaker": "少女",
+  "text": "えへへ。\nこれ見て―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0146",
+  "kind": "dialog",
+  "first": 330,
+  "last": 330,
+  "speaker": "青年",
+  "text": "ん？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0147",
+  "kind": "dialog",
+  "first": 333,
+  "last": 333,
+  "speaker": "青年",
+  "text": "¦紫苑«しおん»か・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0148",
+  "kind": "dialog",
+  "first": 334,
+  "last": 334,
+  "speaker": "少女",
+  "text": "かわいいでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0149",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "青年",
+  "text": "ああ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0150",
+  "kind": "dialog",
+  "first": 336,
+  "last": 336,
+  "speaker": "少女",
+  "text": "そうだ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0151",
+  "kind": "dialog",
+  "first": 339,
+  "last": 340,
+  "speaker": "少女",
+  "text": "¦母«かあ»さまの所に\nもっていってあげよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0152",
+  "kind": "dialog",
+  "first": 341,
+  "last": 341,
+  "speaker": "少女",
+  "text": "きっと、母さまも喜ぶよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0153",
+  "kind": "dialog",
+  "first": 342,
+  "last": 342,
+  "speaker": "青年",
+  "text": "う、うん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0154",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "少女",
+  "text": "よォし―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0155",
+  "kind": "dialog",
+  "first": 344,
+  "last": 344,
+  "speaker": "青年",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0156",
+  "kind": "dialog",
+  "first": 346,
+  "last": 346,
+  "speaker": "青年",
+  "text": "―――あ、そうだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0157",
+  "kind": "dialog",
+  "first": 347,
+  "last": 348,
+  "speaker": "青年",
+  "text": "タルトを焼いたんだ。\n一緒にお茶にしないかい？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0158",
+  "kind": "dialog",
+  "first": 349,
+  "last": 349,
+  "speaker": "少女",
+  "text": "えッ！？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0159",
+  "kind": "dialog",
+  "first": 350,
+  "last": 351,
+  "speaker": "青年",
+  "text": "芙蓉がお茶を\n用意してくれているよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0160",
+  "kind": "dialog",
+  "first": 352,
+  "last": 352,
+  "speaker": "少女",
+  "text": "やったァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0161",
+  "kind": "dialog",
+  "first": 353,
+  "last": 353,
+  "speaker": "少女",
+  "text": "あッ、でもォ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0162",
+  "kind": "dialog",
+  "first": 354,
+  "last": 354,
+  "speaker": "青年",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0163",
+  "kind": "dialog",
+  "first": 355,
+  "last": 356,
+  "speaker": "青年",
+  "text": "母さんの所へは、僕が後で\nもっていって上げるから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0164",
+  "kind": "dialog",
+  "first": 359,
+  "last": 359,
+  "speaker": "少女",
+  "text": "ありがと、兄さまッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0165",
+  "kind": "dialog",
+  "first": 360,
+  "last": 360,
+  "speaker": "青年",
+  "text": "さあ、行こう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0166",
+  "kind": "dialog",
+  "first": 361,
+  "last": 361,
+  "speaker": "少女",
+  "text": "うんッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0167",
+  "kind": "dialog",
+  "first": 371,
+  "last": 371,
+  "speaker": "村雨",
+  "text": "ちッ、やべェぜ、こりゃ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0168",
+  "kind": "dialog",
+  "first": 372,
+  "last": 372,
+  "speaker": "村雨",
+  "text": "おいッ、御門ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0169",
+  "kind": "dialog",
+  "first": 373,
+  "last": 373,
+  "speaker": "御門",
+  "text": "芙蓉、この者たちの相手を。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0170",
+  "kind": "dialog",
+  "first": 374,
+  "last": 375,
+  "speaker": "御門",
+  "text": "わたしは、結界の¦綻«ほころ»びを\n修復します。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0171",
+  "kind": "dialog",
+  "first": 376,
+  "last": 376,
+  "speaker": "芙蓉",
+  "text": "御意。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0172",
+  "kind": "dialog",
+  "first": 377,
+  "last": 378,
+  "speaker": "村雨",
+  "text": "くそッ！！俺の札の《力》でも\nどうにもならねェッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0173",
+  "kind": "dialog",
+  "first": 379,
+  "last": 379,
+  "speaker": "少女",
+  "text": "兄さまッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0174",
+  "kind": "dialog",
+  "first": 380,
+  "last": 380,
+  "speaker": "御門・村雨",
+  "text": "―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0175",
+  "kind": "dialog",
+  "first": 381,
+  "last": 381,
+  "speaker": "青年",
+  "text": "うッ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0176",
+  "kind": "dialog",
+  "first": 382,
+  "last": 382,
+  "speaker": "少女",
+  "text": "兄さまッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0177",
+  "kind": "dialog",
+  "first": 383,
+  "last": 383,
+  "speaker": "村雨",
+  "text": "¦柾希«まさき»ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0178",
+  "kind": "dialog",
+  "first": 384,
+  "last": 384,
+  "speaker": "御門",
+  "text": "オン・キリキリバサラ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0179",
+  "kind": "dialog",
+  "first": 385,
+  "last": 385,
+  "speaker": "青年",
+  "text": "薫・・・来るんじゃない・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0180",
+  "kind": "dialog",
+  "first": 386,
+  "last": 386,
+  "speaker": "少女",
+  "text": "兄さま―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0181",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "村雨",
+  "text": "くそッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0182",
+  "kind": "dialog",
+  "first": 394,
+  "last": 394,
+  "speaker": "村雨",
+  "text": "¦札術«ふし゛ゅつ»・¦紅葉«もみし゛»―――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0183",
+  "kind": "dialog",
+  "first": 401,
+  "last": 401,
+  "speaker": "御門",
+  "text": "¦式役«しきえき»・¦水龍«すいりゅう»―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0184",
+  "kind": "dialog",
+  "first": 402,
+  "last": 402,
+  "speaker": "青年",
+  "text": "来る・・・な・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0185",
+  "kind": "dialog",
+  "first": 406,
+  "last": 406,
+  "speaker": "少女",
+  "text": "嫌よ・・・、いやッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0186",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "少女",
+  "text": "母さまだけじゃなく、\n柾希兄さままで―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0187",
+  "kind": "dialog",
+  "first": 409,
+  "last": 409,
+  "speaker": "青年",
+  "text": "薫・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0188",
+  "kind": "dialog",
+  "first": 410,
+  "last": 410,
+  "speaker": "少女",
+  "text": "兄さま――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0189",
+  "kind": "dialog",
+  "first": 420,
+  "last": 420,
+  "speaker": "村雨",
+  "text": "こッ、こいつは―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0190",
+  "kind": "dialog",
+  "first": 426,
+  "last": 427,
+  "speaker": "芙蓉",
+  "text": "重力と空間軸に\n¦歪«ゆか゛»みが発生しています。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0191",
+  "kind": "dialog",
+  "first": 428,
+  "last": 428,
+  "speaker": "御門",
+  "text": "これは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0192",
+  "kind": "dialog",
+  "first": 431,
+  "last": 432,
+  "speaker": "芙蓉",
+  "text": "月の位置に異変。\n重力に異常が検出されています。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0193",
+  "kind": "dialog",
+  "first": 443,
+  "last": 443,
+  "speaker": "村雨",
+  "text": "¦天«そら»に絵が―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0194",
+  "kind": "dialog",
+  "first": 446,
+  "last": 446,
+  "speaker": "芙蓉",
+  "text": "天球の運行に障害―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0195",
+  "kind": "dialog",
+  "first": 452,
+  "last": 452,
+  "speaker": "青年",
+  "text": "か・・・おる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0196",
+  "kind": "dialog",
+  "first": 453,
+  "last": 453,
+  "speaker": "少女",
+  "text": "いやァァァァァァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0197",
+  "kind": "dialog",
+  "first": 463,
+  "last": 463,
+  "speaker": "秋月",
+  "text": "兄さま・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0198",
+  "kind": "dialog",
+  "first": 464,
+  "last": 464,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0199",
+  "kind": "dialog",
+  "first": 468,
+  "last": 469,
+  "speaker": "秋月",
+  "text": "¦私«・»の《力》は、いったい\n何のためにあるんだろう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0200",
+  "kind": "dialog",
+  "first": 470,
+  "last": 471,
+  "speaker": "秋月",
+  "text": "結局、大切な人を護る事さえ\nできなかった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0201",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "秋月",
+  "text": "もし、あの時、兄さまを\n助けられるなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0202",
+  "kind": "dialog",
+  "first": 474,
+  "last": 475,
+  "speaker": "秋月",
+  "text": "私は、この命だって、\nいらなかったのに・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0203",
+  "kind": "dialog",
+  "first": 476,
+  "last": 476,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0204",
+  "kind": "dialog",
+  "first": 477,
+  "last": 477,
+  "speaker": "秋月",
+  "text": "兄さま・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0205",
+  "kind": "dialog",
+  "first": 478,
+  "last": 478,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0206",
+  "kind": "dialog",
+  "first": 479,
+  "last": 480,
+  "speaker": "芙蓉",
+  "text": "秋月家の力にすがっている者は\n少なくありませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0207",
+  "kind": "dialog",
+  "first": 481,
+  "last": 482,
+  "speaker": "芙蓉",
+  "text": "官僚や財界の者たちも、秋月様の\n¦託宣«たくせん»を求めております。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0208",
+  "kind": "dialog",
+  "first": 483,
+  "last": 484,
+  "speaker": "芙蓉",
+  "text": "古くから、この¦日本«く　に»の\n¦陰«かけ゛»の歴史を¦担«にな»ってきたのは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0209",
+  "kind": "dialog",
+  "first": 485,
+  "last": 486,
+  "speaker": "芙蓉",
+  "text": "秋月家の者がもつ《¦視«み»る力》なの\nですから、それも道理。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0210",
+  "kind": "dialog",
+  "first": 487,
+  "last": 487,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0211",
+  "kind": "dialog",
+  "first": 488,
+  "last": 488,
+  "speaker": "芙蓉",
+  "text": "それに―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0212",
+  "kind": "dialog",
+  "first": 489,
+  "last": 489,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0213",
+  "kind": "dialog",
+  "first": 490,
+  "last": 491,
+  "speaker": "芙蓉",
+  "text": "それに、秋月―――薫様の\n御力がなければ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0214",
+  "kind": "dialog",
+  "first": 492,
+  "last": 493,
+  "speaker": "芙蓉",
+  "text": "柾希様も、命を落として\nいたかもしれませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0215",
+  "kind": "dialog",
+  "first": 494,
+  "last": 494,
+  "speaker": "秋月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0216",
+  "kind": "dialog",
+  "first": 495,
+  "last": 496,
+  "speaker": "芙蓉",
+  "text": "¦生«せい»あれば、いずれ\n目¦醒«さ゛»める時も、訪れましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0217",
+  "kind": "dialog",
+  "first": 497,
+  "last": 498,
+  "speaker": "芙蓉",
+  "text": "現在、昏睡状態の柾希様を\n御護りしている結界は、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0218",
+  "kind": "dialog",
+  "first": 499,
+  "last": 500,
+  "speaker": "芙蓉",
+  "text": "御門家に伝わる秘法と\n¦伺«うかか゛»っております。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0219",
+  "kind": "dialog",
+  "first": 501,
+  "last": 502,
+  "speaker": "芙蓉",
+  "text": "柾希様の¦御命«おいのち»を狙う¦輩«やから»が、たやすく\n破れる¦代物«も　の»ではありません。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0220",
+  "kind": "dialog",
+  "first": 506,
+  "last": 506,
+  "speaker": "秋月",
+  "text": "そうだね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0221",
+  "kind": "dialog",
+  "first": 508,
+  "last": 509,
+  "speaker": "芙蓉",
+  "text": "あまり想い込まれますと\n御身体に¦障«さわ»ります。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0222",
+  "kind": "dialog",
+  "first": 510,
+  "last": 510,
+  "speaker": "秋月",
+  "text": "・・・ありがとう、芙蓉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0223",
+  "kind": "dialog",
+  "first": 511,
+  "last": 511,
+  "speaker": "秋月",
+  "text": "心配してくれて・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0224",
+  "kind": "dialog",
+  "first": 512,
+  "last": 512,
+  "speaker": "芙蓉",
+  "text": "・・・いえ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0225",
+  "kind": "dialog",
+  "first": 513,
+  "last": 514,
+  "speaker": "芙蓉",
+  "text": "あなた様が悲しい顔をされると\n晴明様が御心配されます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0226",
+  "kind": "dialog",
+  "first": 517,
+  "last": 518,
+  "speaker": "秋月",
+  "text": "ははは、芙蓉は、本当に\n御門の事が大切なんだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0227",
+  "kind": "dialog",
+  "first": 521,
+  "last": 522,
+  "speaker": "芙蓉",
+  "text": "村雨にも、今朝方、\n同じような事をいわれました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0228",
+  "kind": "dialog",
+  "first": 523,
+  "last": 524,
+  "speaker": "芙蓉",
+  "text": "わたくしは、晴明様の¦式神«し　き»ゆえ、\n¦主«あるし゛»に尽くすのは当然で御座います。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0229",
+  "kind": "dialog",
+  "first": 525,
+  "last": 525,
+  "speaker": "秋月",
+  "text": "ははは。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0230",
+  "kind": "dialog",
+  "first": 526,
+  "last": 527,
+  "speaker": "芙蓉",
+  "text": "では、そろそろ\n御車に戻りましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0231",
+  "kind": "dialog",
+  "first": 528,
+  "last": 529,
+  "speaker": "芙蓉",
+  "text": "あまり、冷たい風に当たられると、\n御身体に触ります。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0232",
+  "kind": "dialog",
+  "first": 530,
+  "last": 530,
+  "speaker": "秋月",
+  "text": "ああ、そうしよう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0233",
+  "kind": "dialog",
+  "first": 532,
+  "last": 532,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0234",
+  "kind": "dialog",
+  "first": 534,
+  "last": 534,
+  "speaker": "秋月",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0235",
+  "kind": "dialog",
+  "first": 535,
+  "last": 535,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0236",
+  "kind": "dialog",
+  "first": 536,
+  "last": 536,
+  "speaker": "秋月",
+  "text": "芙蓉？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0237",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "芙蓉",
+  "text": "秋月様、わたくしの¦傍«そは゛»から\n離れられぬよう願います。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0238",
+  "kind": "dialog",
+  "first": 539,
+  "last": 539,
+  "speaker": "秋月",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0239",
+  "kind": "dialog",
+  "first": 541,
+  "last": 541,
+  "speaker": "男Ａ",
+  "text": "秋月マサキだな？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0240",
+  "kind": "dialog",
+  "first": 542,
+  "last": 542,
+  "speaker": "秋月",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0241",
+  "kind": "dialog",
+  "first": 543,
+  "last": 543,
+  "speaker": "芙蓉",
+  "text": "¦何奴«なにやつ»です・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0242",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "男Ａ",
+  "text": "俺たちが、誰だって\n構わねェんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0243",
+  "kind": "dialog",
+  "first": 546,
+  "last": 547,
+  "speaker": "男Ｂ",
+  "text": "そこの、坊っちゃんが\n秋月の¦餓鬼«か゛き»かって聞いてんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0244",
+  "kind": "dialog",
+  "first": 548,
+  "last": 549,
+  "speaker": "芙蓉",
+  "text": "だとしたら、\nどうなのですか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0245",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "男Ａ",
+  "text": "大人しく、俺たちと\n来てもらおうか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0246",
+  "kind": "dialog",
+  "first": 552,
+  "last": 552,
+  "speaker": "男Ｂ",
+  "text": "へッへへへへッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0247",
+  "kind": "dialog",
+  "first": 553,
+  "last": 554,
+  "speaker": "芙蓉",
+  "text": "（大方、金で雇われた\n¦小者«こもの»の¦外法師«け゛ほうし»でしょう）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0248",
+  "kind": "dialog",
+  "first": 555,
+  "last": 555,
+  "speaker": "秋月",
+  "text": "（そのようですね）",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0249",
+  "kind": "dialog",
+  "first": 556,
+  "last": 557,
+  "speaker": "芙蓉",
+  "text": "（御心配なく。すぐに\n始末して御覧にいれます）",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0250",
+  "kind": "dialog",
+  "first": 558,
+  "last": 558,
+  "speaker": "男Ｂ",
+  "text": "何、こそこそ話してんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0251",
+  "kind": "dialog",
+  "first": 559,
+  "last": 559,
+  "speaker": "男Ａ",
+  "text": "こっちに来て貰おうかッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0252",
+  "kind": "dialog",
+  "first": 560,
+  "last": 560,
+  "speaker": "謎の声",
+  "text": "待てェーいッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0253",
+  "kind": "dialog",
+  "first": 562,
+  "last": 562,
+  "speaker": "男Ａ・Ｂ",
+  "text": "――――――ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0254",
+  "kind": "dialog",
+  "first": 563,
+  "last": 563,
+  "speaker": "秋月",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0255",
+  "kind": "dialog",
+  "first": 564,
+  "last": 564,
+  "speaker": "男Ｂ",
+  "text": "だッ、誰だッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0256",
+  "kind": "dialog",
+  "first": 567,
+  "last": 567,
+  "speaker": "男Ａ",
+  "text": "あッ、あそこだッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0257",
+  "kind": "dialog",
+  "first": 571,
+  "last": 571,
+  "speaker": "紅井",
+  "text": "大地を悪の影が覆う時―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0258",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "黒崎",
+  "text": "¦宇宙«そ　ら»より注ぐ光、悪を討つ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0259",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "本郷",
+  "text": "輝く海を闇が包む時―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0260",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "紅井",
+  "text": "¦宇宙«そ　ら»より注ぐ稲妻、\n闇を打ち払う―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0261",
+  "kind": "dialog",
+  "first": 576,
+  "last": 576,
+  "speaker": "男Ａ・Ｂ",
+  "text": "はァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0262",
+  "kind": "dialog",
+  "first": 577,
+  "last": 577,
+  "speaker": "秋月",
+  "text": "あの人たちは・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0263",
+  "kind": "dialog",
+  "first": 578,
+  "last": 579,
+  "speaker": "芙蓉",
+  "text": "{pm}様の御仲間の\n方たちです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0264",
+  "kind": "dialog",
+  "first": 580,
+  "last": 580,
+  "speaker": "秋月",
+  "text": "{pm}さんの・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0265",
+  "kind": "dialog",
+  "first": 583,
+  "last": 583,
+  "speaker": "紅井・黒崎・本郷",
+  "text": "とうッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0266",
+  "kind": "dialog",
+  "first": 586,
+  "last": 587,
+  "speaker": "紅井",
+  "text": "¦真紅«しんく»のバットは、勇気の証ッ！！\n正義と真実の使者ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0267",
+  "kind": "dialog",
+  "first": 598,
+  "last": 599,
+  "speaker": "黒崎",
+  "text": "天が呼ぶ！地が呼ぶ！人が呼ぶ！\n漆黒の貴公子―――",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0268",
+  "kind": "dialog",
+  "first": 610,
+  "last": 611,
+  "speaker": "本郷",
+  "text": "少年少女の希望を壊す非道の数々\n見過ごすワケにはいかないわッ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0269",
+  "kind": "dialog",
+  "first": 622,
+  "last": 622,
+  "speaker": "紅井",
+  "text": "練馬の平和を護るため―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0270",
+  "kind": "dialog",
+  "first": 623,
+  "last": 624,
+  "speaker": "三人",
+  "text": "¦大宇宙«おおそ゛ら»戦隊コスモレンジャー、\nただ今、参上ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0271",
+  "kind": "dialog",
+  "first": 625,
+  "last": 626,
+  "speaker": "男Ａ",
+  "text": "何だ、てめェら、\nおかしな格好しやがって・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0272",
+  "kind": "dialog",
+  "first": 630,
+  "last": 630,
+  "speaker": "黒崎",
+  "text": "フッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0273",
+  "kind": "dialog",
+  "first": 631,
+  "last": 632,
+  "speaker": "黒崎",
+  "text": "この¦特殊服«ス　ー　ツ»の美しさが\n判らないとは不粋な奴らだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0274",
+  "kind": "dialog",
+  "first": 633,
+  "last": 634,
+  "speaker": "男Ｂ",
+  "text": "ケッ、ヒーローごっこなら、\n向こうでやってな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0275",
+  "kind": "dialog",
+  "first": 635,
+  "last": 635,
+  "speaker": "男Ｂ",
+  "text": "こっちは、今取り込み中だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0276",
+  "kind": "dialog",
+  "first": 636,
+  "last": 637,
+  "speaker": "秋月",
+  "text": "皆さん、僕たちは\n大丈夫ですから、早く―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0277",
+  "kind": "dialog",
+  "first": 640,
+  "last": 640,
+  "speaker": "本郷",
+  "text": "あなた、秋月さんでしょ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0278",
+  "kind": "dialog",
+  "first": 641,
+  "last": 641,
+  "speaker": "秋月",
+  "text": "え？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0279",
+  "kind": "dialog",
+  "first": 642,
+  "last": 642,
+  "speaker": "本郷",
+  "text": "村雨くんから聞いてるわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0280",
+  "kind": "dialog",
+  "first": 643,
+  "last": 644,
+  "speaker": "本郷",
+  "text": "村雨くんや御門くん―――\nそれに、そこにいる芙蓉さんが",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0281",
+  "kind": "dialog",
+  "first": 645,
+  "last": 646,
+  "speaker": "本郷",
+  "text": "護ろうとしている\n大切な人がいる・・・って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0282",
+  "kind": "dialog",
+  "first": 647,
+  "last": 647,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0283",
+  "kind": "dialog",
+  "first": 650,
+  "last": 650,
+  "speaker": "紅井",
+  "text": "俺っちたちに、任せとけよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0284",
+  "kind": "dialog",
+  "first": 651,
+  "last": 652,
+  "speaker": "紅井",
+  "text": "こんな奴ら、けちょんけちょんに\nノしてやるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0285",
+  "kind": "dialog",
+  "first": 653,
+  "last": 654,
+  "speaker": "芙蓉",
+  "text": "あなた方に、助力して頂く\n理由がありませぬ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0286",
+  "kind": "dialog",
+  "first": 655,
+  "last": 655,
+  "speaker": "芙蓉",
+  "text": "どうか、御下がり下さい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0287",
+  "kind": "dialog",
+  "first": 658,
+  "last": 658,
+  "speaker": "黒崎",
+  "text": "理由―――？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0288",
+  "kind": "dialog",
+  "first": 659,
+  "last": 659,
+  "speaker": "黒崎",
+  "text": "・・・理由ならあるぜ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0289",
+  "kind": "dialog",
+  "first": 660,
+  "last": 660,
+  "speaker": "芙蓉",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0290",
+  "kind": "dialog",
+  "first": 661,
+  "last": 662,
+  "speaker": "黒崎",
+  "text": "アンタたちが、オレたちの\n仲間だ―――って事さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0291",
+  "kind": "dialog",
+  "first": 663,
+  "last": 663,
+  "speaker": "芙蓉",
+  "text": "なか・・・ま？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0292",
+  "kind": "dialog",
+  "first": 664,
+  "last": 665,
+  "speaker": "男Ａ",
+  "text": "ごちゃごちゃ、\nいってんじゃねェ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0293",
+  "kind": "dialog",
+  "first": 666,
+  "last": 667,
+  "speaker": "男Ａ",
+  "text": "面倒だ、そこのおかしな\n餓鬼も連れてくぞッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0294",
+  "kind": "dialog",
+  "first": 668,
+  "last": 668,
+  "speaker": "男Ｂ",
+  "text": "おうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0295",
+  "kind": "dialog",
+  "first": 669,
+  "last": 669,
+  "speaker": "秋月",
+  "text": "皆さん、逃げて下さいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0296",
+  "kind": "dialog",
+  "first": 672,
+  "last": 673,
+  "speaker": "紅井",
+  "text": "行くぜッ！！\nブラックッ、ピンクッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0297",
+  "kind": "dialog",
+  "first": 676,
+  "last": 676,
+  "speaker": "本郷",
+  "text": "えェッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0298",
+  "kind": "dialog",
+  "first": 679,
+  "last": 679,
+  "speaker": "黒崎",
+  "text": "何で、お前が仕切るんだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0299",
+  "kind": "dialog",
+  "first": 680,
+  "last": 681,
+  "speaker": "黒崎",
+  "text": "だいたい、\nいつもお前はなァ―――、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0300",
+  "kind": "dialog",
+  "first": 684,
+  "last": 685,
+  "speaker": "本郷",
+  "text": "そんな事いってる\n場合じゃないでしょッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0301",
+  "kind": "dialog",
+  "first": 686,
+  "last": 686,
+  "speaker": "本郷",
+  "text": "いくわよ、二人共ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0302",
+  "kind": "dialog",
+  "first": 687,
+  "last": 687,
+  "speaker": "紅井・黒崎",
+  "text": "おッ、おうッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S29_1-0303",
+  "kind": "dialog",
+  "first": 690,
+  "last": 691,
+  "speaker": "紅井",
+  "text": "コスモの《力》、\n見せてやるぜッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

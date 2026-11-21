@@ -1,0 +1,298 @@
+[
+ {
+  "id": "S30_1-0001",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "如月",
+  "text": "・・・いいかげん、\n出てきたらどうだ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0002",
+  "kind": "dialog",
+  "first": 11,
+  "last": 11,
+  "speaker": "如月",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0003",
+  "kind": "dialog",
+  "first": 13,
+  "last": 13,
+  "speaker": "下忍",
+  "text": "クックックッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0004",
+  "kind": "caption",
+  "first": 21,
+  "last": 21,
+  "speaker": null,
+  "text": "北区｜｜｜某所",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0005",
+  "kind": "dialog",
+  "first": 22,
+  "last": 22,
+  "speaker": "下忍",
+  "text": "¦如月«きさらき゛»　¦翡翠«ひすい»だな・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0006",
+  "kind": "dialog",
+  "first": 23,
+  "last": 23,
+  "speaker": "如月",
+  "text": "・・・・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0007",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "如月",
+  "text": "・・・¦鬼道衆«きと゛うしゅう»の¦下«した»っ¦端«は゜»か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0008",
+  "kind": "dialog",
+  "first": 29,
+  "last": 29,
+  "speaker": "下忍",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0009",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "如月",
+  "text": "先日、{pr09}たちも襲われた\nと聞いていたが・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0010",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "如月",
+  "text": "それしきの人数で、僕が¦斃«たお»せると\nでも思っているのか？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0011",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "下忍",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0012",
+  "kind": "dialog",
+  "first": 45,
+  "last": 46,
+  "speaker": "下忍",
+  "text": "我ら鬼道衆は、\n¦徳川«とくか゛わ»の時代より、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0013",
+  "kind": "dialog",
+  "first": 47,
+  "last": 48,
+  "speaker": "下忍",
+  "text": "貴様ら¦飛水«ひすい»の手のものに、\n¦辛酸«しんさん»を¦舐«な»めさせられてきた。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0014",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "下忍",
+  "text": "この恨み・・・、\n忘れたとはいわせぬぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0015",
+  "kind": "dialog",
+  "first": 51,
+  "last": 51,
+  "speaker": "如月",
+  "text": "ふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0016",
+  "kind": "dialog",
+  "first": 52,
+  "last": 53,
+  "speaker": "如月",
+  "text": "それは、この¦東京«ま　ち»を混沌の¦陰«かけ゛»に¦陥«おとしい»れ\nようとしたお前たちの―――¦罪«とか゛»だ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0017",
+  "kind": "dialog",
+  "first": 54,
+  "last": 55,
+  "speaker": "如月",
+  "text": "我ら飛水家を恨むより、\n己れの¦非心«ひしん»を¦省«かえり»みるんだな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0018",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "下忍",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0019",
+  "kind": "dialog",
+  "first": 61,
+  "last": 62,
+  "speaker": "下忍",
+  "text": "・・・今ひと¦度«たひ゛»、¦現世«うつしよ»に甦った\n我らの悲願、成し遂げようぞ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0020",
+  "kind": "dialog",
+  "first": 64,
+  "last": 64,
+  "speaker": "如月",
+  "text": "愚かな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0021",
+  "kind": "dialog",
+  "first": 66,
+  "last": 67,
+  "speaker": "如月",
+  "text": "暗き¦黄泉路«よ　み　し゛»の果てで、\n悔いるがいい。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0022",
+  "kind": "dialog",
+  "first": 68,
+  "last": 68,
+  "speaker": "下忍",
+  "text": "かかれッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S30_1-0023",
+  "kind": "dialog",
+  "first": 69,
+  "last": 69,
+  "speaker": "如月",
+  "text": "飛水流の技―――とくと見よッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

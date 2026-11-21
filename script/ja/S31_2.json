@@ -1,0 +1,1588 @@
+[
+ {
+  "id": "S31_2-0001",
+  "kind": "dialog",
+  "first": 2,
+  "last": 2,
+  "speaker": "暗殺者Ａ",
+  "text": "バッ、バカなッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0002",
+  "kind": "dialog",
+  "first": 3,
+  "last": 3,
+  "speaker": "暗殺者Ｂ",
+  "text": "つ・・・強すぎる・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0003",
+  "kind": "dialog",
+  "first": 5,
+  "last": 5,
+  "speaker": "暗殺者Ａ",
+  "text": "う・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0004",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "壬生",
+  "text": "・・・自分の¦非力«ひりき»を\n恥じるんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0005",
+  "kind": "dialog",
+  "first": 10,
+  "last": 10,
+  "speaker": "壬生",
+  "text": "せいぜい、精進する事だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0006",
+  "kind": "dialog",
+  "first": 11,
+  "last": 12,
+  "speaker": "藤咲",
+  "text": "うふふ。\nホント、バカだよねェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0007",
+  "kind": "dialog",
+  "first": 13,
+  "last": 14,
+  "speaker": "藤咲",
+  "text": "拳武館の壬生だって、\nわかっててケンカ売るんだから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0008",
+  "kind": "dialog",
+  "first": 15,
+  "last": 15,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0009",
+  "kind": "dialog",
+  "first": 20,
+  "last": 21,
+  "speaker": "高見沢",
+  "text": "¦自業自得«し゛こ゛うし゛とく»ゥ～ッ！\nでもォ、少し¦可哀相«かわいそう»かなァ～？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0010",
+  "kind": "dialog",
+  "first": 22,
+  "last": 23,
+  "speaker": "比良坂",
+  "text": "そうですね・・・。\nどうしましょうか、高見沢さん？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0011",
+  "kind": "dialog",
+  "first": 24,
+  "last": 24,
+  "speaker": "高見沢",
+  "text": "う～ん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0012",
+  "kind": "dialog",
+  "first": 26,
+  "last": 27,
+  "speaker": "高見沢",
+  "text": "もしもォ～しッ。\nおにィ～さんたちィ～、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0013",
+  "kind": "dialog",
+  "first": 28,
+  "last": 29,
+  "speaker": "高見沢",
+  "text": "こんなトコで寝ちゃうと、\n風邪ひいちゃいますよォ～？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0014",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "藤咲",
+  "text": "ちょっとォ。\nほっときなさいよ、舞子ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0015",
+  "kind": "dialog",
+  "first": 33,
+  "last": 33,
+  "speaker": "高見沢",
+  "text": "え～ッ、だってェ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0016",
+  "kind": "dialog",
+  "first": 34,
+  "last": 35,
+  "speaker": "比良坂",
+  "text": "でも、このままに\nしておくわけには・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0017",
+  "kind": "dialog",
+  "first": 37,
+  "last": 38,
+  "speaker": "藤咲",
+  "text": "もうッ、比良坂さんまでッ。\nほっとけばいいのよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0018",
+  "kind": "dialog",
+  "first": 39,
+  "last": 40,
+  "speaker": "藤咲",
+  "text": "すぐそこに桜ヶ丘があるんだから、\n目が覚めたら、勝手に行くわよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0019",
+  "kind": "dialog",
+  "first": 41,
+  "last": 42,
+  "speaker": "藤咲",
+  "text": "まァ、こいつらが、岩山先生の\n¦審美眼«しんひ゛か゛ん»に¦適«かな»うとは思わないけどね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0020",
+  "kind": "dialog",
+  "first": 44,
+  "last": 44,
+  "speaker": "藤咲",
+  "text": "アハハハハッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0021",
+  "kind": "dialog",
+  "first": 45,
+  "last": 45,
+  "speaker": "高見沢",
+  "text": "もォ、亜里沙ちゃんたらァ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0022",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "壬生",
+  "text": "・・・急所は外してあるし、\n命に関わる事はない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0023",
+  "kind": "dialog",
+  "first": 49,
+  "last": 50,
+  "speaker": "藤咲",
+  "text": "壬生もそういってるコトだし、\nさッ、行くわよ、みんなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0024",
+  "kind": "dialog",
+  "first": 52,
+  "last": 52,
+  "speaker": "高見沢",
+  "text": "はァ～いッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0025",
+  "kind": "dialog",
+  "first": 53,
+  "last": 53,
+  "speaker": "壬生",
+  "text": "―――君たち。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0026",
+  "kind": "dialog",
+  "first": 54,
+  "last": 54,
+  "speaker": "藤咲",
+  "text": "ん・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0027",
+  "kind": "dialog",
+  "first": 55,
+  "last": 55,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0028",
+  "kind": "dialog",
+  "first": 56,
+  "last": 56,
+  "speaker": "壬生",
+  "text": "怪我はないか―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0029",
+  "kind": "dialog",
+  "first": 57,
+  "last": 57,
+  "speaker": "藤咲",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0030",
+  "kind": "dialog",
+  "first": 59,
+  "last": 60,
+  "speaker": "藤咲",
+  "text": "―――イキナリ、\nビックリするコトいわないでよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0031",
+  "kind": "dialog",
+  "first": 63,
+  "last": 64,
+  "speaker": "高見沢",
+  "text": "わァ～いッ。壬生くんに、\n心配されちゃったァ～ッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0032",
+  "kind": "dialog",
+  "first": 65,
+  "last": 65,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0033",
+  "kind": "dialog",
+  "first": 66,
+  "last": 66,
+  "speaker": "比良坂",
+  "text": "ふふふッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0034",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0035",
+  "kind": "dialog",
+  "first": 70,
+  "last": 71,
+  "speaker": "比良坂",
+  "text": "壬生さんこそ、\n怪我はないですか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0036",
+  "kind": "dialog",
+  "first": 72,
+  "last": 72,
+  "speaker": "壬生",
+  "text": "あァ・・・。大丈夫だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0037",
+  "kind": "dialog",
+  "first": 74,
+  "last": 74,
+  "speaker": "比良坂",
+  "text": "良かった・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0038",
+  "kind": "dialog",
+  "first": 76,
+  "last": 76,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0039",
+  "kind": "dialog",
+  "first": 78,
+  "last": 79,
+  "speaker": "比良坂",
+  "text": "誰かが傷ついて¦斃«たお»れる光景は\nもう、見たくないですから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0040",
+  "kind": "dialog",
+  "first": 80,
+  "last": 80,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0041",
+  "kind": "dialog",
+  "first": 82,
+  "last": 83,
+  "speaker": "比良坂",
+  "text": "わたしの《力》で、それが\n変えられるなら、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0042",
+  "kind": "dialog",
+  "first": 84,
+  "last": 85,
+  "speaker": "比良坂",
+  "text": "わたしは、いくらでも\nこの《力》を捧げます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0043",
+  "kind": "dialog",
+  "first": 86,
+  "last": 86,
+  "speaker": "高見沢",
+  "text": "紗夜ちゃん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0044",
+  "kind": "dialog",
+  "first": 88,
+  "last": 89,
+  "speaker": "比良坂",
+  "text": "今まで、誰かのために\n生きてこなかったから、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0045",
+  "kind": "dialog",
+  "first": 90,
+  "last": 91,
+  "speaker": "比良坂",
+  "text": "少しでも、こうやって役に\n立てる事が嬉しいんです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0046",
+  "kind": "dialog",
+  "first": 94,
+  "last": 95,
+  "speaker": "藤咲",
+  "text": "・・・スネに傷のない\n人間なんていやしないよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0047",
+  "kind": "dialog",
+  "first": 96,
+  "last": 96,
+  "speaker": "藤咲",
+  "text": "¦聖人君子«せいし゛んくんし»じゃないんだからさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0048",
+  "kind": "dialog",
+  "first": 97,
+  "last": 98,
+  "speaker": "藤咲",
+  "text": "でも、そういう気持ちを\n忘れなければ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0049",
+  "kind": "dialog",
+  "first": 99,
+  "last": 99,
+  "speaker": "藤咲",
+  "text": "きっと、願いは叶うものさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0050",
+  "kind": "dialog",
+  "first": 100,
+  "last": 100,
+  "speaker": "藤咲",
+  "text": "あたしも、そう思ってる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0051",
+  "kind": "dialog",
+  "first": 103,
+  "last": 103,
+  "speaker": "比良坂",
+  "text": "そうですね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0052",
+  "kind": "dialog",
+  "first": 104,
+  "last": 104,
+  "speaker": "壬生",
+  "text": "・・・君たちは強いね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0053",
+  "kind": "dialog",
+  "first": 106,
+  "last": 106,
+  "speaker": "比良坂",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0054",
+  "kind": "dialog",
+  "first": 107,
+  "last": 108,
+  "speaker": "壬生",
+  "text": "・・・僕は、そんなに強くはない。\n闘う事しか、能がない人間だから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0055",
+  "kind": "dialog",
+  "first": 109,
+  "last": 109,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0056",
+  "kind": "dialog",
+  "first": 110,
+  "last": 111,
+  "speaker": "壬生",
+  "text": "本当の強さというのは、君たちの\nような事をいうんだろうね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0057",
+  "kind": "dialog",
+  "first": 112,
+  "last": 112,
+  "speaker": "壬生",
+  "text": "僕には、¦縁«えん»遠い事だ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0058",
+  "kind": "dialog",
+  "first": 113,
+  "last": 113,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0059",
+  "kind": "dialog",
+  "first": 116,
+  "last": 117,
+  "speaker": "藤咲",
+  "text": "あんたは、\nもう、もってるじゃないか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0060",
+  "kind": "dialog",
+  "first": 118,
+  "last": 118,
+  "speaker": "壬生",
+  "text": "え・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0061",
+  "kind": "dialog",
+  "first": 119,
+  "last": 120,
+  "speaker": "藤咲",
+  "text": "あんただって、そういう強さを\nもう、もっているじゃない。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0062",
+  "kind": "dialog",
+  "first": 121,
+  "last": 121,
+  "speaker": "壬生",
+  "text": "僕が・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0063",
+  "kind": "dialog",
+  "first": 123,
+  "last": 124,
+  "speaker": "藤咲",
+  "text": "あたしたちと同じように、\n¦胸の奥«こ　　こ»に―――さ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0064",
+  "kind": "dialog",
+  "first": 125,
+  "last": 125,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0065",
+  "kind": "dialog",
+  "first": 126,
+  "last": 127,
+  "speaker": "藤咲",
+  "text": "あたしたちは、みんな\n{pr06}に出逢った時から",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0066",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "藤咲",
+  "text": "そういう強さを、\n教えられてるのさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0067",
+  "kind": "dialog",
+  "first": 131,
+  "last": 131,
+  "speaker": "藤咲",
+  "text": "だって、そうだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0068",
+  "kind": "dialog",
+  "first": 132,
+  "last": 133,
+  "speaker": "藤咲",
+  "text": "あたしたちは、その《力》で、\nこの東京を護ったんだから―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0069",
+  "kind": "dialog",
+  "first": 134,
+  "last": 134,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0070",
+  "kind": "dialog",
+  "first": 135,
+  "last": 136,
+  "speaker": "藤咲",
+  "text": "あたしたちの、この想いが\nこの東京を護ったんだからさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0071",
+  "kind": "dialog",
+  "first": 137,
+  "last": 137,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0072",
+  "kind": "dialog",
+  "first": 140,
+  "last": 140,
+  "speaker": "比良坂",
+  "text": "壬生さん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0073",
+  "kind": "dialog",
+  "first": 142,
+  "last": 142,
+  "speaker": "壬生",
+  "text": "願いは、きっと叶う・・・か。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0074",
+  "kind": "dialog",
+  "first": 143,
+  "last": 143,
+  "speaker": "比良坂",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0075",
+  "kind": "dialog",
+  "first": 144,
+  "last": 144,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0076",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "壬生",
+  "text": "・・・不思議だな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0077",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "比良坂",
+  "text": "・・・・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0078",
+  "kind": "dialog",
+  "first": 148,
+  "last": 149,
+  "speaker": "壬生",
+  "text": "君たちといると、そういうのを\n信じてみてもいい気持ちになる。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0079",
+  "kind": "dialog",
+  "first": 150,
+  "last": 151,
+  "speaker": "壬生",
+  "text": "この¦東京«ま　ち»の¦陰«かけ゛»に生きる\n僕でさえ―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0080",
+  "kind": "dialog",
+  "first": 152,
+  "last": 152,
+  "speaker": "比良坂",
+  "text": "壬生さん・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0081",
+  "kind": "dialog",
+  "first": 153,
+  "last": 154,
+  "speaker": "比良坂",
+  "text": "夜にだって、綺麗に咲く花も\nあります・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0082",
+  "kind": "dialog",
+  "first": 155,
+  "last": 156,
+  "speaker": "比良坂",
+  "text": "人だって、同じだと\n思うんです。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0083",
+  "kind": "dialog",
+  "first": 157,
+  "last": 158,
+  "speaker": "比良坂",
+  "text": "どんな場所だって、輝いて\n生きていく事ができる―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0084",
+  "kind": "dialog",
+  "first": 159,
+  "last": 160,
+  "speaker": "比良坂",
+  "text": "わたしも、{pr24}に\n会うまでは、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0085",
+  "kind": "dialog",
+  "first": 161,
+  "last": 162,
+  "speaker": "比良坂",
+  "text": "壬生さんのように、\n暗い闇の中で生きてきたから。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   5
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0086",
+  "kind": "dialog",
+  "first": 163,
+  "last": 163,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0087",
+  "kind": "dialog",
+  "first": 164,
+  "last": 164,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0088",
+  "kind": "dialog",
+  "first": 165,
+  "last": 165,
+  "speaker": "壬生",
+  "text": "・・・ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0089",
+  "kind": "dialog",
+  "first": 167,
+  "last": 167,
+  "speaker": "比良坂",
+  "text": "え・・・？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0090",
+  "kind": "dialog",
+  "first": 168,
+  "last": 169,
+  "speaker": "壬生",
+  "text": "いや・・・何となく、\nそう、いいたかっただけさ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0091",
+  "kind": "dialog",
+  "first": 171,
+  "last": 171,
+  "speaker": "比良坂",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0092",
+  "kind": "dialog",
+  "first": 172,
+  "last": 172,
+  "speaker": "壬生",
+  "text": "ありがとう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0093",
+  "kind": "dialog",
+  "first": 173,
+  "last": 174,
+  "speaker": "壬生",
+  "text": "この¦東京«ま　ち»で、君たちに\n¦出逢«て゛あ»えて良かった―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0094",
+  "kind": "caption",
+  "first": 180,
+  "last": 180,
+  "speaker": null,
+  "text": "都内総合病院｜｜｜夜",
+  "end": "",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0095",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "女性",
+  "text": "―――紅葉。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0096",
+  "kind": "dialog",
+  "first": 183,
+  "last": 184,
+  "speaker": "女性",
+  "text": "どうしたの？\nその花―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0097",
+  "kind": "dialog",
+  "first": 186,
+  "last": 186,
+  "speaker": "壬生",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0098",
+  "kind": "dialog",
+  "first": 187,
+  "last": 188,
+  "speaker": "壬生",
+  "text": "もらったんだ。\n母さんに―――って。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0099",
+  "kind": "dialog",
+  "first": 189,
+  "last": 189,
+  "speaker": "女性",
+  "text": "そう・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0100",
+  "kind": "dialog",
+  "first": 190,
+  "last": 190,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0101",
+  "kind": "dialog",
+  "first": 191,
+  "last": 191,
+  "speaker": "女性",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0102",
+  "kind": "dialog",
+  "first": 192,
+  "last": 192,
+  "speaker": "女性",
+  "text": "綺麗ね・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0103",
+  "kind": "dialog",
+  "first": 193,
+  "last": 193,
+  "speaker": "壬生",
+  "text": "そうだね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0104",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0105",
+  "kind": "dialog",
+  "first": 195,
+  "last": 196,
+  "speaker": "女性",
+  "text": "この花を見ると、すごく\n安心するの・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0106",
+  "kind": "dialog",
+  "first": 197,
+  "last": 197,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0107",
+  "kind": "dialog",
+  "first": 198,
+  "last": 198,
+  "speaker": "女性",
+  "text": "ふふふッ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0108",
+  "kind": "dialog",
+  "first": 199,
+  "last": 200,
+  "speaker": "女性",
+  "text": "どことなく、¦紅葉«あなた»に\n似ているからかしらね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0109",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "壬生",
+  "text": "僕に？そうかな・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0110",
+  "kind": "dialog",
+  "first": 202,
+  "last": 202,
+  "speaker": "女性",
+  "text": "えェ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0111",
+  "kind": "dialog",
+  "first": 203,
+  "last": 203,
+  "speaker": "女性",
+  "text": "この花を見てるとね・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0112",
+  "kind": "dialog",
+  "first": 204,
+  "last": 205,
+  "speaker": "女性",
+  "text": "まるで、紅葉が、見護って\nくれているようで、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0113",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "女性",
+  "text": "病気が¦快«よ»くなるような\n気がするわ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0114",
+  "kind": "dialog",
+  "first": 208,
+  "last": 208,
+  "speaker": "女性",
+  "text": "うふふッ、¦可笑«お　か»しいわね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0115",
+  "kind": "dialog",
+  "first": 209,
+  "last": 209,
+  "speaker": "壬生",
+  "text": "快くなるよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0116",
+  "kind": "dialog",
+  "first": 210,
+  "last": 210,
+  "speaker": "女性",
+  "text": "え・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0117",
+  "kind": "dialog",
+  "first": 211,
+  "last": 211,
+  "speaker": "壬生",
+  "text": "きっと、快くなるよ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0118",
+  "kind": "dialog",
+  "first": 212,
+  "last": 212,
+  "speaker": "女性",
+  "text": "紅葉・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0119",
+  "kind": "dialog",
+  "first": 213,
+  "last": 213,
+  "speaker": "壬生",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0120",
+  "kind": "dialog",
+  "first": 214,
+  "last": 214,
+  "speaker": "女性",
+  "text": "ふふふッ。そうね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0121",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "女性",
+  "text": "元気になったら、また、\nあの植物園に行きましょう。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0122",
+  "kind": "dialog",
+  "first": 217,
+  "last": 217,
+  "speaker": "壬生",
+  "text": "あァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0123",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "壬生",
+  "text": "一緒に行こう―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S31_2-0124",
+  "kind": "dialog",
+  "first": 219,
+  "last": 219,
+  "speaker": "壬生",
+  "text": "いつか、一緒に―――。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]

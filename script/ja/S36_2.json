@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "S36_2-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "小蒔",
+  "text": "第壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0002",
+  "kind": "dialog",
+  "first": 8,
+  "last": 9,
+  "speaker": "小蒔",
+  "text": "劉クンの故郷にある、この建物の\n名前は？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0003",
+  "kind": "dialog",
+  "first": 26,
+  "last": 26,
+  "speaker": "小蒔",
+  "text": "第弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0004",
+  "kind": "dialog",
+  "first": 27,
+  "last": 28,
+  "speaker": "小蒔",
+  "text": "子供の頃、サンタクロースを\n知らなかったのは誰？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0005",
+  "kind": "dialog",
+  "first": 42,
+  "last": 43,
+  "speaker": "雛乃",
+  "text": "・・・わたくし子供の頃、\nサンタクロースを知らなくて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0006",
+  "kind": "dialog",
+  "first": 44,
+  "last": 45,
+  "speaker": "雛乃",
+  "text": "同級生に、\n笑われたことがありました。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0007",
+  "kind": "dialog",
+  "first": 46,
+  "last": 47,
+  "speaker": "雛乃",
+  "text": "それをみかねた姉様が、\nある年のクリスマスの夜に、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0008",
+  "kind": "dialog",
+  "first": 48,
+  "last": 49,
+  "speaker": "雛乃",
+  "text": "わたくしの枕元にそっと\nプレゼントをおいてくださって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0009",
+  "kind": "dialog",
+  "first": 51,
+  "last": 52,
+  "speaker": "雛乃",
+  "text": "・・・ふふふ、\n¦懐«なつ»かしい想い出ですわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0010",
+  "kind": "dialog",
+  "first": 67,
+  "last": 67,
+  "speaker": "小蒔",
+  "text": "第参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0011",
+  "kind": "dialog",
+  "first": 68,
+  "last": 69,
+  "speaker": "小蒔",
+  "text": "葉っぱだらけの¦薔薇«ハ゛ラ»は、\nどんな意味があるか、知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0012",
+  "kind": "dialog",
+  "first": 91,
+  "last": 92,
+  "speaker": "裏密",
+  "text": "葉っぱだらけの¦薔薇«ハ゛ラ»にだって\nちゃんと意味があるのよ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0013",
+  "kind": "dialog",
+  "first": 93,
+  "last": 94,
+  "speaker": "裏密",
+  "text": "薔薇の葉の花言葉は～、\n《あきらめないで》よ～。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0014",
+  "kind": "dialog",
+  "first": 105,
+  "last": 105,
+  "speaker": "小蒔",
+  "text": "第四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0015",
+  "kind": "dialog",
+  "first": 106,
+  "last": 107,
+  "speaker": "小蒔",
+  "text": "クリスマスにボクが、あげた\n¦薔薇«ハ゛ラ»の色は忘れてないよね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0016",
+  "kind": "dialog",
+  "first": 126,
+  "last": 126,
+  "speaker": "小蒔",
+  "text": "・・・メリークリスマス。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0017",
+  "kind": "dialog",
+  "first": 127,
+  "last": 127,
+  "speaker": "小蒔",
+  "text": "黄色い¦薔薇«ハ゛ラ»の花言葉・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0018",
+  "kind": "dialog",
+  "first": 128,
+  "last": 129,
+  "speaker": "小蒔",
+  "text": "《愛の告白》・・・って、\nいうんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0019",
+  "kind": "dialog",
+  "first": 130,
+  "last": 131,
+  "speaker": "小蒔",
+  "text": "これが・・・、\nボクの気持ちだから・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0020",
+  "kind": "dialog",
+  "first": 136,
+  "last": 137,
+  "speaker": "小蒔",
+  "text": "エヘヘ。\nなんか、照れちゃうなァ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0021",
+  "kind": "dialog",
+  "first": 145,
+  "last": 145,
+  "speaker": "小蒔",
+  "text": "第伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0022",
+  "kind": "dialog",
+  "first": 146,
+  "last": 146,
+  "speaker": "小蒔",
+  "text": "これは、誰の声？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0023",
+  "kind": "dialog",
+  "first": 166,
+  "last": 166,
+  "speaker": "道心",
+  "text": "よぉー。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0024",
+  "kind": "dialog",
+  "first": 177,
+  "last": 177,
+  "speaker": "小蒔",
+  "text": "第六問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0025",
+  "kind": "dialog",
+  "first": 178,
+  "last": 178,
+  "speaker": "小蒔",
+  "text": "男風呂を覗いた時、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0026",
+  "kind": "dialog",
+  "first": 179,
+  "last": 180,
+  "speaker": "小蒔",
+  "text": "あの¦京一«ア　ホ»が、つぶやいた\n言葉を覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0027",
+  "kind": "dialog",
+  "first": 200,
+  "last": 200,
+  "speaker": "京一",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0028",
+  "kind": "dialog",
+  "first": 201,
+  "last": 201,
+  "speaker": "京一",
+  "text": "スネ毛・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0029",
+  "kind": "dialog",
+  "first": 205,
+  "last": 205,
+  "speaker": "京一",
+  "text": "ちっくしょ―――！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0030",
+  "kind": "dialog",
+  "first": 206,
+  "last": 207,
+  "speaker": "京一",
+  "text": "ここは、\n男風呂じゃねェかァァァァァッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0031",
+  "kind": "dialog",
+  "first": 215,
+  "last": 216,
+  "speaker": "小蒔",
+  "text": "実は、あの¦京一«ア　ホ»と、一緒に\n覗きに行ったとか。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0032",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "小蒔",
+  "text": "あははッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0033",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "小蒔",
+  "text": "まさか、キミが、\nそんな事するはずがないよね？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0034",
+  "kind": "dialog",
+  "first": 228,
+  "last": 228,
+  "speaker": "小蒔",
+  "text": "第七問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0035",
+  "kind": "dialog",
+  "first": 229,
+  "last": 229,
+  "speaker": "小蒔",
+  "text": "¦紅井クン«コスモレット゛»が、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0036",
+  "kind": "dialog",
+  "first": 230,
+  "last": 231,
+  "speaker": "小蒔",
+  "text": "自作した装備品は、\nいくつあるか知ってる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0037",
+  "kind": "dialog",
+  "first": 241,
+  "last": 241,
+  "speaker": "小蒔",
+  "text": "サインボール、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0038",
+  "kind": "dialog",
+  "first": 242,
+  "last": 242,
+  "speaker": "小蒔",
+  "text": "¦養成ギプス«ハイハ゜ーコスモマシーン»、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0039",
+  "kind": "dialog",
+  "first": 243,
+  "last": 243,
+  "speaker": "小蒔",
+  "text": "コスモロボ、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0040",
+  "kind": "dialog",
+  "first": 244,
+  "last": 244,
+  "speaker": "小蒔",
+  "text": "この三つが紅井クンの自作品だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0041",
+  "kind": "dialog",
+  "first": 252,
+  "last": 252,
+  "speaker": "小蒔",
+  "text": "第八問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0042",
+  "kind": "dialog",
+  "first": 253,
+  "last": 253,
+  "speaker": "小蒔",
+  "text": "これは、誰の声かわかる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0043",
+  "kind": "dialog",
+  "first": 269,
+  "last": 269,
+  "speaker": "摩紀",
+  "text": "うふふッ。そんな事ないわ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0044",
+  "kind": "dialog",
+  "first": 288,
+  "last": 288,
+  "speaker": "小蒔",
+  "text": "第九問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0045",
+  "kind": "dialog",
+  "first": 289,
+  "last": 290,
+  "speaker": "小蒔",
+  "text": "「正義は勝つ」この言葉が、\n好きなのは、誰か知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0046",
+  "kind": "dialog",
+  "first": 304,
+  "last": 304,
+  "speaker": "小蒔",
+  "text": "ちなみに、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0047",
+  "kind": "dialog",
+  "first": 305,
+  "last": 306,
+  "speaker": "小蒔",
+  "text": "紅井クンの好きな言葉は、\n「絶対無敵」、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0048",
+  "kind": "dialog",
+  "first": 307,
+  "last": 308,
+  "speaker": "小蒔",
+  "text": "黒崎クンの好きな言葉は、\n「先手必勝」だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0049",
+  "kind": "dialog",
+  "first": 316,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "第拾問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0050",
+  "kind": "dialog",
+  "first": 317,
+  "last": 317,
+  "speaker": "小蒔",
+  "text": "この声は何の方陣技？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0051",
+  "kind": "dialog",
+  "first": 359,
+  "last": 359,
+  "speaker": "小蒔",
+  "text": "第拾壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0052",
+  "kind": "dialog",
+  "first": 360,
+  "last": 360,
+  "speaker": "小蒔",
+  "text": "この声は何の方陣技？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0053",
+  "kind": "dialog",
+  "first": 406,
+  "last": 406,
+  "speaker": "小蒔",
+  "text": "第拾弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0054",
+  "kind": "dialog",
+  "first": 407,
+  "last": 408,
+  "speaker": "小蒔",
+  "text": "犬神センセの好きなタバコの銘柄は\n何か、知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0055",
+  "kind": "dialog",
+  "first": 432,
+  "last": 432,
+  "speaker": "小蒔",
+  "text": "第拾参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0056",
+  "kind": "dialog",
+  "first": 433,
+  "last": 434,
+  "speaker": "小蒔",
+  "text": "試験が、面接と論文だけの学校は、\nどこかわかる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0057",
+  "kind": "dialog",
+  "first": 451,
+  "last": 451,
+  "speaker": "醍醐",
+  "text": "あァ、確か・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0058",
+  "kind": "dialog",
+  "first": 452,
+  "last": 453,
+  "speaker": "醍醐",
+  "text": "世のため人のためになる人間を\n育てる、とかいうのが理念で、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0059",
+  "kind": "dialog",
+  "first": 454,
+  "last": 455,
+  "speaker": "醍醐",
+  "text": "試験は\n論文と面接だけなんだったな。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0060",
+  "kind": "dialog",
+  "first": 460,
+  "last": 460,
+  "speaker": "小蒔",
+  "text": "うーん。ちょっと羨ましいかも。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0061",
+  "kind": "dialog",
+  "first": 472,
+  "last": 472,
+  "speaker": "小蒔",
+  "text": "第拾四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0062",
+  "kind": "dialog",
+  "first": 473,
+  "last": 474,
+  "speaker": "小蒔",
+  "text": "アン子が、この格好をしたのは、\nどの話の時？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0063",
+  "kind": "dialog",
+  "first": 513,
+  "last": 513,
+  "speaker": "小蒔",
+  "text": "第拾伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0064",
+  "kind": "dialog",
+  "first": 514,
+  "last": 515,
+  "speaker": "小蒔",
+  "text": "じゃあ、この格好をしたのは、\nどの話の時？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0065",
+  "kind": "dialog",
+  "first": 554,
+  "last": 554,
+  "speaker": "小蒔",
+  "text": "第拾六問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0066",
+  "kind": "dialog",
+  "first": 555,
+  "last": 555,
+  "speaker": "小蒔",
+  "text": "これは、誰の声かわかる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0067",
+  "kind": "dialog",
+  "first": 583,
+  "last": 583,
+  "speaker": "明",
+  "text": "よォ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0068",
+  "kind": "dialog",
+  "first": 589,
+  "last": 589,
+  "speaker": "小蒔",
+  "text": "第拾七問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0069",
+  "kind": "dialog",
+  "first": 590,
+  "last": 590,
+  "speaker": "小蒔",
+  "text": "これは、誰の声かわかる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0070",
+  "kind": "dialog",
+  "first": 612,
+  "last": 612,
+  "speaker": "小蒔",
+  "text": "第拾八問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0071",
+  "kind": "dialog",
+  "first": 613,
+  "last": 614,
+  "speaker": "小蒔",
+  "text": "コスモレンジャーのテーマの名前を\n知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0072",
+  "kind": "dialog",
+  "first": 638,
+  "last": 638,
+  "speaker": "小蒔",
+  "text": "第拾九問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0073",
+  "kind": "dialog",
+  "first": 639,
+  "last": 639,
+  "speaker": "小蒔",
+  "text": "場所当てクイズ、行くよ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0074",
+  "kind": "dialog",
+  "first": 643,
+  "last": 643,
+  "speaker": "小蒔",
+  "text": "ここは、どこか知ってる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0075",
+  "kind": "dialog",
+  "first": 650,
+  "last": 650,
+  "speaker": "小蒔",
+  "text": "ぶーッ、はずれだよ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0076",
+  "kind": "dialog",
+  "first": 661,
+  "last": 661,
+  "speaker": "小蒔",
+  "text": "第弐拾問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0077",
+  "kind": "dialog",
+  "first": 662,
+  "last": 662,
+  "speaker": "小蒔",
+  "text": "これは、誰の声かわかる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0078",
+  "kind": "dialog",
+  "first": 677,
+  "last": 678,
+  "speaker": "黒崎",
+  "text": "今日は楽しかったぜ。\nまたなッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0079",
+  "kind": "dialog",
+  "first": 694,
+  "last": 694,
+  "speaker": "小蒔",
+  "text": "第弐拾壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0080",
+  "kind": "dialog",
+  "first": 695,
+  "last": 696,
+  "speaker": "小蒔",
+  "text": "鬼九角の近距離攻撃は、\nなんだった？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0081",
+  "kind": "dialog",
+  "first": 720,
+  "last": 720,
+  "speaker": "小蒔",
+  "text": "第弐拾弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0082",
+  "kind": "dialog",
+  "first": 721,
+  "last": 721,
+  "speaker": "小蒔",
+  "text": "花園神社の縁日で、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0083",
+  "kind": "dialog",
+  "first": 722,
+  "last": 723,
+  "speaker": "小蒔",
+  "text": "アイテム「印篭」を貰うために\n必要な事はどれだと思う？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0084",
+  "kind": "dialog",
+  "first": 747,
+  "last": 747,
+  "speaker": "小蒔",
+  "text": "第弐拾参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0085",
+  "kind": "dialog",
+  "first": 748,
+  "last": 749,
+  "speaker": "小蒔",
+  "text": "ミサちゃんが、お風呂場で\n持っていたものは、何でしょう？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0086",
+  "kind": "dialog",
+  "first": 762,
+  "last": 763,
+  "speaker": "小蒔",
+  "text": "どうしてそんな事まで、\n知ってるのかなァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0087",
+  "kind": "dialog",
+  "first": 764,
+  "last": 764,
+  "speaker": "小蒔",
+  "text": "何か怪しいなァ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0088",
+  "kind": "dialog",
+  "first": 783,
+  "last": 783,
+  "speaker": "小蒔",
+  "text": "第弐拾四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0089",
+  "kind": "dialog",
+  "first": 784,
+  "last": 784,
+  "speaker": "小蒔",
+  "text": "この声は何の方陣技？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0090",
+  "kind": "dialog",
+  "first": 824,
+  "last": 824,
+  "speaker": "小蒔",
+  "text": "第弐拾伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0091",
+  "kind": "dialog",
+  "first": 825,
+  "last": 825,
+  "speaker": "小蒔",
+  "text": "これは、誰の声かわかる？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0092",
+  "kind": "dialog",
+  "first": 841,
+  "last": 841,
+  "speaker": "壬生",
+  "text": "では、また・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0093",
+  "kind": "dialog",
+  "first": 856,
+  "last": 856,
+  "speaker": "小蒔",
+  "text": "第弐拾六問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0094",
+  "kind": "dialog",
+  "first": 857,
+  "last": 858,
+  "speaker": "小蒔",
+  "text": "「秘剣行」の時、京一が屋台で注文\nしたのは、何？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0095",
+  "kind": "dialog",
+  "first": 866,
+  "last": 866,
+  "speaker": "屋台の男",
+  "text": "へい、らっしゃいッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0096",
+  "kind": "dialog",
+  "first": 867,
+  "last": 867,
+  "speaker": "屋台の男",
+  "text": "何にします？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0097",
+  "kind": "dialog",
+  "first": 868,
+  "last": 868,
+  "speaker": "京一",
+  "text": "・・・¦つ«・»¦く«・»¦ね«・»と¦が«・»¦ん«・»¦も«・»。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0098",
+  "kind": "dialog",
+  "first": 886,
+  "last": 886,
+  "speaker": "小蒔",
+  "text": "第弐拾七問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0099",
+  "kind": "dialog",
+  "first": 887,
+  "last": 888,
+  "speaker": "小蒔",
+  "text": "「血脈」の時、犬神先生が大家さん\nに怒られた理由は？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0100",
+  "kind": "dialog",
+  "first": 896,
+  "last": 897,
+  "speaker": "大家",
+  "text": "あれほど、ゴミは月水金以外には\n出さないで下さいといったでしょ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0101",
+  "kind": "dialog",
+  "first": 898,
+  "last": 898,
+  "speaker": "犬神",
+  "text": "はァ・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0102",
+  "kind": "dialog",
+  "first": 899,
+  "last": 900,
+  "speaker": "大家",
+  "text": "はァ、じゃないでしょ。\nはァじゃッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0103",
+  "kind": "dialog",
+  "first": 901,
+  "last": 902,
+  "speaker": "大家",
+  "text": "いったい、今日は何曜だと\nおもってるんですかッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0104",
+  "kind": "dialog",
+  "first": 903,
+  "last": 903,
+  "speaker": "犬神",
+  "text": "・・・・・・。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0105",
+  "kind": "dialog",
+  "first": 904,
+  "last": 904,
+  "speaker": "犬神",
+  "text": "何曜でしたっけ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0106",
+  "kind": "dialog",
+  "first": 905,
+  "last": 906,
+  "speaker": "大家",
+  "text": "今日は、火曜ですよッ！！\n火・曜・日ッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0107",
+  "kind": "dialog",
+  "first": 910,
+  "last": 910,
+  "speaker": "小蒔",
+  "text": "犬神センセーも大変だね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0108",
+  "kind": "dialog",
+  "first": 926,
+  "last": 926,
+  "speaker": "小蒔",
+  "text": "第弐拾八問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0109",
+  "kind": "dialog",
+  "first": 927,
+  "last": 927,
+  "speaker": "小蒔",
+  "text": "龍命の塔を起動させる二つの鍵。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0110",
+  "kind": "dialog",
+  "first": 928,
+  "last": 929,
+  "speaker": "小蒔",
+  "text": "このうち、織部神社に納められて\nいたのは、どれだと思う？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0111",
+  "kind": "dialog",
+  "first": 942,
+  "last": 943,
+  "speaker": "雛乃",
+  "text": "我が神社には、¦乃木«の　き゛»家よりお預かり\nした、¦御大将«おんたいしょう»の¦遺品«いひん»がございます。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0112",
+  "kind": "dialog",
+  "first": 948,
+  "last": 949,
+  "speaker": "小蒔",
+  "text": "東郷大将の遺品は、靖国神社に\n収められてたんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0113",
+  "kind": "dialog",
+  "first": 957,
+  "last": 957,
+  "speaker": "小蒔",
+  "text": "第弐拾九問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0114",
+  "kind": "dialog",
+  "first": 958,
+  "last": 959,
+  "speaker": "小蒔",
+  "text": "たか子センセーの初恋の人って、\n誰だか、知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0115",
+  "kind": "dialog",
+  "first": 978,
+  "last": 978,
+  "speaker": "小蒔",
+  "text": "第参拾問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0116",
+  "kind": "dialog",
+  "first": 979,
+  "last": 979,
+  "speaker": "小蒔",
+  "text": "マリアセンセーと闘った時、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_2-0117",
+  "kind": "dialog",
+  "first": 980,
+  "last": 981,
+  "speaker": "小蒔",
+  "text": "屋上の時計は、何時を\nさしていたか、覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ }
+]

@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "S36_3-0001",
+  "kind": "dialog",
+  "first": 4,
+  "last": 4,
+  "speaker": "小蒔",
+  "text": "第壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0002",
+  "kind": "dialog",
+  "first": 5,
+  "last": 6,
+  "speaker": "小蒔",
+  "text": "ゆきみヶ原の制服って、夏と冬で、\n色が違うんだけど、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0003",
+  "kind": "dialog",
+  "first": 7,
+  "last": 7,
+  "speaker": "小蒔",
+  "text": "何色なのか、知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0004",
+  "kind": "dialog",
+  "first": 30,
+  "last": 30,
+  "speaker": "小蒔",
+  "text": "第弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0005",
+  "kind": "dialog",
+  "first": 31,
+  "last": 32,
+  "speaker": "小蒔",
+  "text": "醍醐クンと、紫暮クンの方陣技、\n「不動禁仁宮陣」の掛け声、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0006",
+  "kind": "dialog",
+  "first": 33,
+  "last": 34,
+  "speaker": "小蒔",
+  "text": "「しなれ、疾風の○○○！！」\nの○○○ってなーんだ。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0007",
+  "kind": "dialog",
+  "first": 70,
+  "last": 70,
+  "speaker": "小蒔",
+  "text": "第参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0008",
+  "kind": "dialog",
+  "first": 71,
+  "last": 71,
+  "speaker": "小蒔",
+  "text": "マリィが所属しているのは何部？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0009",
+  "kind": "dialog",
+  "first": 95,
+  "last": 95,
+  "speaker": "小蒔",
+  "text": "第四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0010",
+  "kind": "dialog",
+  "first": 96,
+  "last": 97,
+  "speaker": "小蒔",
+  "text": "タールを歩くと、行動力を幾つ\n消費する？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0011",
+  "kind": "dialog",
+  "first": 116,
+  "last": 116,
+  "speaker": "小蒔",
+  "text": "第伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0012",
+  "kind": "dialog",
+  "first": 117,
+  "last": 118,
+  "speaker": "小蒔",
+  "text": "真神学園と同じ区内にある学校は、\n次の内、どれかわかる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0013",
+  "kind": "dialog",
+  "first": 134,
+  "last": 135,
+  "speaker": "小蒔",
+  "text": "マリィのテレジア中学も、\n新宿区内だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0014",
+  "kind": "dialog",
+  "first": 139,
+  "last": 139,
+  "speaker": "小蒔",
+  "text": "第六問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0015",
+  "kind": "dialog",
+  "first": 140,
+  "last": 141,
+  "speaker": "小蒔",
+  "text": "新宿区中央公園で闘ったことは、\n何回あったか、覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0016",
+  "kind": "dialog",
+  "first": 160,
+  "last": 160,
+  "speaker": "小蒔",
+  "text": "第七問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0017",
+  "kind": "dialog",
+  "first": 161,
+  "last": 161,
+  "speaker": "小蒔",
+  "text": "キミの見切り技、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0018",
+  "kind": "dialog",
+  "first": 162,
+  "last": 163,
+  "speaker": "小蒔",
+  "text": "「¦各務」«かか゛み»は、\nどんな攻撃に有効？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0019",
+  "kind": "dialog",
+  "first": 182,
+  "last": 182,
+  "speaker": "小蒔",
+  "text": "第八問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0020",
+  "kind": "dialog",
+  "first": 183,
+  "last": 183,
+  "speaker": "小蒔",
+  "text": "¦霊的治療«れいてきちりょう»で有名な¦桜ヶ丘«さくらか゛おか»中央病院、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0021",
+  "kind": "dialog",
+  "first": 184,
+  "last": 185,
+  "speaker": "小蒔",
+  "text": "表向きは、何科の病院だったか、\n覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0022",
+  "kind": "dialog",
+  "first": 194,
+  "last": 194,
+  "speaker": "岩山",
+  "text": "うちは、¦産婦人科«さんふし゛んか»だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0023",
+  "kind": "dialog",
+  "first": 195,
+  "last": 195,
+  "speaker": "岩山",
+  "text": "表に、そう書いてあっただろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0024",
+  "kind": "dialog",
+  "first": 196,
+  "last": 197,
+  "speaker": "岩山",
+  "text": "まァ、それ以外にも、¦急患«きゅうかん»の\n治療とかは、するがね。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0025",
+  "kind": "dialog",
+  "first": 201,
+  "last": 202,
+  "speaker": "小蒔",
+  "text": "たか子センセー、女の子嫌いなのに\nなんで、産婦人科してるんだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0026",
+  "kind": "dialog",
+  "first": 218,
+  "last": 218,
+  "speaker": "小蒔",
+  "text": "第九問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0027",
+  "kind": "dialog",
+  "first": 219,
+  "last": 220,
+  "speaker": "小蒔",
+  "text": "コスモレンジャーの切り札、\n「コスモロボ」のスケールは？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0028",
+  "kind": "dialog",
+  "first": 232,
+  "last": 232,
+  "speaker": "小蒔",
+  "text": "ちなみに重さは５５０ｇだよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0029",
+  "kind": "dialog",
+  "first": 240,
+  "last": 240,
+  "speaker": "小蒔",
+  "text": "第拾問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0030",
+  "kind": "dialog",
+  "first": 241,
+  "last": 242,
+  "speaker": "小蒔",
+  "text": "方陣技「妖魔折伏方陣」が、\nできるのは、どの組み合わせ？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0031",
+  "kind": "dialog",
+  "first": 258,
+  "last": 259,
+  "speaker": "小蒔",
+  "text": "美里　雪乃　舞園の三人でも\nＯＫだよッ！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0032",
+  "kind": "dialog",
+  "first": 263,
+  "last": 263,
+  "speaker": "小蒔",
+  "text": "第拾壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0033",
+  "kind": "dialog",
+  "first": 264,
+  "last": 265,
+  "speaker": "小蒔",
+  "text": "キミの力が、\n必要な方陣技は、いくつある？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0034",
+  "kind": "dialog",
+  "first": 278,
+  "last": 279,
+  "speaker": "小蒔",
+  "text": "霊宝五色方陣（雪乃）、\n霊宝五色方陣（雛乃）、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0035",
+  "kind": "dialog",
+  "first": 280,
+  "last": 281,
+  "speaker": "小蒔",
+  "text": "黄龍菩薩陣、\n双龍螺旋脚、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0036",
+  "kind": "dialog",
+  "first": 282,
+  "last": 283,
+  "speaker": "小蒔",
+  "text": "黄泉迷符陣、\nサハスラーラの、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0037",
+  "kind": "dialog",
+  "first": 284,
+  "last": 284,
+  "speaker": "小蒔",
+  "text": "全部で６つだよ",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0038",
+  "kind": "dialog",
+  "first": 292,
+  "last": 292,
+  "speaker": "小蒔",
+  "text": "第拾弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0039",
+  "kind": "dialog",
+  "first": 293,
+  "last": 294,
+  "speaker": "小蒔",
+  "text": "方陣技「双龍螺旋脚」は、\nキミと誰の方陣技？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0040",
+  "kind": "dialog",
+  "first": 314,
+  "last": 314,
+  "speaker": "小蒔",
+  "text": "第拾参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0041",
+  "kind": "dialog",
+  "first": 315,
+  "last": 316,
+  "speaker": "小蒔",
+  "text": "醍醐クンの出身中学は、\nどこか知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0042",
+  "kind": "dialog",
+  "first": 335,
+  "last": 335,
+  "speaker": "小蒔",
+  "text": "第拾四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0043",
+  "kind": "dialog",
+  "first": 336,
+  "last": 336,
+  "speaker": "小蒔",
+  "text": "式神の芙蓉さんを除いた",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0044",
+  "kind": "dialog",
+  "first": 337,
+  "last": 338,
+  "speaker": "小蒔",
+  "text": "２４人の仲間の中で、\n一番多い血液型はどれだと思う？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0045",
+  "kind": "dialog",
+  "first": 343,
+  "last": 343,
+  "speaker": "小蒔",
+  "text": "２４人中、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0046",
+  "kind": "dialog",
+  "first": 344,
+  "last": 345,
+  "speaker": "小蒔",
+  "text": "Ａ型が１０人、\nＢ型が５人、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0047",
+  "kind": "dialog",
+  "first": 346,
+  "last": 347,
+  "speaker": "小蒔",
+  "text": "Ｏ型が６人、\nＡＢ型が３人だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0048",
+  "kind": "dialog",
+  "first": 363,
+  "last": 363,
+  "speaker": "小蒔",
+  "text": "第拾伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0049",
+  "kind": "dialog",
+  "first": 364,
+  "last": 364,
+  "speaker": "小蒔",
+  "text": "ボク達、２５人の仲間の中で、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0050",
+  "kind": "dialog",
+  "first": 365,
+  "last": 366,
+  "speaker": "小蒔",
+  "text": "吹き飛ばし技を持っていない人は、\n誰かわかる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0051",
+  "kind": "dialog",
+  "first": 370,
+  "last": 371,
+  "speaker": "小蒔",
+  "text": "うん、ボクだけ、吹き飛ばし技が、\n一つも無いんだ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0052",
+  "kind": "dialog",
+  "first": 387,
+  "last": 387,
+  "speaker": "小蒔",
+  "text": "第拾六問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0053",
+  "kind": "dialog",
+  "first": 388,
+  "last": 389,
+  "speaker": "小蒔",
+  "text": "アイテム「¦魯班尺«ろはんし゛ゃく»」にふられている\n八つの目盛りを覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0054",
+  "kind": "dialog",
+  "first": 408,
+  "last": 408,
+  "speaker": "小蒔",
+  "text": "第拾七問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0055",
+  "kind": "dialog",
+  "first": 409,
+  "last": 410,
+  "speaker": "小蒔",
+  "text": "真神新聞でさやかチャンの特集を\nしたのは、第何号だった？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0056",
+  "kind": "dialog",
+  "first": 418,
+  "last": 419,
+  "speaker": "小蒔",
+  "text": "他校から、問い合わせが来るほどの\n売れ行きだったんだって。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0057",
+  "kind": "dialog",
+  "first": 427,
+  "last": 427,
+  "speaker": "小蒔",
+  "text": "第拾八問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0058",
+  "kind": "dialog",
+  "first": 428,
+  "last": 429,
+  "speaker": "小蒔",
+  "text": "この４人の中で見切り技を\n持ってないのは、誰だと思う。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0059",
+  "kind": "dialog",
+  "first": 448,
+  "last": 448,
+  "speaker": "小蒔",
+  "text": "第拾九問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0060",
+  "kind": "dialog",
+  "first": 449,
+  "last": 450,
+  "speaker": "小蒔",
+  "text": "円空破の修得ＬＶが一番高いのは、\n誰だと思う？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0061",
+  "kind": "dialog",
+  "first": 458,
+  "last": 459,
+  "speaker": "小蒔",
+  "text": "醍醐クンのＬＶ３５が、\n一番高いんだよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0062",
+  "kind": "dialog",
+  "first": 471,
+  "last": 471,
+  "speaker": "小蒔",
+  "text": "第弐拾問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0063",
+  "kind": "dialog",
+  "first": 472,
+  "last": 473,
+  "speaker": "小蒔",
+  "text": "旧校舎を除いて学院や学校等で、\n戦ったのは、何回あった？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0064",
+  "kind": "dialog",
+  "first": 492,
+  "last": 492,
+  "speaker": "小蒔",
+  "text": "第弐拾壱問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0065",
+  "kind": "dialog",
+  "first": 493,
+  "last": 494,
+  "speaker": "小蒔",
+  "text": "仲間になる男性キャラの中で、\n一番、体重が軽いのは誰。",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0066",
+  "kind": "dialog",
+  "first": 513,
+  "last": 513,
+  "speaker": "小蒔",
+  "text": "第弐拾弐問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0067",
+  "kind": "dialog",
+  "first": 514,
+  "last": 515,
+  "speaker": "小蒔",
+  "text": "お正月の真神学園校門前で\n会えるのは誰？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0068",
+  "kind": "dialog",
+  "first": 537,
+  "last": 538,
+  "speaker": "本郷",
+  "text": "愛と正義の使者、\nコスモピーンク・・・、",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0069",
+  "kind": "dialog",
+  "first": 539,
+  "last": 540,
+  "speaker": "本郷",
+  "text": "じゃ、なくてェ、\n今は、本郷桃香なのよッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0070",
+  "kind": "dialog",
+  "first": 544,
+  "last": 545,
+  "speaker": "小蒔",
+  "text": "うーん、\nなんで¦校門前«あんなとこ»にいたんだろ？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0071",
+  "kind": "dialog",
+  "first": 549,
+  "last": 549,
+  "speaker": "小蒔",
+  "text": "第弐拾参問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0072",
+  "kind": "dialog",
+  "first": 550,
+  "last": 551,
+  "speaker": "小蒔",
+  "text": "回復アイテム「和風ピザ」の具は、\n何か知ってる？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0073",
+  "kind": "dialog",
+  "first": 555,
+  "last": 556,
+  "speaker": "小蒔",
+  "text": "おいしいそう・・・。\nまた、みんなで食べようねッ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0074",
+  "kind": "dialog",
+  "first": 572,
+  "last": 572,
+  "speaker": "小蒔",
+  "text": "第弐拾四問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0075",
+  "kind": "dialog",
+  "first": 573,
+  "last": 573,
+  "speaker": "小蒔",
+  "text": "キミを含めて、",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0076",
+  "kind": "dialog",
+  "first": 574,
+  "last": 575,
+  "speaker": "小蒔",
+  "text": "「掌底・発剄」が使える人は、\n何人いると思う？",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0077",
+  "kind": "dialog",
+  "first": 588,
+  "last": 589,
+  "speaker": "小蒔",
+  "text": "キミと、醍醐クン\n紫暮クン、劉クンの四人だよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0078",
+  "kind": "dialog",
+  "first": 593,
+  "last": 593,
+  "speaker": "小蒔",
+  "text": "第弐拾伍問！！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0079",
+  "kind": "dialog",
+  "first": 594,
+  "last": 595,
+  "speaker": "小蒔",
+  "text": "この四人の中で見きり技を持っ\nていないのは、誰だと思う？",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0080",
+  "kind": "dialog",
+  "first": 614,
+  "last": 615,
+  "speaker": "小蒔",
+  "text": "当然、校歌は覚えてるよね。\n今から、少し歌ってみよ。",
+  "end": "wc",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0081",
+  "kind": "dialog",
+  "first": 616,
+  "last": 616,
+  "speaker": "小蒔",
+  "text": "みどり萌ゆる　熊野の杜♪",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0082",
+  "kind": "dialog",
+  "first": 617,
+  "last": 617,
+  "speaker": "小蒔",
+  "text": "さ～て、次の歌詞は覚えてる？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0083",
+  "kind": "dialog",
+  "first": 625,
+  "last": 625,
+  "speaker": "小蒔",
+  "text": "続けていくよ！",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0084",
+  "kind": "dialog",
+  "first": 628,
+  "last": 628,
+  "speaker": "小蒔",
+  "text": "学ぶ窓辺　輝き満ちて♪",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0085",
+  "kind": "dialog",
+  "first": 629,
+  "last": 629,
+  "speaker": "小蒔",
+  "text": "次は？",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0086",
+  "kind": "dialog",
+  "first": 639,
+  "last": 639,
+  "speaker": "小蒔",
+  "text": "夢はるか♪",
+  "end": "wc",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0087",
+  "kind": "dialog",
+  "first": 640,
+  "last": 640,
+  "speaker": "小蒔",
+  "text": "たとえ進む道が♪",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0088",
+  "kind": "dialog",
+  "first": 650,
+  "last": 651,
+  "speaker": "小蒔",
+  "text": "気高きこころ♪\n失くさぬように♪",
+  "end": "_",
+  "eol": "",
+  "indent": [
+   4
+  ],
+  "code": ""
+ },
+ {
+  "id": "S36_3-0089",
+  "kind": "dialog",
+  "first": 661,
+  "last": 661,
+  "speaker": "小蒔",
+  "text": "最後！",
+  "end": "_",
+  "eol": "",
+  "indent": [],
+  "code": ""
+ }
+]
