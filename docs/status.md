@@ -2,10 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption, choice,
-  修行 and item widths measured; battle / credits / EXE-menu / EVENT widths still guesses). Last build: `build.py
-  --marker` 2026-11-22, SHA-1 bc27c89cf8ff27be4515f2cfc97ac76d5bddc570, 432 pairs, smoke ok. States in work/states/
-  predate it (older font in RAM: see docs/skill-gotchas.md).
+- **Phase:** 6. Translate, not started (phase 5 done 2026-11-22: width gate closed, `docs/re/windows.md`). Last
+  build: `build.py --marker` + EVENT stress `--qa` 2026-11-22 (plain marker SHA-1 bc27c89cf8ff27be4515f2cfc97ac76d5bddc570,
+  432 pairs, smoke ok). work/states/battle_prep.sstate + battle.sstate were re-made on a marker/stress build; the
+  rest predate it (older font in RAM: docs/skill-gotchas.md); `warp.py all` regenerates them.
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -44,30 +44,33 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Width gate: `docs/re/windows.md` (dialogue 20 - (2 + name cells), narration 20, caption 19: measured; JP fits).
     Speakers: 85 shared tags copied from the sister glossary (glossary.md §Speakers). Tests: `tests/test_insert.py`.
     Notes: `docs/re/text.md` §Font, §Insertion.
-- **Next:**
-  1. Finish the width gate (every **guess** row in `docs/re/windows.md`). DONE 2026-11-22: choices (17 cells fit),
-     修行/TRIAL (rows 0-8 16 cells, 9-12 20 cells; `system.TRIAL_PANEL`). Overflow builds:
-     `tools/debug/stress_build.py`. Findings for the rest:
-     - ITEM: DONE 2026-11-22, 17 cells x 3 rows (`item.ROW_CELLS` 18 -> 17). Shop stock: `tools/debug/poke.lua`
+  - Phase 5 done (2026-11-22): width gate closed. Measured: choices 17 cells, 修行 16/20, ITEM 17x3, TECHDESC 16x2
+    (was 17: the 17th cell is under the frame), EVENT tech 22 B / surname, given 6 B (warp scenes `status`,
+    `techlist` added). EVENT strcpy sizes re-traced (`tools/debug/codematch.py`): place buffer 24 B here, not the
+    sister's 40 (`event.LIMIT` place 39 -> 23). JP-bound (budget = widest Japanese, which the game draws; room past
+    it unmeasured): COMBO, SHOUT (42-B record), CREDITS, EXE strings. Kana readings seen (status header, 技一覧, battle
+    tech window): blank per D10 in phase 7.
+- **Next (phase 6 onward):**
+  1. Phase 6: reuse Kenpuuchou English for shared entries (ITEM 341/362, SYSTEM/BATTLE shared, entry-hash compare);
+     add the 47 missing speaker tags to the glossary; then batch-translate per `references/translation.md` within the
+     `docs/re/windows.md` budgets (encoders enforce them).
+  2. Phase 7 items found in phase 5: blank kana readings (D10, EVENT *-kana + EXE `kana`), status header full name
+     given-first (sister D27), speaker-tag pad glyph for odd-length names.
+  3. Phase 8 checks for JP-bound boxes: SHOUT / COMBO in a real battle (drive one with play.py: move into range
+     first; the warped battle's technique cursor reaches enemies but they are out of range, `work/play/f2`), credits.
+  Phase 5 notes kept for reference:
+     - ITEM: 17 cells x 3 rows (`item.ROW_CELLS`). Shop stock: `tools/debug/poke.lua`
        on bag 8 (GS+0xFEC.., `play.py SESSION --state work/states/shop.sstate --script tools/debug/poke.lua --var
        POKE='"GS+0xfec:1:1;GS+0xfed:1:1;..."' --var POKE_FROM=5 --var POKE_ONCE=1`, then circle, circle, down):
        the top box shows the description (`work/play/shop3`). Game state GS = [0x80108234] (0x138D3C on these states).
      - Battle (warp `battle --state-out`, play.py `work/play/w_battle`): taps ignored, hold ~20 frames. `cross*20`
        opens the technique window (tech name box + two stat cards, no description); `circle*20 x3` targets
-       (`work/play/wb2`). l1 r1 l2 r2 start select up triangle in that window show nothing more. TECHDESC / COMBO /
-       SHOUT not seen yet. Ruled out: x 0x1C0-0x1EC immediates near 0x80035C60 are draw coordinates, not SYSTEM
-       entry ids (SYSTEM 477/496 loaders not found by immediate). Next try: fire a technique (combo lines / shouts play
-       on hit), and the party status screen (warp `battle_prep`: circle dismisses 18A8, menu 編成/状態/戻る, right =
-       状態; circle there just returned to the list on the warped state, `work/play/bp`).
+       (`work/play/wb2`). l1 r1 l2 r2 start select up triangle in that window show nothing more. TECHDESC shows in
+       the status screen instead (warp `techlist`). Ruled out: x 0x1C0-0x1EC immediates near 0x80035C60 are draw
+       coordinates, not SYSTEM entry ids.
      - Credits: no roll in S34 (part 5F after 34_2 stays black for 59k frames, `work/qa/long_s34_2`); CREDITS-00/01
        are a cast list per chapter + companies, 02..06 a staff profile table (fav character / song / birthday /
        blood type). Probably needs the real ending (3-C 桜之杜 after all 外伝).
-     Then: EXE menus per screen (config, shop, load, records, fortune, oldbldg list, battle prep: marker
-     shots from the 2026-11-22 tour in `work/qa/warp_marker1/`), EVENT field sizes (re-trace the strcpy sizes at this
-     EXE; sister 0x8004D130 / 0x8004D390 / 0x8004C68C, map with a masked code match like `docs/re/text.md` §Font).
-     Check where the `kana` readings and EVENT kana fields draw (kept Japanese now). Then mark phase 5 done.
-  2. Phase 6: reuse Kenpuuchou English for shared entries (ITEM 341/362, SYSTEM/BATTLE shared, entry-hash compare);
-     add the 47 missing speaker tags to the glossary.
 - **Open bugs:** none.
 - **Debug-tool gaps (phase 8):** game over not reached: the spiral-cave battle (scene `battle`) ignores mashed
   circle/start/triangle/square, so drive a battle with `play.py` or find the party HP in RAM. Unmapped: the

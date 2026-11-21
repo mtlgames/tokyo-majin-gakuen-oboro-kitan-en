@@ -91,6 +91,12 @@ a fresh extract, `tools/textcov.py` coverage, and a self-check that coverage cat
 | CREDITS | system.py | 7 | 7.1k | SYSTEM 496, staff roll, u32 offset table |
 | EXE | exe.py | 1,412 | 9.1k | EXE pools 0x800-0xA000, 0xF0000-; BASE 0x8000F800, GP 0x801068D0 |
 
+- **EVENT field sizes - re-traced (disasm, `tools/debug/codematch.py` vs the sister, 2026-11-22).** Loader pointers
+  per id at `[$gp+0x1990]` (+4*id); strcpy 0x800B71C8. Unit record 0x8004CBB0 (sister 0x8004D130): ids 33-37 to +1
+  surname, +8 given (7 B), +0xF / +0x18 kana, +0x21 nickname. Technique 0x8004CE48: ids 75/76 to +0 / +0x17 (23 B).
+  Place (id 4) 0x8004BFE4 into 0x8010B4C0, **24 B** (a halfword-pair array starts at 0x8010B4D8, read 0x80044278 /
+  written 0x8004C8A0; sister buffer 40 B); goal (id 3) kept as a pointer (`$gp+0x19B4`). `event.LIMIT` place = 23.
+  Seen in the status screen (warp `status` / `techlist`): 22-letter tech names and 6-letter surname / given fit.
 - MSCD headers here are version 3 with 0x5E in the last header word (sister: 2, 0); text records' padding holds stale
   bytes (EVENT entry 0), so `mscd.build(records, like)` keeps the header and reuses unchanged records byte for byte.
 - EXE: CRLF rows are on-screen text (装備袋が一杯です！ dialogs; the sister parser dropped any string with LF). A `lui`

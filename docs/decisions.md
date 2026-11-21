@@ -16,4 +16,5 @@ All of D1-D8 came from the owner's one-shot brief (2026-11-22, Orca coordinator)
 | D6 | 2026-11-22 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-11-22 | Existing saves / memory cards | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-11-22 | Reference translation | none, NDS remake patch | Per-game override: the NDS remake Tokyo Majin Gakuen Kenpuuchou contains this game's content; its English fan translation may be used as a reference (names, terms, lines). |
+| D10 | 2026-11-22 | Kana readings over names and technique names (status header, 技一覧, battle technique window) | keep Japanese, romanize, blank | Default (non-blocking, from the same owner's rulings on the sister Kenpuuchou repo, its D26/D27): blank the readings, translate technique names instead of romanizing, status header shows the full name given-first. Applied in phase 7. |
 | D9 | 2026-11-22 | Publishing | - | Never run `gh release create` or change repo visibility; the run ends at a built and verified release zip. Commits are pushed to main. |

@@ -110,7 +110,7 @@ def rebuild(ents, new):
 
 
 # {kind: (cells per row, max rows or None = the Japanese row count, row joiner)}; budgets in docs/re/windows.md
-FIT = {'COMBO': (21, 3, b'r'), 'SHOUT': (21, 1, b''), 'TECHDESC': (17, 2, b'\r'), 'TRIAL': (20, None, b'\r\n'),
+FIT = {'COMBO': (21, 3, b'r'), 'SHOUT': (21, 1, b''), 'TECHDESC': (16, 2, b'\r'), 'TRIAL': (20, None, b'\r\n'),
        'CREDITS': (20, None, b'\r\n')}
 TRIAL_PANEL = (9, 16)   # TRIAL rows 0-8 sit in the right-hand panel: 16 cells (measured, spiral list screen)
 

@@ -49,9 +49,10 @@ def rebuild(ents, new, force=False):
     return arc.build(out, arc.SECTOR)
 
 
-# bytes without NUL. shortcut: the sister's traced strcpy sizes (unit record +1 surname / +8 given, 7 bytes each;
-# nickname 6 slots; technique 23-byte fields; place 40-byte buffer); re-trace on this EXE before translators fill them
-LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 39}
+# bytes without NUL, strcpy sizes re-traced on this EXE (docs/re/text.md §EVENT field sizes): unit record 0x8004CBB0
+# +1 surname / +8 given (7 B each), nickname 6 slots; technique 0x8004CE48 23-byte fields; place 0x8004BFE4 into the
+# 24-byte buffer 0x8010B4C0 (an array starts at 0x8010B4D8; the sister's was 40 B)
+LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 23}
 
 
 def encode_en(m, en):

@@ -56,6 +56,8 @@ oldbldg_list	ACT=5 G1690=0	warp	15500	circle	mode 6	-	旧校舎 -> mode 6 list s
 spiral	ACT=5 G1690=1	warp	15000	-	mode 11	-	螺旋洞 (spiral cave) party screen
 battle	ACT=5 G1690=1	warp	17000	circle	mode 2	-	螺旋洞 -> 闘技之間 card, then a battle map (mode 2)
 battle_prep	ACT=6 MODE=4	warp	15000	-	mode 4	-	mode 4: party screen with a message
+status	ACT=6 MODE=4	warp w1800 circle w300 right w120 circle w300 circle w800	17600	-	mode 4	-	party screen 状態 -> hero status: name header + kana, equipment, 装備変更 / 技一覧 tabs
+techlist	ACT=6 MODE=4	warp w1800 circle w300 right w120 circle w300 circle w800 right w120 circle w300	19000	-	mode 4	-	status 技一覧: technique names (EVENT tech + tech-kana) and the TECHDESC box
 shop	ACT=6 MODE=5	warp	15000	-	mode 5	-	如月骨董品店 (shop: buy / sell)
 records	ACT=6 MODE=16	warp	15000	-	mode 16	-	mode 16: 魔人學園 list screen
 fortune	ACT=6	warp	15000	-	mode 12	-	オカルト研 占う
