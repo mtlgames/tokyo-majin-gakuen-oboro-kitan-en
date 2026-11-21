@@ -15,7 +15,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise. Same engi
 |---|---|---|
 | `prior-work.md` | earlier patches, sister repos, which data is shared with Kenpuuchou | verified (hash compare) |
 | `disc.md` | disc layout, ARC container, scenario archives and counts | verified (roundtrip) |
-| `text.md` | encoding, script dialect, flow/choices, font location, text inventory, pointers, free space | encoding/scripts verified; font and EXE addresses guessed |
+| `text.md` | encoding, script dialect, flow/choices, font + lookup, insertion (letter pairs, EXE tables, caption patch), text inventory, pointers, free space | encoding/scripts/font verified; marker build boots |
+| `windows.md` | width gate: every text variant's budget, measured or guess | dialogue/narration/caption measured |
 | `graphics.md` | picture-text survey: TIMs not shared with Kenpuuchou, STR videos, SYSTEM.TIM, battle maps, sprite sets | survey done (2026-11-22) |
 | `debug.md` | game flow (modes, hub dispatcher, scenario loader, movies) and the warp tool | verified (`warp.py all`) |
 | `../../tools/debug/save_layout.md` | memory-card files, system data layout and check bytes | verified (`tests/test_debug.py`) |

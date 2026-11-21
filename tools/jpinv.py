@@ -47,18 +47,22 @@ if __name__ == '__main__':
     a = ap.parse_args()
     if a.reserved:
         import json
+        import textcov
         root = Path(__file__).resolve().parents[1]
         chars = set()
         for f in (root / 'script/ja').glob('*.json'):
-            chars |= {c for m in json.loads(f.read_text('utf-8')) for c in m['text'] + (m['speaker'] or '')}
+            chars |= {c for m in json.loads(f.read_text('utf-8')) for c in m['text'] + (m.get('speaker') or '')}
         name = re.compile(rb'\0((?:[\x81-\x84\x88-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]){1,12})\0')
         for tree in a.roots:
             for p in [Path(tree) / 'SLPS_020.15'] + [Path(tree) / f'DATA2/{n}.ARC' for n in
-                                                      ('TALK', 'ITEM', 'EVENT', 'SYSTEM', 'S_SYS', 'N_SYS', 'UNIT')]:
+                                                      ('ITEM', 'EVENT', 'SYSTEM', 'S_SYS', 'ADV_SYS', 'BATTLE',
+                                                       'SKILL', 'UNIT')]:
                 if not p.is_file():
                     continue
                 for _, e in entries(p):
-                    chars |= {c for _, s in runs(e, 2) for c in s}
+                    if textcov._image(e):       # gallery pictures pass the kana filter (2.4k false kanji)
+                        continue
+                    chars |={c for _, s in runs(e, 2) for c in s}
                     chars |= {c for m in name.finditer(e) for c in m.group(1).decode('cp932', 'ignore')}
         kanji = sorted(c for c in chars if 0x889F <= int.from_bytes(c.encode('cp932', 'replace'), 'big') <= 0xEAA4)
         (root / 'font/reserved.txt').write_text(''.join(kanji), 'utf-8', newline='\n')

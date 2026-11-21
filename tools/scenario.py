@@ -106,7 +106,10 @@ def encode_ja(m: Message) -> list:
     return out
 
 
-ROW_CELLS = 22          # widest Japanese row incl. the speaker tag (measured over all scripts); the box has 23
+# Measured in the marker build (docs/re/windows.md, 2026-11-22): text shows from x 36 to 276 (20 cells, the 21st is
+# clipped; the page arrow sits at 283-289). A tag row starts after 【name】 (18 + 12 * name cells px) and the next row
+# is indented by as many full-width spaces as the tag has cells, so every dialogue row holds 20 - (2 + name cells).
+ROW_CELLS = 20
 MAX_ROWS = 2
 MAX_BOXES = 3           # shortcut: a style cap, not an engine limit (S01_1 grown 1.9x plays); raise if lines need it
 # caption: 21 shadow quads hold 19 chars + 2 fade ends (build.py EXE_PATCH draws them across); recap: widest JP line
@@ -128,8 +131,7 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
         tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
     try:
-        # the engine counts each ASCII byte of '[ name ]' as a char: tag rows hold 2 fewer than the indented ones
-        rows = glyphs.wrap(en, lambda k: ROW_CELLS - tag_cells - (2 if tag and k % MAX_ROWS == 0 else 0))
+        rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
     except ValueError as e:
         raise ValueError(f'{m.id}: {e}') from None
     if len(rows) > MAX_ROWS * MAX_BOXES:

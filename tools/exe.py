@@ -20,7 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PATH = 'SLPS_020.15'
 BASE = 0x8000F800                                   # RAM address = file offset + BASE (t_addr 0x80010000)
 GP = 0x801068D0                                     # lui/addiu gp at file 0xA6E2C
-POOLS = ((0x800, 0xA000), (0xF0000, None))          # file offsets (JP runs: 0x964-0x59B8, 0xF66F4-0xF85C8)
+# file offsets (JP runs: 0x964-0x59B8, 0xF66F4-0xF85C8); code follows the first pool (file 0x8800 = 0x80018000 is a
+# jal that decodes as 畸: marking it hung the boot, phase 5)
+POOLS = ((0x800, 0x6000), (0xF0000, None))
 STR = re.compile(rb'[^\0]+\0')
 FULL = re.compile(r'[　-ヿ一-鿿！-～]')
 HALF_KANA = re.compile(r'[｡-ﾟ]')
@@ -37,6 +39,71 @@ EXTRA_REFS = (0x80011CA0,)
 # memory-card save titles, compared or written byte for byte, never translated (tests/test_extract.py waives them):
 # Kenpuuchou's save title template (the crossover reads a Kenpuuchou card) and this game's own system-data title
 DATA = ((0x800F9660, 0x800F9696), (0x800F9698, 0x800F96BE))
+# Tables below mapped from the sister's exe.py by identical Japanese text (2026-11-22, phase 5).
+# never drawn: the dialogue speaker tag is strcmp'd against these 37 names (sister 0x800776B0), so each must equal the
+# scenario tag's bytes; build.py fills them from the glossary Speakers table (sister 0x80104C18 + 0x2F38)
+SPEAKERS = (0x80107B50, 0x80107C70)
+# stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the two
+# digit tables, the birthday grid (full-width-space columns)
+KEEP_JP = ((0x800145E0, 0x80014940), (0x80013EBC, 0x80013EC0), (0x8001518C, 0x80015190),
+           (0x80014BBC, 0x80014C7C))
+# label sets drawn whole, then blitted in 12 px slices (sister PACKED: {id: cells per label}); untraced here, so they
+# stay Japanese until each reader is found (None). 警　告はいいいえ = the cold-boot no-card warning.
+PACKED = {i: None for i in (
+    'EXE-80011C68', 'EXE-80011C84', 'EXE-80011CA0', 'EXE-80011ACC', 'EXE-80011B40', 'EXE-80014EB4', 'EXE-80014588',
+    'EXE-8001456C', 'EXE-80014534', 'EXE-80014550', 'EXE-80011BAC', 'EXE-800143CC', 'EXE-80107CF4', 'EXE-80107CFC',
+    'EXE-80107D04', 'EXE-80107D0C', 'EXE-80107D14', 'EXE-80011628', 'EXE-80011A7C', 'EXE-80013FCC', 'EXE-800143E0',
+    'EXE-80106C60', 'EXE-80013A20')}
+
+
+WORDS = re.compile(r'[ぁ-ヶ一-鿿Ａ-Ｚａ-ｚ｡-ﾟ]')
+
+
+def keep_jp(m):
+    """True for strings English never replaces: the tables above, and symbol-only strings (digit tables, blanks,
+    【 】 drawn around the speaker tag: marking 【 made the tag read 'D0Fuyou ]', phase 5)."""
+    a = int(m['id'][4:], 16)
+    return m['id'] in PACKED or any(lo <= a < hi for lo, hi in KEEP_JP + DATA) or not WORDS.search(m['text'])
+
+
+def width(m):
+    """Widest Japanese row in cells (a name variable counts as glyphs.NAME_CELLS; half-width kana as half)."""
+    import glyphs
+    var = re.compile(r'\{(pm|pn)\}')
+
+    def w(r):
+        return (len(re.sub(r'[ -~｡-ﾟ]', '', var.sub('', r))) + (len(re.findall(r'[ -~｡-ﾟ]', var.sub('', r))) + 1) // 2
+                + len(var.findall(r)) * glyphs.NAME_CELLS['pm'])
+    return max(w(r) for r in re.split('\r\n|\r', m['text']))
+
+
+def marker(m):
+    """Marker build: the id's last hex digits, as many as the Japanese width holds."""
+    return m['id'][-min(4, 2 * width(m)):]
+
+
+def encode_en(m, en):
+    """English -> slot bytes (pair-encoded, rows joined as in the Japanese, no wider or taller than the Japanese).
+    shortcut: window widths are the Japanese ones until measured in game (sister FIELDS/TABLES/ITEMS: phase 7)"""
+    import glyphs
+    w, eol = width(m), '\r\n' if '\r\n' in m['text'] else '\r'
+    a = int(m['id'][4:], 16)
+    if SPEAKERS[0] <= a < SPEAKERS[1]:
+        rows = [en]
+    else:
+        try:
+            rows = glyphs.wrap(en, w)
+        except ValueError as e:
+            raise ValueError(f'{m["id"]}: {e}') from None
+    n = len(re.split('\r\n|\r', m['text']))
+    if len(rows) > n:
+        raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
+    b = eol.encode().join(glyphs.encode(r) for r in rows)
+    if len(b) >= m.get('copy', len(b) + 1):
+        raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, code copies {m["copy"]} (inline initialiser)')
+    if len(b) >= m['slot'] and m['fixed']:
+        raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (code-referenced, cannot move)')
+    return b
 
 
 def load(tree=ROOT / 'work/disc/tree'):
@@ -194,25 +261,71 @@ def raw(text):
     return re.sub(r'\{(pm|pn)\}', r'\1', text).encode('cp932')
 
 
-def rebuild(exe, new, msgs=None):
-    """new: {message id: bytes without NUL} -> the EXE, each string written in place, NUL-padded to its slot.
-    Raises ValueError when one doesn't fit (its NUL included)."""
-    out = bytearray(exe)
-    for m in msgs or parse(exe):
-        b = new.get(m['id'])
-        if b is None:
-            continue
-        if len(b) + 1 > m['slot']:
-            raise ValueError(f'{m["id"]}: {len(b)} bytes + NUL, the slot holds {m["slot"]}')
+def rebuild(exe, new, pack=False, spare=()):
+    """new: {message id: bytes (no NUL)} -> the EXE bytes (sister exe.py). Each string is written over its slot,
+    NUL-padded; one too long for it moves to the space the others freed (4-aligned, best fit) and its pointers are
+    repointed. When the freed tails are too fragmented, pack: every movable new string gives up its slot (adjacent
+    free runs merge) and all are placed again, largest first. spare: more (file offset, bytes) runs nothing reads."""
+    try:
+        return _rebuild(exe, new, pack, spare)
+    except ValueError:
+        if pack:
+            raise
+        return _rebuild(exe, new, True, spare)
+
+
+def _rebuild(exe, new, pack, spare):
+    msgs = {m['id']: m for m in parse(exe)}
+    debug = parse(exe, debug=True)
+    ptrs, exe = pointers(exe), bytearray(exe)
+    free, moving = [[(o + 3) & ~3, n - ((o + 3) & ~3) + o] for o, n in spare], []
+    for m in debug if any(len(b) >= msgs[i]['slot'] for i, b in new.items()) else ():
+        # printf then prints whatever moved in (letter pairs, no '%'), only to the TTY
         o = offset(m['id'])
-        out[o:o + m['slot']] = b.ljust(m['slot'], b'\0')
-    return bytes(out)
+        exe[o:o + m['slot']] = bytes(m['slot'])
+        free.append([o, m['slot']])
+    for mid, b in new.items():
+        o, n = offset(mid), msgs[mid]['slot']
+        if len(b) < n and (msgs[mid]['fixed'] or not pack):
+            exe[o:o + n] = b.ljust(n, b'\0')
+            used = (len(b) + 4) & ~3
+        else:
+            if msgs[mid]['fixed']:
+                raise ValueError(f'{mid}: {len(b) + 1} bytes, the slot holds {n} (code-referenced, cannot move)')
+            exe[o:o + n] = bytes(n)
+            used = 0
+            moving.append((mid, b))
+        if n - used >= 4:
+            free.append([o + used, n - used])
+    merged = []
+    for g in sorted(free):
+        if merged and merged[-1][0] + merged[-1][1] == g[0]:
+            merged[-1][1] += g[1]
+        else:
+            merged.append(g)
+    free = merged
+    # same English already in place: moved copies point at it (literals are never written to)
+    placed = {b: offset(mid) for mid, b in new.items() if (mid, b) not in moving}
+    for mid, b in sorted(moving, key=lambda x: -len(x[1])):
+        need = (len(b) + 4) & ~3
+        if b in placed:
+            o = placed[b]
+        else:
+            gap = min((g for g in free if g[1] >= need), key=lambda g: g[1], default=None)
+            if gap is None:
+                raise ValueError(f'{mid}: no free space left for {need} bytes')
+            o = placed[b] = gap[0]
+            exe[o:o + len(b)] = b
+            gap[0] += need
+            gap[1] -= need
+        for p in ptrs.get(offset(mid) + BASE, []):
+            exe[p:p + 4] = (o + BASE).to_bytes(4, 'little')
+    return bytes(exe)
 
 
 def roundtrip(tree=ROOT / 'work/disc/tree'):
     exe = load(tree)
-    msgs = parse(exe)
-    return rebuild(exe, {m['id']: raw(m['text']) for m in msgs}, msgs) == exe
+    return rebuild(exe, {m['id']: raw(m['text']) for m in parse(exe)}) == exe
 
 
 if __name__ == '__main__':

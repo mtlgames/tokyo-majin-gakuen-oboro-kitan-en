@@ -49,6 +49,22 @@ def rebuild(ents, new, force=False):
     return arc.build(out, arc.SECTOR)
 
 
+# bytes without NUL. shortcut: the sister's traced strcpy sizes (unit record +1 surname / +8 given, 7 bytes each;
+# nickname 6 slots; technique 23-byte fields; place 40-byte buffer); re-trace on this EXE before translators fill them
+LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 39}
+
+
+def encode_en(m, en):
+    import glyphs
+    b = glyphs.encode(en)
+    if m['field'] == 'nickname':
+        # name entry keeps stale slots after the NUL and packs them in (sister "Hi-chan 園"): pad every slot with
+        b += '　'.encode('cp932') * ((LIMIT['nickname'] - len(b)) // 2)
+    if len(b) > LIMIT.get(m['field'], len(b)):
+        raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
+    return b
+
+
 def roundtrip(tree=ROOT / 'work/disc/tree'):
     ents, hs = load(tree)
     assert hs == arc.SECTOR

@@ -109,6 +109,31 @@ def rebuild(ents, new):
     return arc.build(ents, arc.SECTOR)
 
 
+# {kind: (cells per row, max rows or None = the Japanese row count, row joiner)}; cells = widest Japanese row.
+# shortcut until each window is measured in game (docs/re/windows.md)
+FIT = {'COMBO': (21, 3, b'r'), 'SHOUT': (21, 1, b''), 'TECHDESC': (17, 2, b'\r'), 'TRIAL': (20, None, b'\r\n'),
+       'CREDITS': (20, None, b'\r\n')}
+
+
+def encode_en(m, en):
+    """English for one message -> the bytes rebuild() takes. TRIAL / CREDITS keep their row layout: each '\n' row is
+    one screen row (blank rows too), so English gives the rows itself and only over-wide rows wrap."""
+    import glyphs
+    kind = m['id'].split('-')[0]
+    cells, max_rows, join = FIT[kind]
+    try:
+        if max_rows is None:
+            rows = [r for row in en.split('\n') for r in (glyphs.wrap(row, cells) if row.strip() else [row])]
+            max_rows = m['text'].count('\n') + 1
+        else:
+            rows = glyphs.wrap(en, cells)
+    except ValueError as e:
+        raise ValueError(f'{m["id"]}: {e}') from None
+    if len(rows) > max_rows:
+        raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {max_rows}')
+    return join.join(glyphs.encode(r) if r.strip() else r.encode('ascii') for r in rows)
+
+
 def roundtrip(tree=ROOT / 'work/disc/tree'):
     ents, hs = load(tree)
     assert hs == arc.SECTOR

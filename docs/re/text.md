@@ -23,12 +23,36 @@ scenario scripts byte-identically. `jp_left.py --sjis` applies.
   repeat across questions (same text, separate slots).
 - Message counts per script: `disc.md`.
 
-## Font - found by byte match (guess until hooked)
+## Font - verified (disasm + marker build, phase 5)
 
 12 x 11 px, 1 bpp, 22 bytes/glyph, in the EXE at the sister's addresses + 0x3358:
-non-kanji (SJIS 0x8140-0x84BE) 0x800D3F7C, JIS level 1 0x800D6C84, level 2 0x800E6B54 (glyph runs of the sister font
-found verbatim in `SLPS_020.15`). Draw routine and SJIS -> glyph lookup: not yet located here (sister: 0x8002281C /
-0x80022478). Confirm by a draw-call hook in phase 5 before the English font is built.
+non-kanji (SJIS 0x8140-0x84BE) 0x800D3F7C, JIS level 1 0x800D6C84, level 2 0x800E6B54. SJIS -> glyph lookup
+`0x8001E948` (sister 0x8002281C; loads exactly these three table bases), one-char draw `0x8001E5B8` (sister
+0x80022478), second indexer `0x8001E9E8` (sister 0x800228D4). Found by masked code match against the sister EXE
+(constants and jal targets masked); `font.py show` renders 東京魔人學園朧綺譚 from the level-1/2 tables.
+
+## Insertion (phase 5) - marker build boots
+
+Ported from the sister: English = **letter pairs** on level-2 kanji codes no original text uses (`tools/glyphs.py`,
+`tools/font.py`, `font/latin.txt` 6-px letters, `font/reserved.txt` from `jpinv.py --reserved`). Pool: 3,026 codes
+(sister needed 2,608). The reservation skips image entries (`textcov._image`): SYSTEM.ARC gallery pictures pass the kana
+filter and reserved 2.4k false kanji (pool was 817). `build.py [--marker]` encodes script/en (or markers), writes each
+pair's glyph over its code in the EXE font, and relocates EXE strings that outgrow their slot into unused pool glyph
+runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced strings must fit in place).
+
+- EXE tables mapped from the sister by identical Japanese text (`exe.py`): `SPEAKERS` 0x80107B50-0x80107C70 (37 names
+  strcmp'd against the scenario tag; build fills them from the glossary Speakers table, and a name the table can't
+  hold keeps the tag Japanese too), `KEEP_JP` (name-entry kana/A-Z grids, two digit tables, birthday grid), `PACKED`
+  (label sets drawn in 12-px slices; untraced, kept Japanese; includes the cold-boot warning 警　告はいいいえ).
+- **Pool bound fix:** the first EXE pool was scanned to file 0xA000, but code starts after 0x59C4; the jal at
+  0x80018000 decoded as 畸 + NUL. Its marker hung the boot (bisected by id range). `POOLS[0]` now ends at 0x6000.
+- Captions: sister's `EXE_PATCH` (tategaki down the right edge -> one row across the top) re-found: band quads at
+  sister + 0x59B0 (0x8006C098..), rgb setters swapped at 0x8006DC60 / 0x8006DCA4 (jal 0x8001AFE8 / 0x8001B03C),
+  glyph x/y at 0x8006E2FC / 0x8006E3A4 / 0x8006E3A8 / 0x8006E3D4 (the loop around them differs a little: `move s1, s3`).
+  No recaps (`ls..le`) on this disc, so the sister's recap patch is not ported.
+- Not yet ported (later phases, sister `namepairs.asm`): name-entry letter pairs, portrait captions, wide unit cards,
+  status header names, packed label sets, per-screen EXE field widths (sister FIELDS / TABLES / ITEMS / STRIPS).
+- Half-width-kana EXE readings (`kana: true`) and EVENT `*-kana` fields stay Japanese in the marker build.
 
 ## Text inventory (`tools/jpinv.py`, SJIS runs with kana; 2026-11-22)
 

@@ -64,6 +64,22 @@ def rebuild(ents, new):
     return arc.build(ents, arc.SECTOR)
 
 
+ROW_CELLS = 18          # widest Japanese row (36 bytes); shortcut until the window is measured (docs/re/windows.md)
+MAX_ROWS = 3
+
+
+def encode_en(m, en):
+    """English for one description -> slot bytes (pair-encoded, wrapped). Raises ValueError when it doesn't fit."""
+    import glyphs
+    try:
+        rows = glyphs.wrap(en, ROW_CELLS)
+    except ValueError as e:
+        raise ValueError(f'{m["id"]}: {e}') from None
+    if len(rows) > MAX_ROWS:
+        raise ValueError(f'{m["id"]}: needs {len(rows)} rows, a description holds {MAX_ROWS}')
+    return m['eol'].encode().join(glyphs.encode(r) for r in rows)
+
+
 def roundtrip(tree=ROOT / 'work/disc/tree'):
     ents, hs = load(tree)
     assert hs == arc.SECTOR

@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4 extract done 2026-11-22). Last build:
-  build/tmgok_en.bin 2026-11-22, no changes, SHA-1 7573423e91e91bcc39e2d5a9b1f79433a9f0651c (= original), smoke ok.
+- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption widths
+  measured; the other variants' widths still guesses). Last build: `build.py --marker` 2026-11-22, SHA-1
+  35f56a2a7f6282d27131e6d0f941a46813d57e3f, 438 pairs, smoke ok.
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -34,13 +35,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     EVENT field ids 33-37/75/76, EXE GP 0x801068D0, CRLF dialogs, delay-slot lui). `tools/textcov.py`: every kana run
     on the disc is extracted or waived (images, DUMMY, 2 memory-card titles). `tests/test_extract.py` gates commits.
     Table + notes: `docs/re/text.md` §Extraction. TALK/tm.py/talk.py don't apply (no TALK.ARC).
+  - Phase 5 so far (2026-11-22): sister insertion ported (`tools/glyphs.py font.py`, `font/latin.txt`,
+    `font/reserved.txt`, encoders in scenario/item/event/system/exe, `build.py --marker --qa ID=text`, EXE string
+    relocation into spare pool glyphs, caption EXE_PATCH re-found). Font lookup 0x8001E948 verified. Marker build boots
+    and shows ids in dialogue, captions, menus. Fixed: code at 0x80018000 parsed as a string (hung boot; POOLS[0] now
+    ends 0x6000, EXE.json now 1,411 strings); 【 】 / digit / blank EXE strings kept (tag read 'D0Fuyou ]').
+    Width gate: `docs/re/windows.md` (dialogue 20 - (2 + name cells), narration 20, caption 19: measured; JP fits).
+    Speakers: 85 shared tags copied from the sister glossary (glossary.md §Speakers). Tests: `tests/test_insert.py`.
+    Notes: `docs/re/text.md` §Font, §Insertion.
 - **Next:**
-  1. Phase 5 marker build + width gate. Port the sister's insertion (glyphs.py letter pairs on borrowed level-2 kanji,
-     font.py, build.py EXE_PATCH, scenario/item/event/combo encode_en) one kind at a time; re-find the EXE draw routine
-     and SJIS->glyph lookup (sister 0x8002281C / 0x80022478) and the sister's EXE tables (PACKED, PADDED, KEEP_JP,
-     SPEAKERS, FIELDS: sister exe.py top) at this EXE's addresses. New here: SHOUT/TECHDESC/TRIAL/CREDITS widths, the
-     `kana` readings (drawn? marker build shows), EVENT field sizes (re-trace the strcpy sizes).
-  2. Reuse Kenpuuchou English for shared entries (ITEM 341/362 entries, SYSTEM/BATTLE shared, entry-hash compare).
+  1. Finish the width gate (every **guess** row in `docs/re/windows.md`): choices (warp s36_1 quiz), item and
+     technique descriptions (shop / status), combos and shouts (battle: needs a battle driven to a combo), 修行 screen,
+     credits (ending), EXE menus per screen (config, shop, load, records, fortune, oldbldg list, battle prep: marker
+     shots from the 2026-11-22 tour in `work/qa/warp_marker1/`), EVENT field sizes (re-trace the strcpy sizes at this
+     EXE; sister 0x8004D130 / 0x8004D390 / 0x8004C68C, map with a masked code match like `docs/re/text.md` §Font).
+     Check where the `kana` readings and EVENT kana fields draw (kept Japanese now). Then mark phase 5 done.
+  2. Phase 6: reuse Kenpuuchou English for shared entries (ITEM 341/362, SYSTEM/BATTLE shared, entry-hash compare);
+     add the 47 missing speaker tags to the glossary.
 - **Open bugs:** none.
 - **Debug-tool gaps (phase 8):** game over not reached: the spiral-cave battle (scene `battle`) ignores mashed
   circle/start/triangle/square, so drive a battle with `play.py` or find the party HP in RAM. Unmapped: the

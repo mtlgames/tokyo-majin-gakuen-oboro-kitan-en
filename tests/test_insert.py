@@ -1,0 +1,82 @@
+"""Phase 5 insertion: letter-pair encoder, per-table encoders, marker build (docs/re/text.md §Insertion)."""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+sys.path.insert(0, str(ROOT))
+
+
+def test_letters_fit_half_cell():
+    import glyphs
+    for c, g in glyphs.LATIN.items():
+        assert len(g) == 11 and all(r[5] == '.' for r in g), f'{c!r} inks column 5: runs into its pair neighbour'
+
+
+def test_pool_avoids_every_japanese_kanji():
+    import font
+    import glyphs
+    used = set()
+    for f in (ROOT / 'script/ja').glob('*.json'):
+        used |= {c for m in json.loads(f.read_text('utf-8')) for c in m['text'] + (m.get('speaker') or '')}
+    assert not used & set(glyphs.POOL)
+    assert len(glyphs.POOL) > 2700          # sister needed 2,608 pairs
+    for c in glyphs.POOL[:5] + glyphs.POOL[-5:]:
+        assert font.jis_index(int.from_bytes(c.encode('cp932'), 'big'))[0] == font.LEVEL2
+
+
+def test_encode_pairs():
+    import glyphs
+    b = glyphs.encode('Hello, {pm}!')
+    assert b[8:10] == b'pm' and len(b) == 8 + 2 + 2     # 'Hello, ' + pad -> 4 pairs, then 'pm', then '! '
+    assert glyphs.cells('Hello, {pm}!') == 4 + 3 + 1
+    with pytest.raises(ValueError):
+        glyphs.encode('naïve')
+
+
+def test_scenario_wrap_and_overflow():
+    import scenario as sc
+    m = sc.Message('S27_1-0001', 'dialog', 0, 0, '京一', '', 'wc', '', [])
+    lines = sc.encode_en(m, 'word ' * 20, {'京一': 'Kyouichi'})
+    assert len(lines) == 2 * 2 and lines[0].startswith(b'[ ') and lines[-1].endswith(b'wc')
+    with pytest.raises(ValueError):
+        sc.encode_en(m, 'word ' * 200, {})
+
+
+def test_exe_pools_hold_no_code():
+    import exe
+    assert all(int(m['id'][4:], 16) - exe.BASE < exe.POOLS[0][1] or int(m['id'][4:], 16) - exe.BASE >= exe.POOLS[1][0]
+               for m in json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8')))
+
+
+def test_tables_encode():
+    import event
+    import item
+    import system
+    assert item.encode_en({'id': 'ITEM-000', 'eol': '\r'}, 'a b').count(b'\r') == 0
+    with pytest.raises(ValueError):
+        event.encode_en({'id': 'EVENT-0000', 'field': 'surname'}, 'Houraiji')
+    assert len(event.encode_en({'id': 'EVENT-0000', 'field': 'nickname'}, 'Hi')) == 12
+    t = system.encode_en({'id': 'TRIAL-00', 'text': 'あ\n\nい'}, 'One\n\nTwo')
+    assert t.count(b'\r\n') == 2
+
+
+@pytest.mark.slow
+def test_marker_build_changes():
+    """Marker build: every EXE_PATCH word matches, pair glyphs land in the EXE font, every scenario file changes."""
+    import build
+    import font
+    import glyphs
+    build.MARKER = True
+    try:
+        out = build.changes(build.unpack() / 'tree')
+    finally:
+        build.MARKER = False
+    exe = out['SLPS_020.15']
+    assert sum(p.startswith('DATA2/EX') for p in out) == 34
+    pair, ch = next(iter(glyphs.PAIRS.items()))
+    o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
+    assert exe[o:o + font.SIZE] == font.pack(glyphs.pair_rows(pair))
