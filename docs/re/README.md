@@ -8,8 +8,16 @@ proven, so a later session doesn't build on a guess:
 - **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
   before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. Same engine as the sister PS1 Kenpuuchou repo
+(`H:\translation\tokyo-majin-gakuen-kenpuuchou-psx\docs\re\`): read its notes for depth, but re-find every EXE address.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `prior-work.md` | earlier patches, sister repos, which data is shared with Kenpuuchou | verified (hash compare) |
+| `disc.md` | disc layout, ARC container, scenario archives and counts | verified (roundtrip) |
+| `text.md` | encoding, script dialect, flow/choices, font location, text inventory, pointers, free space | encoding/scripts verified; font and EXE addresses guessed |
+| `graphics.md` | picture-text survey of TIMs not shared with Kenpuuchou | survey done for TIMs; STR/VRAM-only pending |
+
+Helpers: `tools/arc.py` (ARC), `tools/scenario.py` (scripts, roundtrip), `tools/jpinv.py` (SJIS inventory),
+`tools/tim.py` (TIM scan/render/sweep minus Kenpuuchou), `tools/timsheet.py` (compact numbered sheets),
+`tools/mscd.py` (MSCD message sets).
