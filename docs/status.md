@@ -2,15 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (2026-11-22): `tools/batches.py reuse` filled 5,225 lines from the sister repo
-  (identical JP; ITEM 631/654, COMBO 193/196, EXE 772, EVENT 657, scenario 2,713 lines >= 6 chars same speaker);
-  the rest split into work/tl/b001-b104 (tables b001-b023, choices b024-b027, scenario b028-b104) and dispatched to
-  `translate-retro-game:translator` agents (codex exec out of quota until 2026-11-26). EXE strings and EVENT
-  names/places are JP-bound fields: their English keeps the full glossary form and a fit failure is a WIDEN note,
-  not an error (D4: engine work in phase 7; the build leaves them Japanese until then). Phase 5 done 2026-11-22. Last
-  build: `build.py --marker` + EVENT stress `--qa` 2026-11-22 (plain marker SHA-1 bc27c89cf8ff27be4515f2cfc97ac76d5bddc570,
-  432 pairs, smoke ok). work/states/battle_prep.sstate + battle.sstate were re-made on a marker/stress build; the
-  rest predate it (older font in RAM: docs/skill-gotchas.md); `warp.py all` regenerates them.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 done 2026-11-22: every line translated, reviewed, review
+  fixes merged; build 125af095b62e4d24c84da4b9293d7d2d9fbe4fea smoke ok (`work/qa/smoke`). Lines filled by reuse and
+  never in a batch were fixed directly in script/en (a re-merge never touches them). Minor items reviewers raised
+  but not applied (optional or would not fit) were dropped, not deferred; the story pass (phase 9) re-reads every
+  chapter. `tools/batches.py stats`: all files complete (scenario 11,320/11,320, CHOICE 581,
+  EVENT 779, EXE 1037, TECHDESC 290, ...). Reuse from the sister repo filled 5,225 lines; the rest went through
+  work/tl/b001-b104 (`translate-retro-game:translator` + `reviewer` agents; codex exec out of quota until
+  2026-11-26). Every batch had a reviewer pass; all Critical/Important findings applied (a few caption items
+  shortened to fit 19 cells, recorded in glossary.md "Phase 6 reviews" + rows). `batches.py lint` = 0 errors.
+  EXE strings and EVENT names/places are JP-bound fields: full glossary form kept, fit failure = WIDEN note (D4).
+  Last build: `build.py` 2026-11-22, all text in: 709 messages left Japanese = EXE 551 + EVENT 158 name/place
+  fields only (full list `work/overflow.txt`, written by every build) -> phase 7. work/states/battle_prep.sstate +
+  battle.sstate were re-made on a marker/stress build; the rest predate it (older font in RAM:
+  docs/skill-gotchas.md); `warp.py all` regenerates them.
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -56,9 +61,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     it unmeasured): COMBO, SHOUT (42-B record), CREDITS, EXE strings. Kana readings seen (status header, 技一覧, battle
     tech window): blank per D10 in phase 7.
 - **Next (phase 6 onward):**
-  1. Phase 6: reuse Kenpuuchou English for shared entries (ITEM 341/362, SYSTEM/BATTLE shared, entry-hash compare);
-     add the 47 missing speaker tags to the glossary; then batch-translate per `references/translation.md` within the
-     `docs/re/windows.md` budgets (encoders enforce them).
+  1. Phase 7 (start here): fit the 709 overflow messages (`work/overflow.txt`): EXE strings that need more rows
+     than their slot (exe_str: relocate to the free pair-pool glyph runs / widen windows like the sister's
+     exe.PACKED work) and EVENT surname/given (6 B) / place (23 B) fields (D4: engine change, not shorter English).
+     Then `romdiff.py` clean, smoke the build.
   2. Phase 7 items from the phase 6 EXE batch (b001/b002): strings that look like several labels joined but are not
      in exe.PACKED (80010CD0, 80013D68, 80013E00, 80013E84, 80013E9C, 80013DE4: translated padded per label like the
      sister's "TeamStatDown"; verify on screen or add to PACKED); 80013EEC digit table + 問 (probably KEEP_JP);
