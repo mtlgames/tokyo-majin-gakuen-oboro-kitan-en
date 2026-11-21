@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption widths
-  measured; the other variants' widths still guesses). Last build: `build.py --marker` 2026-11-22, SHA-1
+- **Phase:** 5. Engine spike and marker build, in progress (marker build boots; dialogue/narration/caption, choice
+  and 修行 widths measured; item / battle / credits / EXE-menu / EVENT widths still guesses). Last build: `build.py --marker` 2026-11-22, SHA-1
   35f56a2a7f6282d27131e6d0f941a46813d57e3f, 438 pairs, smoke ok.
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
@@ -44,9 +44,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Speakers: 85 shared tags copied from the sister glossary (glossary.md §Speakers). Tests: `tests/test_insert.py`.
     Notes: `docs/re/text.md` §Font, §Insertion.
 - **Next:**
-  1. Finish the width gate (every **guess** row in `docs/re/windows.md`): choices (warp s36_1 quiz), item and
-     technique descriptions (shop / status), combos and shouts (battle: needs a battle driven to a combo), 修行 screen,
-     credits (ending), EXE menus per screen (config, shop, load, records, fortune, oldbldg list, battle prep: marker
+  1. Finish the width gate (every **guess** row in `docs/re/windows.md`). DONE 2026-11-22: choices (17 cells fit),
+     修行/TRIAL (rows 0-8 16 cells, 9-12 20 cells; `system.TRIAL_PANEL`). Overflow builds:
+     `tools/debug/stress_build.py`. Findings for the rest:
+     - ITEM descriptions: the shop (warp `shop`, then play.py from `work/states/shop.sstate`: circle = buy,
+       circle on the bag) lists nothing on the fresh save (no stock, no items, 0 yen). Need an inventory / stock poke
+       (find the item array in RAM) or a later-chapter state.
+     - Battle (warp `battle --state-out`, play.py `work/play/w_battle`): taps ignored, hold ~20 frames. `cross*20`
+       opens the technique window (top box: kana reading + EVENT tech name, stat cards); `circle*20` there did not
+       fire a technique (it closed back to the map). `right` turns the unit. TECHDESC / COMBO / SHOUT not seen yet:
+       find how to target (sister brief: d-pad cursor, circle unit, circle target).
+     - Credits: no roll in S34; CREDITS-02..06 look like a cast profile table (gallery / records?).
+     Then: EXE menus per screen (config, shop, load, records, fortune, oldbldg list, battle prep: marker
      shots from the 2026-11-22 tour in `work/qa/warp_marker1/`), EVENT field sizes (re-trace the strcpy sizes at this
      EXE; sister 0x8004D130 / 0x8004D390 / 0x8004C68C, map with a masked code match like `docs/re/text.md` §Font).
      Check where the `kana` readings and EVENT kana fields draw (kept Japanese now). Then mark phase 5 done.

@@ -109,10 +109,10 @@ def rebuild(ents, new):
     return arc.build(ents, arc.SECTOR)
 
 
-# {kind: (cells per row, max rows or None = the Japanese row count, row joiner)}; cells = widest Japanese row.
-# shortcut until each window is measured in game (docs/re/windows.md)
+# {kind: (cells per row, max rows or None = the Japanese row count, row joiner)}; budgets in docs/re/windows.md
 FIT = {'COMBO': (21, 3, b'r'), 'SHOUT': (21, 1, b''), 'TECHDESC': (17, 2, b'\r'), 'TRIAL': (20, None, b'\r\n'),
        'CREDITS': (20, None, b'\r\n')}
+TRIAL_PANEL = (9, 16)   # TRIAL rows 0-8 sit in the right-hand panel: 16 cells (measured, spiral list screen)
 
 
 def encode_en(m, en):
@@ -131,6 +131,10 @@ def encode_en(m, en):
         raise ValueError(f'{m["id"]}: {e}') from None
     if len(rows) > max_rows:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {max_rows}')
+    if kind == 'TRIAL':
+        for k, r in enumerate(rows[:TRIAL_PANEL[0]]):
+            if glyphs.cells(r) > TRIAL_PANEL[1]:
+                raise ValueError(f'{m["id"]}: row {k} is {glyphs.cells(r)} cells, the panel holds {TRIAL_PANEL[1]}')
     return join.join(glyphs.encode(r) if r.strip() else r.encode('ascii') for r in rows)
 
 

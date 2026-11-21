@@ -3,7 +3,9 @@
 Each text variant's limit, as the encoders use it. **measured** = seen in a marker / `--qa` stress build (shot named);
 **guess** = widest Japanese, not yet measured: measure before translators fill it. Letter pairs: 1 cell = 12 px = 2
 letters. Stress builds: `build.py --marker --qa 'ID=text'` (\n = row break), shots by `warp.py SCENE --cue
-build/tmgok_en.cue --every 20`, extents by `tools/debug/inkrows.py DIR`.
+build/tmgok_en.cue --every 20`, extents by `tools/debug/inkrows.py DIR`. To overflow a table variant past its
+budget: `tools/debug/stress_build.py [--cells 30] -- --marker --qa ...` (raises system.FIT / item.ROW_CELLS; every
+COMBO / TECHDESC / ITEM marker then fills the raised width too).
 
 | Variant | Budget | Encoder | Status |
 |---|---|---|---|
@@ -14,11 +16,12 @@ build/tmgok_en.cue --every 20`, extents by `tools/debug/inkrows.py DIR`.
 | Scene caption (`fi..foc`) | 19 cells, one row across the top (EXE_PATCH) | `scenario.LIMIT` | measured: S29_1-0001, 38 letters at x 20-248 |
 | Torture line | all printable ASCII renders; runs of spaces collapse (wrap splits words) | glyphs | measured: S29_1-0002 |
 | JP calibration | every Japanese dialogue/narration row fits 20 cells (tag = name + 2); 31 rows over only by counting prNN as 7 cells | - | checked over all 16,488 rows |
-| Choices (flow slots) | 34 bytes = 17 cells | `scenario.CHOICE_MAX` | guess (sister menu ~22 cells): measure in s36_1 quiz |
+| Choices (flow slots) | 34 bytes = 17 cells (the slot); centred, the bar is ~21 cells | `scenario.CHOICE_MAX` | measured: S36_1-C01..C03 (34 letters incl. 34 W's, all shown, centred; warp s36_1, 2026-11-22) |
 | Item descriptions (ITEM) | 18 cells x 3 rows | `item.ROW_CELLS` | guess |
 | Technique descriptions (TECHDESC) | 17 cells x 2 rows | `system.FIT` | guess |
 | Combo lines (COMBO) | 21 cells x 3 rows | `system.FIT` | guess |
 | Battle shouts (SHOUT) | 21 cells, 1 row (42-byte record) | `system.FIT` | guess |
-| 修行 screens (TRIAL), credits (CREDITS) | 20 cells per row, the Japanese row count | `system.FIT` | guess |
+| 修行 screens (TRIAL) | rows 0-8: right panel, 16 cells; rows 9+: bottom box, 20 cells, only rows 9-12 shown (the original shows 4 of its 6-7 description rows too, no scroll key found: r1 r2 l1 square); the Japanese row count | `system.FIT`, `system.TRIAL_PANEL` | measured: TRIAL-00 stress (46 letters/row), warp `spiral` (the 修行 list, 第N問), 2026-11-22. Rows 13+: check the battle intro in phase 8 |
+| Credits (CREDITS) | 20 cells per row, the Japanese row count | `system.FIT` | guess: screen not found (no roll in S34; CREDITS-02..06 are a cast profile table: name / role / birthday / blood type) |
 | EVENT names / places / techniques | surname, given 6 B; nickname 12 B; tech 22 B; place 39 B | `event.LIMIT` | guess (sister strcpy sizes; re-trace) |
 | EXE strings | widest Japanese row, Japanese row count; relocated when longer than the slot | `exe.encode_en` | guess per screen (sister FIELDS / TABLES / ITEMS) |

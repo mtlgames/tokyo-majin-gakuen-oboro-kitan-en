@@ -62,6 +62,10 @@ def test_tables_encode():
     assert len(event.encode_en({'id': 'EVENT-0000', 'field': 'nickname'}, 'Hi')) == 12
     t = system.encode_en({'id': 'TRIAL-00', 'text': 'あ\n\nい'}, 'One\n\nTwo')
     assert t.count(b'\r\n') == 2
+    jp = {'id': 'TRIAL-00', 'text': '\n' * 9 + 'あ'}
+    with pytest.raises(ValueError):             # rows 0-8: the 16-cell panel
+        system.encode_en(jp, 'x' * 34 + '\n' * 9 + 'y')
+    assert system.encode_en(jp, 'x' * 32 + '\n' * 9 + 'y' * 40)   # rows 9+: 20 cells
 
 
 @pytest.mark.slow
