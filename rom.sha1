@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+# The .cue is not pinned (players' cue files differ in whitespace); tools/ writes its own cue for the build.
+7573423e91e91bcc39e2d5a9b1f79433a9f0651c  rom/Tokyo Majin Gakuen - Oboro Kitan (Japan).bin

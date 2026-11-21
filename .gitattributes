@@ -10,3 +10,6 @@
 *.bps binary
 *.ips binary
 *.xdelta binary
+*.tim binary
+*.mcd binary
+*.tbl text

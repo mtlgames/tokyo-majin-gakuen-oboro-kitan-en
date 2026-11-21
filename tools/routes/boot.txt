@@ -1,0 +1,14 @@
+# Cold boot, no memory card: past the memory-card notice to the title screen.
+1800 -
+6 circle        # dismiss 御注意 notice
+300 -
+6 left          # 警告: start without system data? -> はい
+30 -
+6 circle
+900 -
+6 start         # skip intro / title
+600 -
+6 circle
+900 -
+6 start
+900 -

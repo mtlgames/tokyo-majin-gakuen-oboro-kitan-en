@@ -1,13 +1,13 @@
-# Glossary - <Game title>
+# Glossary - Tokyo Majin Gakuen: Oboro Kitan
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Honorifics: kept, hyphenated (Kyoichi-kun). Name order: Western (given name first).
+- Romanisation source: official English names where they exist, else an earlier fan patch (the NDS Kenpuuchou fan translation), else Hepburn without macrons.
+- Credits: English.
+- Register / flavour: keep light JP flavour (Bakumatsu-era Edo setting). Sound effects: <*Slam!*>.
+- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.

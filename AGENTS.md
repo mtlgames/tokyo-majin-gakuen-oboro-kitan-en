@@ -1,25 +1,31 @@
-# <Game title> (<platform>) English translation
+# Tokyo Majin Gakuen: Oboro Kitan (PS1, SLPS-02015) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `<python -X utf8 build.py>`        -> build/<game>_en.<ext> (checks the dump against `rom.sha1` first)
-- Check:    `<python -X utf8 tools/check.py>`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.<ext>`; never ask the user to play to a scene)
-- Release:  `<python -X utf8 tools/release.py>` (patch + verify; never publish without the user)
+- Build:    `python -X utf8 build.py`        -> build/tmgok_en.bin + .cue (checks the dump against `rom.sha1` first)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds disc/emulator tests)
+- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgok_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgok_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Release:  `python -X utf8 tools/release.py` (xdelta3 against the .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 
 ## Paths
-- Original ROM: `rom/<file>` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/<emulator>/` (release `<version>`, `<download URL>`; gitignored; settings in `tools/emu-config/`). Savestates: `work/states/`.
-- Text: `script/` (<format>). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Original disc: `rom/Tokyo Majin Gakuen - Oboro Kitan (Japan).bin/.cue` (single MODE2/2352 track; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
+- Emulator: `tools/pcsx/` = PCSX-Redux nightly 32344.20261121.17 (`fetch_emu.py pcsx`, distrib.app dev-win-x64 manifest; gitignored). BIOS `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Savestates: `work/states/`.
+- Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (github.com/Lameguy64/mkpsxiso v2.30), `tools/armips/armips.exe` (v0.11.0), xdelta3 on PATH (scoop).
+- Extracted disc: `work/disc/tree/` + `work/disc/layout.xml` (dumpsxiso; regenerable).
+- Text: `script/` (JSON per file/block). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Reference translation: the NDS remake "Tokyo Majin Gakuen Kenpuuchou" fan translation covers this game's content (rom/overrides.md); see `docs/re/prior-work.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
-- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
+- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- <project-specific gotchas: buffer limits, duplicate text sites, cold-boot needs, emulator file locks>
+- Cold boot with no memory card: notice screen, then 警告 "start without system data?" defaults to いいえ: press left, circle (`tools/routes/boot.txt`).
+- Context-mode output trimming: keep tool output short; read long files with offset/limit.
 
 ## Status
 `docs/status.md`: done, next, open bugs. Update it at the end of every session.

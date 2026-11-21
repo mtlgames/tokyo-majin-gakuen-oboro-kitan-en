@@ -28,3 +28,7 @@ tools/*/
 *.sstate
 *.ppst
 evidence/private/
+!tools/emu-config/
+*.mcd
+*.ss[0-9]
+pcsx.json
