@@ -1,4 +1,5 @@
-# Cold boot, no memory card: past the memory-card notice to the title screen.
+# Cold boot, no memory card: past the memory-card notice and warning. Ends at ~f5470 inside the logos (start does not
+# skip them, they end white/black): smoke with `--frames 10000` to land on the title (~f9700).
 1800 -
 6 circle        # dismiss 御注意 notice
 300 -

@@ -3,7 +3,11 @@
 One disc, `SLPS-02015`, one MODE2/2352 data track (746,381,328 bytes, no CDDA).
 `dumpsxiso -x work/disc/tree -s work/disc/layout.xml rom/<cue>` unpacks it (3 s).
 
-- **Identity rebuild:** not run yet (phase 3). The sister disc rebuilt byte-identically with mkpsxiso 2.30.
+- **Identity rebuild:** verified 2026-11-22: `build.py --identity` (dumpsxiso layout -> mkpsxiso 2.30) gives SHA-1
+  7573423e.. in ~10 s; redirecting files in the layout to copies is identical too (`tests/test_identity.py`, slow).
+- **Files are found by path, not LBA:** the EXE sprintfs `\DATA2\EX\S%s.ARC`, `\DATA2\EX2\S%s.ARC`, `\DATA2\%s.ARC`,
+  `\DATA2\SOUND\..\B%2.2d.ARC`, `\DATA2\SE.ARC`, `\DATA2\SYSTEM.TIM` and `\TOMA1.STR;1` etc. (file 0x801-0x8E0,
+  0xEA5-0xEF0, 0x4745), so mkpsxiso may move and grow files freely.
 - Files: `SLPS_020.15` (exe), `SYSTEM.CNF`, `license_data.dat`, `DUMMY` (34.6 MB padding), videos `MAJINKOU.STR`
   (also on the Kenpuuchou disc), `TOMA1.STR`, `TOMA2.STR` (new; check for on-screen text), XA audio `XA/{B1..B5,HV,
   SH,SL,SO,SP}/*.XA`, data `DATA2/` (note: `DATA2`, not `DATA` as on Kenpuuchou).

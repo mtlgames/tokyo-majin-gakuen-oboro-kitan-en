@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phase 2 debug tool done 2026-11-22). Last build: none.
+- **Phase:** 4. Extract, not started (phase 3 identity build done 2026-11-22). Last build: build/tmgok_en.bin
+  2026-11-22, no changes, SHA-1 7573423e91e91bcc39e2d5a9b1f79433a9f0651c (= original), smoke ok (title).
 - **Done:**
   - Step 0: PCSX-Redux nightly + SCPH-5500, mkpsxiso 2.30, armips 0.11.0 in tools/; guard hook proven; pre-commit
     rejects failing tests; original disc smoke-boots (`work/qa/boot1`); scripted input + Lua log verified.
@@ -22,10 +23,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `work/states/<scene>.sstate`. `tools/debug/save.py` edits system data (`BISLPS-02015_S`, XOR + sum check bytes);
     `tests/test_debug.py` (slow) saves in game, edits, and proves the edit loads and a bad check byte is refused.
     Notes: `docs/re/debug.md`, `tools/debug/save_layout.md`.
+  - Phase 3 (2026-11-22): `build.py` (root; sister `tools/build.py` cut to one disc): unpack once, `changes()` ->
+    build/files/<path>, layout redirect, mkpsxiso. `--identity` asserts the original SHA-1 (~10 s).
+    `tests/test_identity.py` (slow): identity build, layout redirect (+ unknown path refused), redirected copies of
+    EXE/SYSTEM.CNF/S27_1.ARC still identical. Files are loaded by path, so they may grow (`docs/re/disc.md`).
+    Smoke needs `--frames 10000` (boot.txt ends inside the unskippable logos; AGENTS.md updated).
 - **Next:**
-  1. Phase 3 identity build: dumpsxiso -> mkpsxiso rebuild byte-identical to the original, as a test (the sister
-     repo's build.py / layout handling carries over; `docs/re/disc.md`).
-  2. Then phase 4 extract (sister scenario/mscd/exe tools), phase 5 marker build + width gate.
+  1. Phase 4 extract to `script/` JSON: scenario scripts (34, `tools/scenario.py`), MSCD message sets
+     (`tools/mscd.py`), EXE strings (sister `tools/exe.py` / `jpinv.py`; addresses re-found, font at sister+0x3358),
+     plus the sister's other text kinds (event.py, item.py, talk.py, tm.py: check which apply). Roundtrip test over
+     every block + coverage of text ranges. Reuse Kenpuuchou English for shared entries (entry-hash compare, phase 1).
+  2. Then phase 5 marker build + width gate.
 - **Open bugs:** none.
 - **Debug-tool gaps (phase 8):** game over not reached: the spiral-cave battle (scene `battle`) ignores mashed
   circle/start/triangle/square, so drive a battle with `play.py` or find the party HP in RAM. Unmapped: the
