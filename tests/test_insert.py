@@ -70,6 +70,28 @@ def test_tables_encode():
     assert system.encode_en(jp, 'x' * 32 + '\n' * 9 + 'y' * 40)   # rows 9+: 20 cells
 
 
+def test_printf_and_stacked_rows():
+    import exe
+    import glyphs
+    assert b'%s' in glyphs.encode('Depth %s')                       # sprintf must still see %s
+    m = {'id': 'EXE-80106C58', 'text': '射\r界', 'slot': 8, 'fixed': False}
+    assert exe.encode_en(m, 'Ran\nge').count(b'\r') == 1           # one strip per stacked row
+
+
+@pytest.mark.slow
+def test_code_pair_relocation():
+    """A MOVE_CODE string too long for its slot moves and its lui/addiu pair is patched to the new address."""
+    import struct
+    import exe
+    orig = exe.load()
+    a = 0x80106B14
+    (hi, lo), = exe.code_pairs(orig)[a]
+    s = b'\x88\x9f' * 6                     # 12 bytes: the slot holds 8; a spare run takes it
+    new = exe.rebuild(orig, {f'EXE-{a:08X}': s}, spare=[(0xF0000, 64)])
+    got = (struct.unpack_from('<H', new, hi)[0] << 16) + struct.unpack_from('<h', new, lo)[0]
+    assert got != a and new[got - exe.BASE:got - exe.BASE + len(s) + 1] == s + b'\0'
+
+
 @pytest.mark.slow
 def test_marker_build_changes():
     """Marker build: every EXE_PATCH word matches, pair glyphs land in the EXE font, every scenario file changes."""

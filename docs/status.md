@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: in progress (phase 6 review fixes all done 2026-11-25).
+- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-11-25).
+- **Phase 7 done (2026-11-25):** `work/overflow.txt` empty (EVENT 162 + EXE 17 -> 0), `batches.py lint` 0 errors,
+  `tools/exediff.py` (romdiff of the built EXE) clean, smoke ok. Last build sha1
+  053ccaa7079a8fa5f97b7b40318a3a64e4d333fa. How: docs/re/text.md §Insertion "Phase 7 end" + "EVENT (phase 7)";
+  short forms in glossary.md "Decisions from earlier batches". Seen: battle unit panel strips, Old School
+  floor-select box ("Old School ◀ Depth 1 ▶").
 - **Phase 6 review fixes, 2026-11-25:** all done. Findings 1-9 of the phase 6 review; the 3,236 reused ids reviewed
   (`docs/reviews/r*.review.md`), every Important applied (glossary rows: 剣聖, 状態不能 Ailments, 耐久力 Endurance /
   生命力 Vitality, 七福神 full names, Magami News #N, 十二神将 two menu names), r* Minors appended to polish.md.
@@ -61,20 +66,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     sister's 40 (`event.LIMIT` place 39 -> 23). JP-bound (budget = widest Japanese, which the game draws; room past
     it unmeasured): COMBO, SHOUT (42-B record), CREDITS, EXE strings. Kana readings seen (status header, 技一覧, battle
     tech window): blank per D10 in phase 7.
-- **Phase 7 progress (2026-11-25):** EXE overflow 565 -> 17 via list field widths + condensed strips
-  (`exe.field_width`, docs/re/text.md §Insertion). Build 15ed57954b7c95ee863659654d75146536b3777e smoke ok,
-  2,315 of 3,026 pair codes used. `work/overflow.txt` = 179 (EVENT 162 + EXE 17).
-- **Next (phase 7 onward):**
-  1. Phase 7 (start here): (a) EVENT 162: surname/given 6 B (115+21), place 23 B (26). D4 = engine change: names
-     over 6 B as condensed strips (sister: "names over 6 letters are condensed strips") need the record field read
-     as strip codes, or widen the strcpy buffers (`event.LIMIT`, re-trace with `tools/debug/codematch.py`).
-     (b) EXE 17 left: 真旧校舎 floor labels 80010CE8/80012454/80012468 (fixed slots 12/16 B: relocate the code
-     reference or measure the field), 800135B0 "Bishamonten Holy Water" 3 px over 7 cells, weapon short names
-     (0x800FA35C records: 80106E50/EF0/F28, 801071D4, 8010725C/27C, 80107658/720, 4-6 cells: find the screen,
-     measure), 80106B14 旧校舎 4 cells, 80106C58/68 射界/耐性 (1-cell vertical labels on the status screen: PACKED
-     or a 2-cell strip), 80107A5C/74/84/8C {pn}-senpai etc. (name variable + suffix in 5 cells), 80013FB4 Darling
-     (inline initialiser copies 3 B). (c) then `romdiff.py` clean, smoke.
-  2. Phase 7 items from the phase 6 EXE batch (b001/b002): strings that look like several labels joined but are not
+- **Phase 7 path:** EXE overflow 565 -> 17 via list field widths + condensed strips, then -> 0 (above); 2,717 of
+  3,026 pair codes used. Warps on a build need `--cue build/tmgok_en.cue` (default = the original disc).
+- **Next (phase 8):**
+  1. Phase 8 (start here): warp tour + visual-QA verdicts (`qa_gate.py`), graphics text, stress saves, `textcover.py`.
+     Phase 7 leftovers to see on screen: D10 tech-kana blank NOT applied (blanking EVENT tech-kana, '' or ' ', made
+     the status/techlist/oldbldg warps fail by route timing, docs/skill-gotchas.md: make warp.py wait on hub-ready
+     RAM first, then blank them in build.py's table loop as the sister did); the 7-cell item field (exe.ITEMS) and
+     run/table field guesses per screen; place strips (11 codes) on the battle-start panel; "Old School EX" label in
+     the true Old School (not reached yet); 射界/耐性 stacked strips ("Ran/ge", "Res/ist") on the status screen;
+     unit panel name order is surname first (sister too; D1 wants given first: needs the panel reader traced).
+  2. Also from the phase 6 EXE batch (b001/b002): strings that look like several labels joined but are not
      in exe.PACKED (80010CD0, 80013D68, 80013E00, 80013E84, 80013E9C, 80013DE4: translated padded per label like the
      sister's "TeamStatDown"; verify on screen or add to PACKED); 80013EEC digit table + 問 (probably KEEP_JP);
      quiz numbering 801078F4/FC, 80107900/04, 80106D5C (★ dropped); hub-room 【name】 greetings 800106E4-80010C84

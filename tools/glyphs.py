@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LATIN_TXT = ROOT / 'font/latin.txt'
 RESERVED_TXT = ROOT / 'font/reserved.txt'
 CELL = 12
-TOKEN = re.compile(r'\{(pr\d+|pm|pn|pa)\}')
-_SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\})')
+# name variables, and printf conversions (EXE 地下%s階: pair-encoded, "B%sF" showed literally) kept as raw ASCII
+TOKEN = re.compile(r'\{(pr\d+|pm|pn|pa)\}|(%\d*[sd])')
+_SPLIT = re.compile(r'(\{(?:pr\d+|pm|pn|pa)\}|%\d*[sd])')
 NAME_CELLS = {'pm': 3, 'pn': 3, 'pa': 6}     # name entry boxes: surname 3, given 3, nickname 6 (seen 2026-10-26)
 PR_CELLS = 7                                 # shortcut: longest cast name 7 chars (as NDS)
 NORMALIZE = str.maketrans({'‘': "'", '’': "'", '“': '"', '”': '"', '—': '--', '–': '-', '…': '...', ' ': ' '})
@@ -117,7 +118,7 @@ def _segments(text):
     for part in _SPLIT.split(normalize(text)):
         m = TOKEN.fullmatch(part)
         if m:
-            yield m.group(1), None
+            yield m.group(1) or m.group(2), None
         elif part:
             bad = [c for c in part if c not in LATIN]
             if bad:
@@ -138,7 +139,7 @@ def encode(text: str) -> bytes:
 
 
 def cells(text: str) -> int:
-    return sum(NAME_CELLS.get(tok, PR_CELLS) if tok else (len(lit) + 1) // 2 for tok, lit in _segments(text))
+    return sum(NAME_CELLS.get(tok, 2 if tok[0] == '%' else PR_CELLS) if tok else (len(lit) + 1) // 2 for tok, lit in _segments(text))
 
 
 def wrap(text: str, max_cells) -> list:

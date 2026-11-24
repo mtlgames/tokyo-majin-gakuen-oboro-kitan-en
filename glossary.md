@@ -655,6 +655,11 @@ Speaker tags as the Japanese tag names them.
   "Chuunin Sorcerer"), 蛇蜥蜴 = Basilisk, 竜使い = Dragoneer, 鮫鼠男 = Sharkrat, 毒蛙 = Toxifrog, 冥府竜 = Hades
   Dragon, 鎌鼬 = Kama|itachi. Places over 23 bytes are condensed strips (11 codes); 京都―山中工事現場 = "Kyoto --
   Mountain Worksite".
+- Phase 7 EXE short forms (flagged; fixed fields): 真旧校舎 floor-select label = "Old School EX" (49 px before the
+  ◀; "True Old School" is 59 px), 旧校舎 label there = "Old School"; battle place 真旧校舎　最下層 = "True Old School:
+  Bottom", 真旧校舎　Ｂ = "True Old School B" + floor (inline copies of 17 / 13 bytes); 地下%s階 = "Depth %s";
+  毘沙門天の神水 = "Bishamon Holy Water" (sister form; 7-cell item field); stacked status labels 射界 = "Ran/ge",
+  耐性 = "Res/ist" (one condensed strip per 1-cell row).
 
 - Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,

@@ -717,7 +717,7 @@
   "id": "EXE-80010CE8",
   "text": "真旧校舎",
   "slot": 12,
-  "fixed": true
+  "fixed": false
  },
  {
   "id": "EXE-80010CF4",
@@ -1516,14 +1516,14 @@
   "text": "真旧校舎　最下層",
   "slot": 20,
   "fixed": true,
-  "copy": 12
+  "copy": 17
  },
  {
   "id": "EXE-80012468",
   "text": "真旧校舎　Ｂ",
   "slot": 16,
   "fixed": true,
-  "copy": 8
+  "copy": 13
  },
  {
   "id": "EXE-80012478",
@@ -4224,8 +4224,7 @@
   "id": "EXE-80013FB4",
   "text": "ダーリン",
   "slot": 12,
-  "fixed": true,
-  "copy": 3
+  "fixed": false
  },
  {
   "id": "EXE-80013FC0",
@@ -5288,7 +5287,7 @@
   "id": "EXE-80106B14",
   "text": "旧校舎",
   "slot": 8,
-  "fixed": true
+  "fixed": false
  },
  {
   "id": "EXE-80106B24",
@@ -5521,7 +5520,7 @@
   "id": "EXE-80106C58",
   "text": "射\r界",
   "slot": 8,
-  "fixed": true
+  "fixed": false
  },
  {
   "id": "EXE-80106C60",
@@ -5533,7 +5532,7 @@
   "id": "EXE-80106C68",
   "text": "耐\r性",
   "slot": 8,
-  "fixed": true
+  "fixed": false
  },
  {
   "id": "EXE-80106C84",

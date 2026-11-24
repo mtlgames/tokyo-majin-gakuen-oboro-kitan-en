@@ -117,6 +117,17 @@ def _runs():
 RUN_GAP = 0x40
 PTR_GAP = 0x14      # the weapon record stride (name, reading, stats) at 0x800FA35C
 RUNS = None
+# item names (sister ITEMS, mapped by the same first/last Japanese: 伏姫の刀..太清神丹, 七支刀..牛黄丹): the
+# equipment box the sister measured at 7 cells (its status screen, 2026-10-26)
+ITEMS = ((0x80012554, 0x80013878), (0x80106E50, 0x801077DC))
+ITEM_CELLS = 7
+# measured / budgeted fields {(lo, hi): cells}: how each character addresses the hero (sister 0x80104AF4..0x80104B84,
+# same Japanese) is dialogue's prNN, budgeted at glyphs.PR_CELLS
+FIELDS = {(0x80107A34, 0x80107AC4): 7,
+          # Old School floor-select box (seen 2026-11-25, warp oldbldg): the dungeon name sits left of ◀ floor ▶,
+          # 50 px from the box edge to the ◀ (the "Old School" strip leaves 7 px); 真旧校舎 5 cells for the
+          # 49 px "Old School EX" strip (still clear of the ◀)
+          (0x80106B14, 0x80106B15): 4, (0x80010CE8, 0x80010CE9): 5}
 
 
 def field_width(m):
@@ -124,7 +135,13 @@ def field_width(m):
     global RUNS
     if RUNS is None:
         RUNS = _runs()
-    return max(width(m), RUNS.get(int(m['id'][4:], 16), 0))
+    a = int(m['id'][4:], 16)
+    one = '\r' not in m['text']
+    item = ITEM_CELLS if any(lo <= a < hi for lo, hi in ITEMS) and one else 0
+    field = next((c for (lo, hi), c in FIELDS.items() if lo <= a < hi and one), 0)
+    if field:
+        return max(width(m), field)        # measured or budgeted: wins over the run / table guess
+    return max(width(m), RUNS.get(a, 0), item)
 
 
 def encode_en(m, en):
@@ -136,6 +153,11 @@ def encode_en(m, en):
     w, eol = field_width(m), '\r\n' if '\r\n' in m['text'] else '\r'
     a = int(m['id'][4:], 16)
     one = not re.search('\r', m['text'])
+    n = len(re.split('\r\n|\r', m['text']))
+    # bytes the string may take: a fixed slot or an inline copy (NUL included) caps a strip's codes too
+    cap = min(m['slot'], m.get('copy', m['slot'])) - 1 if m['fixed'] else None
+    strip_cells = min(w, cap // 2) if cap else w
+    rowstrip = None
     if SPEAKERS[0] <= a < SPEAKERS[1]:
         rows = [en]
     else:
@@ -143,20 +165,27 @@ def encode_en(m, en):
             rows = glyphs.wrap(en, w)
         except ValueError as e:
             rows = [None, e]
-        if len(rows) > 1 and one and not VAR.search(m['text']):
+        if (len(rows) > 1 or cap and rows[0] and len(glyphs.encode(en)) > cap) and one and not VAR.search(m['text']):
             try:
-                b = glyphs.strip(en, w).encode('cp932')
+                b = glyphs.strip(en, strip_cells).encode('cp932')
             except ValueError as e:
                 raise ValueError(f'{m["id"]}: {e}') from None
             if len(b) >= m['slot'] and m['fixed']:
                 raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (code-referenced)')
             return b
-        if rows[0] is None:
+        if (rows[0] is None or len(rows) > n) and not one and '\n' in en and len(en.split('\n')) <= n:
+            # stacked labels (射/界 down the status screen): English rows given with \n, each a condensed strip
+            # when letter pairs overflow the row
+            try:
+                rowstrip = [glyphs.encode(r) if glyphs.cells(r) <= w else glyphs.strip(r, w).encode('cp932')
+                            for r in en.split('\n')]
+            except ValueError as e:
+                raise ValueError(f'{m["id"]}: {e}') from None
+        elif rows[0] is None:
             raise ValueError(f'{m["id"]}: {rows[1]}')
-    n = len(re.split('\r\n|\r', m['text']))
-    if len(rows) > n:
+    if rowstrip is None and len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
-    b = eol.encode().join(glyphs.encode(r) for r in rows)
+    b = eol.encode().join(rowstrip or [glyphs.encode(r) for r in rows])
     if len(b) >= m.get('copy', len(b) + 1):
         raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, code copies {m["copy"]} (inline initialiser)')
     if len(b) >= m['slot'] and m['fixed']:
@@ -211,6 +240,38 @@ def code_refs(exe):
     return out
 
 
+def code_pairs(exe):
+    """{address: [(lui offset, addiu offset)]} for addresses built only as `lui rX, hi` + `addiu rX, rX, lo` with
+    nothing between them touching rX, outside any delay slot: the addiu consumes the lui's register, so patching
+    both immediates moves that reference and nothing else. Addresses also built any other way are left out."""
+    words = struct.unpack_from(f'<{len(exe) // 4}I', exe)
+    pairs = {}
+    for i, w in enumerate(words):
+        rt = (w >> 16) & 31
+        if w >> 26 != 0x0F or not rt or len(_paths(words, i)) > 1:
+            continue
+        for j in range(i + 1, i + 12):
+            x = words[j]
+            if x >> 26 == 0x09 and (x >> 21) & 31 == rt:
+                lo = x & 0xFFFF
+                a = (((w & 0xFFFF) << 16) + lo - (0x10000 if lo & 0x8000 else 0)) & 0xFFFFFFFF
+                if (x >> 16) & 31 == rt:
+                    pairs.setdefault(a, []).append((4 * i, 4 * j))
+                break
+            if rt in ((x >> 21) & 31, (x >> 16) & 31, (x >> 11) & 31):
+                break
+    counts = {}
+    for a in code_refs(exe):
+        counts[a] = counts.get(a, 0) + 1
+    # every code reference of the address must be one of these pairs
+    return {a: p for a, p in pairs.items() if counts.get(a) == len(p) and a not in EXTRA_REFS}
+
+
+# code-referenced strings allowed to move (code_pairs patched): only these. Making all 122 pair-built strings movable
+# let pack mode relocate every one of them, and the status warp then landed on 剣風帖ロード (2026-11-25, untraced)
+MOVE_CODE = {0x80106B14, 0x80010CE8, 0x80106C58, 0x80106C68}
+
+
 def _paths(words, i):
     """Where to scan for the uses of a lui at word i: the next word, and the branch target too when the lui sits in
     a branch delay slot (the compiler hoists the shared lui there: 0x8005D17C, 0x8008DAB4)."""
@@ -226,7 +287,7 @@ def parse(exe, debug=False):
     """[{id, text, slot, fixed}]: text strings (full-width Japanese, referenced, aligned); slot = bytes up to the
     next one; fixed = code builds its address (lui/addiu), so it can't move. debug: the LF-terminated printf lines
     instead (memory card TTY output, never on screen: their slots are free space)."""
-    code, out = set(code_refs(exe)), []
+    code, out = set(code_refs(exe)) - (set(code_pairs(exe)) & MOVE_CODE), []
     r = refs(exe)
 
     def text(o, end):
@@ -293,11 +354,16 @@ def inline_copies(exe, msgs):
         op = w >> 26
         if op in LOADS and (w >> 21) & 31 == 28:
             load(w, GP)
-        if op != 0x0F:
+        # lui $zero is data (a pointer table at 0x800FD858 read as code gave ダーリン a 3-byte "copy")
+        if op != 0x0F or not (w >> 16) & 31:
             continue
         for k in _paths(words, i):
             r, base = (w >> 16) & 31, (w & 0xFFFF) << 16
-            for x in words[k:k + 12]:
+            # 24: the 17-byte 真旧校舎　最下層 copy at 0x80040E58 is unrolled over 19 instructions
+            for n, x in enumerate(words[k:k + 24]):
+                jmp = words[k + n - 2] if n >= 2 else 0
+                if jmp >> 26 == 2 or jmp >> 26 == 0 and jmp & 0x3F == 8 and jmp:
+                    break       # past j / jr and its delay slot: another path (ダーリン's false copy at 0x8006B554)
                 xo = x >> 26
                 if xo in LOADS and (x >> 21) & 31 == r:
                     load(x, base)
@@ -335,7 +401,7 @@ def rebuild(exe, new, pack=False, spare=()):
 def _rebuild(exe, new, pack, spare):
     msgs = {m['id']: m for m in parse(exe)}
     debug = parse(exe, debug=True)
-    ptrs, exe = pointers(exe), bytearray(exe)
+    ptrs, pairs, exe = pointers(exe), code_pairs(exe), bytearray(exe)
     free, moving = [[(o + 3) & ~3, n - ((o + 3) & ~3) + o] for o, n in spare], []
     for m in debug if any(len(b) >= msgs[i]['slot'] for i, b in new.items()) else ():
         # printf then prints whatever moved in (letter pairs, no '%'), only to the TTY
@@ -378,6 +444,10 @@ def _rebuild(exe, new, pack, spare):
             gap[1] -= need
         for p in ptrs.get(offset(mid) + BASE, []):
             exe[p:p + 4] = (o + BASE).to_bytes(4, 'little')
+        a = o + BASE
+        for hi, lo in pairs.get(offset(mid) + BASE, []):
+            struct.pack_into('<H', exe, hi, (a + 0x8000) >> 16 & 0xFFFF)
+            struct.pack_into('<H', exe, lo, a & 0xFFFF)
     return bytes(exe)
 
 

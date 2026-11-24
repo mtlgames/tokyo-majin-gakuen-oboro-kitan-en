@@ -54,9 +54,21 @@ runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced str
   widest Japanese of (a) its address run (strings < 0x40 apart; gives items the sister's measured 7 cells) and (b) its
   pointer table (pointer words <= 0x14 apart, the weapon record stride; 炎の剣 is a combo stored among enemy names).
   English too wide for pairs there becomes a condensed strip (`glyphs.strip`), so bytes never pass the list's widest
-  Japanese. Unmeasured guess: phase 8 checks each screen. EXE overflow 565 -> 17.
+  Japanese. Unmeasured guess: phase 8 checks each screen. EXE overflow 565 -> 17 -> 0.
+- Phase 7 end (2026-11-25): `exe.ITEMS` (sister ITEMS: item names 7 cells), `exe.FIELDS` (measured / budgeted:
+  prNN address forms 7, Old School floor-select label 4 / 5 cells, seen on warp `oldbldg`) win over the run guess.
+  Fixed strings: a strip's codes are capped by the slot or inline copy. `inline_copies` scans 24 instructions (the
+  17-byte 真旧校舎　最下層 copy at 0x80040E58 into the place buffer 0x8010B4C0) and stops past j/jr (ダーリン's false
+  3-byte copy). `exe.code_pairs`: addresses built only by `lui rX` + `addiu rX, rX` pairs; strings in
+  `exe.MOVE_CODE` may move and the pair is patched (making all 122 movable let pack mode move them all and broke the
+  hub warps: keep the list explicit). `glyphs` keeps printf `%s`/`%d` as raw ASCII (地下%s階 drew "B%sF").
+  Stacked 1-cell labels (射/界): English rows split with `\n`, a strip per row. `tools/exediff.py` = romdiff of the
+  built EXE (pools, pair glyphs, EXE_PATCH, repointed words, MOVE_CODE pairs): clean.
+- EVENT (phase 7): names over 6 B are condensed strips; a surname whose unit has no given name splits into both
+  records (sister `event.encode_en`); places over 23 B are 11-code strips. Battle unit panel seen ("Houraiji
+  Kyouichi" strips, surname first as in the sister).
 - Not yet ported (later phases, sister `namepairs.asm`): name-entry letter pairs, portrait captions, wide unit cards,
-  status header names, packed label sets, per-screen EXE field widths (sister FIELDS / TABLES / ITEMS / STRIPS).
+  status header names, packed label sets.
 - Half-width-kana EXE readings (`kana: true`) and EVENT `*-kana` fields stay Japanese in the marker build.
 
 ## Text inventory (`tools/jpinv.py`, SJIS runs with kana; 2026-11-22)
