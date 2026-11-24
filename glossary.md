@@ -7,7 +7,7 @@ Build and lint tools read the Speakers table (first two columns), so keep it a p
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 
-- Anime-fansub style (user ruling 2026-10-20): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names romanized, English gloss when helpful. Speaker tags keep the name the Japanese tag uses.
+- Anime-fansub style (D11: the owner's ruling of 2026-10-20 on the sister repo, adopted here): keep address terms as romaji: nee-chan, onee-san, onii-chan, -chan, Senpai, sensei, honorifics on nicknames (転校生クン = Transfer-kun); family nouns stay English (お姉さんか妹 = older or younger sister). Keep Japanese flavor: honorifics (-kun/-san/-senpai/-sensei), given name first (Tatsuma Hiyuu), anime romanization (Kyouichi, Daigo). Characters address each other as in Japanese (Misato is called by surname, Komaki by given name). Technique names translated (D10): the EVENT English, used unchanged in chants, shouts, menus and dialogue (D12; `tools/techcheck.py`). Speaker tags keep the name the Japanese tag uses.
 
 ## Speakers
 Speaker tags as the Japanese tag names them.
@@ -634,6 +634,13 @@ Speaker tags as the Japanese tag names them.
 | 八相の構え | eightfold stance | matches the Eightfold technique names |
 | 都内総合病院 | Tokyo General Hospital |  |
 | 勝海舟 | Kaishuu Katsu |  |
+| 霊宝五色方陣 | Five Hues Formation | combo; chants (COMBO/SHOUT) use the EVENT English too (D12) |
+| 紫龍黎光方陣 | Purple Dragon Dawn | combo (D12) |
+| 霊歌・剣乃舞 | Hymn: Sword Dance | combo (D12) |
+| 桃源極楽陣 | Peach Garden Paradise | combo; split chant 桃源・・・ / 極楽陣 = "Peach Garden..." / "...Paradise" (D12) |
+| 破邪顕正・黄龍菩薩陣 | Smite Evil: Kouryuu Bodhisattva | combo chant; 黄龍菩薩陣 alone = Kouryuu Bodhisattva (EVENT) (D12) |
+| 奥義・草薙龍殺陣 | Ultimate Secret: Kusanagi Dragon Slayer | 奥義 = Ultimate Secret in chants (D12) |
+| 紅葉 (hanafuda card) | Crimson Leaves | Murasame's card shout (SHOUT-0655, beside 牡丹 Peony); the name 紅葉 = Kureha |
 
 ## Decisions from earlier batches
 

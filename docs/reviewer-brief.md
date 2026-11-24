@@ -3,12 +3,18 @@
 You review one batch of a JP->English fan translation. Read-only: no edits, no git, no subagents. Mechanical
 validity (ids, name variables, ASCII, fit, glossary names, honorifics after names) is already enforced by
 `tools/batches.py check` - judge translation quality. Return the report as your final message: subagents cannot
-write files, so the controller saves it.
+write files, so the controller saves it as `docs/reviews/<batch>.review.md` (committed) and logs every Minor in
+`docs/polish.md`.
+
+**Read every file in parts.** Output trimming here (context-mode) returns a stub instead of the text for a plain
+Read over ~4 KB: always pass offset/limit (about 60 lines a part) and read until the end.
 
 ## Inputs (paths in your dispatch)
 - Pairs file `work/tl/<batch>.pairs.txt`: each entry as `>> id | speaker | JP | EN` with +-2 context lines
-  (unmarked). Read ALL of it, in passes if large.
-- `glossary.md` (rulings at the top), `docs/style-reference.md`, `docs/synopsis.md`.
+  (unmarked). Read ALL of it, in parts.
+- `work/tl/<batch>.terms.txt`: the glossary rows this batch uses (when the dispatch has one). For anything else,
+  read `glossary.md` lines 1-12 (rulings) and grep it for a name or term; don't read it whole (40 KB).
+- `docs/style-reference.md` (in parts), `docs/synopsis.md`.
 
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say
@@ -22,7 +28,9 @@ write files, so the controller saves it.
 ## Report
 ### Issues
 #### Critical (meaning reversed, broken variable grammar, wrong speaker)
-#### Important (clear mistranslation, glossary inconsistency, abbreviation)
+#### Important (clear mistranslation, glossary inconsistency, abbreviation, **flattened voice**: a character's
+quirk, register or dialect lost, an emotional beat gone flat, a joke or wordplay that no longer lands - these are
+Important, not Minor)
 #### Minor (style - deferred to one polish pass)
 Each: `id - JP gist - problem - suggested EN`.
 ### Assessment

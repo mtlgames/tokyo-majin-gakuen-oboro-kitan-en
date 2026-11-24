@@ -17,12 +17,13 @@ def main():
     if rc:
         print("check: tests FAILED")
         return rc
-    lint = ROOT / "tools" / "lint.py"
-    if lint.exists():
-        rc = subprocess.call([sys.executable, "-X", "utf8", str(lint)], cwd=ROOT)
-        if rc:
-            print("check: lint FAILED")
-            return rc
+    if (ROOT / "script" / "en").is_dir():
+        for name, cmd in (("lint", ["tools/batches.py", "lint"]), ("techcheck", ["tools/techcheck.py"])):
+            rc = subprocess.call([sys.executable, "-X", "utf8", *cmd], cwd=ROOT,
+                                 stdout=subprocess.DEVNULL if name == "lint" else None)
+            if rc:
+                print(f"check: {name} FAILED (run python -X utf8 {' '.join(cmd)})")
+                return rc
     print("check: ok")
     return 0
 

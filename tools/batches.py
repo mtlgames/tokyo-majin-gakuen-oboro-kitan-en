@@ -29,6 +29,7 @@ SISTER = ROOT.parent / 'tokyo-majin-gakuen-kenpuuchou-psx'
 # glossary ruling: of the named cast only Urami and Takamizawa keep a drawn-out ～ as "~" (bit parts may)
 NO_TILDE = {'Kyouichi', 'Komaki', 'Misato', 'Daigo', 'Kyouko', 'Fujisaki', 'Mizuki', 'Maria', 'Amano', 'Umon',
             'Kisaragi', 'Hirasaka', 'Alan', 'Yukino', 'Hinano', 'Inugami', 'Shigure', 'Anko'}
+DROP_G = {'Ryuu', "Ryuu's Voice", 'Akai'}       # glossary: dropped g ("stayin'") for these two only
 VAR = re.compile(r'\{(?:pr\d+|pm|pn|pa)\}')
 KANJI = re.compile(r'[一-鿿々ヶ]+')
 KATA = re.compile(r'[゠-ヿー・]+')
@@ -308,6 +309,10 @@ def lint(m, en, sp, names):
         errs.append(f'{i}: no asterisks (sounds as words: "Sniff...")')
     if '~' in en and m['speaker'] in NO_TILDE:
         errs.append(f'{i}: no "~" for {m["speaker"]} (only Urami and Takamizawa keep it)')
+    if m['speaker'] not in DROP_G | {'', '-', None} and re.search(r"[a-z]in'(?![a-z])", en):
+        errs.append(f'{i}: dropped g ("-in\'") is for Ryuu and Akai only (glossary)')
+    if '！？' in m['jp'] and '？！' not in m['jp'] and re.search(r'\?!(?!!)', en):
+        errs.append(f'{i}: house style: ！？ = "!?"')
     if sorted(VAR.findall(m['jp'])) != sorted(VAR.findall(en)):
         errs.append(f'{i}: name variables {VAR.findall(m["jp"])} -> {VAR.findall(en)}')
     if re.search(r'\{(?:pr\d+|pm|pn|pa)\}[A-Za-z]|[A-Za-z]\{(?:pr\d+|pm|pn|pa)\}', en):
@@ -392,6 +397,12 @@ def merge(names, partial=False):
         print(name, 'merged', len(out))
 
 
+# Repeats whose English differs on purpose (context): "What in the world was that..." after regaining movement,
+# Narutaki's "yourself"/"yourselves" in two branches (check the party in each in phase 8), "N-Not at all!"
+# answering a different question.
+UNIFY_KEEP = {'S27_1-0914', 'S27_1-1189', 'S32_1-0255'}
+
+
 def unify():
     """Same speaker + same Japanese in one script (branch repeats) -> the English of the first one translated.
     Choices unify only under the same question."""
@@ -403,7 +414,7 @@ def unify():
             asked = d['text']
             if i in en and '！？' in d['text'] and '？！' not in d['text'] and re.search(r'\?!(?!!)', en[i]):
                 en[i], n = re.sub(r'\?!(?!!)', '!?', en[i]), n + 1     # house style: ！？ = "!?"
-            if i in en and len(d['text']) >= 12:     # short lines change with context
+            if i in en and len(d['text']) >= 12 and i not in UNIFY_KEEP:     # short lines change with context
                 e = first.setdefault(key, en[i])
                 if en[i] != e:
                     en[i], n = e, n + 1

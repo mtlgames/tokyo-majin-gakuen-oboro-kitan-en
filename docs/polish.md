@@ -8,11 +8,384 @@ script refuses to run while any line is unticked.
 - [ ] S27_2-0188 - 魔人 has emphasis dots: "He is, in a word, a MAJIN." (CAPS convention)
 - [ ] SHOUT-1360 - "Then... here I come!!" (では・・・参る) cut to fit the 42-B record; restore if phase 7 widens shouts
 - [ ] SHOUT-0572..0815 - speakers inferred by voice in the translation; check in a battle (phase 8)
-- [ ] SHOUT-0655 紅葉 reused as "Kureha" (sister name match) but it sits among hanafuda techs: probably the card "Maple"
-- [ ] SHOUT-0370 いつも悪いな "Owe you again" (reused): "Thanks, as always."
-- [ ] COMBO/SHOUT chants vs EVENT names (sister-reused): Reihou Goshiki Houjin / Five Hues Formation, Shiryuu Reikou
-      Houjin / Purple Dragon Dawn, 破邪顕正 "Evil Falls" -> "Smite Evil", Reika: Tsurugi no Mai / Hymn: Sword Dance,
-      Tougen Gokurakujin / Peach Garden Paradise: decide once across COMBO + SHOUT (sister repo too)
-- [ ] S28_1 reused lines write "newspaper club" lowercase; glossary says Newspaper Club
+- [x] SHOUT-0655 紅葉 reused as "Kureha": fixed to "Crimson Leaves" (Murasame's card, glossary 札術・紅葉)
+- [x] SHOUT-0370 いつも悪いな "Owe you again" (reused): fixed, "Thanks, as always."
+- [x] COMBO/SHOUT chants vs EVENT names: fixed, EVENT English everywhere (D12, `tools/techcheck.py`)
+- [x] S28_1 reused lines write "newspaper club" lowercase: fixed (5 lines)
 - [ ] S27_1-0905 teacher's voice box (16 letters a row) clipped line
 - [ ] S27_3-0020 - 人には過ぎた代物: optionally "a thing too big for humans"
+
+## Phase 6 reviewer Minors (recovered 2026-11-25 from the reviewer transcripts; reports in docs/reviews/)
+
+Ticked = the suggested English is already in script/en (applied during phase 6). Voice items (quirk, register,
+joke) were re-checked as Important under the updated reviewer brief; the open ones below are style only.
+
+- [ ] EVENT-0843 / EVENT-0884 - 新宿区・路地裏 / 新宿区・裏通り - both are "Shinjuku Ward -- Back Alley", two different JP places with identical EN - 0884 could be "Back Street".  _(review b004_b015_b016_b017)_
+- [ ] EVENT-0717 - 上段突き "High Thrust" - this is a karate-style punch (EVENT-0168 基本の突き = "Straight Punch", the 茶帯 Brown Belt user) - "High Punch" is better. "Thrust" elsewhere in EVENT means spear or blade (0104, 0108, 0361).  _(review b004_b015_b016_b017)_
+- [ ] EVENT-0791 - 八相風破弾 "Eightfold Gale Shot" - see the hasso/Eightfold note in b016.  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-169 - 火炎の蜥蜴 "fire lizard" - EVENT-0267 is "Agni Salamander" (JP アグニ・サラマンデル) - "A fire salamander clad in countless fireballs sets the foe ablaze."  _(review b004_b015_b016_b017)_
+- [x] TECHDESC-007 - 巫女に降りる神の炎 - "like a god's flame in a shrine maiden" drops 降りる (descends) - "like a god's flame descending on a shrine maiden".  _(review b004_b015_b016_b017; applied in phase 6)_
+- [x] TECHDESC-018 - 巻き起こす真空波 - "whips up a vacuum" lost "wave" - "whips up a vacuum wave".  _(review b004_b015_b016_b017; applied in phase 6)_
+- [ ] TECHDESC-021 - 剣掌最大奥義 - "Top Sword Palm." reads like a technique name - "The Sword Palm's ultimate secret."  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-010 and 011 - "Top secret" (also TECHDESC-130 and 155 in b016, TECHDESC-251 in b017) is misread as the English idiom - "ultimate art/secret" for 最大奥義/最強の奥義.  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-013 - 見切り技 "A reading art." recurs in TECHDESC-123, 124, 147 and 245 - awkward and not natural English - "A dodging art" or "A counter-sense art".  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-088 - 魅了にも似た艶容な投げキッス "a sultry, near-Charm blown kiss" is clumsy - "A sultry blown kiss, much like Charm, that raises allies' attack."  _(review b004_b015_b016_b017)_
+- [x] TECHDESC-026, 082 and 083 (and others) - "Ups defense/attack" is clipped slang from the width limit. Acceptable, but consider "Raises" where it fits (TECHDESC-082 and 083).  _(review b004_b015_b016_b017; applied in phase 6)_
+- [ ] TECHDESC-122, 015, 146 and 218 - "hasso stance" for 八相の構え, but the technique names say "Eightfold" (EVENT-0029 Eightfold Slash, 0192 Hisui Eightfold, 0238 Eightfold Sweep, 0791). The player sees "Eightfold X" with a description of "hasso" and the link is lost. Use one term for both, e.g. "eightfold stance".  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-154 - 護国の宝 "a land's treasure" - "the realm's guardian treasure", or "national treasure".  _(review b004_b015_b016_b017)_
+- [x] TECHDESC-115 - 三日月 "mikazuki vital point" is left in romaji while EVENT-0180 is "Crescent Kick" - "the crescent vital point".  _(review b004_b015_b016_b017; applied in phase 6)_
+- [ ] TECHDESC-130 and 155 - "Top secret" - see b015.  _(review b004_b015_b016_b017)_
+- [x] TECHDESC-241 - 不調と体力を回復 "Cures ailments, HP." is a fragment - "Cures ailments, restores HP." (28 letters).  _(review b004_b015_b016_b017; applied in phase 6)_
+- [x] TECHDESC-215 - 偉大な技 "Great." is bare - "A great move."  _(review b004_b015_b016_b017; applied in phase 6)_
+- [ ] TECHDESC-201 - これぞ、練馬魂か "The Nerima spirit!" turns the question into a statement, while TECHDESC-202 keeps "Nerima spirit?" - "The Nerima spirit, perhaps?".  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-278 - romaji "mono-imi oni" and TECHDESC-287 "jugon rite" - EVENT-0414 / 0432 give English names (Seclusion Demon Ward, Demon Annihilation). That is fine, since these are glossed terms.  _(review b004_b015_b016_b017)_
+- [ ] TECHDESC-251 - "Top secret" - see b015.  _(review b004_b015_b016_b017)_
+- [ ] SHOUT-0071 神に仕える大いなる力、四方を守護する - "guard all four..." leaves "four" dangling. JP is "guarding the four directions". -> "Great power serving God, guarding the four..." or "...guard the four quarters..."  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0086, 0090 (Aoi's うふふ) - "Hee hee" is Urami's signature per the glossary/style. Suggest "Fufu" / "Fufu... That's correct." so Aoi stays soft and distinct.  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0045 俺、お前のことが好きなんだ - "I... I like you, y'know." adds a stammer and "y'know" that the JP lacks. -> "I like you, you know."  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] SHOUT-0034 天地無双 - "Peerless Under Heaveeeen!!" is fine, but EVENT-0044 is "Sword Saint: Peerless". Optional: align the base to "Peerless Under Heaven".  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0035 蓬莱寺京一見参 - "has arrived!!" loses the 見参 flourish. -> "Kyouichi Houraiji, on the scene!!"  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] SHOUT-0022/0101/0139 必殺 - "Finishing move!!" is stiff as a shout. Optional "Special move!!" / "Deathblow!!". Low priority.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0032 - "Secret Art: Void Whirl" vs EVENT-0040 "Secret: Void Whirl". Fine (shout can be fuller).  _(review b006_b007_b008_b009_b010)_
+- [ ] Verified OK: 0025, 0027, 0031, 0033, 0109, 0111, 0112, 0146, 0149, 0150, 0151 against EVENT. Names (Kyouichi Houraiji order) fine.  _(review b006_b007_b008_b009_b010)_
+- [ ] "~" added where the JP has plain ー or nothing, mostly for Maiko/Misa: 0229 わーい "Yaaay~", 0230 えへ "Ehe~", 0231 じゃーねー "Bye-byeee~", 0256 えーい "Hyaah~", 0260 メビウス・リーング "Mobius Riiing~", 0271 "~". The rule is ~ only where the JP has ～. If ー-as-~ is intended for Maiko/Misa, leave it, but be consistent.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0212 せ～のォ - "One, two~" reads odd. -> "Ready, set~" or "Here we go~".  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0246 あたしの胸で殺してあげる - "right here in my arms" drops the 胸 innuendo. -> "I'll kill you right here on my chest."  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0251 あ～ん、イっちゃう - "Ahhn, I'm coming..." keeps the pun. OK; note only if the ESRB-style tone matters.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0299 - "Kagome, kagome~..." fine.  _(review b006_b007_b008_b009_b010)_
+- [ ] Technique names OK against EVENT: 0189 Lightning Bolt, 0192 Whirlwind Ring, 0193 Thunderbolt Flash, 0195 Lightning Blaster, 0196 Lightning Storm, 0198/0199 Thunder Beast / Thunder God Descends.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0375 オウッ - "Ouch!!" is a guess at a groan; "Oh!!" / "Ow!!" are equally plausible. Low.  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0394 ボクのガンさばき、とくと拝むとイイネ - Alan's mangled voice lost ("Feast your eyes on my gunplay!!" is fully fluent). Style says "slightly off English". -> "Look my gun-handling, is good, yes!!" Same for 0393/0395 (ok, mostly fine).  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] SHOUT-0428 いきます・・・ - Hinano "I shall go..." is odd. -> "Here I go..." or "I am going..."  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0444 織部の名にかけて - "On the Oribe name" -> "In the Oribe name".  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] SHOUT-0351 乱す者は滅す - "I purge this land's foes" drops "those who disturb this land". -> "In Hisui's name, those who disturb this land will be destroyed." (check width).  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0416 奥義・護法封陣 - EN "Treasure Seal" follows EVENT-0247 (JP there is 護宝封陣, shout has 護法). Fine as is; if 護法 is intended (not a typo) it would be "Dharma Seal". Info only.  _(review b006_b007_b008_b009_b010)_
+- [ ] OK vs EVENT: 0320, 0324 (JP 十時 is a typo for 十字; EN correct), 0325, 0340, 0342, 0343, 0344, 0346, 0348, 0349, 0417, 0432-0442.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0481/0531 今、必殺の - "our finishing--" invents "our". -> "Now, the finishing--!!" (0531 same).  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0523 天が呼ぶ地が呼ぶ人が呼ぶ - "man calls" -> "people call".  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] SHOUT-0524 フッ "Heh." vs 0353/0646 Kisaragi/others "Hmph." - fine.  _(review b006_b007_b008_b009_b010)_
+- [x] SHOUT-0483 "Justice Sword: Invincible Cut" vs EVENT-0280 "Absolute Justice Cut" (different JP, 無敵 dropped in EVENT). EVENT-0280 is the one to fix if anything, not this.  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [x] SHOUT-0542 "Stardust!!" vs EVENT-0317 "Stardust Tsukahara" - different JP, fine.  _(review b006_b007_b008_b009_b010; applied in phase 6)_
+- [ ] OK vs EVENT: 0482/0507/0532 Cosmo Flash, 0484/0509/0534 Cosmo Healing, 0486 Galaxy Meteor Slash, 0491, 0492, 0508/0518 Corkscrew Kick, 0510, 0512, 0513, 0514, 0516, 0533, 0537, 0539, 0540, 0541, 0543, 0564-0569.  _(review b006_b007_b008_b009_b010)_
+- [ ] Marie lines (0453-0472) preserve the mangled English well ("That's so waste!!", "Your cheep...").  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0656 ククッ・・・景気良くいこうぜッ - "Let's go out with a bang!" implies an ending; 景気良く = lively. -> "Let's make it lively!" / "Let's start with a bang!"  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0690 バンウンタラクキリクアク・鬼神招来 - "Gods, arise!!" loses 鬼. -> "Oni gods, be summoned!!"  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0726 - EN ends "too..." but JP わ has no ・・・. Minor; drop the ellipsis or confirm intent.  _(review b006_b007_b008_b009_b010)_
+- [ ] OK vs EVENT: 0631, 0634, 0636, 0637, 0640 (vs EVENT-0386 "Dragon Fang Roar Kick", shout is shorter in JP), 0658, 0684/0685, 0705, 0708.  _(review b006_b007_b008_b009_b010)_
+- [ ] SHOUT-0806 - いくぜ！！ (battle start, alone) - "Let's do it!!" implies a group. Suggest "Here I come!!" or "Here goes!!".  _(review b011_b012_b013_b014)_
+- [x] SHOUT-0848 - きかねえなぁ ("doesn't hurt", present) - "that didn't hurt!" has the wrong tense and clashes with 1155 "That doesn't hurt...". Suggest "Geheh, that doesn't hurt!".  _(review b011_b012_b013_b014; applied in phase 6)_
+- [x] SHOUT-0780 - 早く選んでよね - "hurry up and... hurry up and pick" repeats itself. Suggest "Quit dawdling and pick already!!".  _(review b011_b012_b013_b014; applied in phase 6)_
+- [x] SHOUT-0770 - 大変よッ ("It's awful!") - "Big news!" shifts the sense. It is acceptable for Anko the reporter; "Big trouble!" is closer.  _(review b011_b012_b013_b014; applied in phase 6)_
+- [ ] SHOUT-0934 - いくわよ～ん ("Here I come~n") - "darling" is an addition. Suggest "Here I come~n, get ready..." or just drop "darling".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-0931 - クソッ覚えてろてめェら - "Damn you" turns a curse into a direct insult. Suggest "Damn it, you'll remember this, you bastards... I'll repay..."  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-0943 - 俺様 - "Not the great me..." stumbles. Suggest "No way! Me, the great...?". If changed, change 1042 "the great me" to match.  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-0944 - 特技 - "Watch my special skill close!" is awkward. Suggest "Watch closely, this is my specialty! Uraaah!!".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-0958 - 外法って奴 - "I'll show you Gehou!!" loses "that thing called". Suggest "I'll show you Gehou arts!!" (glossary: "Gehou arts" where clearer). Keep 0961 in step.  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-0966 - ザコ共がぁ - "Small fry!!" is missing the plural "you". Suggest "You small fry!!".  _(review b011_b012_b013_b014)_
+- [x] SHOUT-0982 - 見切れるかしら - "Can you see through it?" is off; 見切る is to read or follow an attack. 1023 says "can you see it?", so the two are inconsistent. Suggest "Can you follow it?" in both.  _(review b011_b012_b013_b014; applied in phase 6)_
+- [x] (applied: "I am X." in all five) SHOUT-0974, 0984, 0994 - 我が名は - "My name is X" is flat. Suggest "I am Enkaku/Suikaku/Raikaku." Optional; at least keep all five consistent (1004 and 1014 too).  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1029 - ボクのカラッ、ガリャダガ - the garbled body-word ends in a clean "bodyyy...", so the glitch is lost. Suggest "M-My bo-, my bogh-, bgaryadaga...".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1053, 1055 - おで/どぉ (dim-witted tic) - flavour lost; the EN is plain. Suggest tags such as "my thread cuts anything, ya know!" and "I'll t-tie you up, ya hear!".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1022 - 甘いなぁ - "Naive!" reads oddly. Suggest "Too naive!" or "You're too soft!".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1149 - 小僧ども - "kids" is mild for a thug. Suggest "punks" or "boys".  _(review b011_b012_b013_b014)_
+- [x] SHOUT-1360, 1361 - では・・・参る！！北の将 - drops "Now... I come!!" and 将 (General), which COMBO-112-03 keeps. The 42-letter limit may force this. If it fits, "Now! North General: Black Emperor Water Dragon Seal" is not possible; accept, or move "I come!!" into 1357/1358.  _(review b011_b012_b013_b014; applied in phase 6)_
+- [ ] SHOUT-1216 - うふふ・・・行くわよぉ - "Fufu..." but every other フフフ/うふふ in these batches is "Hee hee" (0795, 1313, 1283, 1347). Suggest "Hee hee... Here we go." (also COMBO-085-00).  _(review b011_b012_b013_b014)_
+- [x] SHOUT-1220 - 今こそ...示す時！！ - "Now, gather..." turns the statement into an order and drops 時. COMBO has "Now is the time...". Suggest "Now's the time to show our maiden power!!".  _(review b011_b012_b013_b014; applied in phase 6)_
+- [ ] SHOUT-1214 - 行っきまーすっ。じーん - "Go!" is curt, and the drawn-out じーん (jiin) is lost. COMBO-084-00 says "Here we gooo!". Suggest "Here goes! Benevolence!..." if it fits 42 letters (it doesn't with the full line); otherwise "Go-o! Benevolence! Justice!! Courtesy!!...".  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1207, 1264, 1339, 1362 - fragments of longer lines; wording differs slightly from the COMBO full lines ("By the yin-yang Five Elements seal" vs "By the seal of yin-yang and the Five Elements"). This is probably forced by the 42-letter limit. Fine.  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1238 - "bet it all" vs COMBO-089-04 "staked everything". Acceptable because of length.  _(review b011_b012_b013_b014)_
+- [ ] SHOUT-1377 - こんな時に - "right now" is a bit thin. Suggest "Geez, what're you saying at a time like this!!" (46 letters, over the limit), or leave.  _(review b011_b012_b013_b014)_
+- [x] S27_4-C10 - 嘘 - "It's not true" is a hedge. "It's a lie" fits the plain one-word JP and still fits in 34 letters.  _(review b021_b022_b023_b024_b025_b026_b027; applied in phase 6)_
+- [x] S29_2-C01 - 日本舞踊をたしなんでおります。 - "I practice" loses the humble, refined たしなむ and おります. Suggested "I dabble in Japanese dance." or "I study Japanese dance."  _(review b021_b022_b023_b024_b025_b026_b027; applied in phase 6)_
+- [x] S30_2-C12 - 捜しに行って、どうしようというんだ - Kisaragi is asking himself what going to look would accomplish. "And do what if I find her?" is awkward and changes the sense. Suggested "What good would going to look do?"  _(review b021_b022_b023_b024_b025_b026_b027; applied in phase 6)_
+- [ ] S32_1-C01 - 京一先輩の晴れ姿です - "big day" is acceptable. This appears to be a newspaper headline choice, so "Kyouichi-senpai in all his glory!!" is an alternative if you want the 晴れ姿 flavor.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_1-C91 to C94 - bridges "Sumidagawa Oohashi Bridge" and so on. 大橋 already means "great bridge", so "Oohashi Bridge" doubles up. Ward names use no long vowel here ("Ota Ward" for 大田区, which is the established form), so "Oohashi" is odd beside it. Consider "Sumidagawa Ohashi Bridge" or "Great Bridge". Low priority.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [x] S36_1-C77 - 使われていない "It's never used" - acceptable. The quiz asks in which chapter a voice clip is first heard, so "Never used" or "It's not used" is cleaner.  _(review b021_b022_b023_b024_b025_b026_b027; applied in phase 6)_
+- [ ] 割り勘 "We split the bill" answers who paid at the ramen shop.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] Cute / CROW / Black Mass News are right. The 黒魔術 and 黒ミサ magazines are kept distinct.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] Dogs, wards, 0-500 yen prices and chapter numbers are correct.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S35 options read well, and S35_10 "Tear them limb from limb" etc. is good.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_2-C24 - お前のこと好きだ！ "I love you!" - 好き is "like". Consider "I like you!" Low priority.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_2-C58 to C67 (飢狼, 魔獣行 Part 1/2, 陰陽師, 龍脈, 胎動) - chapter titles with no glossary row except 龍脈 and 胎動. "Hungry Wolf" is okay ("Starving Wolf" is an alternative). Suggest the controller add rows so these stay fixed.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_2-C01 to C04 - "Yuange / Yuancheng / Yuansi / Yuanlou" - pinyin for Ryuu's hometown buildings, consistent with "Shenyue". Fine, but there is no glossary row.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_3-C09 / C10 - 大腿筋 "Thighs", 上腕筋 "Upper arms". These are muscle-name answers to the 「しなれ、疾風の○○○」 shout, alongside "Deltoids" and "Biceps". The EN loses "muscle", and "Upper arms" sits right next to "Biceps". Suggested "Thigh muscle" and "Brachialis" (or "Upper arm muscle").  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_3-C31 - 術攻撃 "Spell attacks" - the project renders 術 as "Art" (札術 = "Card Art"). Check the battle-UI term and match it, for example "Art attacks".  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_3-C13 - 吹奏楽部 "Brass Band" - 吹奏楽 is a wind or concert band. "Wind Band" or "Concert Band" is safer.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S36_3-C64 to C67 - the romanised Lu Ban ruler marks are correct. The C65 string is the genuine answer, 財病離義官劫害本.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] The school-song lines (C102 to C112) read well. Ouran, Majin Academy and the diseases and wards are all fine.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] CREDITS-02 / CREDITS-03 - コスモピンク, コスモレッド and コスモブラック are shortened to "(Pink)", "(Red)", "(Black)". The glossary uses Cosmo Red/Black/Pink and the S36 options use "Cosmo Green". If it fits the line width, restore "(Cosmo Pink)" and so on.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] CREDITS-02 - 機械アブラ / 不良 "Delinquents" - fine (a generic role). A singular "Delinquent" or "Thug" would match the cameo style.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] CREDITS-02 to -06 - 拳友会 "Kenyukai" drops the long u that the rest of the project writes with "uu" (Ryuu, Kyouichi). "Kenyuukai" is consistent. This is a group name, not a staff name, so the no-macron staff rule does not clearly apply.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] CREDITS-00 - 合之手 "Shouts" - 合いの手 is an interjection or call-and-response in music. "Interjections" is an alternative. Low priority.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] Readings that are plausible but not verifiable from the page, so confirm against the staff roll if a source exists: 小山貢慶 "Mitsugukei Koyama" (an odd reading), 後藤叶圭 "Kanoka Goto", 鏡禾月 "Kagetsu Kagami", 小林美智 "Michi Kobayashi", 越田美喜 "Miki Koshida", 粕井ぴょん "Pyon Kasui".  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] Row structure and the title, Cast, Casting and Staff blocks match JP row for row. Companies in CREDITS-01 are correct, for example Ezaki Production, Arts Vision, Theater Troupe 21st Century FOX, JDM, First Sounds and Page One.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] CREDITS-02 and -03 name-to-character mappings: all 80-odd pairs match the JP exactly. Names use Western order with no macrons, and Maria Alucard, Marie Claire, Sayaka Maizono, Tatsuma Hiyuu and the rest match the glossary.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] "Takayuki Ishiguro:The Eternal World Pyre" - missing space after the colon. Every other row has one.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] 悲恋之杜詠 "Lost-Love Grove Song" - 悲恋 is tragic love. "Grove Song of Tragic Love" or "Song of the Grove of Sorrowful Love" reads better.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] 羅生法師 "Rashou Monk" is awkward, and 風詠みて水流れし都 "Wind & Water City" loses the 詠み (recite/sing). The song titles are otherwise consistent between CREDITS-00 and CREDITS-04 ("Cherry Blossom Grove" matches the glossary), so these are optional.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] Every song-to-person pair matches the JP exactly.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] None. All 80-odd birthdays and blood types match the JP, including the two "Unknown" entries for 佐藤至信 and 吉川信司, and the AB entries. The headings 誕生日編 "Birthday Edition" and 血液型編 "Blood Type Edition" are fine.  _(review b021_b022_b023_b024_b025_b026_b027)_
+- [ ] S27_1-0008 - 生物室に行くの/かったりィなァ - "all the way" is not in the JP, and the casual 'drag' is fine - "Going to the bio lab is such a drag."  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0019 - 女共 (derogatory "womenfolk") - "the girls in our class" is flatter than the boy's tone - "the girls in our class" is acceptable; optionally "the girls of ours".  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0099 - あははッ。{pr01}って、いい人ね - "{pr01}, you're nice" turns a third-person remark into direct address. Check the scene: if she is talking to Higa, use "{pr01}'s a nice person." If she is speaking to the player, keep it.  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0147 - 女好きっていうのかしらね - "ladies' man" is okay; "womanizer" or "skirt-chaser" carries her teasing sting better. Optional.  _(review b028_b029_b030_b031)_
+- [x] S27_1-0189 / 0290 / 0300 / 0303 - JP is "{pm}　{pn}くん", with -kun on the given name. EN "{pn} {pm}-kun" puts -kun after the surname. It follows the glossary rule at lines 663-664, so it is probably unavoidable. Flagging only so the controller knows.  _(review b028_b029_b030_b031; applied in phase 6)_
+- [ ] S27_1-0245 - speaker "Slender Boy" is not in the glossary. 0241-0248 and the b031 lines 0624/0626 use "Thin Boy" (細身の少年). Check that the JP tag is the same and unify to "Thin Boy".  _(review b028_b029_b030_b031)_
+- [x] S27_1-0247 - お前なんて―――、 (trailing off) - EN invents "I could turn you into--" - "If I felt like it, someone like you would--".  _(review b028_b029_b030_b031; applied in phase 6)_
+- [x] S27_1-0261 - お前もこいつのようになるがいいさ - "Maybe you'd like to end up like him" softens the threat. JP is a curse/command: "You can end up like this one too." - "Go ahead and end up like him, too--".  _(review b028_b029_b030_b031; applied in phase 6)_
+- [ ] S27_1-0288 - 鞄 - "our bags" adds "our". Not in the JP. Use "the bags" or "my bag too".  _(review b028_b029_b030_b031)_
+- [x] S27_1-0290 - "You are ... are you not?" is stiff for 君―――だね？ - "You're {pn} {pm}-kun, aren't you?" Narutaki is formal, but this overshoots.  _(review b028_b029_b030_b031; applied in phase 6)_
+- [ ] S27_1-0293 / 0474 (b030) - 困ったものだな - "You're a handful" is fine, but it reads as a character flaw. Alternative: "What am I going to do with you."  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0346 - その人間の魂に・・・な - "to a person's soul... see." The trailing "see" is clumsy - "to a person's soul... get it?"  _(review b028_b029_b030_b031)_
+- [x] S27_1-0353 - うわァァ―――ッ！！ - "Whoaaaa--!!" sounds like excitement, not terror - "Waaaagh--!!" or "Aaaagh--!!"  _(review b028_b029_b030_b031; applied in phase 6)_
+- [ ] S27_1-0428 - 強く生きろ - "live strong" is slogan-like - "grow up strong--" or "live on, strong--".  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0431 - 叶うのなら - "if you can" turns Genma's wish into an instruction - "And if my wish could come true, live an ordinary life."  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0445 - 表裏一体からなる古武道 - "an ancient martial art with two sides, front and back, as one" is a clumsy relative clause - "an ancient martial art made of two inseparable halves, front and back". The later lines ("the front--the yang techniques", "the back--the yin") fit that.  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0494 - そんな瞳で見られても、困るが・・・ - "Looking at me with those eyes won't help" - "Looking at me like that puts me in a spot, but..."  _(review b028_b029_b030_b031)_
+- [x] S27_1-0480 - 異変 (emphasis dots) - "The uncanny" is vague, and 異変 is not in the glossary. 異変 means an "anomaly" or "disturbance". Suggest "Anomalies lurk behind peaceful daily life," or "Strange events". The rest of 0480-0483 reads well.  _(review b028_b029_b030_b031; applied in phase 6)_
+- [ ] S27_1-0527 - 昨日から縁があるみたい - "We keep running into each other since yesterday" drops 縁 ("fate/connection"). It echoes b028 0086 and 0133, where 縁 is rendered "fate". Suggest "Seems like fate's been throwing us together since yesterday."  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0529 / 0561 - あッ、そうだ。 / おッ、そうだ。 - "Oh, I know." sounds like agreeing. This is "I just thought of something" - "Oh, I've got an idea." / "Oh, hey, how about this."  _(review b028_b029_b030_b031)_
+- [ ] S27_1-0536 - 放課後の寄り道は、禁止 - "bans hanging out after class" - 寄り道 is stopping off on the way home. "Our school bans stopping off anywhere after class."  _(review b028_b029_b030_b031)_
+- [x] S27_1-0507 - しばらくは、そこに滞在している - read as "for the time being" (before leaving), not "I'll be staying there for a while after". Suggest "but until then I'll be staying there."  _(review b028_b029_b030_b031; applied in phase 6)_
+- [x] S27_1-0741 - 今月、金ないのに (Higa) - "too" in "I'm broke this month, too..." has no antecedent. Suggested EN: "Ugh... And I'm broke this month..."  _(review b032_b033_b034; applied in phase 6)_
+- [x] S27_1-0734 - そうそう (Higa, agreeing to tea) - "That's the spirit." is a bit off. Suggested EN: "Yeah, yeah." or "Right, right."  _(review b032_b033_b034; applied in phase 6)_
+- [ ] S27_1-0790 - same line as 0741 - same stray "too". Suggested EN: "Ugh... And I'm broke this month..."  _(review b032_b033_b034)_
+- [ ] S27_1-0882 - 何をいってるんだ・・・お前。 - the trailing "man?" is awkward. Suggested EN: "What are you talking about...?" or "...dude?"  _(review b032_b033_b034)_
+- [x] S27_1-0905 - もう、授業が始まるぞ - "Class time." is clipped. Suggested EN: "Class is about to start. Get inside, now."  _(review b032_b033_b034; applied in phase 6)_
+- [x] S27_1-0921 (also 0926 and 0931 in b034) - 知り合って間もない - "only just met" slightly overstates it. Suggested EN: "when we haven't known each other long".  _(review b032_b033_b034; applied in phase 6)_
+- [ ] Not an issue: 0843 Ａ組(うち) is rendered "my class", which is fine because Higa is in 2-A.  _(review b032_b033_b034)_
+- [ ] S27_1-0931, 0936 - same "only just met" as 0921 above, same fix.  _(review b032_b033_b034)_
+- [x] S27_1-1050 - 猟奇的な事件 - "bizarre incidents" understates 猟奇的, which means grisly or macabre. Suggested EN: "Since the start of this year, grisly incidents have been occurring all over, centered on Tokyo."  _(review b032_b033_b034; applied in phase 6)_
+- [ ] S27_1-1044 - 遠慮なく、くつろいでくれ - "make yourselves at home" fixes the plural when the JP has no number. In the dojo scene it is unclear whether Higa is present (1036-1038 has him leaving). 1042 says "to you" (singular). Suggested EN: "make yourself at home", unless the route shows both are present.  _(review b032_b033_b034)_
+- [x] S27_1-1160 - 事件を引き起こしている者と闘うかね？ - "the one behind them" - suggest "behind it" or "behind these incidents".  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1207 - そっちのお前も、俺をナメんじゃねェぞ - "Don't you underestimate me" is stiff for Sanokusa's rough voice. Suggest: "Don't you look down on me either."  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1203 - 糞みたいな汚ェ手 - "filthy, shitty hands" reads a bit clumsy. Suggest "your filthy, shit-stained hands".  _(review b035_b036; applied in phase 6)_
+- [ ] S27_1-1222 - 静観する - "wait" loses the watch-and-stay-out sense. Suggest: "you too must stand by and watch."  _(review b035_b036)_
+- [ ] Glossary gap, not an error: 三山国王 (1085) = "Sanzan Kokuou" has no glossary row, and neither do 無住心剣術 / 真理谷円四郎 (b036). Propose rows so later scenes stay consistent.  _(review b035_b036)_
+- [ ] S27_1-1246 - 手を合わせずとも - "without crossing blades" adds blades and turns the line into an imperative. The JP is descriptive: by polishing the spirit, the outcome is decided without even engaging. Suggest: "By polishing the spirit, the outcome is decided without even crossing hands."  _(review b035_b036)_
+- [ ] S27_1-1247 - かの《心法の剣》 - "かの" is "the famed". Suggest: "The famed <Sword of the Mind>, Enshirou Mariya of <Mujuushin Kenjutsu>, also".  _(review b035_b036)_
+- [ ] S27_1-1309 - title card "Asuka Academy Grounds - Early Morning" uses a single hyphen. The other cards and the glossary use " -- " (e.g. 1083, 1133). Suggest "Asuka Academy Grounds -- Early Morning".  _(review b035_b036)_
+- [x] S27_1-1320 - 何か悩み事が― - "is something bothering--" has no object. Suggest: "is something troubling you--".  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1365 - お前も物好きだな - "You've got strange taste too" is stiff. Suggest: "You really are a glutton for trouble, huh." or "You're one weird guy, too."  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1416 and 1441 - ナメやがって - "Mocking us" is off. ナメる is to look down on. Suggest: "You bastard... Think you can look down on us?!"  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1417, 1422, 1442, 1447 - 少し痛めつけておくか - "Guess we rough him up a little" is ungrammatical. Suggest: "Let's rough him up a little."  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1437 - 目障りなんだよ、おめェ - "You're an eyesore, man." Suggest: "You just get in my way, pal."  _(review b035_b036; applied in phase 6)_
+- [x] S27_1-1404 - あなたたち - "You guys" is slightly rough for Satomi. Suggest: "You two are from our class..."  _(review b035_b036; applied in phase 6)_
+- [x] S27_2-0064 - 「たかが、人間のお前をな・・・」 - dangling fragment "Not a mere human like you..." reads like a non-sequitur after 0063 ("No one could ever blame you for being weak"). Suggest: "A mere human like you, after all..."  _(review b037_b038_b039_b040; applied in phase 6)_
+- [ ] S27_2-0049 / 0051 - emphasis dots on 動かない / 動かせない are kept as caps. Fine. The 0051 contrast reads naturally.  _(review b037_b038_b039_b040)_
+- [ ] S27_2-0141 - 「叶うのなら、平凡な一生を送ってくれ」 - "And, if it can be so, live an ordinary life." is stiff. Suggest: "And if you can, live an ordinary life."  _(review b037_b038_b039_b040)_
+- [ ] S27_2-0138 / S27_3-0187 - 「強く生きろ」 - "live strong" is a bit odd. Suggest: "live strong" -> "Live strong and true--", or keep. The two lines match each other, so any change must be made to both.  _(review b037_b038_b039_b040)_
+- [ ] S27_2-0188 - 魔人 has emphasis dots, so the point is "a *majin*" in the strict sense. "He is a majin, you might say." is fine, but the emphasis is lost. Optional: "He is, in a word, a *majin*." Skip if the build has no emphasis convention.  _(review b037_b038_b039_b040)_
+- [ ] C01/C02 (さとみの事を聞く / 比嘉の事を聞く) have no EN in this file. Presumably a different batch or pass; confirm they get translated.  _(review b037_b038_b039_b040)_
+- [ ] S27_3-0045 - 「何も見えないのに」 - "Nothing's there" asserts non-existence. The JP is "I can't see anything, yet..." Suggest: "I can't see anything, but it's like she's being hung up by something..."  _(review b037_b038_b039_b040)_
+- [ ] S27_3-0020 - 「人には過ぎた代物」 - "far too much for any human" is OK. Optionally "a thing too big for humans".  _(review b037_b038_b039_b040)_
+- [x] S27_3-0103 - 「トマトが潰れるような音を立てて」 - "With a squash like a tomato" is garbled: it is a sound, not a squash. Suggest: "With a sound like a tomato bursting, he hit face-first."  _(review b037_b038_b039_b040; applied in phase 6)_
+- [ ] S29_1-0021 - 女«アマ», "Why, you damn broad..." - the reading is the coarse "bitch/wench" slur. "broad" is dated and "Why," is stilted. Suggest "You damn bitch..." or "Why, you...", and keep it whatever level 0018 ends up at.  _(review b045_b046_b047_b048)_
+- [x] S29_1-0010 - "answer me at least" is awkward. Suggest "if you're here, at least answer when I call."  _(review b045_b046_b047_b048; applied in phase 6)_
+- [x] S29_1-0074 - 悪趣味 (the shikigami eavesdropping) - "lousy taste" is okay. "That's a creepy hobby" is closer.  _(review b045_b046_b047_b048; applied in phase 6)_
+- [x] S29_1-0073 - "to listen to you and Akizuki-sama" - the JP is "listened to you talking with Akizuki-sama". Suggest "to listen in on you talking with Akizuki-sama."  _(review b045_b046_b047_b048; applied in phase 6)_
+- [ ] S29_1-0090 - 個展 = solo exhibition. Suggest "the ceremony at the solo exhibition".  _(review b045_b046_b047_b048)_
+- [x] S29_1-0186 - "Masaki-niisama" is inconsistent with "Nii-sama" elsewhere. Suggest "Masaki Nii-sama".  _(review b045_b046_b047_b048; applied in phase 6)_
+- [ ] S29_1-0199 - 私«・» is stressed (the contrast between the Power and its owner), "What is my <Power> even for?" - the stress is lost. Per the emphasis rule, "MY <Power>" or leave as is.  _(review b045_b046_b047_b048)_
+- [x] S29_1-0200 - 護る事さえできなかった - "failed to protect" drops さえ. Suggest "couldn't even protect someone dear".  _(review b045_b046_b047_b048; applied in phase 6)_
+- [x] S29_1-0228 (b046) - see b046 note under b047/b048? No: S29_1-0228 is in b046, not b047. 当然 is dropped: "I must serve my master". Suggest "it is only natural that I serve my master."  _(review b045_b046_b047_b048; applied in phase 6)_
+- [x] S29_1-0169 - 相手 - "deal with these ones" is stiff. Suggest "deal with these people."  _(review b045_b046_b047_b048; applied in phase 6)_
+- [x] S29_1-0206 - "Not a few rely on..." is stilted. Suggest "Many rely on the Akizuki family's power."  _(review b045_b046_b047_b048; applied in phase 6)_
+- [ ] S29_1-0280 - "That Murasame-kun, Mikado-kun--and Fuyou-san there--" - "That" is an unwarranted addition. Suggest "Murasame-kun, Mikado-kun... and Fuyou-san there too,".  _(review b045_b046_b047_b048)_
+- [x] (fixed 2026-11-25: "Leave it to us, buddy!!") S29_1-0283 - 俺っち is Akai's quirky self-reference ("俺っちたちに") and is flat here. Not worth chasing, but "Leave it to us, buddy!!" style would keep some of his bravado.  _(review b045_b046_b047_b048)_
+- [ ] S29_2-0042 - あいつ ("she's still only in eighth grade, ain't she?") - the JP is gender-neutral. "she" is unneeded because 0048 shows the Young Girl. Fine in this scene; "that kid" would be neutral-safe. Optional.  _(review b045_b046_b047_b048)_
+- [ ] S29_2-0194 - 小市民的 - "bourgeois sentiment" is fine. "petty" would be tighter ("fleeting, petty sentiment").  _(review b045_b046_b047_b048)_
+- [ ] S29_2-0201-0202 - "For one of the Mikado family, peerless onmyouji who lead the East, it will not do..." is a clunky parse. Suggest "As a Mikado, of the peerless onmyouji family that leads the East, I cannot leave such a debt unpaid."  _(review b045_b046_b047_b048)_
+- [ ] S29_2-0193 - 寄依 (よりしろ) - "something to lean on" is okay. "something to cling to" is slightly closer to 依代.  _(review b045_b046_b047_b048)_
+- [ ] S29_2-0330 - 柾希兄様・・・みたい？ ("...like Masaki-niisama?") - the みたい ("like") is dropped, so the line reads as a bare name. Also "niisama" here vs "Nii-sama" in 0334/0340/0344 and b052 0121/0123. - "...like Masaki Nii-sama?"  _(review b049_b050_b051_b052)_
+- [x] S29_2-0347 - そのような理由ではなく ("not for that reason") - "That is not the reason." is ambiguous. - "It is not for that reason. Kaoru-sama is Kaoru-sama."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0377 - 母様にあげようとして、兄様が・・・ - "When he tried..." puts the pronoun before its referent. - "Trying to give them to Mother, Nii-sama..."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] (applied) S29_2-0387 - 秋月マサキだよ ("I'm Masaki Akizuki") - "I am" is stiffer than だよ. The 私→僕 switch in 0386 is lost, which is hard to carry in English. - "I'm Masaki Akizuki."  _(review b049_b050_b051_b052)_
+- [x] S29_2-0337 - そんな事は、少しも辛くない - "That doesn't hurt me" suits an injury more than the emotional 辛い. - "That isn't hard on me at all."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0411 - 申し訳御座いません - "I beg your pardon." reads as a request to repeat. - "My apologies."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0305 - あッ、そうだ - "Oh, I know." - "Oh, I've got it!"  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0509 - 身を投げ出しても ("even throwing yourself in") - "even at your own risk" is too weak. - "even at the cost of yourself?"  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] S29_2-0549 - 秩序を失った思考 - "disordered thought" is OK but loose. - "a thought that has lost all order, produced in the brain"  _(review b049_b050_b051_b052)_
+- [x] S29_2-0561 - 愛の形？ (echoes 0559/0560, singular) - "The forms of love?" - "A form of love?"  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0586 - 学校の先生と生徒には見えない - "they're no teacher and student" is clumsy. - "they sure don't look like a teacher and student."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] S29_2-0555 - 併発 ("arises concurrently") loses the clinical tone Fuyou has throughout. This is optional. - "...the risk of losing your life would arise as well."  _(review b049_b050_b051_b052)_
+- [x] S29_2-0654 - にィちゃん (thug slang) - "nii-chan" doesn't match the ruling's "onii-chan" spelling, and thug slang is better as plain English. - "Hey, pal, isn't your leg hurt?"  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0752 - ヒーロー・・・なのに - "I'm... a hero..." drops "even though". - "Why... even though... I'm a hero..."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0731 - やっぱり...三人の力が揃わないと - "I knew it, unless all three..." is a broken run-on. - "I knew it. We're nothing unless all three of us are together..."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [x] S29_2-0773 - それは、わたくしの台詞です - "Those are my words." - "That is my line."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] S29_2-0776 - 天后芙蓉・・・参ります - "I come." is awkward. - "Tenkou Fuyou... I shall take my leave of this restraint" is too much. Use "Tenkou Fuyou... here I come." or "I shall engage."  _(review b049_b050_b051_b052)_
+- [x] S29_3-0127 - 紫苑の花言葉 - "the shion's flower language" is inconsistent with "language of flowers" in b049 0400 and S29_3-0130. - "do you know what the shion means in the language of flowers?"  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] S29_3-0071 - 仲間と一緒に・・・ね - "okay?" reads as a request. - "...together with our friends, you know."  _(review b049_b050_b051_b052)_
+- [x] S29_3-0143 - 追憶・・・なんだ - "Remembrance... is it?" - "Remembrance... so that's what it means."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] S29_3-0136/0137 - "it is said," is stranded after "Long ago--". - "Long ago--there were brothers, it is said, who planted shion to forget the grief of losing their mother."  _(review b049_b050_b051_b052)_
+- [ ] S29_3-0097 - そういう自分こそ - Mikado turning it back on Murasame. - "You're one to talk. Why are you here?"  _(review b049_b050_b051_b052)_
+- [x] S29_3-0094 - "almost admirable" adds "almost" that the Japanese lacks. - "Overprotective to this degree is admirable."  _(review b049_b050_b051_b052; applied in phase 6)_
+- [ ] 0166 - Fuyou 「では、唯今」 - the object is implied. "...Then, at once." is stiff. Suggested: "...Then I shall do so at once."  _(review b053_b054_b055_b056)_
+- [ ] 0182 - 嬉しゅう御座います - "That would make me happy." Suggested: "...I would be glad to."  _(review b053_b054_b055_b056)_
+- [ ] 0193 (b054 overlap, see below) - n/a.  _(review b053_b054_b055_b056)_
+- [ ] 0237 - Mikado: "Can you not speak more proper Japanese?" Suggested: "Could you not speak somewhat more proper Japanese?" The mock-Mikado register is fine otherwise.  _(review b053_b054_b055_b056)_
+- [ ] 0249 - ほんま、困ったもんやな - "Man, what a pickle." "pickle" is dated. Suggested: "Man, this is a real headache."  _(review b053_b054_b055_b056)_
+- [ ] 0290 - 事情があって - "Long story short" is not in the JP (he explains nothing). Suggested: "For certain reasons".  _(review b053_b054_b055_b056)_
+- [ ] 0355 - Fuyou よろしくお願い致しまする - "I humbly ask for your favor as well." reads like a literal yoroshiku. Suggested: "I look forward to working with you as well."  _(review b053_b054_b055_b056)_
+- [ ] 0307 - "borrow a hand from you folks". Suggested: "borrow some help from you folks".  _(review b053_b054_b055_b056)_
+- [ ] 0376 - "Red, Black, Pink, Ryuu, and you too--": Alan calls Ryuu "Ryuu" throughout, so this is consistent with the glossary. Fine.  _(review b053_b054_b055_b056)_
+- [ ] 0375 - "Oh! Courage. That is it! Brevery!": JP has him say ユウキ (Japanese) before the English. If desired: "Oh! Yuuki. That is it! Brevery!"  _(review b053_b054_b055_b056)_
+- [ ] 0005 - 如月翡翠だな・・・？ - "I presume" is Victorian. Suggested: "You are Hisui Kisaragi, are you not...?"  _(review b053_b054_b055_b056)_
+- [ ] 0009 - 先日 ("the other day") is dropped. Suggested: "I heard {pr09} and the others were attacked the other day too..."  _(review b053_b054_b055_b056)_
+- [ ] 0017 - 己れの非心を省みるんだな - "mind your own evil" is awkward. Suggested: "reflect on your own wickedness."  _(review b053_b054_b055_b056)_
+- [ ] 0019 - 悲願 - "wish" is weak. Suggested: "we shall at last achieve our long-cherished desire."  _(review b053_b054_b055_b056)_
+- [ ] 0051 - 確か同じクラスの - "確か" ("if I recall") is dropped. Suggested: "(This girl... if I remember right, my classmate, Akebi Tachibana...)"  _(review b053_b054_b055_b056)_
+- [ ] 0130 - 用がないなら帰ってくれ - "please" softens Kisaragi's curt line. Suggested: "If not, leave."  _(review b053_b054_b055_b056)_
+- [ ] 0149 - 売っても仕方ない - "to you" is added, which narrows it. The JP is ambiguous: no point selling at all. Suggested: "It's not that I won't. There's no point in selling."  _(review b053_b054_b055_b056)_
+- [ ] 0002 / 0013-0016 / 0036 - dash-plus-period forms ("ui--.", "Is that clear--.") are consistent but look odd. Optionally drop the period after the dash.  _(review b053_b054_b055_b056)_
+- [ ] 0195 / 0197 - "the false and the true" then "emptiness / fullness". JP defines 虚=空, 実=充 in 0197, so this is faithful, but it reads as two different glosses. Optional: use "the void and the real" in 0195.  _(review b053_b054_b055_b056)_
+- [ ] 0109 - 勝手な事して (emphasis dots) - "as I PLEASED" works. Suggested: "...for doing whatever I pleased."  _(review b053_b054_b055_b056)_
+- [ ] 0160 - "you sly dog" is a good rendering.  _(review b053_b054_b055_b056)_
+- [ ] 0199 - "every thing" - should be one word: "Yet everything has its moment when the guard falls--"  _(review b057_b058_b059_b060)_
+- [ ] 0198/0205 - 中庸 is "balance" in one line and "middle way" in the next. Pick one. Suggest "a state of equilibrium" / "Always keep to the middle way".  _(review b057_b058_b059_b060)_
+- [ ] 0202 - archaic and clumsy "See <Kyo>, yet miss not <Jitsu>." Suggest "Seeing <Kyo>, do not miss <Jitsu>. Seeing <Jitsu>, strike <Kyo>."  _(review b057_b058_b059_b060)_
+- [ ] 0210 - 果たして御覧にいれます is "watch me fulfil it"; the line loses the "you will see" nuance. Suggest "as a descendant of the Hisui clan, I will fulfill that duty--you shall see."  _(review b057_b058_b059_b060)_
+- [ ] 0270 - clumsy. Suggest "Don't take liberties in my shop, please."  _(review b057_b058_b059_b060)_
+- [ ] 0271 - the のくせに dig is lost. Suggest "Look who's talking, with that injury."  _(review b057_b058_b059_b060)_
+- [ ] 0301 - "late-Edo man" is awkward. Suggest "the famous Bakumatsu figure from our history textbooks, right?"  _(review b057_b058_b059_b060)_
+- [ ] 0395 - なンだよ is "Aw, c'mon", not "What's that". Suggest "Aw, c'mon, Kisaragi-san. That's cold..."  _(review b057_b058_b059_b060)_
+- [ ] 0439/0473 - 人望も厚い is "trusted and respected". Suggest "and highly respected by her classmates."  _(review b057_b058_b059_b060)_
+- [ ] 0509 - dropped "behind". Suggest "left Mother and me behind, went overseas, and was never heard from again."  _(review b057_b058_b059_b060)_
+- [ ] 0528 - "so hard that others should pity me" adds pity that isn't in the JP. Suggest "I don't consider my life one that others would call hard."  _(review b057_b058_b059_b060)_
+- [ ] 0538 - 別に、君だから特別ってわけでは. "you're anyone special" can read as a put-down. Suggest "It's not that I told you because you're special--"  _(review b057_b058_b059_b060)_
+- [ ] 0560 - "He sells shady stuff" has no antecedent, and the owner is standing right there. Suggest "The stuff here's shady, and the owner's a crank."  _(review b057_b058_b059_b060)_
+- [ ] 0657 - "She means the Kidoushuu" is an odd thing for Kisaragi to think. Suggest "(Those guys-- The Kidoushuu...)"  _(review b057_b058_b059_b060)_
+- [ ] 0632 - "--she fears for your future" reads loosely. Suggest "--it's only because she fears for your future, Kisaragi-sama."  _(review b057_b058_b059_b060)_
+- [ ] 0699 - 狡いのね "You're not being fair..." is later echoed by 0740 "(I'm--a coward. Just as you said...)". Her word has to map to his. Suggest 0699 "You're sly, you know... Kisaragi-kun." or 0740 "(I'm--a coward. You were right...)".  _(review b057_b058_b059_b060)_
+- [ ] 0758 - "a Destiny Star of the same <Four Gods>" is garbled. Suggest "We all carry Destiny Stars of the <Four Gods>."  _(review b057_b058_b059_b060)_
+- [x] (waived: S30_2-0770 "If Raito didn't find Hisui..." already keeps her childlike grammar) 0770 - Marie's childlike grammar has slipped. Suggest "If Raito hadn't found Hisui, Hisui would be dead..." (keep as is if the childlike register is wanted).  _(review b057_b058_b059_b060)_
+- [x] S30_2-0890 - 人一倍、人恋しい癖に心を閉ざしている人 - "Lonelier than anyone" is loose. The line says someone who longs for company more than anyone, yet shuts their heart. Suggest: "Craving company more than anyone, yet keeping their heart shut."  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S30_2-0917 - 傷つく君を...護りきれる自信がない - trailing "then" is awkward. Suggest: "If you got hurt, I'm not sure I could protect you--a friend."  _(review b061_b062_b063_b064)_
+- [x] S30_2-0924 - 相手の全てを背負おう - "all of someone else" reads odd. Suggest: "Trying to carry everything about another person by yourself--"  _(review b061_b062_b063_b064; applied in phase 6)_
+- [x] (applied: "You're sly...") S30_2-0912 - ずるいのね - Suggest "You're not fair... Kisaragi-kun." (or "You're sly"), since "unfair" is a bit flat.  _(review b061_b062_b063_b064)_
+- [x] S30_2-0991 - 憎きは飛水の末裔 - glossary term is "Hisui clan". Suggest: "Hateful scion of the Hisui clan--"  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S30_2-1031 - 骨董屋 - "antique shop" matches the glossary. Yukino's tone is fine. Optional: "Don't overdo it, antique shop."  _(review b061_b062_b063_b064)_
+- [ ] S30_3-0087..0089 - 私がやる事にしますが、男子で立候補する人はいませんか - the box split reads as a run-on. Suggest 0088: "so I'll do it myself, but" and keep 0089 as is.  _(review b061_b062_b063_b064)_
+- [ ] S30_3-0102 - 如月・・・君。 - "Kisaragi... -kun." keeps her hesitation, but the stray hyphen looks like a typo. Suggest: "Kisaragi... kun." or "K-Kisaragi-kun."  _(review b061_b062_b063_b064)_
+- [x] S30_3-0081 - caption 北区王蘭高校｜｜｜三年四組 - "Kita Ward, Ouran Academy -- Class 3-4" mixes comma and dash against the glossary's "Place -- Sub-place" convention. Suggest: "Kita Ward -- Ouran Academy Class 3-4" (or confirm the form with the controller).  _(review b061_b062_b063_b064; applied in phase 6)_
+- [x] S30_3-0098 - 天然記念物扱い - "endangered species" shifts the joke. Alternatives: "natural monument" or "rare specimen". Optional.  _(review b061_b062_b063_b064; applied in phase 6)_
+- [x] S30_3-0079 - あァ、すまない - "Yes, I'm sorry." Suggest "Yeah, sorry." Optional.  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S31_1-0040/0041 - 母さん said by the mother of herself - "Mommy" against "Mom" in 0044-0048 and 0090. Suggest "Mom" for consistency, or keep "Mommy" deliberately for the small-child scene.  _(review b061_b062_b063_b064)_
+- [ ] S31_1-0111/0112 - 同じ日、同じ時、同じ病院に、見舞いに来るなんてさ - "Same hospital, same day, same time!" drops the visiting. Suggest: "Both of us visiting the same hospital, same day, same time!"  _(review b061_b062_b063_b064)_
+- [ ] S31_1-0153 - エルが弘司のような気がして - "El is that boy--Kouji" drops ような ("like"). Suggest: "So I can't help feeling El is like him--like Kouji."  _(review b061_b062_b063_b064)_
+- [x] S31_1-0080 - 自分の身体―――大事にしなよ - "please" is added and the tone is too soft for Mibu. Suggest: "Take care of yourself."  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S31_1-0016/0017 - "For that arrogance, we too, as we have done, may one day be judged by another." is slightly stiff. Suggest: "One day we too may be judged, as we have judged, for that arrogance."  _(review b061_b062_b063_b064)_
+- [ ] S31_1-0144..0146 - El's origin is split across boxes ("El here / came from Kouji's--my brother's--homeroom teacher. He / gave El..."). Suggest: "El here / was given to Kouji--my brother--by his homeroom teacher. He / wanted El to be a friend..." (adjust to fit).  _(review b061_b062_b063_b064)_
+- [x] S31_1-0375 - 桜ヶ丘«うち»に来たんでしょ - "our Sakuragaoka" is stilted; the ruby says "our place". Suggest: "You both came to see us at Sakuragaoka~ right~?"  _(review b061_b062_b063_b064; applied in phase 6)_
+- [x] S31_1-0199 - 夢の世界を自在に操る - "rule the dream world" is off. Suggest: "to control the dream world at will".  _(review b061_b062_b063_b064; applied in phase 6)_
+- [x] S31_1-0168 - ・・・そうかい。 - "...Fine, then." Suggest "...I see." since it reads as resignation, not anger.  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S31_1-0348 - えーいッ - "Wheee!" Suggest "Gotcha!" or "Heeey!" (Takamizawa pounces).  _(review b061_b062_b063_b064)_
+- [x] S31_1-0329 - 堕天使たちのコトよ - "They're the fallen angels~" Suggest: "I mean the fallen angels~" to follow the 0323 setup.  _(review b061_b062_b063_b064; applied in phase 6)_
+- [ ] S31_1-0309 - ruby 裏密«うらみつ» - the reading is Uramitsu, but the glossary ruling is "Urami". Keep as is; note only in case the controller wants the reading checked.  _(review b061_b062_b063_b064)_
+- [ ] S31_1-0304 - Eloim, Essaim - the standard spelling is "Eloim Essaim". Fine.  _(review b061_b062_b063_b064)_
+- [x] S31_1-0473 - 花の《力》・・・か - "The <Power> of flowers... is it." clumsy tail - "The <Power> of flowers... huh."  _(review b065_b066_b067_b068; applied in phase 6)_
+- [x] S31_1-0497 - ただ¦現«・»¦実«・»だけさ (dot emphasis on 現実) - caps "REALITY" is the only all-caps emphasis in the batch; style-reference has no caps ruling and brief flags stock caps as awkward - "All there is... is reality." (or keep if controller has a convention).  _(review b065_b066_b067_b068; applied in phase 6)_
+- [x] S31_1-0464 - 花が好きな¦女«ひと» - "someone who loves flowers too" fine but flat; "a woman who loves flowers too" keeps the 女 nuance. Optional.  _(review b065_b066_b067_b068; applied in phase 6)_
+- [x] S31_1-0472 - 不思議な力 - "strange power" - "mysterious power" (strange reads negative).  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S31_1-0551 - 立てばいいな―――って - "...--that's all." "that's all" is an addition - drop it ("I hope my <Power> can be of use to someone--that's what I thought.")  _(review b065_b066_b067_b068)_
+- [ ] S31_1-0446/0447 - dash-split sentence "...phytotherapy-- / it's a greenhouse the Director built." reads choppy - "The Director built this greenhouse for the patients' aromatherapy and phytotherapy." (check cell fit).  _(review b065_b066_b067_b068)_
+- [ ] S31_1-0378 vs 0443 - header formats differ (0378 "Lobby" only, 0443 header drops 内) - cosmetic.  _(review b065_b066_b067_b068)_
+- [x] S31_1-0552 - "My-- Our <Power>" - fine; could read "My... our <Power>".  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S31_1-0617/0618 - 《自由な心》 rendered "<A free heart>" - angle brackets with an article look odd for a flower-language phrase; glossary convention title-cases <Terms> - "<Free Heart>" or plain "a free heart".  _(review b065_b066_b067_b068)_
+- [ ] S31_1-0614 - 花言葉 "what the evening primrose stands for" - OK; "its flower language" not needed.  _(review b065_b066_b067_b068)_
+- [x] S31_1-0679 - Fujisaki "よしよし、大人しく待ってたかい？" - "Good boy." assumes the addressee is male; JP gives no gender (dog/pet outside, no -kun). Safer: "There, there. Did you wait nicely?" Verify with the scene's speaker context if the sprite/line shows a male animal.  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S31_1-0586 - 館長 = "the Master" - correct per glossary.  _(review b065_b066_b067_b068)_
+- [ ] S31_2-0012 - おにィ～さんたちィ～ - "Miiisters~," coined plural reads odd - "Heeey~, misters~," / "Hey there, big brothers~,".  _(review b065_b066_b067_b068)_
+- [x] S31_2-0022 - 急所は外してある - "I missed their vitals" can read as a failed strike - "I avoided their vital points".  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S31_2-0005 - せいぜい、精進する事だよ - "for what it's worth" misses the sarcasm slightly; "At best, you can try to train harder." Optional.  _(review b065_b066_b067_b068)_
+- [ ] S31_2-0019 - 審美眼に適う - "pass Iwayama-sensei's eye for beauty" fine; "meet Iwayama-sensei's standards of beauty" a hair closer.  _(review b065_b066_b067_b068)_
+- [ ] S31_2-0068, 0070 - この東京 - "this Tokyo" twice, slightly stilted - "Tokyo" (or "this city" as 0079/0093 do).  _(review b065_b066_b067_b068)_
+- [x] S31_2-0094 - header 都内総合病院 "A General Hospital in Tokyo -- Night" - JP is a place-name slot, not an article phrase; "Tokyo General Hospital -- Night" is more header-like. Cosmetic.  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S32_1-0126 - １＋１は―――？ / にィ～ - EN "Everybody say--?" / "Cheeese~" drops the 1+1=2 setup; acceptable adaptation. Optional closer: "One plus one is--?" / "Twooo~".  _(review b065_b066_b067_b068)_
+- [ ] S32_1-0141 - うん (reply to "Don't I?") - "Nope!" can read as contradiction; JP is plain agreement - "Yep!" / "Yeah!"  _(review b065_b066_b067_b068)_
+- [x] S32_1-0082 - いちばん困るのは - "the one who'd be hurt most" - 困る is trouble/distress, not injury - "the one who'd be in the worst spot".  _(review b065_b066_b067_b068; applied in phase 6)_
+- [x] S32_1-0019 - 人手が足りない - "They need hands" literal - "They're short-handed."  _(review b065_b066_b067_b068; applied in phase 6)_
+- [ ] S32_1-0122 - "Y-Yes ma'am!!" - Kirishima is polite not military; ok. Optional "Y-Yes, Tohno-san!!"  _(review b065_b066_b067_b068)_
+- [ ] S32_1-0074 - Ｋ島 - "K-shima" keeps the tabloid-initial joke; intentional in source, not an abbreviation fault.  _(review b065_b066_b067_b068)_
+- [ ] S32_1-0128 - header 新宿区真神学園｜正門 - "Magami Academy, Shinjuku -- Main Gate" drops 区 vs 0001's "Shinjuku Ward -- ..."; cosmetic.  _(review b065_b066_b067_b068)_
+- [ ] S32_1-0148/0149 - EN blank (batch-edge context only, not marked; belong to b069).  _(review b065_b066_b067_b068)_
+- [x] S32_1-0178 - 天野サンにィ？オッケーしてくれたの？ - "Amano-san's?" is clumsy - "Under Amano-san? Did she say okay?"  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0279 - だーかーらー - "I'm te-lling you" is an odd stretch - "As I saaaid, we're not running any photos of just Kyouichi!"  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] (applied: "...who can watch period dramas?") S32_1-0288 - 時代劇なんて観れないわね (I couldn't watch period dramas) - "are a joke" shifts the meaning - "If that's a true swordsman, I can't watch period dramas anymore."  _(review b069_b070_b071_b072)_
+- [x] S32_1-0190 - ・・・はァ (a dazed "huh/yeah") - "...Okay." reads as consent - "...Uh, right."  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0404 - Alan says バイト and Ryuu corrects to バンド, a near-homophone slip - EN "JOB" to "B-A-N-D" has no sound link, so the correction is unmotivated. Consider a near-sound for Alan, e.g. "BAN practice", or accept.  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0407 - それをいうなら - "If you mean that, it's..." is stiff for Ryuu - "Ya mean B-A-N-D practice."  _(review b069_b070_b071_b072; applied in phase 6)_
+- [ ] S32_1-0315 - Anko... 悪戯されねェように - "Watch out Anko doesn't pull any funny stuff" is missing "that" - "Watch out she doesn't pull any funny stuff on you."  _(review b069_b070_b071_b072)_
+- [x] S32_1-0572 - 具合はどうなんだよ - 具合 means both "progress" and "health", which sets up Kirishima's misunderstanding in 0573-0574. "how're you holding up?" tips the hand early - "More importantly, how's it going?"  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0456 - 三十六計逃げるが勝ち - the proverb is flattened to "When in doubt, run like heck." The Chinese-stratagem flavor is nice for Ryuu - "Thirty-six stratagems, and runnin' away's the best one! Let's go, Alan-han."  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0666 - 桜の―――ッ！？ - the line cuts after "桜の" but the EN cuts mid-word ("togeth--") - "By the cherry trees we passed when we came here before--!?"  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0741 - 見・参 - "has ar-rived" is okay but loses the formal sense - "Kyouichi Houraiji, on the scene!!" Optional.  _(review b069_b070_b071_b072; applied in phase 6)_
+- [x] S32_1-0626 - さやかちゃんだとォ！？ - "Sayaka-chan, you say!?" is stiff for two jocks - "Sayaka-chan!?"  _(review b069_b070_b071_b072; applied in phase 6)_
+- [ ] Tone is stable throughout: Ryuu's -han, Kirishima's -kun/-chan, Maizono gentle. Okay: 0008, 0037, 0090, 0102.  _(review b073_b074_b075_b076)_
+- [x] S32_2-0119 - 僕の瞳の前にいる = "the one right before my eyes" - "in front of my eyes" is literal - "The one in front of me is just an ordinary girl, like any other."  _(review b073_b074_b075_b076; applied in phase 6)_
+- [ ] S32_2-0121/0122 - 護りたいから、僕は…賭けていける - "To protect… so I can stake" breaks the causal link - "Because I want to protect that girl's smile and singing voice, I can stake everything I have on my <Power>."  _(review b073_b074_b075_b076)_
+- [x] S32_2-0189 - Maizono's きり・・・ま・・・くん, fading out - "Kiri... ma... -kun!!" reads oddly with the hyphen - "Kiri... ma... kun!!"  _(review b073_b074_b075_b076; applied in phase 6)_
+- [x] (applied: "(Mwah)") S32_2-0232 - ちゅッ (kiss) - "(Smooch)" is a bit jokey for a tender beat - "(Mwah)" or "(Peck)".  _(review b073_b074_b075_b076)_
+- [x] S33_1-0114 - 腕は、超がつく一流 (emphasis dots on 超) - "she's SUPER first-rate" is clumsy - "her skill is first-rate, and I mean beyond first-rate."  _(review b073_b074_b075_b076; applied in phase 6)_
+- [ ] S33_1-0088 - あんたたち with dots, "like YOU two" - fine; the caps for dot emphasis are used consistently (0088, 0235, 0261). Keep.  _(review b073_b074_b075_b076)_
+- [x] S33_1-0035 - ヒトの侵してきた略奪 - "plunder humans have wrought" - "plunder humans have carried out" is more natural.  _(review b073_b074_b075_b076; applied in phase 6)_
+- [ ] S33_1-0202 and 0311 - separators are " - " here but " -- " in 0093 and 0238 (and 0321) - unify to " -- ". Also 0202 早朝 = "Early Morning" (Dawn is 夜明け).  _(review b073_b074_b075_b076)_
+- [ ] S33_1-0323 - Maria's フフフッ is "Hee hee..." here, but "Fufufu." at b075 S33_1-0110. Same JP, so unify to one. Style reference: クスクス = Hee hee, so フフフ probably "Fufufu".  _(review b073_b074_b075_b076)_
+- [x] S33_1-0179 - オレたち人間様の社会に紛れ込んでいる - "slipping in among the society of us humans" - the sarcastic 人間様 is lost - "You, sneaking into the society of us mighty humans."  _(review b073_b074_b075_b076; applied in phase 6)_
+- [ ] S33_1-0189 - 《人ならざる者》 as "<the inhuman>" - there is no glossary row for this term (only 《人ならざる力》). It reads oddly next to "those who aren't human" (b075 0088). Propose "<those who are not human>" or "<Non-humans>" and add it to the glossary.  _(review b073_b074_b075_b076)_
+- [x] S33_1-0240 - 来て・・・くれたのね - "You came... for me." - "for me" is an addition - "You came..."  _(review b073_b074_b075_b076; applied in phase 6)_
+- [ ] S33_1-0306 - 宿星 with ruby さだめ - "the fate, the Destiny Star, of my endless life" carries both readings, which is fine. Confirm "Destiny Star" is the glossary form (no row found in my grep).  _(review b073_b074_b075_b076)_
+- [x] S34_2-0001 - 待ち人来たらず、/か・・・。 This is the omikuji "the person you're waiting for doesn't come" fortune. "Your someone never came, huh..." is odd. Suggest "The one you were waiting for didn't show, huh..."  _(review b081_b082_b083; applied in phase 6)_
+- [ ] S34_2-0052 and 0073 (also 0043, 0054) - 俺みてェにいい加減な奴. いい加減 means unreliable or irresponsible. "Slacker" is a bit off. Suggest "a flake like me" or "an unreliable guy like me".  _(review b081_b082_b083)_
+- [x] S34_2-0073 - 右も左もわからねェような. "Not knowing left from right" reads as confusion. It means a trip where we're completely lost. Suggest "totally lost".  _(review b081_b082_b083; applied in phase 6)_
+- [x] S34_2-0142 - 駄目か？ means "Is that no good?" or "Can't I?". "Would that be all right?" softens Daigo's ask. Optional: "...is that too much to ask?"  _(review b081_b082_b083; applied in phase 6)_
+- [x] (applied) S34_2-0208-0209 - けど、あンたがオレ様の知らないトコへ行っちまうよりは・・・全然マシ. The split "But it beats you going off somewhere / I don't know... by a mile" breaks the clause. Suggest 0208 "But that's way better than you going off" and 0209 "somewhere I don't know..."  _(review b081_b082_b083)_
+- [x] S34_2-0221 - 手合わせしてくれないか means "spar with me". "Have a match" is vague. Suggest "spar with me at our dojo?"  _(review b081_b082_b083; applied in phase 6)_
+- [ ] S34_2-0317 - ruby is ぼく/きみ, with Genbu/Kouryuu as the base text. "For I, Genbu, exist to protect you, Kouryuu--" is acceptable. Optional: "Genbu exists to protect Kouryuu" if the stiffness bothers.  _(review b081_b082_b083)_
+- [x] S34_2-0330 - 帰ることにしまシータ. This is past tense. "I decide to go back" is OK as Alan's broken English, but "I decided to go back home to Mexico" keeps the Alan voice and is clearer. Optional.  _(review b081_b082_b083; applied in phase 6)_
+- [ ] S34_2-0362-0365 - the ruby carries the Japanese meaning. 0362 きみはぼくにたくさんゆうきをくれた (a lot of courage) is rendered "You gave bravery to me", which drops たくさん. Suggest "You gave me so much courage." 0364-0365 あたらしいじんせいをあるけそうなきがする is rendered "I can live a new life with you", which drops "feels like I could walk". Suggest "I feel I could walk a new life with you."  _(review b081_b082_b083)_
+- [ ] S34_2-0399-0400 - あーあ、お前が転校してくんのがよ、真神じゃなくて、大宇宙(ウチ)だったらよかったのに. "if only when you transferred, / it'd been to our school, Oozora, instead of Magami" is fragmentary. Suggest "Man, I wish you'd transferred to our school, Oozora, instead of Magami."  _(review b081_b082_b083)_
+- [ ] S34_2-0572/0573 - 兄貴«ジアシオン», 家族«ジアズー» - the ruby readings are kept, which is good, but 0572 uses " -- " while the rest of the file uses "--" for ――― - make it "like my own big brother-- my jiaxiong." and match the dash style in 0573 if needed.  _(review b084_b085_b086)_
+- [x] S34_2-0468 - 行かれないん・・・ですか？ - "You're... not going?" is vague about leaving - "You're... not leaving?" if the branch is about Kirishima's senpai going away (check context).  _(review b084_b085_b086; applied in phase 6)_
+- [x] (applied) S34_2-0529 - "But that ain't changing the fact..." - "ain't" is a slightly odd fit for Ryuu, who is Kansai-flavoured but not rough - "But it doesn't change the fact that I couldn't do a thing."  _(review b084_b085_b086)_
+- [ ] S34_2-0556/0561 - むっちゃ幸せ/嬉しい - "so darn happy" twice sounds odd - "so happy" or "ridiculously happy".  _(review b084_b085_b086)_
+- [ ] S34_2-0627 - 自分がこんなによくしゃべる人間だったってことも・・・ね - "that I was someone who talks this much... either." dangles after 0626 "And--" - "And that I talk this much... I didn't know that either."  _(review b084_b085_b086)_
+- [ ] S34_2-0707/0708 - あんたひとりくらい、どんなことしたって俺が、ちゃんと…面倒見てやる - "one of you I can handle" implies several of them - "Well... just one person like you? Whatever it takes, I'll look after you... properly, anyway."  _(review b084_b085_b086)_
+- [ ] S34_2-0738 - 気楽というか無邪気というか - "whether you are carefree or merely innocent..." reads garbled - "Honestly... carefree, innocent, I cannot tell which."  _(review b084_b085_b086)_
+- [x] S34_2-0689 - "there's a few too many people" - "there are a few too many people" (or "too many people here", fine either way).  _(review b084_b085_b086; applied in phase 6)_
+- [x] S34_2-0683 - 嫌いじゃないぜ - "I-- don't hate it." is flat for a compliment - "I-- don't mind it, myself." or "I kinda like it."  _(review b084_b085_b086; applied in phase 6)_
+- [ ] S34_2-0755 - ends "saves so very many things--" with a plain "--". Fine, but check that 0756 "{pr22}--" follows on cleanly in play.  _(review b084_b085_b086)_
+- [ ] S34_2-0873 - ボクのコト―――好き？ - "Do you-- love me?" drops ボクのコト and "love" is heavy for Komaki's tentative ask - "Do you-- like me?" (but keep Misato's 0800 "I love you" if the owner wants 好き as "love"; either way, keep both rendered the same).  _(review b084_b085_b086)_
+- [x] (fixed 2026-11-25: "You're a sly dog too, huh.") S34_2-0890 - お前も、わるいヤツだねェ - "You're a real heartbreaker" shifts "you're a bad guy, too" - "You're a bad guy, too, huh." (the joke still lands, since Daigo's reply at 0896 defends Sakurai).  _(review b084_b085_b086)_
+- [ ] S34_2-0842 - なんか複雑だね - "kinda complicated" is fine, but "It's kinda bittersweet" would match 0844 "lonely" better.  _(review b084_b085_b086)_
+- [x] S34_2-1152 - Yukino slips オレ -> 私 (the ・ emphasis marks) - "if you need ME" loses the slip into girl-speech. Optional: "...if you need me. The real me,".  _(review b087_b088_b089_b090; applied in phase 6)_
+- [ ] S34_2-1087 - Urami: "・・・だったのよ～" - "Or it was~." is unclear; it is past tense, "that was the reason". Suggested: "...That was the reason~." or "...It used to be~."  _(review b087_b088_b089_b090)_
+- [x] S34_2-1097 - Urami: "わたし～が見込んだだけのことがあるわ" - "you're everything I~ saw in you~" is stiff. Suggested: "I~ was right to set my sights on you~."  _(review b087_b088_b089_b090; applied in phase 6)_
+- [x] S34_2-1084 - 凶星の者 without 《》 - "The One of the Evil Star" reads oddly. Suggested: "The one of the Evil Star has perished~".  _(review b087_b088_b089_b090; applied in phase 6)_
+- [ ] S34_2-1247 - Marie: "ヨカッタ！" - "Yay!" is off, it is relief. Suggested: "Phew! You're still here!!" or "Thank goodness! You're still here!!"  _(review b087_b088_b089_b090)_
+- [x] S34_2-1272 - Marie: "ウン―――。" - "Okay--." Suggested: "Yeah--." or "Uh-huh--."  _(review b087_b088_b089_b090; applied in phase 6)_
+- [x] S34_2-1216 - Hinano: "同じ時を過ごすうちに" - "sharing the same time" is stiff. Suggested: "spending my days alongside you,".  _(review b087_b088_b089_b090; applied in phase 6)_
+- [ ] S34_2-1203 - Hinano: "転校して来られて" - "this place" fine. Optional: "Ever since you transferred here, {pr12}--".  _(review b087_b088_b089_b090)_
+- [x] S34_2-1334 - Hongou: "ずっと、あたしを・・・、この世界を護るヒーローでいてね" - "Always stay my... the hero" is awkward. Suggested: "Always be my... the hero who protects this world."  _(review b087_b088_b089_b090; applied in phase 6)_
+- [ ] S34_2-1419/1420 - Fuyou: "本日をもって…皇神高校を / 卒業致しましたので" - "are done with Sumegami High. / We have--graduated." doubles up and drops the "since" (ので). Suggested: 1419 "For as of today, Haruaki-sama and I have left Sumegami High--" / 1420 "we have graduated."  _(review b087_b088_b089_b090)_
+- [x] S34_2-1470 - Fuyou: "もっと多くの感情«こころ»を" - "more of a heart" is odd. Suggested: "Please give me more feelings." or "Please grant me a fuller heart."  _(review b087_b088_b089_b090; applied in phase 6)_
+- [x] S34_2-1413 - Fuyou: "よかった・・・" - "Good..." is flat. Suggested: "--I am relieved... You are still here."  _(review b087_b088_b089_b090; applied in phase 6)_
+- [ ] S34_2-1546 - Amano: "あなたたちにとっても" - "For you kids" adds "kids". Suggested: "For you all,".  _(review b087_b088_b089_b090)_
+- [ ] S34_2-1684 - Inugami: "あの¦女«ひと»に・・・" - "that woman" is blunt, ruby is ひと. Suggested: "to her..." or "to that person...".  _(review b087_b088_b089_b090)_
+- [ ] S36_2-0111 - Hinano 我が神社には... - the line starts lowercase after Komaki's line - "Our shrine holds a memento of the General, entrusted to us by the Nogi family."  _(review b103_b104)_
+- [x] S36_2-0097 vs C113 - 「つくねとがんも」 is spoken as one phrase (every kana carries emphasis dots) - the EN splits it into two sentences and adds "meatballs", while the choice reads "Tsukune and ganmo" - "...Tsukune and ganmo."  _(review b103_b104; applied in phase 6)_
+- [ ] S36_2-0100/0106 vs C117 - ゴミ - the dialogue says "garbage" and the choice says "trash" - use one word in both, e.g. "Put out garbage on a Tuesday".  _(review b103_b104)_
+- [ ] S36_2-0030 - ここは男風呂じゃねェかァァ is a rhetorical "ain't it" - the EN drops it - "This is the men's baaaath, ain't it!!"  _(review b103_b104)_
+- [x] S36_2-0048 - 先手必勝 - "Strike First, Win First" is clunky - "Strike First, Win Guaranteed" or "He Who Strikes First Wins".  _(review b103_b104; applied in phase 6)_
+- [ ] S36_2-0039 - コスモロボ、 ends in a comma, but the EN has a trailing "..." - "the Cosmo Robo--".  _(review b103_b104)_
+- [ ] S36_2-0116 - the Q30 prompt has no "do you" - "do you remember what time the clock on the roof showed?" (0026 is the same pattern, but casual speech makes it tolerable).  _(review b103_b104)_
+- [ ] S36_2-C25 - JA スネ毛 has no dots, EN "Leg hair..." - dots match the line 0028, so fine. Only noting it is the exact answer match.  _(review b103_b104)_
+- [ ] S36_2-0094/0099 - chapter titles 「秘剣行」 and 「血脈」 - 魔獣行 keeps 行 as "March", but 秘剣行 drops it as "Secret Sword". There is no glossary entry for these titles; confirm the intended titles (e.g. "Secret Sword Journey" if the 行 should be kept). "Bloodline" is fine.  _(review b103_b104)_
+- [x] S36_3-C94 vs ITEM-040 - ネギ - the choices say "Scallion" but the item description says "green onions" - unify, e.g. "Green onion and mochi". Use "Green onion" if it fits the width; otherwise change ITEM-040.  _(review b103_b104; applied in phase 6)_
+- [x] S36_3-C09 - 大腿筋 - the shout in COMBO-089-02 and SHOUT-1236 is "thighs", so "Thigh muscle" is not a parallel match - "Thighs".  _(review b103_b104; applied in phase 6)_
+- [ ] S36_3-0087 + C106/C107 - たとえ進む道が + 茨でも/嵐でも - "Even if the road we walk" followed by "Be it thorns" does not parse - "Though the road we walk" + "Be it thorns", or "Even if the road we walk / Is thorns".  _(review b103_b104)_
+- [ ] S36_3-0068/0069 - コスモピーンク・・・、じゃ、なくてェ - the punctuation "Piiink... --no, wait," is awkward - "Cosmo Piiink... Oh, no, wait! Right now I'm Momoka Hongou!"  _(review b103_b104)_
+- [ ] S36_3-0046/0047 - the numbers are mixed ("10 ... five ... six ... three") - use either all digits or all words.  _(review b103_b104)_
+- [ ] S36_3-0044 - どれだと思う - "do you think" is dropped, which is fine; optional - "which blood type do you think is most common?"  _(review b103_b104)_
+- [x] S36_3-0081 - 萌ゆる - "Green sprouts in Kumano's grove" is acceptable; optional - "Budding green in Kumano's grove".  _(review b103_b104; applied in phase 6)_
+- [ ] S36_3-C64..C67 - the Lu Ban ruler romanizations all match the kanji on'yomi. There is no issue; confirmed.  _(review b103_b104)_

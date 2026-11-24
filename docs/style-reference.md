@@ -61,7 +61,8 @@ Japanese, no purple prose.
 ## Mechanics
 
 - `・・・` -> `...`; `―――` -> `--` (a cut-off or held beat); `！！` -> `!!` kept for shouting; `～` -> `~` only for
-  the characters who draw words out (Urami, Takamizawa); `「」` -> `"..."`.
+  the characters who draw words out (Urami, Takamizawa); `「」` -> `"..."`; `！？` -> `!?` (never `?!`; lint).
+- Dropped g ("stayin'", "somethin'") for Ryuu and Akai only; everyone else "gonna"/"ain't" at most (lint).
 - A box (` / ` joins its two rows) is one utterance: translate it as one sentence or two; the build wraps.
 - A sentence split across two messages ("If I had that kind of passion to pour into something..." / next box)
   stays split in the same order: each piece reads on into the next.
