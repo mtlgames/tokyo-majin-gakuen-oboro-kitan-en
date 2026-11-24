@@ -2,11 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 done 2026-11-22: every line translated, reviewed, review
-  fixes merged; build 125af095b62e4d24c84da4b9293d7d2d9fbe4fea smoke ok (`work/qa/smoke`). Lines filled by reuse and
-  never in a batch were fixed directly in script/en (a re-merge never touches them). Minor items reviewers raised
-  but not applied (optional or would not fit) were dropped, not deferred; the story pass (phase 9) re-reads every
-  chapter. `tools/batches.py stats`: all files complete (scenario 11,320/11,320, CHOICE 581,
+- **Phase:** 7. Insert, fit, check: not started; first finish the phase 6 review fixes below.
+- **Phase 6 review (`H:\translation\.harness\reviews\...-phase6.md`) fixes, 2026-11-25:** done: findings 1, 2, 4-9
+  (combo names = EVENT English, D12 + `tools/techcheck.py` in check.py; SHOUT-0655 "Crimson Leaves"; reviewer brief:
+  voice = Important, read in parts, reports saved; all 26 phase 6 reviewer reports recovered from transcripts
+  (`tools/recover_reviews.py`) into `docs/reviews/`, every Minor logged in `docs/polish.md`; !?/dropped-g lint;
+  S30_2 recall echoes aligned; D11). Finding 3: the 3,236 never-reviewed reused ids are in `work/tl/r001-r031.pairs.txt`
+  (`tools/reusepairs.py`), all reviewed: reports `docs/reviews/r*.review.md`. Applied so far: r019-r029 Importants
+  (S28_1/S28_2/S31_1 lines). **Still to apply (Important, from those reports; check fit, re-run techcheck/lint):**
+  - r001-r003,r031: COMBO-087-02 + SHOUT-1228 "Kensei!!" -> "Sword Saint!!".
+  - r004-r006: EVENT-0042 add "Sword Saint:", 0116 keep 轟雷 ("Thunderclap Whirlwind Ring"), 0320/0324/0327/0289
+    romanized -> translated (Flowing Slash, Spiral Slash, Whirl: Triple, Comet Straight Cut; their SHOUTs 0565,
+    0564, 0567, 0489 follow), 0430 vs 0501 both "12 Heavenly Generals" -> distinct.
+  - r007-r009: EVENT-0787 "Dagon's Underground Temple", 0709 Muma -> "Nightmare", 0680/0686/0697 "X Ward -- Y"
+    captions; EXE-80011A28 "Weapons can only be swapped."
+  - r010-r013: EXE Jurojin -> Juroujin (80013580, 800135F8), 80012D38 "Ame no Tajikarao", Magami News numbering
+    vs ITEM "#16" (pick one), 80013770 "Komaki's Gum", 800151A4 "Can hold N more" number position (verify),
+    801077F4 Life vs ITEM "Vitality" (pick one), 80106BD0 "Choir Club", 80107D9C 白衣 "Uniform", 80107A6C 師匠
+    "Shishou".
+  - r014-r018: ITEM-021-16 "One of the Three Sacred Treasures...", ITEM-021-104 Training Brace/cast + gag,
+    ITEM-106/120 Stamina vs menu "End", 7-gods name spellings EXE vs ITEM, 状態不能 Disable vs "all ailments".
+  - r022-r024: S28_1-0536/0537 + 0941/0942 "a lot like ... Possession~" (似ている), Maria フフフ "Fufufu" (0617,
+    0620, 0671), 0919 "Senpai~ over to you~", 0912 "Senpai~ is calling me~", 0923 add "from the demon realm",
+    0951/0956/0957 no "Thou" + 0957 "Tell me what you wish divined...".
+  Then log each report's Minors in polish.md (`python -X utf8 tools/polish_minors.py docs/reviews` prints polish lines; take the r* ones),
+  tick, commit. Phase 6 itself was done 2026-11-22 (build 125af095b62e4d24c84da4b9293d7d2d9fbe4fea smoke ok). `tools/batches.py stats`: all files complete (scenario 11,320/11,320, CHOICE 581,
   EVENT 779, EXE 1037, TECHDESC 290, ...). Reuse from the sister repo filled 5,225 lines; the rest went through
   work/tl/b001-b104 (`translate-retro-game:translator` + `reviewer` agents; codex exec out of quota until
   2026-11-26). Every batch had a reviewer pass; all Critical/Important findings applied (a few caption items
