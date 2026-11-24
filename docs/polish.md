@@ -389,3 +389,256 @@ joke) were re-checked as Important under the updated reviewer brief; the open on
 - [ ] S36_3-0044 - どれだと思う - "do you think" is dropped, which is fine; optional - "which blood type do you think is most common?"  _(review b103_b104)_
 - [x] S36_3-0081 - 萌ゆる - "Green sprouts in Kumano's grove" is acceptable; optional - "Budding green in Kumano's grove".  _(review b103_b104; applied in phase 6)_
 - [ ] S36_3-C64..C67 - the Lu Ban ruler romanizations all match the kanji on'yomi. There is no issue; confirmed.  _(review b103_b104)_
+
+## Reused-line reviewer Minors (r001-r031, 2026-11-25; reports in docs/reviews/r*.review.md)
+
+- [ ] COMBO-088-03 - せーのッ 歌仙桜吹雪 - "One, two--" reads oddly for せーの. - "Ready, go-- Poet: Blossom Storm!!" (a similar polish note for SHOUT-0212 is already open)  _(review r001_r002_r003_r031)_
+- [ ] COMBO-096-01 - よっしゃ、まかしとき (Ryuu) - plain, and the Kansai voice is flatter than his 098-00 "All righty". - "All righty, leave it to me!!"  _(review r001_r002_r003_r031)_
+- [x] COMBO-104-01 - ふふふッ (a girl in the Peach Garden combo, probably Aoi, not Urami) - "Hee hee" is Urami's signature per glossary line 651. Style-reference line 73 and 83 allow Aoi "Hee hee" for クスクス, so this is not a clear error. COMBO-118-03 and SHOUT-1396 are the same issue, and polish.md already tracks it as SHOUT-0086/0090. - "Fufu" for Aoi, as a polish-pass decision.  _(review r001_r002_r003_r031; applied in phase 6)_
+- [ ] COMBO-110-10 - 魔神召還 - "Demon summoning" drops 神. Glossary has no entry for 魔神, so this is not an error. - "Demon God summoning~" if it fits.  _(review r001_r002_r003_r031)_
+- [ ] COMBO-116-00 - オーライ、プリティガール！！サア、ボクの胸へ！！ (Alan) - fully fluent English, while the glossary says Alan keeps off-English throughout. - "All right, pretty girl!! Come, to my chest!!"  _(review r001_r002_r003_r031)_
+- [ ] COMBO-109-03 - 符術・十二神将 - "Twelve Heavenly Generals" while EVENT-0430/0501 and CHOICE S36_2-C46 say "12 Heavenly Generals". The "Talisman Art:" prefix is fine. - "Talisman Art: 12 Heavenly Generals!!" (and "12 shikigami" in 109-02 if you want it to match)  _(review r001_r002_r003_r031)_
+- [ ] COMBO-117-11 - ビッグバンアタック・インターナショナル - the chant spells it out in full, while EVENT-0516 reads "Big Bang Attack Intl". Not an error here, but the abbreviation sits in EVENT.json and is the one to widen if width allows.  _(review r001_r002_r003_r031)_
+- [ ] COMBO-118-03 - うふふ・・・小蒔ったら (Aoi) - "Hee hee", same note as COMBO-104-01. - "Fufu... Oh, Komaki. --Now,"  _(review r001_r002_r003_r031)_
+- [ ] SHOUT-0662 - 猪鹿蝶・紫雷 - "Boar-Deer" drops 蝶 (butterfly). It matches EVENT-0402 and TECHDESC-272 spells out boar-deer-butterfly, so any widening has to start in EVENT. - "Boar-Deer-Butterfly: Violet Bolt" if width allows  _(review r001_r002_r003_r031)_
+- [ ] SHOUT-1216 (outside the marked lines, but identical in JP to COMBO-085-00) - SHOUT says "Hee hee... Here we go." and COMBO says "Fufu... Here we go." Maria's laugh should be the same in both. - "Fufu... Here we go."  _(review r001_r002_r003_r031)_
+- [ ] SHOUT-1327 - the shout reads "Mexican Big Bang Attaaack!!" while EVENT-0496 reads "Mexican Big Bang". Fine for a stretched shout, so just noting it.  _(review r001_r002_r003_r031)_
+- [ ] 0018 - 八雲 (Eight Clouds) - "Eightfold Clouds" borrows the 八相 "Eightfold" family (0029, 0192, 0238; glossary line 634). 八雲 is not 八相. Suggest "Eight Clouds".  _(review r004_r005_r006)_
+- [ ] 0034 - 地摺り青眼 (low-dragging seigan guard) - "Slash" is invented, since 青眼 is a stance. Suggest "Ground-Skim Stance" or "Low Seigan".  _(review r004_r005_r006)_
+- [ ] 0178 - 寸指破 - 破 is dropped. Suggest "One-Inch Finger Break".  _(review r004_r005_r006)_
+- [ ] 0182 - 華厳踵 - "Waterfall" is an interpretation of 華厳 (Kegon Falls). Optional "Kegon Heel".  _(review r004_r005_r006)_
+- [ ] 0100 - 九龍烈火 - "9-Dragon Blaze" uses a numeral. 0430 and 0501 use "12", so it is consistent with those. Optional "Nine-Dragon Blaze".  _(review r004_r005_r006)_
+- [ ] 0102 - 鬼哭飛燕 - "Ghost Swallow" loses 哭 (wailing). Optional "Wailing Ghost Swallow".  _(review r004_r005_r006)_
+- [ ] 0184 vs 0077 - 猛虎十字撃 is "Tiger Cross Strike" but 猛虎連爪 is "Fierce Tiger Claws". 猛虎 is rendered two ways. Suggest "Fierce Tiger Cross Strike" if it fits.  _(review r004_r005_r006)_
+- [ ] 0107 - ライトバスター - "Light" could be "Right" (wrestling). The reuse can't confirm either. Verify against Umon's moves; keep if unknown.  _(review r004_r005_r006)_
+- [ ] 0136 - ブラッシュウィップ - "Brush Whip" could be "Blush Whip". Ambiguous katakana, so verify; keep if unknown.  _(review r004_r005_r006)_
+- [ ] 0152 - メビウスの輪 - "Mobius Ring" is OK. Optional "Möbius Strip" is not needed.  _(review r004_r005_r006)_
+- [x] 0012 - 各務 - "Kagami" is left as a bare name, but it is a technique (S36_3-0018 asks what attacks Tatsuma's evasion skill 各務 works against). The ruby is かがみ, so it may pun on 鏡 (mirror). If so, consider "Mirror" or keep "Kagami". Confirm with the owner.  _(review r004_r005_r006; applied in phase 6)_
+- [x] 0254 - 鳴弦・玄象 - "Bowstring: Genjou" is romanized, but its siblings are translated (Whistler, Guardsman, Shaman). 玄象 is a legendary biwa. Suggest "Bowstring: Genjou Lute" or keep. SHOUT-0434 uses "Genjou". Low priority.  _(review r004_r005_r006; applied in phase 6)_
+- [ ] 0079, 0210, 0234, 0277 - 四神覚醒・X変 - 覚醒 and 変 are lost: "Four Gods: Byakko" (and Genbu, Seiryuu, Suzaku). It is consistent across all four and the names follow the glossary. Optional "Four Gods Awakening: Byakko" if it fits.  _(review r004_r005_r006)_
+- [ ] 0307 - 大回転Ｆ・Ｋ・Ｋ - "Grand Spin F.K.K." is opaque. The shout is 大回転ファイナルキリモミキック, so F.K.K. = Final Kirimomi Kick. Optional "Grand Spin Final Kick" if it fits, which would also match 0297 Corkscrew Kick.  _(review r004_r005_r006)_
+- [ ] 0287 - 超広角プラズマスイング - 超 is lost. "Ultra-Wide Plasma Swing" if it fits.  _(review r004_r005_r006)_
+- [ ] 0280 - 絶対正義無敵斬り - 無敵 is dropped. This is already in polish.md.  _(review r004_r005_r006)_
+- [ ] 0270 - サバオ・フェニックス - "Sabao Phoenix". The Hebrew source is "Sabaoth", so "Sabaoth Phoenix" is better. The shout is "Sabao...Phoenix", so it may be deliberate; keep unless the owner wants it corrected.  _(review r004_r005_r006)_
+- [ ] 0305 - Ｄ・Ｃ・ボンバー - "D.C. Bomber" is fine.  _(review r004_r005_r006)_
+- [ ] 0345 - 活剄 - "Huojin" is glossary-sanctioned (line 544). Info only.  _(review r004_r005_r006)_
+- [ ] 0579 - エセ外人 (nickname for Alan) - "Fake Gaijin" mixes in romaji while the rest of the script says "foreigner" (S28_1-0579 and others). Suggest "Phony Foreigner", or keep "Fake Gaijin" if the owner wants the fansub flavor.  _(review r004_r005_r006)_
+- [ ] 0402 - 猪鹿蝶・紫雷 - 蝶 is dropped from "Boar-Deer: Violet Bolt". If it fits, "Boar-Deer-Butterfly: Violet Bolt" (or "Ino-Shika-Cho").  _(review r004_r005_r006)_
+- [ ] 0404 - 絶場・素十九 - "Endgame: Nineteen" is unverified. Check against the hanafuda yaku in context.  _(review r004_r005_r006)_
+- [ ] 0432 - 四角四堺・鬼邪滅殺 - The 四角四堺 half is dropped ("Demon Annihilation"). This is accepted in polish.md, and I note it for completeness.  _(review r004_r005_r006)_
+- [ ] 0448 - 追儺 - "Demon Chase" is acceptable. Optional "Demon Expulsion" (the tsuina rite).  _(review r004_r005_r006)_
+- [ ] 0450 - 妖姫の舞 - "Witch Princess Dance" uses "Witch", which also reads as Urami's 魔女 (0148 Witch's Knot). Suggest "Enchantress Dance".  _(review r004_r005_r006)_
+- [ ] 0456 - 天后不動明斬扇 - 斬 is lost and 不動 is "Acala" here, while 0176 uses "Immovable" and 0472 "Acala". Optional "Tenkou Acala Slash Fan".  _(review r004_r005_r006)_
+- [ ] 陣 suffix inconsistency - 0428 "Ring", 0475 "Ring", 0486 and 0503 "Circle", 0458 and 0460 "Formation", and 0472 "Palace" with the 陣 dropped. Suggest one term, "Formation", where it fits.  _(review r004_r005_r006)_
+- [ ] 0462 - 里見八方陣 - "Satomi Eight Formation". Suggest "Satomi Eight-Way Formation".  _(review r004_r005_r006)_
+- [ ] 0464 - 妖華三方陣 - 三 is dropped. Optional "Mystic Bloom Triad".  _(review r004_r005_r006)_
+- [ ] 0516 - ビッグバンアタック・Ｉ - "Big Bang Attack Intl" abbreviates what the shout spells out ("International"). Suggest "Big Bang Attack Int'l" or "...: Int'l" if it fits; "Intl" is acceptable. Low priority.  _(review r004_r005_r006)_
+- [ ] 0518 - 楼桜友花方陣 - "Friendship Blossoms" drops the formation word. This is a sister reuse. Consider "Friendship Blossom Formation" if it fits.  _(review r004_r005_r006)_
+- [ ] 0394 - 十一・空刹 - "Eleven: Void Strike". Verify against the hanafuda yaku in context.  _(review r004_r005_r006)_
+- [ ] 0524-0616 nicknames - "Misacchan" (0534) is nearly identical to Urami's "Misa-chan" (0564) and "Misa" (0561). The JP is also ambiguous (みさっちゃん vs ミサちゃん), but readers may confuse the two. Optional "Misatchan"; keep if the owner prefers JP fidelity.  _(review r004_r005_r006)_
+- [ ] EVENT-0727 - 鎧扇寺高校空手部 - glossary has 鎧扇寺高 = Gaisenji High, and clubs are capitalised ("Karate Club"). Suggest: "Gaisenji High Karate Club" (if it fits).  _(review r007_r008_r009)_
+- [ ] EVENT-0943 - 獣神招来・三十六禽舞 - drops 獣神招来. Suggest: "Beast Summon: Dance of 36 Beasts" if it fits. Otherwise leave it, since 0912 and 0945 use the same colon pattern.  _(review r007_r008_r009)_
+- [ ] EVENT-0689 - 美幻の音 - "Fair Illusion" is odd for 美幻. Suggest: "Sound of Beautiful Illusion".  _(review r007_r008_r009)_
+- [ ] EVENT-0668 - 全ての敵を倒せ！ - "foes" here, but TRIAL victory conditions say "enemies". Suggest: "Defeat all enemies!".  _(review r007_r008_r009)_
+- [ ] EVENT-0893 and EVENT-0979 - 鳳銘高校屋上 and 真神学園高校屋上 - "Houmei High Roof" and "Magami Academy Roof" match the TRIAL usage, so I judge them acceptable. The JP has no separator.  _(review r007_r008_r009)_
+- [ ] EVENT-1008 and EVENT-1006 - 宝玉蒼 "Blue Orb" - 蒼ノ流 at EVENT-0999 is "Azure Current", so the colour word changes within the set. Suggest: "Azure Orb" (朱 as "Vermilion Orb" if you want exact colours; "Red" is fine).  _(review r007_r008_r009)_
+- [ ] EVENT-1013 - 蟲毒の黒糸 - "Insect Curse Thread" loses 黒 and reads flat next to 1015 "Black Thread Bind". Suggest: "Black Thread of Insect Curse".  _(review r007_r008_r009)_
+- [ ] EVENT-1010 - 宝珠を破壊せよ！ - "orb" is correct per glossary, but TRIAL-40 says "Orb of Darkness" for the same goal. If they are the same orb, align the two.  _(review r007_r008_r009)_
+- [ ] EXE-80011920 - サッカー部 - "Soccer" is the only club without "Club" (compare 80011910 Fencing Club and EXE-80106B98 Gardening Club). Slot is 12 bytes and "Soccer Club" plus NUL is 12. Suggest: "Soccer Club".  _(review r007_r008_r009)_
+- [ ] EXE-80010164 - ビッグバンアタック・Ｉ - "Big Bang Attack Intl" is an abbreviated name. The chant COMBO-117-11 says "International". Same string at EVENT-0516. Suggest: "Big Bang Attack Int'l", or "International" if it fits.  _(review r007_r008_r009)_
+- [ ] EXE-8001157C - 旧校舎を脱出 - "Exit School" is ambiguous, since this is the Old School Building. Suggest: "Leave Old School" if it fits.  _(review r007_r008_r009)_
+- [ ] EXE-800119AC - 人までしか参加できません！ - " is the max that can join!" loses the 人 counter. Suggest: " units max can join!". Check the number lands before it.  _(review r007_r008_r009)_
+- [ ] EXE-80012AEC and EXE-80012ADC and similar - 黒崎商店バット, 黒崎商店の靴, 黒崎商店リボン - 商店 is dropped ("Kurosaki Bat/Shoes/Ribbon"). EVENT-0301 and SHOUT-0513 use "Kurosaki Shop Smash", while ITEM-013-18 and ITEM-014-04 say "Kurosaki Store". Pick one of Shop or Store. Items could be "Kurosaki Shop Bat" if they fit.  _(review r007_r008_r009)_
+- [ ] EXE-80012A78 - 白塗の鈴 - "Silvered" - 白塗 is white-painted, not silver. Suggest: "White-Painted Bell" or "Whitewashed Bell".  _(review r007_r008_r009)_
+- [ ] EXE-80012B1C - カラバット - "Toy Bat" is a guess. カラ is likely 空 (hollow) or a colour. Suggest: "Hollow Bat" unless context says toy.  _(review r007_r008_r009)_
+- [ ] EXE-800129E0 - 六道輪廻 - "Rikudou Rinne" clashes with the surname Rikudou (Sera Rikudou). This is the Six Paths of rebirth. Suggest: "Six Paths Rebirth".  _(review r007_r008_r009)_
+- [ ] EXE-800126E0 - 斬仙飛刀 - "Flying Blade" drops 斬仙. Suggest: "Immortal-Slayer Flying Blade" if it fits.  _(review r007_r008_r009)_
+- [ ] EXE-800128EC and EXE-80012904 - 五火神焔扇 and 五火七禽扇 - 五火 (five fires) is dropped on both fans. Suggest: "Five-Fire Divine Fan" and "Five-Fire Seven-Bird Fan" if they fit.  _(review r007_r008_r009)_
+- [ ] EXE-800128D0 - ジャックナイフ - "Jack Knife". Suggest: "Jackknife".  _(review r007_r008_r009)_
+- [ ] EXE-80011B34 - 発動条件】 - "Trigger]" is understandable. "Conditions]" is closer to the JP.  _(review r007_r008_r009)_
+- [ ] EXE-80013118 - さやかの生写真 - "Sayaka Photo" lacks the possessive, but the next row is "Sayaka's CD" → "Sayaka's Photo".  _(review r010_r011_r012_r013)_
+- [ ] EXE-8001301C - Ｈな雑誌 - "Smut Mag" is much stronger than the JP "H" and the ITEM-021-86 text ("delightfully shady magazine"). Also clashes with the milder "Naughty Uniform" → "Naughty Mag" or "Shady Mag".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80013038 - 三角縁神獣鏡 - "Shinjuukyou" is opaque and drops "mirror" (the description says "same-mold mirror of Yamatai") → "Shinjuu Mirror" or "Triangular Mirror".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80013054 - 遮光器土偶 - "Shakouki Dogu" is opaque; the description calls it a "dogu with goggle-like eyes" → "Goggle-Eyed Dogu" (optional).  _(review r010_r011_r012_r013)_
+- [ ] EXE-80012FC4 - 養成ギプス - "Training Brace" - ギプス is a cast → "Training Cast" (optional).  _(review r010_r011_r012_r013)_
+- [ ] EXE-800134BC - 白面猿猴 - "White Ape" drops 面 → "White-Faced Ape".  _(review r010_r011_r012_r013)_
+- [ ] EXE-800135E0 to EXE-80013654 (霊水 set) - "Hotei Water" etc. drops 霊. The set stays distinct from 神水 ("Holy Water") only by omission → "Spirit Water" if there is room (optional).  _(review r010_r011_r012_r013)_
+- [ ] EXE-80013F9C and EXE-80013FA8 - {pn}く～ん / {pm}く～ん - "{pn}-kuun~" - doubles the drawn-out vowel and the tilde, and the other forms are plain "-kun" → "{pn}-kun~" (keeps a single ~).  _(review r010_r011_r012_r013)_
+- [ ] EXE-800145B0 - 英数記号 - "A-Z 0-9" omits 記号 (symbols) → "A-Z 0-9 !?" or "Alpha/Sym", slot permitting.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80014B98 - 血液型 - "Blood" → "Blood Type" if it fits. EXE-80014BA4 / EXE-80014BB0 (誕生日 / 誕生月) as "Day" / "Month" are fine.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80014ECC - 現在の装飾品 - "Acc. Now" is awkward (EXE-80014EC0 "Weapon Now" has the same problem) → "Current Acc." / "Current Weapon" if it fits.  _(review r010_r011_r012_r013)_
+- [ ] EXE-8001377C - 玉家の茶碗蒸し - "Tamaya Custard" is fine. Optionally "Tamaya Chawanmushi", given that Anpan, Taiyaki and Yakisoba are kept as Japanese.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80013710 - コンビニ弁当 - "Store Bento" → "Konbini Bento" or "Convenience Bento" (optional).  _(review r010_r011_r012_r013)_
+- [ ] EXE-80106D9C - 鉄骨 - "Iron" is ambiguous (a girder, not the metal) → "Girder".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80106DDC - 荒地 - "Wild" → "Waste" (wasteland).  _(review r010_r011_r012_r013)_
+- [ ] EXE-80106DC4 - 毒沼 - "Toxic" → "Poison" (matches the Poison status name) or "Poison Bog".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80106CB4 - 女性 - "Girl" → "Female" or "Women" (a target-filter label; Foe / Ally / All are neutral terms).  _(review r010_r011_r012_r013)_
+- [ ] EXE-8010756C vs EXE-80107544 - 五雷牌 "Tablet" vs 八卦牌 "Plaque" - same 牌 suffix, two words → pick one.  _(review r010_r011_r012_r013)_
+- [ ] EXE-801076BC - 般若湯 - "Hannya-tou" hides the joke (monk slang for sake) → "Hannya Sake" or "Hannya-tou (Sake)", slot permitting.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107760 - 茶饅頭 - "Cha Manjuu" → "Tea Manjuu".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107A6C is in r013 (see below).  _(review r010_r011_r012_r013)_
+- [ ] EXE-8010701C - 静扇 - "Shizuka's Fan" is fine and agrees with 静御前 "Shizuka Gozen".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107824 - ＜攻撃 - "<Foe> " has a trailing space and a closing ">" that the JP lacks (＜味方 / ＜攻撃). Check that the engine does not add the ＞ itself, which would double it. 攻撃 = "attack", and "Foe" is an interpretation → "<Attack" if it is an attack-target label.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107DF8 - 青龍刀 - "Dao" is obscure, and the items in this category are "Phantom Broadsword" (EXE-800126C8) and "broadsword" in ITEM-002-12 / ITEM-002-38 → "Broadsword" (10 chars; check the slot).  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107D8C - 足甲 - "Legs" - the items are shoes, boots and greaves (and ITEM-020-02 "Greaves of Shouki") → "Greaves" or "Footgear".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107C90 - 取消 - "Back" - sits beside 削除 "Del", so it reads as backspace → "Cancel" (name entry). EXE-80107CD4 "Back" in the shop is fine.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107D6C - 合計 - "Sum" → "Total".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107DE4 - 西洋剣 - "Sword" is generic and clashes with the other sword categories → "Longsword" or "Western Sword".  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107CB8 - 装備 - "Gear" is consistent with "gear bag" elsewhere. Fine.  _(review r010_r011_r012_r013)_
+- [ ] EXE-80107854 / EXE-8010785C (unmarked context) - なし "None" / あり "On" - mismatched pair. Check what it toggles; likely "None" / "Yes" or "Off" / "On".  _(review r010_r011_r012_r013)_
+- [x] ITEM-003-18 - 経津主神 is the god of martial arts and swords - EN drops martial arts and "naginata" - "Futsunushi, god of martial arts and swords, used this naginata to subdue Ashihara no Nakatsukuni before the Heavenly Descent." Also capitalize "Heavenly Descent" to match 017-10.  _(review r014_r015_r016; applied in phase 6)_
+- [ ] ITEM-002-06 - 呪いのかかった剣 - EN has no noun, so the fragment is "Cursed by Wu Zixu, who served Wu…" - "A sword cursed by Wu Zixu, who served Wu and was driven to suicide for a crime he did not commit."  _(review r014_r015_r016)_
+- [ ] ITEM-002-10 - 三尖両刃刀 - "the three-pointed blade" drops 両刃 - "the three-pointed, double-edged blade".  _(review r014_r015_r016)_
+- [ ] ITEM-011-04 is r015, not r014. The same pattern appears at ITEM-000-14, where 数珠 is "rosary". That is fine and is consistent with 021-80.  _(review r014_r015_r016)_
+- [ ] ITEM-000-10 - EN opens "In the Kamakura era it slew…" and ends with the dangling "By Touroku Sakon Kunitsuna of Kyoto." - "Forged by Touroku Sakon Kunitsuna of Kyoto. In the Kamakura era it slew an oni possessing Tokiyori Houjou."  _(review r014_r015_r016)_
+- [ ] ITEM-002-16 - the 七寸五分 length is dropped - add "7.5 sun" (about 23 cm) if it fits, or leave it.  _(review r014_r015_r016)_
+- [ ] ITEM-000-14, 011-04, 011-06 - 上人 and 呪術師 are rendered inconsistently ("Saint", "Staff of Saint…"). This is acceptable. Keep "Saint" for 上人 everywhere.  _(review r014_r015_r016)_
+- [ ] Names against descriptions (EXE names): the EXE names say "Fusehime Katana/Bow/Tachi/Sword/Shoes/Belt/Uniform/Ring", but every description says "Princess Fuse" (000-30, 001-20, 002-12, 005-12, 014-08, 017-06, 018-10, 019-28). Align them. Suggest "Fuse-hime ..." in the EXE names, or "Princess Fusehime" in the descriptions.  _(review r014_r015_r016)_
+- [ ] Names against descriptions (EXE names): two EXE entries are both named "Excalibur" (EXE-80012844, 80012854; the JA of the first is typo'd エクス力リバー). Two items in the same list will look identical in the menu. Only 005-18 (Arthur) says Excalibur in its description, so the second has no matching description. Ask the owner whether to rename one, for example "Excalibur (Fake)". This is a flag, not a certain error.  _(review r014_r015_r016)_
+- [ ] ITEM-011-04 - 苦しむ霊たち "suffering spirits" - EN has "saved its spirits" - "…and saved the suffering spirits there."  _(review r014_r015_r016)_
+- [ ] ITEM-012-04 - 果心居士の使ったという鈴 - "said to" is dropped - "Said to be the bell of late-Muromachi illusionist Kashin Koji, whose arts came from ancient Chinese magic."  _(review r014_r015_r016)_
+- [ ] ITEM-012-14 - 吊して振り鳴らす鰐口 (hung and shaken to ring) - EN loses the "shaken to ring" idea and says "shaped like" - "A small bell, a miniature of the waniguchi gong that hangs and is shaken under shrine eaves."  _(review r014_r015_r016)_
+- [ ] ITEM-013-12 vs 021-36 vs 019-26 - range wording differs: "Range +1 square", "Range +1", "All skills' range up" - use "Range +1 square" / "Skill range +1 square" / "All skill range up".  _(review r014_r015_r016)_
+- [ ] ITEM-014-12 - なぜかナイスシュートが打てる、不思議なナイスシューズ - the shoes/shoot pun is kept, but "earn you a 'Nice shoot!'" reads like a typo - 'Mysterious "Nice Shoes" that somehow let you land a "Nice Shoot!"'.  _(review r014_r015_r016)_
+- [ ] ITEM-014-08 - 《孝》 is "Piety". It matches COMBO, so leave it.  _(review r014_r015_r016)_
+- [ ] ITEM-008-20 / 008-22 / 009-04 / 010-16 / 012-00 / 020-00 - the four gods read "Seiryuu, Byakko, Suzaku, Genbu" in 008-22 and "Seiryuu, the Azure Dragon" in 009-04. That matches the glossary 四神 row, so there is no problem. Just keep it.  _(review r014_r015_r016)_
+- [ ] ITEM-009-08 - ハーヴレー "Harvley" is a literal transliteration. If the real model is a Harvey, use "Harvey Cowboy". Verify.  _(review r014_r015_r016)_
+- [ ] ITEM-011-00 - EN has no "staff" noun - "A staff holding the power of Princess Kuzunoha, the fox saved by Abe no Seimei's father, who became Seimei's mother."  _(review r014_r015_r016)_
+- [ ] ITEM-018-18 - 聖母マリア "Holy Mother Maria" - "Maria" collides with Maria-sensei - "Holy Mother Mary" (the Virgin). Also 021-60 "Holy Mother" - "the Holy Mother Mary".  _(review r014_r015_r016)_
+- [ ] ITEM-018-10, 018-18 - 白衣 is "a uniform" here but "a nurse's uniform" in the rest of the group (018-00, 04, 06, 08, 12, 14, 20+) - use "nurse's uniform" in both.  _(review r014_r015_r016)_
+- [ ] ITEM-016-04 - 取得金が２倍になる "Doubles money." - the other lines say "Doubles money earned." (021-22), "Doubles EXP earned" (019-20, 021-62) - "Doubles money earned."  _(review r014_r015_r016)_
+- [ ] ITEM-021-08 - 五龍 "Azure east, red south, white west, black north, Kouryuu center" mixes forms - "Azure Dragon east, Red South, White West, Black North, Kouryuu center" (cap the colors, add "Dragon" once). Check the fit.  _(review r014_r015_r016)_
+- [ ] ITEM-021-22 - 黄眉大王 "King Yellow Brow" - the ruling says "Journey to the West kings by English title" and 021-20 has "the One-Horned Rhino King", so use "the Yellow Brow King" to match.  _(review r014_r015_r016)_
+- [ ] ITEM-021-24 - 二十八星宿 "28 Mansions" - "the Twenty-Eight Mansions".  _(review r014_r015_r016)_
+- [ ] ITEM-021-28 - でもちょっとカッコ悪い - the "but" is lost - "But it's kinda lame..."  _(review r014_r015_r016)_
+- [ ] ITEM-021-46 - 五斗米道 "Five Pecks of Rice founder" - "Way of the Five Pecks of Rice founder".  _(review r014_r015_r016)_
+- [ ] ITEM-021-50 - 赤精子が姚天君の十絶陣を破ったときに着ていた宝貝 - EN "Chijingzi's robe vs. Yao Tianjun's Ten Formations" is a shorthand that loses "broke" and "paopei" (used in 021-88 and ITEM-146) - "The paopei robe Chijingzi wore when he broke Yao Tianjun's Ten Formations in Investiture of the Gods."  _(review r014_r015_r016)_
+- [ ] ITEM-021-66 - 魔鏡 and the city Basra are lost, and the sentence is garbled - "The magic mirror that reflects the heart, given to King Zein of Basra in Iraq by the old man of the three isles."  _(review r014_r015_r016)_
+- [x] ITEM-019-26 - "Hawk's eye" in the description against the EXE name "Hawkeye Ring" - align them, for example "Hawk's-eye Ring" / "Hawk's-eye:".  _(review r014_r015_r016; applied in phase 6)_
+- [ ] ITEM-021-36 - 義 "Righteousness" - the Hakkenden bead 義 is "Justice". The ruler mark is a different thing, so this is fine. Keep it.  _(review r014_r015_r016)_
+- [x] ITEM-016-06 / EXE name 越後呪歌 "Echigo Juka" - the name is left in romaji and the description does not say what it means. Consider "Echigo Cursing Songs" for the name, and let the description keep "Echigo-style".  _(review r014_r015_r016; applied in phase 6)_
+- [ ] ITEM-021-94 - 元は、ヴァジラという印度の武具 - "once the vajra, an Indian weapon" reads oddly. Suggested: "An esoteric Buddhist tool that smashes worldly desires. Originally an Indian weapon, the vajra. Nullifies Disable."  _(review r017_r018_r030)_
+- [ ] ITEM-021-96 - 三鈷杵を十字に - "sankosho" is unglossed. The name is "Crossed Vajra". Suggested: "Two three-pronged vajras (sankosho) crossed, signifying karma. Nullifies Curse."  _(review r017_r018_r030)_
+- [ ] ITEM-021-102 - 三ツ葉葵の紋所 - "Mitsuba Aoi crest" reads as the heroine Aoi. Suggested: "triple-hollyhock (Mitsuba Aoi) crest".  _(review r017_r018_r030)_
+- [ ] ITEM-021-118 - 鯉の腹から... - this drops 釣り上げた (he caught the carp) and the 占盤 (divining board) relationship. Suggested: "A divining board of zodiac signs and trigram positions, with void stars, used with the Qimen Dunjia military text Jiang Ziya found in the belly of a carp he caught."  _(review r017_r018_r030)_
+- [ ] ITEM-066 - 洞窟 - drops "cave". Suggested: "...said to bloom in a cave atop Mount Sumeru."  _(review r017_r018_r030)_
+- [ ] ITEM-074 - 七草 - seven herb names are romaji only. Suggested: add glosses (Japanese parsley, shepherd's purse, cudweed, chickweed, henbit, turnip, daikon) or keep and note the name is "Nanakusa Gayu".  _(review r017_r018_r030)_
+- [ ] ITEM-076 - 肘後法 / 仙薬 - drops the source (Ge Hong's Zhouhou fang, an immortal drug) and "drunk at New Year". Suggested: "Sake steeped with the toso herbs from Taoist Ge Hong's Zhouhou fang, drunk to celebrate the New Year. Restores a lot of AP."  _(review r017_r018_r030)_
+- [ ] ITEM-136 - 密教では法の相承を表す - drops "In esoteric Buddhism". Suggested: "Water from the four seas used at the enthronement of Indian kings. In esoteric Buddhism it signifies the transmission of the Law. Cures Petrify."  _(review r017_r018_r030)_
+- [ ] ITEM-152 - 新撰姓氏録に記される - drops the source. Suggested: "...in the Shinsen Shojiroku..." (optional).  _(review r017_r018_r030)_
+- [ ] ITEM-162 - 空海が持ち帰ったといわれる - "Kuukai's conch" turns "said to have been brought back by Kuukai" into ownership and adds "conch". Suggested: "A ritual tool said to have been brought back by Kuukai, symbolizing the voice of the Buddha's preaching."  _(review r017_r018_r030)_
+- [ ] ITEM-178 - 滝の水からつくられた - "brewed from waterfalls" is odd. Suggested: "brewed with water from a waterfall on sacred Mount Fuji".  _(review r017_r018_r030)_
+- [ ] ITEM-182 - spelling drifts from ITEM-000-18, which says "Shuten Douji of Mount Ooe". Align: "Shuten Douji tale" and "the oni of Mount Ooe".  _(review r017_r018_r030)_
+- [ ] ITEM-198 - 唐から日本へ渡り - "The guise of the nine-tailed fox that became Tamamo-no-Mae" drops the journey from Tang China. Suggested: "The disguise of the nine-tailed fox that crossed from China to Japan and became Tamamo-no-Mae, favored consort of Emperor Konoe."  _(review r017_r018_r030)_
+- [ ] ITEM-204 - 延喜帝の第四皇子 - drops "fourth prince of Emperor Engi". Optional.  _(review r017_r018_r030)_
+- [ ] ITEM-212 - 熊谷直実に討たれた時にもっていた - drops that Atsumori carried it when Kumagai Naozane killed him. Suggested: "The flute Atsumori carried when Kumagai Naozane killed him at Ichinotani, holding the Heike's grudge."  _(review r017_r018_r030)_
+- [ ] ITEM-220 - 《装載乾坤》と宝珠で書かれている - drops the inscription "装載乾坤". Suggested: "Mo Lihong's paopei, inscribed 'Zhuangzai Qiankun' in jewels, in the Investiture of the Gods. Confuses multiple foes."  _(review r017_r018_r030)_
+- [ ] ITEM-116 - JP says 霊水 (copy of 102), but the item name is "Benten Water" (the 神水 tier) - EN "Holy water" is faithful to the JP. Optionally use "Sacred water" to match the name.  _(review r017_r018_r030)_
+- [ ] ITEM-032 - ココア味とミルク味 - "cocoa or milk" is fine. Optional: "in cocoa and milk flavors".  _(review r017_r018_r030)_
+- [ ] ITEM-228, 230, 240, 242, 244, 246 - damage elements are written "lightning" and "ice", but the resist and status text elsewhere uses "Thunder" and "Freeze" (ITEM-021-16, -24, -50). Also "ki damage" vs "Ki", and "dark damage" and "light damage" vs "Dark" and "Light". Suggested: "Deals Thunder damage", "Deals Freeze damage" and so on, or lowercase everywhere.  _(review r017_r018_r030)_
+- [ ] ITEM-304 - 旧校舎に謎の光 - drops 謎. Suggested: "Mystery Light at Old School Building".  _(review r017_r018_r030)_
+- [ ] ITEM-306 - 野球場追加案提出 - "Baseball Field Plan Filed" reads as a filed plan. Suggested: "Proposal for Added Baseball Field Submitted".  _(review r017_r018_r030)_
+- [ ] ITEM-308 - 生徒会長首位守る - drops 守る (holds the top spot). Suggested: "Student Council Head Holds #1".  _(review r017_r018_r030)_
+- [ ] ITEM-310 - 港区で行方不明者続出 - Suggested: "Missing Persons Mount in Minato Ward".  _(review r017_r018_r030)_
+- [ ] ITEM-316 - スクープ！教師二人交際中 / 関係完全否定 - the numeral and "Denies All" are clipped. Suggested: "Scoop! Two Teachers Dating" and "Inugami-sensei Fully Denies Relationship".  _(review r017_r018_r030)_
+- [ ] ITEM-318 - 紅の古都を散策 / 三年生修学旅行へ - Suggested: "Strolling the Crimson Old Capital" and "Third-Years Off on School Trip".  _(review r017_r018_r030)_
+- [ ] ITEM-328 - 下着一枚で歌舞伎町を爆走 - "Runs Kabukichou in Briefs" loses "nothing but underwear" and the dash. Suggested: "Dashes Through Kabukichou in Nothing but Underwear". This is a headline joke.  _(review r017_r018_r030)_
+- [ ] ITEM-332 to 342 - "Magami News #16" etc. - EXE names are "Magami News 15" ... "1" with no "#". Drop the "#".  _(review r017_r018_r030)_
+- [ ] ITEM-224 - 羅摩（ラマ）僧 - "lamas" is correct. No issue.  _(review r017_r018_r030)_
+- [ ] S34_2-1622 - 違う、違うわ・・・、ワタシは・・・・・・、 - "No, no... I am......" is OK. Optional: "No... no, that's not it... I am......" to carry 違うわ.  _(review r017_r018_r030)_
+- [ ] S34_2-1624 - 己の望みのためにだけ生きてきた - "my own wish" is weak for the villain's last stand. Suggested: "is having lived solely for my own desires,". The three-line split, ending on "this pride, and nothing more...", reads fine.  _(review r017_r018_r030)_
+- [ ] S28_1-0014 (Student C) - ナメてんじゃねェぞ - "You looking down on us!?" is flat for a delinquent threat - "Don't screw with us!!"  _(review r019_r020_r021)_
+- [ ] S28_1-0022 (Boy in Uniform) - the dots on ヒ・ト stress "Human" against his own kind - "Show me the power of you foolish Humans." (Caps for emphasis per the glossary.)  _(review r019_r020_r021)_
+- [ ] S28_1-0019 (Boy in Uniform) - 《力》もつ者 - glossary has <Those with Power> - "Are you fit to be <Those with Power>?"  _(review r019_r020_r021)_
+- [ ] S28_1-1088 / 1264 (Hakka Elder) - the sentence dangles: "He would lure..." then "so he said" two lines later. EN: "He told us he would lure that <One of the Evil Star> into the guardian god's rock gate himself,"  _(review r019_r020_r021)_
+- [ ] S27_1-1111 / 1287 (Doushin) - おれはもう少し大陸に残ろうかとおもう - "I think I'll stay" is correct but a bit mild for a gruff old drunk. Optional: "Reckon I'll stay on the mainland a while longer."  _(review r019_r020_r021)_
+- [ ] Ryuuzan keeps the old-sage voice ("I shall", "Surely the two of them...").  _(review r019_r020_r021)_
+- [ ] Doushin's おめェ and ねェ come across as gruff.  _(review r019_r020_r021)_
+- [ ] <One of the Evil Star>, <Power>, Destiny Star, Genma-dono and Hakka Fonglong match the glossary.  _(review r019_r020_r021)_
+- [ ] Addressees and context fit.  _(review r019_r020_r021)_
+- [ ] Kyouichi/Misato/Komaki/Maria lines in S28_1-0034..0092 fit the scene.  _(review r019_r020_r021)_
+- [ ] S28_1-0109 (Komaki) - 葵も、やるねェ～ - "Not bad, Aoi!" loses the teasing "you're quick off the mark" - "Aoi, you sly dog~! / Moving fast, Aoi!"  _(review r019_r020_r021)_
+- [ ] S28_1-0128 (Komaki) - 色目ばっか使ってると - "making eyes at girls" adds "girls". EN: "Keep making eyes at everyone and nobody'll trust you!"  _(review r019_r020_r021)_
+- [ ] S28_1-0216 (Komaki) - {pr03}ったら - "Oh, {pr03}." is flat. EN: "Honestly, {pr03}."  _(review r019_r020_r021)_
+- [ ] S28_1-0222 (Komaki) - 骨ぐらいは拾ってあげる - "pick up the pieces" drops the grim bone-collecting gag. EN: "I'll at least collect your bones."  _(review r019_r020_r021)_
+- [ ] S28_1-0244 (Kyouichi) - "Likewise, pal." - "pal" is an addition, since he uses the name or {pr00}. EN: "Likewise."  _(review r019_r020_r021)_
+- [ ] Komaki's teasing tomboy voice and Aoi's gentle voice hold.  _(review r019_r020_r021)_
+- [ ] "Transfer-kun" is correct per the ruling.  _(review r019_r020_r021)_
+- [ ] The Madonna line (S28_1-0255) and the 3-C fuse line are fine.  _(review r019_r020_r021)_
+- [ ] Kyouichi's 俺は、そーいう趣味 line (S28_1-0239) fits the scene.  _(review r019_r020_r021)_
+- [ ] S28_1-0358 (Kyouichi) - 根も葉もある噂 - "well-founded rumors" is accurate but the 根も葉もない wordplay ("roots AND leaves") is gone. Optional: "rumors with roots and leaves, even". His exaggerated polite ボク / ～です (0358, 0360, 0361) is lost in all three lines. The comic fawning goes flat, so something like "I was just warning him, ma'am" could help.  _(review r019_r020_r021)_
+- [ ] S28_1-0396 (Kyouko) - 夜景のキレイなレストランでの食事を一緒にするんで - "Dinner at a restaurant with a nice view: 10,000" reads as a cost line without "with you". EN: "Eating together at a restaurant with a nice night view: 10,000." The 深夜料金 joke at 0395 lands.  _(review r019_r020_r021)_
+- [ ] S28_1-0317 (Kyouichi) - ruby ガッコウ - "Magami Academy" while 0324/0326/0328 say "this school". EN: "So, what do you think of this school?"  _(review r019_r020_r021)_
+- [ ] S28_1-0277 / 0076 - "class rep" and "class representative" are mixed. Not a conflict, but pick one.  _(review r019_r020_r021)_
+- [ ] Kyouichi's voice stays rough and teasing.  _(review r019_r020_r021)_
+- [ ] Anko's money-grubbing bit lands.  _(review r019_r020_r021)_
+- [ ] 0377 "that idiot" for the ruby ア ホ is good.  _(review r019_r020_r021)_
+- [ ] 0255/0297 Madonna is fine.  _(review r019_r020_r021)_
+- [ ] 0482 - Girl A, "Ugh, it got so late." - suggest "Ugh, it's gotten so late."  _(review r022_r023_r024)_
+- [ ] 0503 - 俺も…聞いた話なんだがな - 俺も ("I also only heard it secondhand") is lost. Suggest "I only heard it from a guy in my kendo club, too."  _(review r022_r023_r024)_
+- [ ] 0511 - Urami (listed as Girl's Voice) - suggest "Talk like that and you'll get cursed~".  _(review r022_r023_r024)_
+- [ ] 0522 - Urami, "born of Manas, on the Astral Plane~" - 存在する ("exists") is missing. Suggest "born of Manas and existing on the Astral Plane~".  _(review r022_r023_r024)_
+- [ ] 0526/0527 - the clauses sit in the wrong boxes against the JP. 0527 holds 乱れがもたらす自我のひとつ, but the EN puts "ego… disturbance" in 0526. It reads on correctly, so only the box alignment is off. Suggest 0526 "Worry is~ a thing of man's indestructible, eternal existence~", 0527 "one of the egos brought on by a disturbance in the Monad of the mind~".  _(review r022_r023_r024)_
+- [ ] 0531/0532 - word order is garbled and redundant ("Sephirah of the 4th… divine emanation of the Sephirot tree"). The spelling also wavers between Sephirah and Sephirot (ruby is セフィロート, Sephiroth). Suggest 0531 "Sorrow~ may not tie directly to the 4th Sephirah", 0532 "of the Sephiroth tree~ but as mercy~ the Chashmalim~".  _(review r022_r023_r024)_
+- [ ] 0559 - ナントカってトコ ("some place called who-knows-what") is flattened. Suggest "from some place called whatsit in Europe".  _(review r022_r023_r024)_
+- [ ] 0560/0561 - 止めときゃいいのに ("they'd be better off quitting") is rendered as "even though they shouldn't be". Suggest "…lots of guys going after her, even though they'd be better off giving up."  _(review r022_r023_r024)_
+- [ ] 0575 - 確かに ("sure, that huge chest…") is dropped. Suggest "Sure, a chest that big is uncharted territory for poor high schoolers like us."  _(review r022_r023_r024)_
+- [ ] 0510 - Kyouichi, "Not that I believe it." - a bit flat. Suggest "I don't buy any of it, though."  _(review r022_r023_r024)_
+- [ ] 0711 - Sakuma, "He's finally gone." - やがった ("good riddance") is lost. Suggest "Finally buggered off, huh?"  _(review r022_r023_r024)_
+- [ ] 0728 - Kyouko, "I have a proposal..." - ものは相談 is stiff for her. Suggest "Hey, hey, {pr26}. Got a little something to ask you..."  _(review r022_r023_r024)_
+- [ ] 0737, 0743 (0746 is context) - Kyouko, "You're so not honest..." - 素直じゃないんだから reads unnatural. Suggest "Why can't you just be honest..."  _(review r022_r023_r024)_
+- [ ] 0740 - Kyouko, the fake-cute 困っちゃうゥ is flat. Suggest "Geez, you perv. Kyouko's so embarrassed..."  _(review r022_r023_r024)_
+- [ ] 0765 - "Oh my, you guys actually have pride?" - "Oh my" is too soft for a sneer. Suggest "Oh? You guys actually have pride?"  _(review r022_r023_r024)_
+- [ ] 0766 - このアマ is much stronger than "...You little..." Suggest "...You bitch."  _(review r022_r023_r024)_
+- [ ] 0784 - そォかい、そォかい. Suggest "Oh, is that so? Is that so."  _(review r022_r023_r024)_
+- [ ] 0794, 0797 - 柿みてェに ("like a (ripe) persimmon") became "like a rotten fruit". Suggest "like an overripe persimmon".  _(review r022_r023_r024)_
+- [ ] 0813/0814 - "Getting on Sakuma-san's / bad side" - fine, but 目ェつけられる is more "getting singled out by Sakuma-san".  _(review r022_r023_r024)_
+- [ ] 0861 - Kyouichi, ¦{pm}«タイショー» - the reading タイショー ("Boss") is what he says, and "{pm}, my man" drops it. Suggest "How about it, boss? {pm}, want your fortune told?" or similar, keeping {pm} once.  _(review r022_r023_r024)_
+- [ ] 0853 - 凄ェ人気 ("ridiculously popular"). Suggest "Still crazy popular, huh?"  _(review r022_r023_r024)_
+- [ ] 0897 - あの～、困ります～ - "I can't do that" assumes a request the context doesn't show. Suggest "Um~, this is a problem~".  _(review r022_r023_r024)_
+- [ ] 0921 - 我が館 - "house" is flat. Suggest "welcome to my hall~" or "my mansion".  _(review r022_r023_r024)_
+- [ ] 0761-0763 is context only: "hire you… as bag carriers, maybe" is fine.  _(review r022_r023_r024)_
+- [ ] Not a change: the ruby 裏密«うらみつ» (0858, 0917) is read "Uramitsu" in the JP. EN "Urami" follows the glossary, so keep it.  _(review r022_r023_r024)_
+- [x] S28_1-0981 - 「白き御手に、抗えし縁が在ろうとも、罪を知らず」, "even if a bond defies those white hands, that one knows no sin". EN "Though fate defies those white hands, it knows no sin" gives the wrong subject for the sin. Suggest `Even if a bond defies those white hands, they know no sin.`  _(review r025_r026_r027; applied in phase 6)_
+- [ ] S28_1-0984 - telegraphic "Dragon, silence, Taikyoku: power by five dragons' jaws". The chain "dragon -> silence, silence -> Taikyoku's power" is lost. Suggest `The dragon brings silence, silence the power of Taikyoku; five dragon jaws make it strength.`  _(review r025_r026_r027)_
+- [ ] S28_1-0973 / 0974 - "man where man belongs" / "souls return where they belong". 人 = people. Suggest `People where people belong.`  _(review r025_r026_r027)_
+- [ ] S28_1-0993 - Reception Girl keeps the trailing "~". The glossary says only Urami and Takamizawa keep "~". Suggest `Please come again.`  _(review r025_r026_r027)_
+- [x] S28_1-0996 - ruby reading う　ち = "our school". EN says "Magami's". Suggest `Our school's got its share of weirdos--`  _(review r025_r026_r027; applied in phase 6)_
+- [x] S28_1-1054 - Ｂ組 / "class B" and "3-C next door". Suggest `3-B` for consistency with the 3-C naming.  _(review r025_r026_r027; applied in phase 6)_
+- [ ] S28_1-1043 - Kyouko's drawn-out "Kyouichiii" is kept, but the glossary ruling says her ～ is dropped. Minor inconsistency. r027 S28_1-1370 has the same issue.  _(review r025_r026_r027)_
+- [x] S28_1-1110 - 前の英語の担任, "our previous homeroom teacher (English)". EN "our old English teacher" drops the homeroom role. Suggest `Maria-sensei took over from our old homeroom teacher, the English one...`  _(review r025_r026_r027; applied in phase 6)_
+- [x] S28_1-1111 - 来たばっかりなんだけどな・・・, "she only just came, but..." EN "but..." dangles into 1112. Suggest `She only came here three months ago,` / `and they say she's from someplace in Europe.`  _(review r025_r026_r027; applied in phase 6)_
+- [ ] S28_1-1121 - Maria, the subject (people/humans) is implied. EN "Arrogant, selfish, and they don't care who they hurt!" has no anchor. Suggest `Humans are arrogant, selfish, and don't care who they hurt!`  _(review r025_r026_r027)_
+- [ ] S28_1-1135 - えらいモン, "something heavy". Suggest `we just saw something huge.`  _(review r025_r026_r027)_
+- [ ] S28_1-1238 - 凄ェ人気, "insanely popular". Suggest `Crazy popular as always, huh?`  _(review r025_r026_r027)_
+- [ ] S28_1-1246 - ¦{pm}«タイショー», the reading is Taishou. EN "{pm}, my man?" is acceptable. Optional `How about it, {pm}, boss?`  _(review r025_r026_r027)_
+- [ ] S28_1-1281 - 末那から生まれ、星気面上に存在する, "born of Manas and exists on the Astral Plane". EN drops "exists". Suggest `Love is a thought-form born of Manas, existing on the Astral Plane~`  _(review r025_r026_r027)_
+- [ ] S28_1-1290 / 1291 - 第４の神性の放射(セフィラー), "the 4th Sephirah of the Tree of Sephiroth". EN "Sephirah of the 4th divine emanation of the Sephirot tree" is muddled and spells Sephirah/Sephirot two ways. Suggest `Sorrow may not tie directly to the 4th Sephirah of the Sephiroth tree~` / `but as mercy~ ...`  _(review r025_r026_r027)_
+- [x] S28_1-1296 - 憑依に似ているわ, "it resembles possession". EN "Possession~" drops 似ている. Suggest `It resembles Possession~`  _(review r025_r026_r027; applied in phase 6)_
+- [ ] S28_1-1323 - 月刊黒ミサ通信の通販, a mail-order catalogue (通信 dropped; the term is not in the glossary). Suggest `the Monthly Black Mass Newsletter's mail-order`, and add the term to the glossary.  _(review r025_r026_r027)_
+- [ ] S28_1-1370 - see r025 note: Kyouko's "Kyouichiii".  _(review r025_r026_r027)_
+- [ ] Urami's "Hee hee hee~" voice is consistent across all three files.  _(review r025_r026_r027)_
+- [ ] Maria-sensei, Inugami and Tohno-san honorifics are consistent.  _(review r025_r026_r027)_
+- [ ] {pm}, {pn} and {prNN} counts and glue are fine.  _(review r025_r026_r027)_
+- [ ] The Anko/Kyouko scenes fit.  _(review r025_r026_r027)_
+- [ ] The repeated 図書室 peek lines are consistent across their branches.  _(review r025_r026_r027)_
+- [ ] No reveal given away early.  _(review r025_r026_r027)_
+- [ ] S28_1-1441 - Komaki: アン子、はやく行こッ。 "Anko, let's hurry." is a little tame for Komaki. Suggested EN: "Anko, c'mon, let's go!"  _(review r028_r029)_
+- [ ] S28_1-1404 - 新聞部の部長 "She's president of the Newspaper Club." Suggested EN: "She's the president of the Newspaper Club."  _(review r028_r029)_
+- [ ] S28_1-1419 - 夕方５時を回ると、深夜料金で。 The joke is that 5 p.m. already counts as "late night". Suggested EN: "After 5 p.m., it's the late-night rate: 10,000 more." (The joke still lands as written.)  _(review r028_r029)_
+- [ ] S28_1-1421 - あッ、夕食代はそっちで。 The "of course" is an addition. Suggested EN: "Oh, and dinner's on you."  _(review r028_r029)_
+- [ ] S28_2-0007 - Sakuma: まちやがれ "W-wait..." loses the crude やがれ. Suggested EN: "W-Wait right there, you..."  _(review r028_r029)_
+- [ ] S28_2-0025 - Sakuma: てめえッ "Why, you..." is old-fashioned for a thug. Suggested EN: "You bastard..." or "Y-You little...".  _(review r028_r029)_
+- [ ] S28_2-0020 - Daigo: 私刑«リンチ» "this lynching" overstates a gang beating. Suggested EN: "Stop now, and I'll turn a blind eye to this beating." (The ruby is リンチ, so "lynching" is defensible.)  _(review r028_r029)_
+- [ ] S28_2-0003 - Kyouichi: "Keep this up and / I won't go easy on you either." Suggested EN: "Keep it up and I won't go easy on you, either."  _(review r028_r029)_
+- [ ] S34_1-0087 - Komaki: あッ―――。ボク、パンダがいいやッ "I want a panda!" reads as wanting a gift, but she is choosing her own souvenir. Suggested EN: "Oh-- I know! I'll get a panda! A panda!"  _(review r028_r029)_
+- [ ] S31_1-0237 - Fujisaki: ふざけるなッ "Don't mess with me!!" shifts the meaning slightly. ふざける means "quit joking around". Suggested EN: "Quit screwing around!!" This also matches 0239 "Don't mess--".  _(review r028_r029)_
+- [ ] S31_1-0210 - Fujisaki: "just turn it on the ones who did it to you!" is okay. "Just aim it at the ones who did it!" is punchier.  _(review r028_r029)_
+- [ ] S33_1-0151 - Maria: "For a place full of light awaits you..." Suggested EN: "Because a place full of light is waiting for you..."  _(review r028_r029)_
+- [ ] S33_1-0346 - Maria: 仲間たち "my kin" may be fine, but check it against the Maria story beat. "my people" or "my comrades" may fit better.  _(review r028_r029)_
+- [ ] S30_3-0041 - Kisaragi: 二の舞 "you'll share their fate". Suggested EN: "you'll end up just like them!"  _(review r028_r029)_
+- [ ] Hero variables ({pm}, {pn}, {pr00}, {pr03}, {pr05}, {pr20}, {pr26}, {pr27}) keep the Japanese count.  _(review r028_r029)_
+- [ ] Names and terms: Kyouko Tohno / Anko / Newspaper Club, Majin Academy, Kan'eiji, <Power>.  _(review r028_r029)_
+- [ ] Takamizawa keeps "~".  _(review r028_r029)_
+- [ ] Daigo, Misato and Kyouichi voices are consistent.  _(review r028_r029)_
+- [ ] The branch variants S28_2-0041 to 0048 and 0059 to 0066 fit the context lines.  _(review r028_r029)_

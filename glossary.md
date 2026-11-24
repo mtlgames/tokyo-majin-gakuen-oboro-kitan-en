@@ -549,7 +549,12 @@ Speaker tags as the Japanese tag names them.
 | 新撰組 | Shinsengumi |  |
 | 晴明様 | Haruaki / Seimei | Fuyou's 晴明様 = Haruaki-sama (Mikado); Mikado's own 晴明様 = Lord Seimei (his ancestor) |
 | 蘆屋道満 | Douman Ashiya | 道満様 = Lord Douman; 阿師谷 = Ashiya; 阿師谷導摩 = Douma Ashiya |
-| 十二神将 | Twelve Heavenly Generals / 12 Heavenly Generals | 神将 = Heavenly Generals |
+| 十二神将 | Twelve Heavenly Generals / 12 Heavenly Generals | 神将 = Heavenly Generals; menu: 陰陽符術・十二神将 "12 Heavenly Generals", 鬼神招来・十二神将 "Summon: 12 Generals" (two moves, two names) |
+| 剣聖 | Sword Saint | never romaji "Kensei" (EVENT 0042/0044, COMBO/SHOUT 剣聖！！) |
+| 状態不能 | Ailments / ailment | "Nullifies ... Ailments", "Cures all ailments"; not "Disable" |
+| 耐久力 / 生命力 | Endurance / Vitality | match the status menu ("End"); 生命力 label EXE-801077F4 = Vitality |
+| 七福神 names | Daikokuten, Bishamonten, Benzaiten, Juroujin, Fukurokuju, Hotei, Ebisu | item names and descriptions alike |
+| 真神新聞Ｎ号 | Magami News #N | EXE 1-15 and ITEM 16-30 |
 | オカマ | queen | Tomoaki; no "drag" |
 | 綱護高校 | Tsunamori High | 江東区 = Koutou Ward; 富岡八幡宮 = Tomioka Hachimangu |
 | 皇神 | Sumegami | ruby すめがみ; 千代田皇神 = Chiyoda Sumegami |
