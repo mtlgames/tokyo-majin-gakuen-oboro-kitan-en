@@ -57,8 +57,10 @@ def test_tables_encode():
     import item
     import system
     assert item.encode_en({'id': 'ITEM-000', 'eol': '\r'}, 'a b').count(b'\r') == 0
+    assert len(event.encode_en({'id': 'EVENT-0000', 'field': 'surname'}, 'Houraiji')) == 6   # condensed strip
+    assert [len(x) for x in event.encode_en({'id': 'EVENT-0000', 'field': 'surname'}, 'Nameless Ninja')] == [6, 6]
     with pytest.raises(ValueError):
-        event.encode_en({'id': 'EVENT-0000', 'field': 'surname'}, 'Houraiji')
+        event.encode_en({'id': 'EVENT-0000', 'field': 'given'}, 'Extraordinarily')
     assert len(event.encode_en({'id': 'EVENT-0000', 'field': 'nickname'}, 'Hi')) == 12
     t = system.encode_en({'id': 'TRIAL-00', 'text': 'あ\n\nい'}, 'One\n\nTwo')
     assert t.count(b'\r\n') == 2

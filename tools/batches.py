@@ -332,9 +332,10 @@ def lint(m, en, sp, names):
             continue
         if any(a != b and a in b and b in jp for b, _ in names):
             continue        # 鬼道 inside 鬼道衆: the longer term is checked instead
-        if a in jp and not any(x.lower() in en.lower() for x in e.split(' / ')) and term_in(a, jp):
-            # short one-line fields: a term that can't fit is a warning
-            (warn if m['form'] in sc.LIMIT or m['form'] in ('exe-short', 'shout', 'tech', 'place', 'goal')
+        if a in jp and not any(x.lower() in en.replace('|', '').lower() for x in e.split(' / ')) and term_in(a, jp):
+            # short one-line fields (6-byte name records too): a term that can't fit is a warning
+            (warn if m['form'] in sc.LIMIT or m['form'] in ('exe-short', 'shout', 'tech', 'place', 'goal',
+                                                              'surname', 'given')
              else errs).append(f'{i}: glossary {a} = {e} missing')
         for jh, eh in HONORIFIC:
             if e in TITLES or not e[:1].isupper():

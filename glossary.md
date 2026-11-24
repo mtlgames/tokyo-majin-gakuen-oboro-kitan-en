@@ -649,6 +649,13 @@ Speaker tags as the Japanese tag names them.
 
 ## Decisions from earlier batches
 
+- Phase 7 EVENT unit names (6-byte surname / given records, condensed strips up to ~9 letters; a surname whose unit
+  has no given name splits into both records at a space or `|`): flagged short forms where no split is possible:
+  高見沢 = Takamiz. and 武蔵山 = Musashiy. (sister precedent; dialogue keeps the full names), 外法師 = Sorcerer (unit
+  "Chuunin Sorcerer"), 蛇蜥蜴 = Basilisk, 竜使い = Dragoneer, 鮫鼠男 = Sharkrat, 毒蛙 = Toxifrog, 冥府竜 = Hades
+  Dragon, 鎌鼬 = Kama|itachi. Places over 23 bytes are condensed strips (11 codes); 京都―山中工事現場 = "Kyoto --
+  Mountain Worksite".
+
 - Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,
   醍醐君 = Daigo-kun, 犬神センセー = Inugami-sensei; a student's bare センセ/せんせー to a teacher = "Sensei".

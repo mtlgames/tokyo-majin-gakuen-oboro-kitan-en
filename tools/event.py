@@ -38,13 +38,19 @@ def parse(ents):
 
 
 def rebuild(ents, new, force=False):
-    """new: {message id: bytes} -> the EVENT.ARC bytes. force: re-encode unchanged blocks too (roundtrip)."""
+    """new: {message id: bytes, or (surname, given) for a split name} -> the EVENT.ARC bytes. force: re-encode
+    unchanged blocks too (roundtrip)."""
     new = {(m['field'], m['text']): new[m['id']] for m in parse(ents) if m['id'] in new}
     out = []
     for e in ents:
         recs = mscd.parse(e)
         nr = [(op, rid, new.get((FIELD.get(rid), pay.decode('cp932')), pay) if op == 8 and pay else pay)
               for op, rid, pay in recs]
+        for i, (op, rid, pay) in enumerate(nr):
+            if isinstance(pay, tuple):
+                if nr[i + 1] != (8, 34, b''):
+                    raise ValueError(f'split name {pay!r}: the unit has a given name')
+                nr[i], nr[i + 1] = (op, rid, pay[0]), (8, 34, pay[1])
         out.append(mscd.build(nr, e) if force or nr != recs else e)
     return arc.build(out, arc.SECTOR)
 
@@ -55,15 +61,41 @@ def rebuild(ents, new, force=False):
 LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 23}
 
 
-def encode_en(m, en):
+def _name(en):
+    """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field (sister)."""
     import glyphs
     b = glyphs.encode(en)
-    if m['field'] == 'nickname':
-        # name entry keeps stale slots after the NUL and packs them in (sister "Hi-chan 園"): pad every slot with
-        b += '　'.encode('cp932') * ((LIMIT['nickname'] - len(b)) // 2)
-    if len(b) > LIMIT.get(m['field'], len(b)):
-        raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
-    return b
+    return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2).encode('cp932')
+
+
+def encode_en(m, en):
+    """bytes; a too-wide surname -> (surname, given) split at '|' or the last space/hyphen that fits, for units
+    whose given record is empty (the panels draw surname + space + given; sister event.py)."""
+    import glyphs
+    if m['field'] not in ('surname', 'given'):
+        b = glyphs.encode(en)
+        if m['field'] == 'nickname':
+            # name entry keeps stale slots after the NUL and packs them in (sister "Hi-chan 園"): pad every slot
+            b += '　'.encode('cp932') * ((LIMIT['nickname'] - len(b)) // 2)
+        if m['field'] == 'place' and len(b) > LIMIT['place']:
+            # shortcut: condensed strip over the buffer's 11 codes; phase 8 checks the battle-start panel
+            b = glyphs.strip(en, LIMIT['place'] // 2).encode('cp932')
+        if len(b) > LIMIT.get(m['field'], len(b)):
+            raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
+        return b
+    if '|' in en:
+        a, b = en.split('|')
+        return _name(a), _name(b)
+    try:
+        return _name(en)
+    except ValueError:
+        if m['field'] == 'surname':
+            for k in reversed([k for k, c in enumerate(en) if c in ' -']):
+                try:
+                    return _name(en[:k]), _name(en[k + 1:])
+                except ValueError:
+                    continue
+        raise ValueError(f'{m["id"]}: {en!r} fits no {LIMIT[m["field"]]}-byte name field') from None
 
 
 def roundtrip(tree=ROOT / 'work/disc/tree'):
