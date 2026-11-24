@@ -82,19 +82,77 @@ def marker(m):
     return m['id'][-min(4, 2 * width(m)):]
 
 
+def _runs():
+    """{address: run width}: one-line strings packed together (gaps < RUN_GAP) form a list (item, unit, club,
+    terrain names...); each is drawn in the list's field, as wide as its widest Japanese (sister TABLES).
+    shortcut: assumes each list shares one left-aligned field; phase 8 checks each screen, measure if one clips"""
+    ja = json.loads((ROOT / 'script/ja/EXE.json').read_text('utf-8'))
+    one = sorted((int(m['id'][4:], 16), m) for m in ja if not re.search('\r', m['text']) and not keep_jp(m))
+    runs, out, prev = [], {}, None
+    for a, m in one:
+        if prev is None or a - prev >= RUN_GAP:
+            runs.append([])
+        runs[-1].append((a, width(m)))
+        prev = a
+    for r in runs:
+        w = max(x for _, x in r)
+        out.update((a, w) for a, _ in r)
+    # pointer tables: strings whose pointer words sit within one record (PTR_GAP) of each other share a list, so a
+    # name stored among others (炎の剣, a combo, among the enemy names) gets its list's field too
+    exe = load()
+    by = {a: m for a, m in one}
+    locs = sorted((o, a) for a, os_ in pointers(exe).items() if a in by and not by[a].get('kana') for o in os_)
+    tables, prev = [], None
+    for o, a in locs:
+        if prev is None or o - prev > PTR_GAP:
+            tables.append(set())
+        tables[-1].add(a)
+        prev = o
+    for t in tables:
+        w = max(width(by[a]) for a in t)
+        out.update((a, max(out.get(a, 0), w)) for a in t)
+    return out
+
+
+RUN_GAP = 0x40
+PTR_GAP = 0x14      # the weapon record stride (name, reading, stats) at 0x800FA35C
+RUNS = None
+
+
+def field_width(m):
+    """Cells English may use: the list's field for a one-line string in a run, else the Japanese width."""
+    global RUNS
+    if RUNS is None:
+        RUNS = _runs()
+    return max(width(m), RUNS.get(int(m['id'][4:], 16), 0))
+
+
 def encode_en(m, en):
-    """English -> slot bytes (pair-encoded, rows joined as in the Japanese, no wider or taller than the Japanese).
-    shortcut: window widths are the Japanese ones until measured in game (sister FIELDS/TABLES/ITEMS: phase 7)"""
+    """English -> slot bytes (pair-encoded, rows joined as in the Japanese, no taller than the Japanese, no wider than
+    its field: field_width). A one-line name too wide for pairs becomes a condensed strip (glyphs.strip) on the
+    field's cells, so no string grows past the widest Japanese of its list in bytes either (buffers copied by code
+    are sized for that)."""
     import glyphs
-    w, eol = width(m), '\r\n' if '\r\n' in m['text'] else '\r'
+    w, eol = field_width(m), '\r\n' if '\r\n' in m['text'] else '\r'
     a = int(m['id'][4:], 16)
+    one = not re.search('\r', m['text'])
     if SPEAKERS[0] <= a < SPEAKERS[1]:
         rows = [en]
     else:
         try:
             rows = glyphs.wrap(en, w)
         except ValueError as e:
-            raise ValueError(f'{m["id"]}: {e}') from None
+            rows = [None, e]
+        if len(rows) > 1 and one and not VAR.search(m['text']):
+            try:
+                b = glyphs.strip(en, w).encode('cp932')
+            except ValueError as e:
+                raise ValueError(f'{m["id"]}: {e}') from None
+            if len(b) >= m['slot'] and m['fixed']:
+                raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (code-referenced)')
+            return b
+        if rows[0] is None:
+            raise ValueError(f'{m["id"]}: {rows[1]}')
     n = len(re.split('\r\n|\r', m['text']))
     if len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')

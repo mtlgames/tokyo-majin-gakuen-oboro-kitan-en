@@ -61,11 +61,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     sister's 40 (`event.LIMIT` place 39 -> 23). JP-bound (budget = widest Japanese, which the game draws; room past
     it unmeasured): COMBO, SHOUT (42-B record), CREDITS, EXE strings. Kana readings seen (status header, 技一覧, battle
     tech window): blank per D10 in phase 7.
-- **Next (phase 6 onward):**
-  1. Phase 7 (start here): fit the 709 overflow messages (`work/overflow.txt`): EXE strings that need more rows
-     than their slot (exe_str: relocate to the free pair-pool glyph runs / widen windows like the sister's
-     exe.PACKED work) and EVENT surname/given (6 B) / place (23 B) fields (D4: engine change, not shorter English).
-     Then `romdiff.py` clean, smoke the build.
+- **Phase 7 progress (2026-11-25):** EXE overflow 565 -> 17 via list field widths + condensed strips
+  (`exe.field_width`, docs/re/text.md §Insertion). Build 15ed57954b7c95ee863659654d75146536b3777e smoke ok,
+  2,315 of 3,026 pair codes used. `work/overflow.txt` = 179 (EVENT 162 + EXE 17).
+- **Next (phase 7 onward):**
+  1. Phase 7 (start here): (a) EVENT 162: surname/given 6 B (115+21), place 23 B (26). D4 = engine change: names
+     over 6 B as condensed strips (sister: "names over 6 letters are condensed strips") need the record field read
+     as strip codes, or widen the strcpy buffers (`event.LIMIT`, re-trace with `tools/debug/codematch.py`).
+     (b) EXE 17 left: 真旧校舎 floor labels 80010CE8/80012454/80012468 (fixed slots 12/16 B: relocate the code
+     reference or measure the field), 800135B0 "Bishamonten Holy Water" 3 px over 7 cells, weapon short names
+     (0x800FA35C records: 80106E50/EF0/F28, 801071D4, 8010725C/27C, 80107658/720, 4-6 cells: find the screen,
+     measure), 80106B14 旧校舎 4 cells, 80106C58/68 射界/耐性 (1-cell vertical labels on the status screen: PACKED
+     or a 2-cell strip), 80107A5C/74/84/8C {pn}-senpai etc. (name variable + suffix in 5 cells), 80013FB4 Darling
+     (inline initialiser copies 3 B). (c) then `romdiff.py` clean, smoke.
   2. Phase 7 items from the phase 6 EXE batch (b001/b002): strings that look like several labels joined but are not
      in exe.PACKED (80010CD0, 80013D68, 80013E00, 80013E84, 80013E9C, 80013DE4: translated padded per label like the
      sister's "TeamStatDown"; verify on screen or add to PACKED); 80013EEC digit table + 問 (probably KEEP_JP);

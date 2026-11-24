@@ -50,6 +50,11 @@ runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced str
   sister + 0x59B0 (0x8006C098..), rgb setters swapped at 0x8006DC60 / 0x8006DCA4 (jal 0x8001AFE8 / 0x8001B03C),
   glyph x/y at 0x8006E2FC / 0x8006E3A4 / 0x8006E3A8 / 0x8006E3D4 (the loop around them differs a little: `move s1, s3`).
   No recaps (`ls..le`) on this disc, so the sister's recap patch is not ported.
+- EXE field widths (phase 7, 2026-11-25, `exe.field_width`): a one-line string is drawn in its list's field = the
+  widest Japanese of (a) its address run (strings < 0x40 apart; gives items the sister's measured 7 cells) and (b) its
+  pointer table (pointer words <= 0x14 apart, the weapon record stride; 炎の剣 is a combo stored among enemy names).
+  English too wide for pairs there becomes a condensed strip (`glyphs.strip`), so bytes never pass the list's widest
+  Japanese. Unmeasured guess: phase 8 checks each screen. EXE overflow 565 -> 17.
 - Not yet ported (later phases, sister `namepairs.asm`): name-entry letter pairs, portrait captions, wide unit cards,
   status header names, packed label sets, per-screen EXE field widths (sister FIELDS / TABLES / ITEMS / STRIPS).
 - Half-width-kana EXE readings (`kana: true`) and EVENT `*-kana` fields stay Japanese in the marker build.
