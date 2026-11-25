@@ -3,7 +3,19 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 5, 2026-11-25):** the 54 sheets of round r5 reviewed (`work/qa/verdicts/r5_w5.tsv`):
+- **Phase 8 latest (worker 6, 2026-11-25):** build **398c3ed365dbb9aace1a301b5b4c34407bc6379f** (smoke ok,
+  check.py ok, lint 0), commit 1ce6f1f. Picture text added (docs/re/graphics.md §Redraw status): hub school map
+  labels (`rooms.map_day` + `grid`), spiral-cave card (`banner.ink_boxes`), 21 crossover skit shots (`"skits"`,
+  `bgtext.skits()`, English from COMBO). Fixed: quiz menu "All <Cherry Blossom Gro" clipped -> "All <Blossom
+  Grove>" (flagged short form, glossary). Quiz reached by play.py: `work/play/quiz` (room_kyudo state, circle x2;
+  advance with circle*20 + r1*20; the answers lead to the skit shots). The EN tour was re-run on 5944439 (67/67 ok)
+  but the build moved on: **re-run it on the current build**, `qa_gate.py init ... --build build/tmgok_en.bin`,
+  write r6 verdicts (textstrip), check the skit shots in `s36_*`/quiz and the hub map in `hub` zoomed.
+  Still left from graphics: kanji tile sets 1381-1384 + grade seals 1454 (use unknown: probably the quiz score /
+  ranking: play the quiz to its end), in-story art (school plate, map 29, dojo sign, flyer title, card 981,
+  papers; D5 = translate, illegible print stays), STR videos (non-blocking default). Then inkbox, stress saves,
+  textcover.
+- **Phase 8 (worker 5, 2026-11-25):** the 54 sheets of round r5 reviewed (`work/qa/verdicts/r5_w5.tsv`):
   `qa_gate.py check` = 135/135 verdicts, but STALE: the build moved on to
   **5944439e89d4269e24ab6e56babc99ef7fd10ed4** (smoke ok, overflow 0, check.py ok) with 3 fixes found in the review:
   (1) save-slot header "NameTatsuma Hiyuu": `exe.encode_en` now keeps a Japanese label's trailing "　" cells when the
