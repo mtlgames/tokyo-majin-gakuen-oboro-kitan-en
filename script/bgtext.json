@@ -309,8 +309,32 @@
   "music": {"pair": ["SYSTEM.ARC@0x38d2800", "SYSTEM.ARC@0x38e1000"], "labels": [{"tim": "SYSTEM.ARC@0x38d0800", "at": [221, 18]}, {"tim": "SYSTEM.ARC@0x38d1800", "at": [223, 43]}]},
   "kyudo": {"pair": ["SYSTEM.ARC@0x38e7800", "SYSTEM.ARC@0x38f6000"], "labels": [{"tim": "SYSTEM.ARC@0x38e5000", "at": [218, 23]}, {"tim": "SYSTEM.ARC@0x38e6000", "at": [216, 49]}, {"tim": "SYSTEM.ARC@0x38e7000", "at": [216, 80]}]},
   "old": {"pair": ["SYSTEM.ARC@0x38fd000", "SYSTEM.ARC@0x390b800"], "labels": [{"tim": "SYSTEM.ARC@0x38fa000", "at": [22, 16]}, {"tim": "SYSTEM.ARC@0x38fa800", "at": [19, 44]}, {"tim": "SYSTEM.ARC@0x38fb800", "at": [20, 68]}, {"tim": "SYSTEM.ARC@0x38fc800", "at": [16, 95]}]},
-  "staff": {"pair": ["SYSTEM.ARC@0x3924800", "SYSTEM.ARC@0x3933000"], "labels": [{"tim": "SYSTEM.ARC@0x3923000", "at": [223, 19]}, {"tim": "SYSTEM.ARC@0x3924000", "at": [224, 47]}]}
+  "staff": {"pair": ["SYSTEM.ARC@0x3924800", "SYSTEM.ARC@0x3933000"], "labels": [{"tim": "SYSTEM.ARC@0x3923000", "at": [223, 19]}, {"tim": "SYSTEM.ARC@0x3924000", "at": [224, 47]}]},
+  "map_day": {"pair": ["SYSTEM.ARC@0x37f3800", "SYSTEM.ARC@0x3804000", "SYSTEM.ARC@0x3814800", "SYSTEM.ARC@0x3823000"], "grid": [[0, 0], [256, 0], [0, 256], [256, 256]], "labels": [{"tim": "SYSTEM.ARC@0x37d2000", "at": [24, 62]}, {"tim": "SYSTEM.ARC@0x37d4000", "at": [23, 107]}, {"tim": "SYSTEM.ARC@0x37dc800", "at": [343, 27]}, {"tim": "SYSTEM.ARC@0x37de000", "at": [341, 58]}, {"tim": "SYSTEM.ARC@0x37d6800", "at": [26, 319]}, {"tim": "SYSTEM.ARC@0x37d8800", "at": [21, 364]}, {"tim": "SYSTEM.ARC@0x37da800", "at": [20, 409]}]}
  },
+ "skits": [
+  {"tim": "EX2/S36_1.ARC@0xb5000", "tag": "Marie", "tag_ja": "マリィ", "ja": []},
+  {"tim": "EX2/S36_1.ARC@0xc7000", "tag": "Alan", "tag_ja": "アラン", "ja": []},
+  {"tim": "EX2/S36_1.ARC@0x17b000", "tag": "Umon", "tag_ja": "雨紋", "ja": ["さて、オレ様とお前の意気がピッタリなとこ、", "見せてやろうぜ、アラン"], "en": ["Okay, let's show 'em how perfectly in sync", "yours truly and you are, Alan."]},
+  {"tim": "EX2/S36_1.ARC@0x18d000", "tag": "Alan", "tag_ja": "アラン", "ja": ["オーケー、ライト。", "こっちは準備バンタンネ！！"], "en": ["OK, Raito.", "Me, I am ready-ready for everysing!!"]},
+  {"tim": "EX2/S36_1.ARC@0x19f000", "tag": "Umon", "tag_ja": "雨紋", "ja": ["よしっ、いくぜッ！！"], "en": ["All right, let's go!!"]},
+  {"tim": "EX2/S36_1.ARC@0x1b1000", "ja": ["ドラゴン・プラチナス！！"], "en": ["Dragon Platinus!!"]},
+  {"tim": "EX2/S36_2.ARC@0x7f000", "tag": "Kirishima", "tag_ja": "霧島", "ja": ["行くよ、さやかちゃん！！"], "en": ["Let's go, Sayaka-chan!!"]},
+  {"tim": "EX2/S36_2.ARC@0x91000", "tag": "Maizono", "tag_ja": "舞園", "ja": ["はいっ！！霧島くん"], "en": ["Yes!! Kirishima-kun"]},
+  {"tim": "EX2/S36_2.ARC@0xa3000", "ja": ["霊歌・剣乃舞！！！！"], "en": ["Hymn: Sword Dance!!!!"]},
+  {"tim": "EX2/S36_2.ARC@0xc7000", "tag": "Mibu", "tag_ja": "壬生", "ja": ["如月さん、村雨さん・・・", "お二人の力、お借りしますよ"], "en": ["Kisaragi-san, Murasame-san...", "I'll be borrowing the power of you two."]},
+  {"tim": "EX2/S36_2.ARC@0xd9000", "tag": "Kisaragi", "tag_ja": "如月", "ja": ["ああ、", "用意はいいか？　村雨"], "en": ["Yes.", "Ready, Murasame?"]},
+  {"tim": "EX2/S36_2.ARC@0xeb000", "tag": "Murasame", "tag_ja": "村雨", "ja": ["へッ、いつでも来な"], "en": ["Heh, bring it anytime."]},
+  {"tim": "EX2/S36_2.ARC@0xfd000", "tag": "Kisaragi", "tag_ja": "如月", "ja": ["では・・・参る！！", "北の将、黒帝水龍印！！"], "en": ["Then... here I come!!", "General of the North: Black Emperor's", "Water Dragon Seal!!"]},
+  {"tim": "EX2/S36_2.ARC@0x10f000", "tag": "Murasame", "tag_ja": "村雨", "ja": ["南の将、赤帝火龍符！！"], "en": ["General of the South:", "Red Emperor's Fire Dragon Talisman!!"]},
+  {"tim": "EX2/S36_2.ARC@0x121000", "tag": "Mibu", "tag_ja": "壬生", "ja": ["今ひとたび、相克の理を違え、", "我が忠義のもと、相応となさん！！"], "en": ["Once more, against the law of overcoming,", "I shall bring them into accord by my loyalty!!"]},
+  {"tim": "EX2/S36_2.ARC@0x133000", "ja": ["紫龍黎光方陣！！"], "en": ["Purple Dragon Dawn!!"]},
+  {"tim": "EX2/S36_2.ARC@0x1b1000", "tag": "Kirishima", "tag_ja": "霧島", "ja": ["行きます、京一先輩、劉さん！！"], "en": ["Here I go, Kyouichi-senpai, Ryuu-san!!"]},
+  {"tim": "EX2/S36_2.ARC@0x1c3000", "tag": "Ryuu", "tag_ja": "劉", "ja": ["よっしゃ、まかしとき！！"], "en": ["All right, leave it to me!!"]},
+  {"tim": "EX2/S36_2.ARC@0x1d5000", "tag": "Kyouichi", "tag_ja": "京一", "ja": ["いくぜッ！！"], "en": ["Let's do it!!"]},
+  {"tim": "EX2/S36_2.ARC@0x1e7000", "ja": ["真・阿修羅活殺陣！！！！"], "en": ["True Asura Life-Death!!!!"]},
+  {"tim": "EX2/S36_3.ARC@0x13000", "tag": "Daigo", "tag_ja": "醍醐", "ja": ["しなれ、疾風の大腿筋！！"], "en": ["Flex, my hurricane thighs!!"]}
+ ],
  "screens": [
   {
    "tim": "EX/S27_1.ARC@0x1000",
@@ -25250,6 +25274,7 @@
   {"tim": "SYSTEM.ARC@0x549000", "ja": "北区裏通り / 全ての敵を倒せ", "banner": {"left": ["Kita", "Ward", "", "Back", "Alley"]}},
   {"tim": "SYSTEM.ARC@0x54f800", "ja": "北区中央公園 / 全ての敵を倒せ", "banner": {"left": ["Kita", "Ward", "", "Central", "Park"]}},
   {"tim": "SYSTEM.ARC@0x570000", "ja": "桜ヶ丘中央病院屋上 / 来須を倒せ", "banner": {"left": ["Sakura-", "gaoka", "Central", "Hospital", "", "Roof"], "right": ["Victory", "Goal", "", "Defeat", "Kurusu"]}},
+  {"tim": "SYSTEM.ARC@0x57d000", "ja": "勝利条件を達成せよ / 螺旋洞 (spiral cave, blue on its own texture)", "banner": {"ink_boxes": [[6, 8, 62, 166], [78, 26, 128, 146]], "left": ["Achieve", "the", "", "Victory", "Goal"], "right": ["Spiral", "", "Cave"]}},
   {"tim": "SYSTEM.ARC@0x4c800", "ja": "警告 メモリーカードがささっていないのでセーブ・ロードは行えません。ご注意下さい。", "boxes": [
    {"box": [14, 12, 150, 52], "lines": ["WARNING"], "font": "Anton-Regular.ttf", "size": 30, "inpaint": "redtext", "ink": [255, 0, 0]},
    {"box": [12, 56, 156, 136], "lines": ["No memory card is", "inserted, so you cannot", "save or load.", "", "Please take note."], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 13, "inpaint": "redtext", "ink": [255, 0, 0]}]},

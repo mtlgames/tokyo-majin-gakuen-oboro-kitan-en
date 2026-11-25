@@ -24,8 +24,16 @@ maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22
 - Graduation blackboard (TIM 153, `EX/S34_1.ARC@0x1000`): the sister's S26_1 board boxes, same layout (2026-11-25).
 - SYSTEM.TIM 6-px glyphs at y 56 (`build.SYSTIM_GLYPHS`): 月 x216 -> "/", 日 x224 and 型 x232 blank, so the status
   header reads "1/ 1" over "A" (a drop icon for 型 read as a spade once the game's shadow was added).
-- Left: spiral-cave card 0x57d000 (blue: `banner` reads red ink only), labelled maps,
-  crossover skit shots, kanji tile sets, grade seals, other in-story art, STR videos.
+- Hub school map (day, TIMs 1328-1330): the 7 room labels baked dark under the label sprites, as the rooms:
+  `"rooms"` entry `map_day` with `"grid"` (2x2 tiles). The night map (1338-1341) has none.
+- Spiral-cave card 0x57d000: `banner` with `ink_boxes` (ink = CLUT entries found only inside the boxes; wiped by
+  inpaint, its own per-row gradient kept): "Achieve the Victory Goal" / "Spiral Cave".
+- Crossover skit shots (21 TIMs in EX2/S36_1-3, reached from the kyudo-room Quiz): `"skits"` block, expanded by
+  `bgtext.skits()`: 【tag】 and Japanese rows wiped, English from COMBO-087..112 drawn at the game's rows. Marie /
+  Alan shots keep their baked English dialogue (tag only).
+- Left: kanji tile sets 1381-1384 and grade seals 1454 (use not found: not in the quiz's question/skit path),
+  in-story art (school plate 17/1274/1311, map 29, dojo sign 36/38, flyer 92/1283, card 981, papers 1199/1200),
+  STR videos.
 
 ## New picture text (sweep number, file)
 

@@ -20,14 +20,14 @@ import bgtext  # noqa: E402
 import tim  # noqa: E402
 
 
-def pair_image(keys):
-    """Background pair -> RGB image, the strip right of the main part."""
+def pair_image(keys, grid=None):
+    """Background pair -> RGB image, the strip right of the main part (or the parts at `grid` offsets)."""
     ims = [tim.image(bgtext.find(k)).convert('RGB') for k in keys]
-    out = Image.new('RGB', (sum(i.width for i in ims), ims[0].height))
-    x = 0
-    for i in ims:
-        out.paste(i, (x, 0))
-        x += i.width
+    grid = grid or [(sum(i.width for i in ims[:n]), 0) for n in range(len(ims))]
+    out = Image.new('RGB', (max(x + i.width for i, (x, _) in zip(ims, grid)),
+                            max(y + i.height for i, (_, y) in zip(ims, grid))))
+    for i, xy in zip(ims, grid):
+        out.paste(i, tuple(xy))
     return out
 
 
@@ -97,7 +97,7 @@ def main():
     for name, room in spec['rooms'].items():
         if name == '_' or sys.argv[1:] and name not in sys.argv[1:]:
             continue
-        bg = pair_image(room['pair'])
+        bg = pair_image(room['pair'], room.get('grid'))
         for lab in room['labels']:     # a new room: give a rough "at" [x, y, radius] read off a screenshot
             at = lab.get('at')
             print(name, lab['tim'], locate(bg, ink(lab['tim']), at if at and len(at) > 2 else at and [*at, 3]))

@@ -627,7 +627,7 @@ Speaker tags as the Japanese tag names them.
 | 気脈 | ki flow |  |
 | 東京魔人学園 | Tokyo Majin Gakuen | the series title (titles, credits); in dialogue 魔人学園 stays Majin Academy |
 | 朧綺譚 | Oboro Kitan | 東京魔人学園朧綺譚 = Tokyo Majin Gakuen: Oboro Kitan |
-| 櫻之杜 | Cherry Blossom Grove | also 桜之杜 (3-C mode, song title) |
+| 櫻之杜 | Cherry Blossom Grove / Blossom Grove | also 桜之杜 (3-C mode, song title). Flagged short form "Blossom Grove": quiz menu EXE-80013E3C "All <Blossom Grove>" (the box shows 23 letters) |
 | 橘朱日 | Akebi Tachibana |  |
 | 秋月薫 | Kaoru Akizuki |  |
 | 温室 | greenhouse | caption S31_1-0443 keeps "Sakuragaoka Central Hospital Hothouse" (19-cell caption; the check's note is expected) |

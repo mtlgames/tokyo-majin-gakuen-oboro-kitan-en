@@ -14,6 +14,7 @@ import random
 import re
 import struct
 import sys
+from collections import Counter
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
@@ -152,7 +153,8 @@ def paint(cols, px, mask, ink, allowed, edge_from=0):
 TEXT = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambda r, g, b: g >= 45 <= b,
         'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
         'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150, 'chalk': lambda *c: sum(c) >= 180,
-        'redtext': lambda r, g, b: r >= 240 and abs(g - b) <= 8 and g < 250}   # red print on white paper + its AA
+        'redtext': lambda r, g, b: r >= 240 and abs(g - b) <= 8 and g < 250,    # red print on white paper + its AA
+        'skit': lambda *c: min(c) >= 240 or min(c) >= 105 and max(c) <= 135 and max(c) - min(c) <= 12}  # + grey shadow
 
 
 def text_pixels(cols, px, w, box, kind):
@@ -247,7 +249,8 @@ def redraw(item, spec):
                 px[(dy + y) * w + dx:(dy + y) * w + dx + cw] = t['pix'][(sy + y) * w + sx:(sy + y) * w + sx + cw]
         for b in item['boxes']:
             x0, y0, x1, y1 = b['box']
-            if not b.get('inpaint'):    # fill: a flat colour (newspaper bubbles, headline bars), else the background
+            # fill: a flat colour (newspaper bubbles, headline bars), else the background; over: drawn on the art as is
+            if not b.get('inpaint') and not b.get('over'):
                 c = nearest(cols, b['fill'], opaque) if 'fill' in b else clear
                 for y in range(y0, y1 + 1):
                     px[y * w + x0:y * w + x1 + 1] = bytes([c]) * (x1 - x0 + 1)
@@ -258,6 +261,8 @@ def redraw(item, spec):
                     for x in ((bx0, bx1) if by0 < y < by1 else range(bx0, bx1 + 1)):
                         px[y * w + x] = dark
         for b in item['boxes']:
+            if 'lines' not in b:    # a wipe only (skit rows; the English is drawn by another box)
+                continue
             x0, y0, x1, y1 = b['box']
             ink = cols[ink_of(cols, [t['pix'][y * w + x] for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)],
                               w, skip=empty)]
@@ -401,8 +406,8 @@ def plate(spec):
     the right plaque is the same texture 72 px on."""
     global _plate
     if _plate is None:
-        from collections import Counter
-        ims = [tim.image(find(i['tim'])).convert('RGB').load() for i in spec['screens'] if 'banner' in i]
+        ims = [tim.image(find(i['tim'])).convert('RGB').load() for i in spec['screens']
+               if 'banner' in i and 'ink_boxes' not in i['banner']]
         w, h = 144, 176
         _plate = [[Counter(im[x, y] for im in ims).most_common(1)[0][0] for x in range(w)] for y in range(h)]
         for y in range(h):
@@ -419,21 +424,39 @@ def banner(item, spec):
     w, h = t['w'] * 2, t['h']
     cols, raw = palette(t)
     orig = tim.image(t).convert('RGB').load()
-    bare = plate(spec)
     rgb = [[orig[x, y] for x in range(w)] for y in range(h)]
-    # the Japanese ink per row: the brightest saturated colours that differ from the bare texture
+    b = item['banner']
     ink = {}
-    for y in range(h):
-        hot = [orig[x, y] for x0, x1 in PLAQUES for x in range(x0, x1 + 1)
-               if sum(abs(a - b) for a, b in zip(orig[x, y], bare[y][x])) > 90 and orig[x, y][0] > 150
-               and orig[x, y][0] > orig[x, y][2] + 120]
-        if hot:
-            ink[y] = tuple(sum(c[i] for c in hot) // len(hot) for i in range(3))
+    if 'ink_boxes' in b:
+        # a card on its own texture (spiral cave, blue): the ink = CLUT entries used almost only inside the text
+        # boxes; wiped by inpaint(), its colour per row kept (the gradient)
+        inb = lambda x, y: any(x0 <= x <= x1 and y0 <= y <= y1 for x0, y0, x1, y1 in b['ink_boxes'])
+        cin, cout = Counter(), Counter()
+        for y in range(h):
+            for x in range(w):
+                (cin if inb(x, y) else cout)[t['pix'][y * w + x]] += 1
+        inkset = {i for i in cin if cout[i] <= cin[i] * 0.1}
+        gone = {(x, y) for y in range(h) for x in range(w) if inb(x, y) and t['pix'][y * w + x] in inkset}
+        for y in range(h):
+            hot = [orig[x, y] for x in range(w) if (x, y) in gone]
+            if len(hot) > 2:
+                ink[y] = tuple(sum(c[i] for c in hot) // len(hot) for i in range(3))
+        px = bytearray(t['pix'])
+        inpaint(px, w, h, gone, inkset)
+        bare = [[cols[px[y * w + x]] for x in range(w)] for y in range(h)]
+    else:
+        bare = plate(spec)
+        # the Japanese ink per row: the brightest saturated colours that differ from the bare texture
+        for y in range(h):
+            hot = [orig[x, y] for x0, x1 in PLAQUES for x in range(x0, x1 + 1)
+                   if sum(abs(a - b) for a, b in zip(orig[x, y], bare[y][x])) > 90 and orig[x, y][0] > 150
+                   and orig[x, y][0] > orig[x, y][2] + 120]
+            if hot:
+                ink[y] = tuple(sum(c[i] for c in hot) // len(hot) for i in range(3))
     known = sorted(ink)
     for y in range(h):
         if y not in ink:
             ink[y] = ink[min(known, key=lambda k: abs(k - y))]
-    b = item['banner']
     for (x0, x1), lines in zip(PLAQUES, (b['left'], b.get('right', spec['banner_right']))):
         for y in range(h):
             for x in range(x0, x1 + 1):
@@ -715,14 +738,15 @@ def rooms(spec):
         if name == '_':
             continue
         parts = [find(k) for k in room['pair']]
-        xs = [0, parts[0]['w'] * 2]
-        W, H = xs[1] + parts[1]['w'] * 2, parts[0]['h']
+        grid = room.get('grid') or [(0, 0), (parts[0]['w'] * 2, 0)]     # part offsets (the hub map is 2x2)
+        W = max(x + t['w'] * 2 for t, (x, _) in zip(parts, grid))
+        H = max(y + t['h'] for t, (_, y) in zip(parts, grid))
         img = Image.new('RGB', (W, H))
-        for t, x in zip(parts, xs):
+        for t, (x, y) in zip(parts, grid):
             cols, _ = palette(t)
-            im = Image.new('RGB', (t['w'] * 2, H))
+            im = Image.new('RGB', (t['w'] * 2, t['h']))
             im.putdata([cols[i] for i in t['pix']])
-            img.paste(im, (x, 0))
+            img.paste(im, (x, y))
         hole, draws = Image.new('L', (W, H)), []
         for lab in room['labels']:
             t = find(lab['tim'])
@@ -761,12 +785,13 @@ def rooms(spec):
         for soft, ink in draws:
             img.paste(Image.new('RGB', (W, H), ink), mask=soft)
             changed = ImageChops.lighter(changed, soft.point(lambda a: 255 if a else 0))
-        for t, x in zip(parts, xs):
+        for t, (x, y) in zip(parts, grid):
             w = t['w'] * 2
             cols, raw = palette(t)
             opaque = [i for i, c in enumerate(raw) if c]     # a photo: its most common colour is art too
             px, cache = bytearray(t['pix']), {}
-            ch, rgb = changed.crop((x, 0, x + w, H)).tobytes(), img.crop((x, 0, x + w, H)).getdata()
+            box = (x, y, x + w, y + t['h'])
+            ch, rgb = changed.crop(box).tobytes(), img.crop(box).getdata()
             for i, c in enumerate(rgb):
                 if ch[i]:
                     if c not in cache:
@@ -777,11 +802,40 @@ def rooms(spec):
     return out
 
 
+def skits(spec):
+    """spec['skits'] (crossover skit screenshots, S36) -> screen items. Each shot has the game's own dialogue baked
+    in at fixed rows: 【tag】 at y 162, lines at y 176, 190, white with a grey shadow, centred on x 159. Wipe each
+    Japanese row (its width from the Japanese length, 12 px a character) and draw the English over the art.
+    No 'en': the dialogue is already English, only the tag changes."""
+    C, out = 159, []
+    style = {'font': 'LiberationSansNarrow-Bold.ttf', 'px': 12, 'lh': 14, 'align': 'c', 'ink': [246, 246, 246],
+             'shadow': True}
+    for s in spec.get('skits', ()):
+        boxes = []
+        if s.get('tag'):
+            n = len(s['tag_ja']) + 2
+            boxes.append({'box': [C - 6 * n - 4, 158, C + 6 * n + 4, 174], 'inpaint': 'skit'})
+        for k, ln in enumerate(s['ja']):
+            n = len(ln)
+            boxes.append({'box': [max(C - 6 * n - 4, 0), 175 + 14 * k, min(C + 6 * n + 4, 319), 188 + 14 * k],
+                          'inpaint': 'skit'})
+        tag = [f"[{s['tag']}]"] if s.get('tag') else []
+        if 'en' not in s:
+            boxes[0].update(style, lines=tag, text_box=[boxes[0]['box'][0], 162, boxes[0]['box'][2], 174])
+        else:
+            top = 162 if tag else 176
+            lines = tag + s['en']
+            boxes.append(dict(style, box=[4, top - 2, 315, min(top + 14 * len(lines), 223)], over=True,
+                              text_box=[4, top, 315, 223], lines=lines))
+        out.append({'tim': s['tim'], 'boxes': boxes})
+    return out
+
+
 def patches(spec=None):
     """{original pixel bytes: new pixel bytes} for every picture in the spec."""
     spec = spec or json.loads(SPEC.read_text('utf-8'))
     out = {}
-    for item in spec['screens']:
+    for item in spec['screens'] + skits(spec):
         t, new = redraw(item, spec)
         out[t['pix']] = new
     for t, new in rooms(spec):
@@ -805,7 +859,7 @@ def main():
     spec = json.loads(SPEC.read_text('utf-8'))
     pairs = []
     only = sys.argv[2:]     # keys (or key prefixes) to render, default all
-    for item in spec['screens']:
+    for item in spec['screens'] + skits(spec):
         if only and not item['tim'].startswith(tuple(only)):
             continue
         t, new = redraw(item, spec)
