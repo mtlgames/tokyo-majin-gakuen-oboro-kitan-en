@@ -71,7 +71,8 @@ def _name(en):
 
 def encode_en(m, en):
     """bytes; a too-wide surname -> (surname, given) split at '|' or the last space/hyphen that fits, for units
-    whose given record is empty (the panels draw surname + space + given; sister event.py)."""
+    whose given record is empty. The name caption draws given + space + surname (D1, build.NAME_STUB), so the
+    first part goes in the given record."""
     import glyphs
     if m['field'] not in ('surname', 'given'):
         b = glyphs.encode(en)
@@ -86,14 +87,14 @@ def encode_en(m, en):
         return b
     if '|' in en:
         a, b = en.split('|')
-        return _name(a), _name(b)
+        return _name(b), _name(a)
     try:
         return _name(en)
     except ValueError:
         if m['field'] == 'surname':
             for k in reversed([k for k, c in enumerate(en) if c in ' -']):
                 try:
-                    return _name(en[:k]), _name(en[k + 1:])
+                    return _name(en[k + 1:]), _name(en[:k])
                 except ValueError:
                     continue
         raise ValueError(f'{m["id"]}: {en!r} fits no {LIMIT[m["field"]]}-byte name field') from None

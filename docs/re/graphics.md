@@ -21,8 +21,11 @@ maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22
 - Room backgrounds (`"rooms"`, `bgtext.rooms()`): each room menu label's unselected look is the Japanese baked
   into the room art in dark glyphs (the white label sprite is drawn over it only when selected). Diffused away,
   the sprite's English drawn there in the glyphs' dark; positions `at` from `tools/debug/roomshadow.py`.
+- Graduation blackboard (TIM 153, `EX/S34_1.ARC@0x1000`): the sister's S26_1 board boxes, same layout (2026-11-25).
+- SYSTEM.TIM 6-px glyphs at y 56 (`build.SYSTIM_GLYPHS`): 月 x216 -> "/", 日 x224 and 型 x232 blank, so the status
+  header reads "1/ 1" over "A" (a drop icon for 型 read as a spade once the game's shadow was added).
 - Left: spiral-cave card 0x57d000 (blue: `banner` reads red ink only), labelled maps,
-  crossover skit shots, kanji tile sets, grade seals, in-story art, STR videos.
+  crossover skit shots, kanji tile sets, grade seals, other in-story art, STR videos.
 
 ## New picture text (sweep number, file)
 

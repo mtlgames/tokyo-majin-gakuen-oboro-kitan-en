@@ -67,8 +67,18 @@ runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced str
 - EVENT (phase 7): names over 6 B are condensed strips; a surname whose unit has no given name splits into both
   records (sister `event.encode_en`); places over 23 B are 11-code strips. Battle unit panel seen ("Houraiji
   Kyouichi" strips, surname first as in the sister).
-- Not yet ported (later phases, sister `namepairs.asm`): name-entry letter pairs, portrait captions, wide unit cards,
-  status header names, packed label sets.
+- Not yet ported (sister `namepairs.asm`): name-entry letter pairs, wide unit cards, packed label sets.
+- **Name order (D1) - verified (disasm + emulator, 2026-11-25).** One caption routine 0x80040B5C (sister 0x80041664)
+  builds every "surname　given" header: strcpy(sp+0x10, rec+1), strcat(gp+0x488 = 0x80106D58 "　"), strcat(rec+8),
+  then draws it into VRAM. Callers: formation 0x8002DB80, status header 0x8002EA08, unit panel 0x8004D5A0 (battle,
+  seen "Kyouichi Houraiji"). `build.NAME_STUB` (23 words in the tail of a spare pair-glyph run; 0x80040BB0.. calls it
+  with a0 = rec, a1 = buf, rest nop) writes given, then "　" only if the given is non-empty (~130 units have a surname
+  only, which would otherwise start with a space), then surname. Source (armips):
+  `addiu sp,-0x20; sw ra/s0/s1; move s0,a0; move s1,a1; move a0,s1; jal 0x800B71C8 (strcpy); addiu a1,s0,8;
+  lbu v0,8(s0); move a0,s1; beqz v0,@@sur; addiu a1,gp,0x488; jal 0x800B70A8 (strcat); nop;
+  @@sur: move a0,s1; jal 0x800B70A8; addiu a1,s0,1; restore; jr ra`. Split surname-only names
+  (`event.encode_en`) put the first word in the given record. Two hero-name joins (strcat hero+1, "　", hero+8 at
+  0x80027CA4 / 0x8002B728, after a 名前 label) swap the offsets. Save copies (0x8002CA70, 0x8002CD94) untouched.
 - Half-width-kana EXE readings (`kana: true`) and EVENT `*-kana` fields stay Japanese in the marker build.
 
 ## Text inventory (`tools/jpinv.py`, SJIS runs with kana; 2026-11-22)

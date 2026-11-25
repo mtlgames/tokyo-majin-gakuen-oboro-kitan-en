@@ -96,7 +96,50 @@ EXE_PATCH = [
     (0x80066EB0, 0x000810C0, 0x000811C0),   # sll v0, t0, 3       -> sll v0, t0, 7      blit: sprite v
     (0x80066EB4, 0x00481021, 0x00000000),   # addu v0, v0, t0     -> nop
     (0x80066EB8, 0x000210C0, 0x00000000),   # sll v0, v0, 3       -> nop
+    # D1 given name first: the name caption 0x80040B5C (status header 0x8002EA08, formation 0x8002DB80, unit panel
+    # 0x8004D5A0) built strcpy(rec+1 surname), strcat("　"), strcat(rec+8 given) into sp+0x10. Now NAME_STUB(rec, buf)
+    # (jal at 0x80040BB4 written with the stub, see changes()); the rest of the old sequence is nop.
+    (0x80040BB0, 0x27A40010, 0x02402021),   # addiu a0, sp, 0x10  -> move a0, s2
+    (0x80040BB4, 0x0C02DC72, 0x0C02DC72),   # jal strcpy          -> jal NAME_STUB (written in changes())
+    (0x80040BB8, 0x26450001, 0x27A50010),   # addiu a1, s2, 1     -> addiu a1, sp, 0x10
+    (0x80040BBC, 0x27A40010, 0), (0x80040BC0, 0x3C058010, 0), (0x80040BC4, 0x0C02DC2A, 0),
+    (0x80040BC8, 0x24A56D58, 0), (0x80040BCC, 0x27A40010, 0), (0x80040BD0, 0x0C02DC2A, 0),
+    (0x80040BD4, 0x26450008, 0),
+    # Same swap in the two hero-name joins (strcat hero+1, "　", hero+8; the hero always has a given name).
+    (0x80027CA8, 0x24A50001, 0x24A50008),
+    (0x80027CCC, 0x24A50008, 0x24A50001),
+    (0x8002B72C, 0x24A50001, 0x24A50008),
+    (0x8002B750, 0x24A50008, 0x24A50001),
 ]
+# NAME_STUB(a0 rec, a1 buf): strcpy(buf, rec+8 given); if given: strcat(buf, "　" = gp+0x488 = 0x80106D58);
+# strcat(buf, rec+1 surname). The separator only after a given name: ~130 units have a surname only.
+# armips source: docs/re/text.md §Name order. Position-independent (jal to strcpy 0x800B71C8 / strcat 0x800B70A8).
+NAME_STUB = [0x27BDFFE0, 0xAFBF001C, 0xAFB00018, 0xAFB10014, 0x00808021, 0x00A08821, 0x02202021, 0x0C02DC72,
+             0x26050008, 0x92020008, 0x02202021, 0x10400003, 0x27850488, 0x0C02DC2A, 0x00000000, 0x02202021,
+             0x0C02DC2A, 0x26050001, 0x8FBF001C, 0x8FB10014, 0x8FB00018, 0x03E00008, 0x27BD0020]
+# SYSTEM.TIM (4bpp, 256 px = 128 B per row, pixel block last) 6-px ink glyphs at y 56 (index 1), the
+# game adds the shadow: status header "1月 1日 A型" -> "1/ 1  A". Cell x -> 6 rows (1 = ink).
+SYSTIM = 'DATA2/SYSTEM.TIM'
+SYSTIM_GLYPHS = {
+    216: ['...1....', '...1....', '..1.....', '..1.....', '.1......', '.1......'],  # 月 -> /
+    224: ['........'] * 6,                                                          # 日 -> blank
+    232: ['........'] * 6,      # 型 -> blank ("A"; a 6-px blood drop read as a spade with the shadow)
+}
+
+
+def systim(path):
+    import tim
+    data = bytearray(path.read_bytes())
+    t = tim.scan(bytes(data))[0]
+    base = t['end'] - len(t['pix'])
+    for x0, rows in SYSTIM_GLYPHS.items():
+        for j, row in enumerate(rows):
+            for i, c in enumerate(row):
+                o, sh = base + (56 + j) * 128 + (x0 + i) // 2, 4 * ((x0 + i) & 1)
+                data[o] = data[o] & ~(15 << sh) | (int(c == '1') << sh)
+    return bytes(data)
+
+
 MARKER = False      # --marker: untranslated messages show their id (phase 5 marker build)
 FOX = 'The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.'.split()
 
@@ -232,6 +275,8 @@ def changes(tree) -> dict:
         out[path] = bgtext.apply(data, pics)
         assert not {t['pix'] for t in bgtext.tim.scan(out[path])} & set(pics), f'{path}: a picture kept its Japanese'
 
+    out[SYSTIM] = systim(tree / SYSTIM)
+
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow, full list work/overflow.txt):', *errors[:20], sep='\n  ')
     (ROOT / 'work/overflow.txt').write_text(''.join(e + '\n' for e in errors), 'utf-8')
@@ -244,12 +289,20 @@ def changes(tree) -> dict:
         else:
             runs.append([o, font.SIZE])
     pairs = len(glyphs.PAIRS)
+    # NAME_STUB goes in the tail of the last spare run that holds it, word-aligned; nothing else may use those bytes
+    run = next(r for r in reversed(runs) if ((r[0] + r[1] - 4 * len(NAME_STUB)) & ~3) >= r[0])
+    stub_at = (run[0] + run[1] - 4 * len(NAME_STUB)) & ~3
+    run[1] = stub_at - run[0]
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
+    exe[stub_at:stub_at + 4 * len(NAME_STUB)] = b''.join(w.to_bytes(4, 'little') for w in NAME_STUB)
+    stub_jal = (0x0C000000 | ((stub_at + font.EXE_BASE) & 0x0FFFFFFF) >> 2).to_bytes(4, 'little')
     assert len(glyphs.PAIRS) == pairs, 'a pair code was taken after its glyph slot went to EXE strings'
     for addr, old, word in EXE_PATCH:
         o = addr - font.EXE_BASE
         assert exe[o:o + 4] == old.to_bytes(4, 'little'), hex(addr)
         exe[o:o + 4] = word.to_bytes(4, 'little')
+    o = 0x80040BB4 - font.EXE_BASE
+    exe[o:o + 4] = stub_jal
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
