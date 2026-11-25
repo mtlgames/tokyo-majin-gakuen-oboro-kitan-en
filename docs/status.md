@@ -3,6 +3,16 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
+- **Phase 8 latest (worker 4, 2026-11-25):** the 4 open verdict issues fixed in build
+  4836b0e060204943932827e3ebddee06541eb186 (commit f512ead): names given-first everywhere the caption 0x80040B5C
+  draws (status header, formation, battle unit panel: `build.NAME_STUB`, docs/re/text.md §Name order; seen
+  "Tatsuma Hiyuu", "Kyouichi Houraiji"); status date glyphs (SYSTEM.TIM) now "1/ 1" over "A"; graduation
+  blackboard (S34_1 TIM 153) English. Full EN tour re-run on that build (67/67 ok), manifest re-inited with
+  `--build`: **54 sheets changed and need verdicts**: `work/qa/chunks/chunk_728274ff3427_000.txt` + `_001.txt`
+  (status, techlist, battle, battle_prep, s34_2 carry the fixes; most others are animation noise: compare with
+  `work/qa/tour_jp`). Write them to `work/qa/verdicts/r5_*.tsv`, then `qa_gate.py check` should exit 0.
+  Then the rest of phase 8: graphics "Left" list (docs/re/graphics.md §Redraw status), inkbox, stress saves,
+  textcover. Turn counter "# 1 Turn" accepted earlier (第 = 1 cell).
 - **Phase 8 so far (2026-11-25):** picture text: `tools/bgtext.py` ported, 144 sister redraws + 52 own (list and
   what's left: docs/re/graphics.md §Redraw status). `warp.py --out DIR --no-states` (tour dirs); first English tour
   Tours done 2026-11-25: `work/qa/tour` 67/67 ok, `work/qa/tour_jp` 67/67. `work/qa/manifest.tsv` = 135 sheets,
