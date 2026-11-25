@@ -110,6 +110,9 @@ EXE_PATCH = [
     (0x80027CCC, 0x24A50008, 0x24A50001),
     (0x8002B72C, 0x24A50001, 0x24A50008),
     (0x8002B750, 0x24A50008, 0x24A50001),
+    # and the save-slot header read back from the card (overwrite view): save record + 6 surname, + 0xD given
+    (0x8002BBE4, 0x24A50006, 0x24A5000D),
+    (0x8002BC08, 0x24A5000D, 0x24A50006),
 ]
 # NAME_STUB(a0 rec, a1 buf): strcpy(buf, rec+8 given); if given: strcat(buf, "　" = gp+0x488 = 0x80106D58);
 # strcat(buf, rec+1 surname). The separator only after a given name: ~130 units have a surname only.

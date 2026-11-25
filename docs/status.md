@@ -3,7 +3,20 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 4, 2026-11-25):** the 4 open verdict issues fixed in build
+- **Phase 8 latest (worker 5, 2026-11-25):** the 54 sheets of round r5 reviewed (`work/qa/verdicts/r5_w5.tsv`):
+  `qa_gate.py check` = 135/135 verdicts, but STALE: the build moved on to
+  **5944439e89d4269e24ab6e56babc99ef7fd10ed4** (smoke ok, overflow 0, check.py ok) with 3 fixes found in the review:
+  (1) save-slot header "NameTatsuma Hiyuu": `exe.encode_en` now keeps a Japanese label's trailing "　" cells when the
+  field allows (名前　/ＬＶ　, prefectures); (2) the overwrite view read the card header surname-first: EXE_PATCH
+  0x8002BBE4/0x8002BC08 (docs/re/text.md §Name order); (3) sound-test BGM titles ran off the screen: `exe.FIELDS`
+  0x80013BD4.. = 8 cells (FIELDS now beats the Japanese width), retitled "Overture: Gaiden/Majin Academy/Kidoushuu",
+  "Eternal World Bonfire"; all 38 seen. Blackboard verified English (re-warp s34_1 f014400; the tour misses it).
+  New helper `tools/debug/textstrip.py`: tiles the text region (or whole frame, `--rect 0,0,320,240 --rows 4`) of
+  every distinct tour frame, readable at 1:1, deduped across scenes: one image per ~30 dialogue boxes, so verdicts
+  read text instead of half-size sheets. **Next:** re-run the EN tour on the current build (`warp.py all --cue
+  build/tmgok_en.cue --out work/qa/tour --no-states -j N`), `qa_gate.py init ... --build build/tmgok_en.bin`, write
+  r6 verdicts for the changed sheets (textstrip them), then the rest of phase 8 below.
+- **Phase 8 (worker 4, 2026-11-25):** the 4 open verdict issues fixed in build
   4836b0e060204943932827e3ebddee06541eb186 (commit f512ead): names given-first everywhere the caption 0x80040B5C
   draws (status header, formation, battle unit panel: `build.NAME_STUB`, docs/re/text.md §Name order; seen
   "Tatsuma Hiyuu", "Kyouichi Houraiji"); status date glyphs (SYSTEM.TIM) now "1/ 1" over "A"; graduation

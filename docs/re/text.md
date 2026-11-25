@@ -78,7 +78,10 @@ runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced str
   lbu v0,8(s0); move a0,s1; beqz v0,@@sur; addiu a1,gp,0x488; jal 0x800B70A8 (strcat); nop;
   @@sur: move a0,s1; jal 0x800B70A8; addiu a1,s0,1; restore; jr ra`. Split surname-only names
   (`event.encode_en`) put the first word in the given record. Two hero-name joins (strcat hero+1, "　", hero+8 at
-  0x80027CA4 / 0x8002B728, after a 名前 label) swap the offsets. Save copies (0x8002CA70, 0x8002CD94) untouched.
+  0x80027CA4 / 0x8002B728, after a 名前 label) swap the offsets; a third join reads the card's save header
+  (+6 surname, +0xD given, 0x8002BBE0 / 0x8002BC04: the save board's overwrite view), swapped too. Save copies
+  (0x8002CA70, 0x8002CD94) untouched. The 名前 / ＬＶ labels keep their trailing blank cell (`exe.encode_en` pads
+  any label whose Japanese ends in "　" when the field allows).
 - Half-width-kana EXE readings (`kana: true`) and EVENT `*-kana` fields stay Japanese in the marker build.
 
 ## Text inventory (`tools/jpinv.py`, SJIS runs with kana; 2026-11-22)

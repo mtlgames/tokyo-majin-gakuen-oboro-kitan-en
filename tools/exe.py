@@ -151,7 +151,10 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
           # Old School floor-select box (seen 2026-11-25, warp oldbldg): the dungeon name sits left of ◀ floor ▶,
           # 50 px from the box edge to the ◀ (the "Old School" strip leaves 7 px); 真旧校舎 5 cells for the
           # 49 px "Old School EX" strip (still clear of the ◀)
-          (0x80106B14, 0x80106B15): 4, (0x80010CE8, 0x80010CE9): 5}
+          (0x80106B14, 0x80106B15): 4, (0x80010CE8, 0x80010CE9): 5,
+          # sound-test BGM titles (warp sound): drawn from x 214, so 9 cells lose 2 px at the screen edge (the
+          # Japanese 修羅之道行 ones too); 8 cells end at x 310
+          (0x80013BD4, 0x80013D50): 8}
 
 
 def field_width(m):
@@ -164,7 +167,7 @@ def field_width(m):
     item = ITEM_CELLS if any(lo <= a < hi for lo, hi in ITEMS) and one else 0
     field = next((c for (lo, hi), c in FIELDS.items() if lo <= a < hi and one), 0)
     if field:
-        return max(width(m), field)        # measured or budgeted: wins over the run / table guess
+        return field        # measured: wins over the Japanese width and the run / table guess
     return max(width(m), RUNS.get(a, 0), item)
 
 
@@ -224,6 +227,13 @@ def encode_en(m, en):
     if rowstrip is None and len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
     b = eol.encode().join(rowstrip or [glyphs.encode(r) for r in rows])
+    # the Japanese label's trailing blank cells separate it from what code draws next ("名前　" + name): keep
+    # them when the field and the bytes allow
+    pad = len(m['text']) - len(m['text'].rstrip('　'))
+    if pad and one and m['text'].strip('　') and rowstrip is None and glyphs.cells(en) + pad <= w:
+        p = b + '　'.encode('cp932') * pad
+        if len(p) < min(m.get('copy', len(p) + 1), m['slot'] if m['fixed'] else len(p) + 1):
+            b = p
     if len(b) >= m.get('copy', len(b) + 1):
         raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, code copies {m["copy"]} (inline initialiser)')
     if len(b) >= m['slot'] and m['fixed']:
