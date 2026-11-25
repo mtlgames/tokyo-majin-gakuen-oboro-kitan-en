@@ -9,6 +9,7 @@
    {"box": [12, 177, 86, 200], "lines": ["Bonus"], "size": 15},
    {"box": [12, 203, 86, 226], "lines": ["Total"], "size": 15}
   ],
+  "back": [{"box": [0, 0, 77, 17], "lines": ["Back"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}],
   "mouse_right": [
    {"box": [168, 5, 312, 44], "lines": ["WARNING"], "font": "Anton-Regular.ttf", "size": 28, "inpaint": "dark", "ink": [0, 0, 0]},
    {"box": [166, 48, 312, 200], "text_box": [170, 54, 312, 200], "lines": ["This game cannot", "be played with", "a mouse.", "", "Please insert a", "controller to play."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 21, "px": 15, "inpaint": "dark", "ink": [0, 0, 0]}
@@ -25207,6 +25208,32 @@
   {"tim": "SYSTEM.ARC@0x3dad800", "ja": "警告 (mouse, art 3, text on the left)", "boxes": [
    {"box": [12, 5, 165, 44], "lines": ["WARNING"], "font": "Anton-Regular.ttf", "size": 28, "inpaint": "dark", "ink": [0, 0, 0]},
    {"box": [10, 48, 160, 200], "text_box": [12, 54, 160, 200], "lines": ["This game cannot", "be played with", "a mouse.", "", "Please insert a", "controller to play."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 21, "px": 15, "inpaint": "dark", "ink": [0, 0, 0]}]},
+  {"tim": "SYSTEM.ARC@0x37d2000", "ja": "生物室 (hub room name, ruby + underline kept)", "boxes": [{"box": [0, 0, 149, 40], "text_box": [2, 4, 147, 38], "lines": ["Biology Room"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37d4000", "ja": "講堂", "boxes": [{"box": [0, 0, 151, 44], "text_box": [2, 6, 149, 42], "lines": ["Auditorium"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37d6800", "ja": "奏楽堂", "boxes": [{"box": [0, 0, 147, 39], "text_box": [2, 4, 145, 37], "lines": ["Music Hall"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37d8800", "ja": "弓道場", "boxes": [{"box": [0, 0, 157, 40], "text_box": [2, 4, 155, 38], "lines": ["Archery Range"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37da800", "ja": "旧校舎", "boxes": [{"box": [0, 0, 149, 40], "text_box": [2, 4, 147, 38], "lines": ["Old School Building"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37dc800", "ja": "オカルト研", "boxes": [{"box": [0, 0, 143, 24], "text_box": [2, 2, 141, 24], "lines": ["Occult Club"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x37de000", "ja": "職員室", "boxes": [{"box": [0, 0, 151, 42], "text_box": [2, 4, 149, 40], "lines": ["Staff Room"], "size": 20}]},
+  {"tim": "SYSTEM.ARC@0x3892800", "ja": "桜之杜 (room menu label; Cherry Blossom Grove short form, 82 px)", "boxes": [{"box": [0, 0, 81, 18], "lines": ["Blossom Grove"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 12}]},
+  {"tim": "SYSTEM.ARC@0x3893800", "ja": "戻る", "boxes": "back"},
+  {"tim": "SYSTEM.ARC@0x38a6800", "ja": "綺譚 (start the tales)", "boxes": [{"box": [0, 0, 87, 23], "lines": ["Tales"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38a7800", "ja": "ロード", "boxes": [{"box": [0, 0, 85, 26], "lines": ["Load"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38a8800", "ja": "戻る", "boxes": [{"box": [0, 0, 81, 27], "lines": ["Back"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38bc000", "ja": "観る", "boxes": [{"box": [0, 0, 81, 23], "lines": ["Watch"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38bd000", "ja": "戻る", "boxes": [{"box": [0, 0, 85, 24], "lines": ["Back"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38d0800", "ja": "聴く", "boxes": [{"box": [0, 0, 81, 23], "lines": ["Listen"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38d1800", "ja": "戻る", "boxes": [{"box": [0, 0, 79, 25], "lines": ["Back"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38e5000", "ja": "問題", "boxes": [{"box": [0, 0, 81, 18], "lines": ["Quiz"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38e6000", "ja": "セーブ", "boxes": [{"box": [0, 0, 87, 20], "lines": ["Save"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x38e7000", "ja": "戻る", "boxes": "back"},
+  {"tim": "SYSTEM.ARC@0x38fa000", "ja": "旧校舎 (menu label)", "boxes": [{"box": [0, 0, 77, 18], "lines": ["Old School"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 13}]},
+  {"tim": "SYSTEM.ARC@0x38fa800", "ja": "螺旋洞", "boxes": [{"box": [0, 0, 79, 18], "lines": ["Spiral Cave"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 13}]},
+  {"tim": "SYSTEM.ARC@0x38fb800", "ja": "セーブ", "boxes": [{"box": [0, 0, 81, 19], "lines": ["Save"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x390f800", "ja": "占う", "boxes": [{"box": [0, 0, 69, 18], "lines": ["Fortune"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x3923000", "ja": "設定", "boxes": [{"box": [0, 0, 81, 18], "lines": ["Settings"], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14}]},
+  {"tim": "SYSTEM.ARC@0x399b800", "ja": "真神學園視聽覺室 (left 256 px of a 320 px banner)", "boxes": [{"box": [0, 0, 255, 47], "text_box": [8, 0, 311, 47], "lines": ["Magami Academy AV Room"], "font": "texgyrepagella-bold.otf", "size": 26, "fill": [8, 0, 0], "ink": [255, 150, 150], "outline": true}]},
+  {"tim": "SYSTEM.ARC@0x399f000", "ja": "真神學園視聽覺室 (right 64 px)", "boxes": [{"box": [0, 0, 63, 47], "text_box": [-248, 0, 55, 47], "lines": ["Magami Academy AV Room"], "font": "texgyrepagella-bold.otf", "size": 26, "fill": [8, 0, 0], "ink": [255, 150, 150], "outline": true}]},
   {"tim": "SYSTEM.ARC@0x522000", "ja": "明日香公園 / 全ての敵を倒せ", "banner": {"left": ["Asuka", "Park"]}},
   {"tim": "SYSTEM.ARC@0x528800", "ja": "拳武館道場 / 全ての敵を倒せ", "banner": {"left": ["Kenbukan", "Dojo"]}},
   {"tim": "SYSTEM.ARC@0x52f000", "ja": "廃屋 / 莎草を倒せ", "banner": {"left": ["Abandoned", "House"], "right": ["Victory", "Goal", "", "Defeat", "Sanokusa"]}},
@@ -25216,6 +25243,6 @@
   {"tim": "SYSTEM.ARC@0x570000", "ja": "桜ヶ丘中央病院屋上 / 来須を倒せ", "banner": {"left": ["Sakura-", "gaoka", "Central", "Hospital", "", "Roof"], "right": ["Victory", "Goal", "", "Defeat", "Kurusu"]}},
   {"tim": "SYSTEM.ARC@0x4c800", "ja": "警告 メモリーカードがささっていないのでセーブ・ロードは行えません。ご注意下さい。", "boxes": [
    {"box": [14, 12, 150, 52], "lines": ["WARNING"], "font": "Anton-Regular.ttf", "size": 30, "inpaint": "redtext", "ink": [255, 0, 0]},
-   {"box": [12, 56, 156, 136], "lines": ["No memory card is", "inserted, so you cannot", "save or load.", "", "Please take note."], "align": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 13, "inpaint": "redtext", "ink": [255, 0, 0]}]}
+   {"box": [12, 56, 156, 136], "lines": ["No memory card is", "inserted, so you cannot", "save or load.", "", "Please take note."], "align": "c", "valign": "c", "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 13, "inpaint": "redtext", "ink": [255, 0, 0]}]}
  ]
 }

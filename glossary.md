@@ -655,6 +655,10 @@ Speaker tags as the Japanese tag names them.
   "Chuunin Sorcerer"), 蛇蜥蜴 = Basilisk, 竜使い = Dragoneer, 鮫鼠男 = Sharkrat, 毒蛙 = Toxifrog, 冥府竜 = Hades
   Dragon, 鎌鼬 = Kama|itachi. Places over 23 bytes are condensed strips (11 codes); 京都―山中工事現場 = "Kyoto --
   Mountain Worksite".
+- Phase 8 picture text (script/bgtext.json): hub room plates Biology Room, Auditorium, Music Hall, Archery Range,
+  Old School Building, Occult Club, Staff Room; menu labels 綺譚 Tales, 観る Watch, 聴く Listen, 問題 Quiz, 占う
+  Fortune, 設定 Settings, 旧校舎 Old School; 真神學園視聽覺室 = Magami Academy AV Room. Flagged short form: 桜之杜
+  menu label = "Blossom Grove" (82 px texture; "Cherry Blossom Grove" is 90+ px).
 - Phase 7 EXE short forms (flagged; fixed fields): 真旧校舎 floor-select label = "Old School EX" (49 px before the
   ◀; "True Old School" is 59 px), 旧校舎 label there = "Old School"; battle place 真旧校舎　最下層 = "True Old School:
   Bottom", 真旧校舎　Ｂ = "True Old School B" + floor (inline copies of 17 / 13 bytes); 地下%s階 = "Depth %s";

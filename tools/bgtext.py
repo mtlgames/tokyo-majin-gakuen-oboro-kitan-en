@@ -257,8 +257,12 @@ def redraw(item, spec):
                               w, skip=empty)]
             # text_box: where the text is laid out, when it runs on into the next TIM (default: box)
             if 'lh' in b:
-                mask = small(b['lines'], b.get('text_box', b['box']), (w, h), b['font'], b['lh'], b.get('align', 'l'),
-                             b.get('px', 11))
+                tb = b.get('text_box', b['box'])
+                if b.get('valign') == 'c':      # menu labels: the block centred in the box height
+                    f = _font(b['font'], b.get('px', 11))
+                    ink_h = (len(b['lines']) - 1) * b['lh'] + f.getbbox('Hg')[3] - f.getbbox('H')[1]
+                    tb = (tb[0], tb[1] + (tb[3] - tb[1] + 1 - ink_h) // 2, tb[2], tb[3])
+                mask = small(b['lines'], tb, (w, h), b['font'], b['lh'], b.get('align', 'l'), b.get('px', 11))
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
             else:
