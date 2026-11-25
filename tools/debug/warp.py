@@ -73,8 +73,8 @@ def route(keys):
     return '\n'.join(lines) + '\n'
 
 
-def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None):
-    out = ROOT / 'work/qa/warp' / sc['scene']
+def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None, root='work/qa/warp'):
+    out = ROOT / root / sc['scene']
     out.mkdir(parents=True, exist_ok=True)
     all_keys = sc['keys'] + (' ' + keys if keys else '')
     (out / 'route.txt').write_text(route(all_keys), encoding='utf-8')
@@ -114,6 +114,8 @@ if __name__ == '__main__':
     ap.add_argument('--sav', help='memory card (.mcd) for slot 1; a fresh copy per run')
     ap.add_argument('--keys', help='extra keys after the scene\'s own (same syntax as scenes.tsv)')
     ap.add_argument('-j', type=int, default=4)
+    ap.add_argument('--out', default='work/qa/warp', help='run dirs go to OUT/<scene> (a tour: work/qa/tour)')
+    ap.add_argument('--no-states', action='store_true', help='`all` without regenerating work/states')
     a = ap.parse_args()
     S = scenes()
     if a.list or not a.scene:
@@ -124,8 +126,9 @@ if __name__ == '__main__':
     if any((S[s].get('card') or '-') != '-' for s in todo):
         sys_base(a.cue)
     with ThreadPoolExecutor(a.j) as ex:
-        res = list(ex.map(lambda s: run(S[s], a.cue, a.frames, a.every, a.state_out or a.scene == 'all', a.sav,
-                                        a.keys), todo))
+        res = list(ex.map(lambda s: run(S[s], a.cue, a.frames, a.every,
+                                        a.state_out or (a.scene == 'all' and not a.no_states), a.sav, a.keys, a.out),
+                          todo))
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)
     sys.exit(1 if any(not ok for _, ok, _ in res) else 0)

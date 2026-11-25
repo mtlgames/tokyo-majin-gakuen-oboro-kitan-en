@@ -134,3 +134,15 @@ def test_marker_build_changes():
     pair, ch = next(iter(glyphs.PAIRS.items()))
     o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
     assert exe[o:o + font.SIZE] == font.pack(glyphs.pair_rows(pair))
+
+
+@pytest.mark.slow
+def test_bgtext_own_screens():
+    """This game's own picture redraws (no "sister" key): each keeps its size, changes, and box sets resolve."""
+    import bgtext
+    spec = json.loads(bgtext.SPEC.read_text('utf-8'))
+    own = [s for s in spec['screens'] if not s.get('sister')]
+    assert own
+    for item in own:
+        t, new = bgtext.redraw(item, spec)
+        assert len(new) == len(t['pix']) and new != t['pix'], item['tim']

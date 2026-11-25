@@ -213,6 +213,15 @@ def changes(tree) -> dict:
         if new_t:
             out[mod.PATH] = mod.rebuild(ents, new_t)
 
+    # picture text last: the table passes above rebuild SYSTEM.ARC from the original. Pictures are swapped by pixels,
+    # so every copy in a file changes; shortcut: only files holding a spec key (all copies are there: gen_bgtext.py)
+    import bgtext
+    pics = bgtext.patches()
+    for path in sorted({'DATA2/' + s['tim'].split('@')[0] for s in json.loads(bgtext.SPEC.read_text('utf-8'))['screens']}):
+        data = out.get(path) or (tree / path).read_bytes()
+        out[path] = bgtext.apply(data, pics)
+        assert not {t['pix'] for t in bgtext.tim.scan(out[path])} & set(pics), f'{path}: a picture kept its Japanese'
+
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow, full list work/overflow.txt):', *errors[:20], sep='\n  ')
     (ROOT / 'work/overflow.txt').write_text(''.join(e + '\n' for e in errors), 'utf-8')

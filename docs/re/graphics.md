@@ -9,6 +9,18 @@ numbers). TIMs shared with Kenpuuchou are already surveyed and redrawn in the si
 gallery range 270-1439 viewed at 104x80 (`tools/timsheet.py`, `work/gfx/compact/`). STR videos, SYSTEM.TIM, battle
 maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22).
 
+## Redraw status (phase 8)
+
+`tools/bgtext.py` (sister port) + `script/bgtext.json`, applied last in `build.py` by pixel match (every copy).
+- 144 sister screens re-keyed by `tools/debug/gen_bgtext.py` (sister pixels found on this disc; output byte-equal
+  to the sister build, so its in-game QA carries over).
+- Own (no `"sister"` key, `tests/test_insert.py::test_bgtext_own_screens`): date/time cards, the 6 chapter cards
+  and 6 save portraits, 7 boot 御注意 notices (`box_sets.notice`), memory-card / controller / mouse warnings,
+  victory/defeat verses, 7 battle-start cards, Press Start, title reading strip 1450, chapter labels 1375-1380,
+  Kenpuuchou ad strip. Layout helper: `tools/debug/inkbands.py KEY --kind K` (letter bands per row).
+- Left: spiral-cave card 0x57d000 (blue: `banner` reads red ink only), hub room/menu labels, labelled maps,
+  crossover skit shots, kanji tile sets, grade seals, in-story art, STR videos.
+
 ## New picture text (sweep number, file)
 
 | What | TIMs | Japanese | Notes |

@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-11-25, its review fixed the same day).
+- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
+- **Phase 8 so far (2026-11-25):** picture text: `tools/bgtext.py` ported, 144 sister redraws + 52 own (list and
+  what's left: docs/re/graphics.md §Redraw status). `warp.py --out DIR --no-states` (tour dirs); first English tour
+  `work/qa/tour` (66/67 ok; part_end ran out of frames, now 30000) ran on a build before the own redraws: re-run
+  it, then the JP tour into `work/qa/tour_jp` (`--cue` omitted, `--no-states`), `qa_gate.py init/todo`, verdicts.
+  codex exec quota returns 2026-11-26; until then verdicts are a fresh read-only pass by the worker itself.
 - **Phase 7 review fixes (2026-11-25, `.harness/reviews/...-phase7.md`):** C1 relocated EXE strings now NUL-padded
   in spare glyph runs (+ assert, test with a dirty spare run). I1 D10 applied: build.py blanks EVENT *-kana and EXE
   `kana` (techlist shows no ruby); warp.lua presses the scene keys once hub RAM 0x801084B8 = 1 (+90 f), mash

@@ -13,3 +13,5 @@
 *.tim binary
 *.mcd binary
 *.tbl text
+*.ttf binary
+*.otf binary
