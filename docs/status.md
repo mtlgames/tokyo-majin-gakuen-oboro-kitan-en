@@ -15,7 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   overflow + exediff ranges). I4 `event.LIMIT` goal 16 B (widest JP), wider = strip (EVENT-0881); goal box not seen
   yet (the spiral battle shows none): see on a story battle. I5 `%1d_ﾏｽ` no longer kana: "%1d sq" (check on the
   battle screen). I6 balanced wrap (518 stub last rows -> 0) + lint rule (`batches.STUB`). Minors M1-M4 not done.
-  Build sha1 4c42cfcfa77d21d0478f2dafea022709e809cfe3, exediff clean, overflow 0.
+  Build sha1 1dc0dcefb5f4a67e2eedbe6e539dce626133a24c (smoke ok), exediff clean, overflow 0, `check.py --slow` 31
+  passed.
   Seen while checking (phase 8): status header "Hiyuu Tatsuma" surname-first with a small mark before it, and
   "1月 1日 A型" Japanese (birthday/blood printf); battle_prep "? mo| can be chosen." (something drawn over "re").
 - **Phase 7 done (2026-11-25):** `work/overflow.txt` empty (EVENT 162 + EXE 17 -> 0), `batches.py lint` 0 errors,
