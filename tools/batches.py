@@ -29,6 +29,7 @@ SISTER = ROOT.parent / 'tokyo-majin-gakuen-kenpuuchou-psx'
 # glossary ruling: of the named cast only Urami and Takamizawa keep a drawn-out ～ as "~" (bit parts may)
 NO_TILDE = {'Kyouichi', 'Komaki', 'Misato', 'Daigo', 'Kyouko', 'Fujisaki', 'Mizuki', 'Maria', 'Amano', 'Umon',
             'Kisaragi', 'Hirasaka', 'Alan', 'Yukino', 'Hinano', 'Inugami', 'Shigure', 'Anko'}
+STUB = 6                                         # letters: a shorter last row of a wrapped paragraph is a stub
 DROP_G = {'Ryuu', "Ryuu's Voice", 'Akai'}       # glossary: dropped g ("stayin'") for these two only
 VAR = re.compile(r'\{(?:pr\d+|pm|pn|pa)\}')
 KANJI = re.compile(r'[一-鿿々ヶ]+')
@@ -75,7 +76,8 @@ def scenario_msgs(only=None):
             else:
                 limit = f'{(sc.ROW_CELLS - tag_cells) * 2} letters a row, 2 rows a box, <= {sc.MAX_BOXES} boxes'
             yield {'id': m.id, 'file': f.stem, 'speaker': tag, 'jpspeaker': m.speaker, 'form': m.kind, 'limit': limit,
-                   'jp': m.text, 'fit': lambda en, m=m: sc.encode_en(m, en, sp)}
+                   'jp': m.text, 'fit': lambda en, m=m: sc.encode_en(m, en, sp),
+                   'cells': None if m.kind in sc.LIMIT else sc.ROW_CELLS - tag_cells}
 
 
 def choice_msgs(only=None):
@@ -98,7 +100,7 @@ def table_msgs(only=None):
     import system
     if not only or 'EXE' in only:
         for m in _ja('EXE'):
-            if exe.keep_jp(m) or m.get('kana'):     # tables, symbols; kana readings are blanked in phase 7 (D10)
+            if exe.keep_jp(m) or m.get('kana'):     # tables, symbols; kana readings: build.py blanks them (D10)
                 continue
             if exe.SPEAKERS[0] <= int(m['id'][4:], 16) < exe.SPEAKERS[1]:
                 continue                    # build.py copies the speaker tags
@@ -326,6 +328,13 @@ def lint(m, en, sp, names):
     except ValueError as e:
         (warn if widen(m) else errs).append(f'{e}' + (' (WIDEN: phase 7 engine work, keep the full form)'
                                                        if widen(m) else ''))
+    for para in en.split('\n') if m.get('cells') else ():
+        try:
+            rows = glyphs.wrap(para, m['cells'])
+        except ValueError:
+            break
+        if len(rows) > 1 and len(rows[-1]) < STUB:
+            errs.append(f'{i}: last row {rows[-1]!r} is a stub (< {STUB} letters even balanced): rephrase')
     jp = re.sub(r'¦[^«]*«([^»]*)»', r'\1', m['jp'])     # ruby: the reading is what is said
     for a, e in names:
         if a not in jp:

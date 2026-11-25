@@ -31,7 +31,7 @@ HALF_TEXT = re.compile(r'[ -~｡-ﾟ]+')
 
 def _kana(s):
     """Half-width-kana text: item/technique readings (ｾｲｼｭｳﾑﾗﾏｻ), drawn by the half-width draw on Kenpuuchou's
-    status screen; '%1d_ﾏｽ'. Flagged kana: True in the JSON (254 + 2 here)."""
+    status screen; also '%1d_ﾏｽ' (N squares, not flagged kana). Flagged kana: True in the JSON (254)."""
     return bool(HALF_TEXT.fullmatch(s)) and len(HALF_KANA.findall(s)) >= 2
 VAR = re.compile(r'pm|pn')                          # name variables, shown {pm} {pn} as in the scenario
 # reached by forms code_refs misses: 並び替え閉じる = s7 + 0x12 + 0x1CA0 (addiu chain at 0x8003631C);
@@ -47,13 +47,32 @@ SPEAKERS = (0x80107B50, 0x80107C70)
 # digit tables, the birthday grid (full-width-space columns)
 KEEP_JP = ((0x800145E0, 0x80014940), (0x80013EBC, 0x80013EC0), (0x8001518C, 0x80015190),
            (0x80014BBC, 0x80014C7C))
-# label sets drawn whole, then blitted in 12 px slices (sister PACKED: {id: cells per label}); untraced here, so they
-# stay Japanese until each reader is found (None). 警　告はいいいえ = the cold-boot no-card warning.
-PACKED = {i: None for i in (
-    'EXE-80011C68', 'EXE-80011C84', 'EXE-80011CA0', 'EXE-80011ACC', 'EXE-80011B40', 'EXE-80014EB4', 'EXE-80014588',
-    'EXE-8001456C', 'EXE-80014534', 'EXE-80014550', 'EXE-80011BAC', 'EXE-800143CC', 'EXE-80107CF4', 'EXE-80107CFC',
-    'EXE-80107D04', 'EXE-80107D0C', 'EXE-80107D14', 'EXE-80011628', 'EXE-80011A7C', 'EXE-80013FCC', 'EXE-800143E0',
-    'EXE-80106C60', 'EXE-80013A20')}
+# label sets drawn whole, then blitted in 12 px slices: {id: cells per label}; English is 'a|b|..', each label padded
+# to its cells (a condensed strip when pairs don't fit). Cells from the sister's PACKED by identical Japanese
+# (measured there); the rest split per Japanese word (each word is a run of whole 12 px cells, so any slicing at word
+# boundaries still lines up; phase 8 checks each on screen).
+PACKED = {'EXE-80011C68': (7, 4, 2),        # 敵味方切り替え 並び替え 終了 (unit list footer)
+          'EXE-80011C84': (4, 3, 6),        # 詳細表示 閉じる ユニット選択
+          'EXE-80011CA0': (4, 3),           # 並び替え 閉じる
+          'EXE-80011ACC': (4, 4, 2),        # 【属性】【種別】なし
+          'EXE-80011B40': (4, 4),           # 【属性】【種別】
+          'EXE-80014EB4': (2, 2),           # 下取 購入 (shop)
+          'EXE-80014588': (2, 5, 2, 4),     # 苗字, 名前: the name-entry boxes sit on the spaces after each label
+          'EXE-8001456C': (3, 10),          # あだ名 (nickname entry)
+          'EXE-80014534': (3, 10),          # 出身地 (hometown entry)
+          'EXE-80014550': (13,),            # 　　月　　日生まれ　　　型: month/day/blood boxes on cells 0-1, 3-4, 9-11
+          'EXE-80011BAC': (4, 5, 4, 4, 4),  # 　武器 装飾品１ 装飾品２ header, values drawn on the spaces
+          # 0x80092660 (sister) strcpys 福袋・ then strcats a god into a 16-byte buffer, drawn in a 7-cell field;
+          # the slot here holds 7 bytes (sister 4 cells): 3
+          'EXE-80107CF4': (3,), 'EXE-80107CFC': (3,), 'EXE-80107D04': (3,), 'EXE-80107D0C': (3,),
+          'EXE-80107D14': (3,),
+          'EXE-800143CC': (1,) * 9,         # 愛同喜友悩悲怒冷無 emotion row: one cell per emotion
+          'EXE-80013FCC': (1,) * 9,         # 無愛悩喜友同悲冷怒
+          'EXE-80011628': (2, 2, 3),        # 種類 習得 未習得
+          'EXE-80011A7C': (2, 4),           # 決定 取り消し
+          'EXE-800143E0': (2, 1, 1, 2),     # 自動 遅 速 ログ (message speed)
+          'EXE-80106C60': (1, 1, 1),        # 強 弱 点
+          'EXE-80013A20': (3, 2, 3)}        # 警　告 はい いいえ = the cold-boot no-card warning
 
 
 WORDS = re.compile(r'[ぁ-ヶ一-鿿Ａ-Ｚａ-ｚ｡-ﾟ]')
@@ -63,7 +82,7 @@ def keep_jp(m):
     """True for strings English never replaces: the tables above, and symbol-only strings (digit tables, blanks,
     【 】 drawn around the speaker tag: marking 【 made the tag read 'D0Fuyou ]', phase 5)."""
     a = int(m['id'][4:], 16)
-    return m['id'] in PACKED or any(lo <= a < hi for lo, hi in KEEP_JP + DATA) or not WORDS.search(m['text'])
+    return any(lo <= a < hi for lo, hi in KEEP_JP + DATA) or not WORDS.search(m['text'])
 
 
 def width(m):
@@ -150,6 +169,18 @@ def encode_en(m, en):
     field's cells, so no string grows past the widest Japanese of its list in bytes either (buffers copied by code
     are sized for that)."""
     import glyphs
+    if m['id'] in PACKED:
+        cells, labels = PACKED[m['id']], en.split('|')
+        if len(labels) != len(cells):
+            raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
+        try:        # a label too wide for pairs becomes a condensed strip on its cells
+            b = b''.join(glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
+                         glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c in zip(labels, cells))
+        except ValueError as e:
+            raise ValueError(f'{m["id"]}: {e}') from None
+        if len(b) >= m['slot']:
+            raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, the slot holds {m["slot"]} (packed labels)')
+        return b
     w, eol = field_width(m), '\r\n' if '\r\n' in m['text'] else '\r'
     a = int(m['id'][4:], 16)
     one = not re.search('\r', m['text'])
@@ -317,7 +348,7 @@ def parse(exe, debug=False):
             while end < len(exe) and exe[end] == 0 and not (end % 4 == 0 and r.get(end + BASE)):
                 end += 1
             out.append({'id': f'EXE-{o + BASE:08X}', 'text': s, 'slot': end - o, 'fixed': o + BASE in code})
-            if _kana(s):
+            if _kana(s) and '%' not in s:       # '%1d_ﾏｽ' is the drawn "N squares" label, not a reading
                 out[-1]['kana'] = True
     if not debug:
         for m, n in zip(out, inline_copies(exe, out)):
@@ -439,9 +470,10 @@ def _rebuild(exe, new, pack, spare):
             if gap is None:
                 raise ValueError(f'{mid}: no free space left for {need} bytes')
             o = placed[b] = gap[0]
-            exe[o:o + len(b)] = b
+            exe[o:o + need] = b.ljust(need, b'\0')  # spare runs still hold glyph bytes: write the NUL
             gap[0] += need
             gap[1] -= need
+        assert exe[o:o + len(b) + 1] == b + b'\0', f'{mid}: not NUL-terminated at {o + BASE:#x}'
         for p in ptrs.get(offset(mid) + BASE, []):
             exe[p:p + 4] = (o + BASE).to_bytes(4, 'little')
         a = o + BASE

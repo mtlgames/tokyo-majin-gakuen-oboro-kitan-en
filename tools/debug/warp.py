@@ -58,13 +58,17 @@ def sys_card(edits, out):
     return str(card)
 
 
+def keys_of(keys):
+    return ' '.join(WARP_KEYS if k == 'warp' else '' if k == '-' else k for k in keys.split()).split()
+
+
 def route(keys):
-    """hub.txt plus keys: a key name presses it (then 20 frames), wN waits N frames. A leading `boot` starts from
-    boot.txt (to the title only) instead."""
-    keys = ' '.join(WARP_KEYS if k == 'warp' else '' if k == '-' else k for k in keys.split()).split()
+    """boot.txt plus keys when they start with `boot` (a key name presses it, then 20 frames; wN waits N frames);
+    else hub.txt alone: warp.lua presses the keys (var KEYS) once the hub is up in RAM."""
+    keys = keys_of(keys)
     base = 'boot' if keys[:1] == ['boot'] else 'hub'
     lines = (ROOT / f'tools/routes/{base}.txt').read_text(encoding='utf-8').splitlines()
-    for k in keys[base == 'boot':]:
+    for k in keys[1:] if base == 'boot' else ():
         lines += [f'{k[1:]} -'] if re.fullmatch(r'w\d+', k) else [f'6 {k}', '20 -']
     return '\n'.join(lines) + '\n'
 
@@ -72,14 +76,18 @@ def route(keys):
 def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None):
     out = ROOT / 'work/qa/warp' / sc['scene']
     out.mkdir(parents=True, exist_ok=True)
-    (out / 'route.txt').write_text(route(sc['keys'] + (' ' + keys if keys else '')), encoding='utf-8')
+    all_keys = sc['keys'] + (' ' + keys if keys else '')
+    (out / 'route.txt').write_text(route(all_keys), encoding='utf-8')
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or CUE, '--out', str(out),
            '--route', str(out / 'route.txt'), '--script', 'tools/debug/warp.lua',
            '--frames', str(frames or sc['frames']), '--shot-every', str(every), '--sheet', '--timeout', '1800']
+    lua_keys = keys_of(all_keys)[:1] not in ([], ['boot'])
+    if lua_keys:
+        cmd += ['--var', f'KEYS="{" ".join(keys_of(all_keys))}"']
     for v in sc['vars'].split() if sc['vars'] != '-' else []:
         cmd += ['--var', v]
     if sc['mash'] != '-':
-        cmd += ['--mash', '60', '--mash-key', sc['mash']]
+        cmd += ['--var', f'WMASH="{sc["mash"]}"'] if lua_keys else ['--mash', '60', '--mash-key', sc['mash']]
     # Always a card: without --sav PCSX uses tools/pcsx/memcard1.mcd, which earlier runs may have saved to (system
     # data then skips the boot 警告 the route answers). The card the game writes is <out>/memcard1.mcd.
     card = sc.get('card') or '-'

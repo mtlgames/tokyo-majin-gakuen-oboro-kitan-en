@@ -47,6 +47,28 @@ L.on_frame(function(n)
     overridden = true
   end
 end)
+-- KEYS (warp.py, hub scenes): pressed once the hub is up, not at a fixed frame, so a build whose data loads at
+-- another speed still lands on the same room. 0x801084B8 goes 0 -> 1 when the school map loads (RAM diff of a cold
+-- boot, ~f11750 on the original); HUB_SETTLE frames later the cursor takes input.
+if KEYS then
+  local up, sent = nil, false
+  L.on_frame(function(n)
+    if not L.route_done() then return end
+    if sent then    -- WMASH: emu.py's --mash would start at route end, before the keys
+      if WMASH then L.press(WMASH, 6); L.press("-", 54) end
+      return
+    end
+    if mem[0x1084B8] ~= 1 then up = nil; return end
+    up = up or n
+    if n - up < (HUB_SETTLE or 90) then return end
+    L.log(string.format("f%d hub ready: keys", n))
+    for k in KEYS:gmatch("%S+") do
+      local w = k:match("^w(%d+)$")
+      if w then L.press("-", tonumber(w)) else L.press(k, 6); L.press("-", 20) end
+    end
+    sent = true
+  end)
+end
 -- log every part the scenario loader starts (proof of the scene for warp.py)
 local lastpart, lastmode, lastroom, lastmovie = -1, -1, -1, -1
 L.on_frame(function(n)

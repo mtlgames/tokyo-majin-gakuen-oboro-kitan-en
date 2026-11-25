@@ -2,7 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-11-25).
+- **Phase:** 8. QA in the emulator: next (phase 7 done 2026-11-25, its review fixed the same day).
+- **Phase 7 review fixes (2026-11-25, `.harness/reviews/...-phase7.md`):** C1 relocated EXE strings now NUL-padded
+  in spare glyph runs (+ assert, test with a dirty spare run). I1 D10 applied: build.py blanks EVENT *-kana and EXE
+  `kana` (techlist shows no ruby); warp.lua presses the scene keys once hub RAM 0x801084B8 = 1 (+90 f), mash
+  (`WMASH`) only after them: every warp re-run ok on the English build. I2 the 23 PACKED sets translated (`a|b|..`
+  per label cells: 16 from the sister, 7 split per Japanese word); seen: boot 警告 "Warning / Yes / No", techlist
+  "Element / Type / None", status 強弱点 = "Str"/"Wk" bar ends + "WkPt" (弱点 label = cells 1-2). Unseen (phase 8):
+  emotion rows 800143CC / 80013FCC (1-cell "Lov|Sy|Joy.."), 自動遅速ログ "Auto|Slo|Fst|Log" (not on the config
+  screen; message-window buttons?), 種類習得未習得, 決定取り消し, 下取購入, unit-list footers, name entry, Lucky
+  Bag + god. I3 build.py exits 1 on overflow (`--allow-overflow`); slow test `test_english_build_gates` (no
+  overflow + exediff ranges). I4 `event.LIMIT` goal 16 B (widest JP), wider = strip (EVENT-0881); goal box not seen
+  yet (the spiral battle shows none): see on a story battle. I5 `%1d_ﾏｽ` no longer kana: "%1d sq" (check on the
+  battle screen). I6 balanced wrap (518 stub last rows -> 0) + lint rule (`batches.STUB`). Minors M1-M4 not done.
+  Build sha1 4c42cfcfa77d21d0478f2dafea022709e809cfe3, exediff clean, overflow 0.
+  Seen while checking (phase 8): status header "Hiyuu Tatsuma" surname-first with a small mark before it, and
+  "1月 1日 A型" Japanese (birthday/blood printf); battle_prep "? mo| can be chosen." (something drawn over "re").
 - **Phase 7 done (2026-11-25):** `work/overflow.txt` empty (EVENT 162 + EXE 17 -> 0), `batches.py lint` 0 errors,
   `tools/exediff.py` (romdiff of the built EXE) clean, smoke ok. Last build sha1
   053ccaa7079a8fa5f97b7b40318a3a64e4d333fa. How: docs/re/text.md §Insertion "Phase 7 end" + "EVENT (phase 7)";
@@ -70,9 +85,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   3,026 pair codes used. Warps on a build need `--cue build/tmgok_en.cue` (default = the original disc).
 - **Next (phase 8):**
   1. Phase 8 (start here): warp tour + visual-QA verdicts (`qa_gate.py`), graphics text, stress saves, `textcover.py`.
-     Phase 7 leftovers to see on screen: D10 tech-kana blank NOT applied (blanking EVENT tech-kana, '' or ' ', made
-     the status/techlist/oldbldg warps fail by route timing, docs/skill-gotchas.md: make warp.py wait on hub-ready
-     RAM first, then blank them in build.py's table loop as the sister did); the 7-cell item field (exe.ITEMS) and
+     Phase 7 leftovers to see on screen: the unseen PACKED sets and goal box above; the 7-cell item field (exe.ITEMS) and
      run/table field guesses per screen; place strips (11 codes) on the battle-start panel; "Old School EX" label in
      the true Old School (not reached yet); 射界/耐性 stacked strips ("Ran/ge", "Res/ist") on the status screen;
      unit panel name order is surname first (sister too; D1 wants given first: needs the panel reader traced).

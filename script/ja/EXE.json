@@ -5550,8 +5550,7 @@
   "id": "EXE-80106C94",
   "text": "%1d_ﾏｽ",
   "slot": 8,
-  "fixed": true,
-  "kana": true
+  "fixed": true
  },
  {
   "id": "EXE-80106CB0",
@@ -5647,8 +5646,7 @@
   "id": "EXE-80106D50",
   "text": "%1d_ﾏｽ",
   "slot": 8,
-  "fixed": true,
-  "kana": true
+  "fixed": true
  },
  {
   "id": "EXE-80106D58",

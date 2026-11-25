@@ -138,7 +138,10 @@ def changes(tree) -> dict:
     en, new = _load_en('EXE'), {}
     for m in exe_str.parse(exe):
         a = int(m['id'][4:], 16)
-        if exe_str.keep_jp(m) or m.get('kana'):     # shortcut: kana readings stay until their screen is seen
+        if exe_str.keep_jp(m):
+            continue
+        if m.get('kana'):           # half-width readings over item / technique names: blanked (D10)
+            new[m['id']] = b''
             continue
         if exe_str.SPEAKERS[0] <= a < exe_str.SPEAKERS[1]:
             text = sp.get(m['text'])
@@ -199,6 +202,8 @@ def changes(tree) -> dict:
         msgs = mod.parse(ents)
         for m in (msgs if isinstance(msgs, list) else [m for v in msgs.values() for m in v]):
             text = en.get(m['id']) or (marker(m) if MARKER else None)
+            if m.get('field', '').endswith('kana'):
+                text = ''           # readings drawn over names and technique names: blanked (D10)
             if text is None:
                 continue
             try:
@@ -267,9 +272,12 @@ if __name__ == '__main__':
     ap.add_argument('--marker', action='store_true', help='untranslated messages show their id (debug only)')
     ap.add_argument('--qa', action='append', default=[], metavar='ID=TEXT',
                     help='override one message (\\n = row break); width stress builds')
+    ap.add_argument('--allow-overflow', action='store_true', help='exit 0 even when lines overflow (iteration)')
     a = ap.parse_args()
     MARKER = a.marker
     QA.update(s.split('=', 1) for s in a.qa)
     QA.update({k: v.replace('\\n', '\n') for k, v in QA.items()})
     check_rom.check()
     build(a.identity)
+    if not a.identity and not a.allow_overflow and (ROOT / 'work/overflow.txt').read_text('utf-8').strip():
+        sys.exit('build: FAILED, lines left Japanese by overflow (work/overflow.txt); --allow-overflow to iterate')

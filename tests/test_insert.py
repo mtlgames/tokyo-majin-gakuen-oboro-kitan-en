@@ -78,6 +78,16 @@ def test_printf_and_stacked_rows():
     assert exe.encode_en(m, 'Ran\nge').count(b'\r') == 1           # one strip per stacked row
 
 
+def test_wrap_balanced():
+    """Same row count as greedy, but no one-word last row."""
+    import glyphs
+    text = 'The rain kept falling on the old school building all night long, drag.'
+    greedy = glyphs._greedy(text.split(), lambda k: 17, 0)
+    rows = glyphs.wrap(text, 17)
+    assert len(greedy[-1]) < 6 and len(rows) == len(greedy) and len(rows[-1]) >= 6
+    assert all(glyphs.cells(r) <= 17 for r in rows) and ' '.join(rows) == text
+
+
 @pytest.mark.slow
 def test_code_pair_relocation():
     """A MOVE_CODE string too long for its slot moves and its lui/addiu pair is patched to the new address."""
@@ -87,9 +97,25 @@ def test_code_pair_relocation():
     a = 0x80106B14
     (hi, lo), = exe.code_pairs(orig)[a]
     s = b'\x88\x9f' * 6                     # 12 bytes: the slot holds 8; a spare run takes it
-    new = exe.rebuild(orig, {f'EXE-{a:08X}': s}, spare=[(0xF0000, 64)])
+    dirty = bytearray(orig)
+    dirty[0xF0000:0xF0040] = b'\xff' * 64   # spare runs hold leftover glyph bytes, not zeros
+    new = exe.rebuild(bytes(dirty), {f'EXE-{a:08X}': s}, spare=[(0xF0000, 64)])
     got = (struct.unpack_from('<H', new, hi)[0] << 16) + struct.unpack_from('<h', new, lo)[0]
     assert got != a and new[got - exe.BASE:got - exe.BASE + len(s) + 1] == s + b'\0'
+
+
+@pytest.mark.slow
+def test_english_build_gates():
+    """The real script: nothing left Japanese by overflow, and the EXE changes only inside exediff's ranges."""
+    import build
+    import exe
+    import exediff
+    import romdiff
+    out = build.changes(build.unpack() / 'tree')
+    assert (build.ROOT / 'work/overflow.txt').read_text('utf-8') == ''
+    orig = exe.load()
+    errs, _ = romdiff.check(orig, out[exe.PATH], [range(lo, hi + 1) for lo, hi in exediff.ranges(orig)], [])
+    assert errs == []
 
 
 @pytest.mark.slow

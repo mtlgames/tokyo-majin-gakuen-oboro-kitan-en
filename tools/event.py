@@ -57,8 +57,9 @@ def rebuild(ents, new, force=False):
 
 # bytes without NUL, strcpy sizes re-traced on this EXE (docs/re/text.md §EVENT field sizes): unit record 0x8004CBB0
 # +1 surname / +8 given (7 B each), nickname 6 slots; technique 0x8004CE48 23-byte fields; place 0x8004BFE4 into the
-# 24-byte buffer 0x8010B4C0 (an array starts at 0x8010B4D8; the sister's was 40 B)
-LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 23}
+# 24-byte buffer 0x8010B4C0 (an array starts at 0x8010B4D8; the sister's was 40 B). Battle goals are kept as a
+# pointer (no buffer): 16 B = the widest Japanese goal (8 cells, docs/re/windows.md), wider English a condensed strip
+LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 23, 'goal': 16}
 
 
 def _name(en):
@@ -77,9 +78,9 @@ def encode_en(m, en):
         if m['field'] == 'nickname':
             # name entry keeps stale slots after the NUL and packs them in (sister "Hi-chan 園"): pad every slot
             b += '　'.encode('cp932') * ((LIMIT['nickname'] - len(b)) // 2)
-        if m['field'] == 'place' and len(b) > LIMIT['place']:
+        if m['field'] in ('place', 'goal') and len(b) > LIMIT[m['field']]:
             # shortcut: condensed strip over the buffer's 11 codes; phase 8 checks the battle-start panel
-            b = glyphs.strip(en, LIMIT['place'] // 2).encode('cp932')
+            b = glyphs.strip(en, LIMIT[m['field']] // 2).encode('cp932')
         if len(b) > LIMIT.get(m['field'], len(b)):
             raise ValueError(f'{m["id"]}: {len(b)} bytes, the {m["field"]} field holds {LIMIT[m["field"]]}')
         return b

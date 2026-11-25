@@ -142,22 +142,40 @@ def cells(text: str) -> int:
     return sum(NAME_CELLS.get(tok, 2 if tok[0] == '%' else PR_CELLS) if tok else (len(lit) + 1) // 2 for tok, lit in _segments(text))
 
 
+def _greedy(words, width, start):
+    rows, row = [], ''
+    for word in words:
+        cand = f'{row} {word}' if row else word
+        if cells(cand) <= width(start + len(rows)):
+            row = cand
+            continue
+        if not row:
+            raise ValueError(f'word too wide for row: {word!r}')
+        rows.append(row)
+        row = word
+        if cells(word) > width(start + len(rows)):
+            raise ValueError(f'word too wide for row: {word!r}')
+    return rows + [row]
+
+
 def wrap(text: str, max_cells) -> list:
-    """max_cells: an int, or a function of the row index (rows that carry a tag are narrower)."""
+    """max_cells: an int, or a function of the row index (rows that carry a tag are narrower). Balanced: each
+    paragraph keeps the greedy row count, wrapped at the narrowest width that still gives it, so the last row isn't
+    a one-word stub."""
     width = max_cells if callable(max_cells) else lambda k: max_cells
     rows = []
     for para in normalize(text).split('\n'):
-        row = ''
-        for word in para.split():
-            cand = f'{row} {word}' if row else word
-            if cells(cand) <= width(len(rows)):
-                row = cand
-                continue
-            if not row:
-                raise ValueError(f'word too wide for row: {word!r}')
-            rows.append(row)
-            row = word
-            if cells(word) > width(len(rows)):
-                raise ValueError(f'word too wide for row: {word!r}')
-        rows.append(row)
+        words = para.split()
+        best = _greedy(words, width, len(rows))
+        cap = max(cells(r) for r in best)
+        while len(best) > 1 and cap > 1:
+            cap -= 1
+            try:
+                cand = _greedy(words, lambda k: min(width(k), cap), len(rows))
+            except ValueError:
+                break
+            if len(cand) != len(best):
+                break
+            best = cand
+        rows += best
     return rows
