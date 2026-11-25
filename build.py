@@ -86,6 +86,16 @@ EXE_PATCH = [
     (0x8006E3A4, 0x24040118, 0x00152403),   # addiu a0, zero, 0x118 -> sra a0, s5, 16
     (0x8006E3A8, 0x00152C03, 0x2405000E),   # sra a1, s5, 16      -> addiu a1, zero, 14
     (0x8006E3D4, 0x3C02000E, 0x3C02000C),   # lui v0, 14          -> lui v0, 12
+    # Fortune (占う) vertical name columns: names are drawn into VRAM slots 12 px wide, 20 per row at x 0x200, and
+    # blitted 12*cells-1 high. Rows were 72 px apart (6 cells), so a longer English name ran into the row below and
+    # its blit showed that slot's name ("Kyouichi Hou" + "Kureha"). Rows now 128 px apart: row 0 holds 9 cells,
+    # row 1 (8 names, <= 8 cells) ends at y 224, below the labels drawn at (0x200, 0xE8).
+    (0x800665B0, 0x000410C0, 0x000411C0),   # sll v0, a0, 3       -> sll v0, a0, 7      draw: VRAM y = 128*row
+    (0x800665B4, 0x00441021, 0x00000000),   # addu v0, v0, a0     -> nop
+    (0x800665B8, 0x000210C0, 0x00000000),   # sll v0, v0, 3       -> nop
+    (0x80066EB0, 0x000810C0, 0x000811C0),   # sll v0, t0, 3       -> sll v0, t0, 7      blit: sprite v
+    (0x80066EB4, 0x00481021, 0x00000000),   # addu v0, v0, t0     -> nop
+    (0x80066EB8, 0x000210C0, 0x00000000),   # sll v0, v0, 3       -> nop
 ]
 MARKER = False      # --marker: untranslated messages show their id (phase 5 marker build)
 FOX = 'The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.'.split()

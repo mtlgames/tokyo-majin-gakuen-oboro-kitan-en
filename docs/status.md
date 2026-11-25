@@ -7,21 +7,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
   what's left: docs/re/graphics.md §Redraw status). `warp.py --out DIR --no-states` (tour dirs); first English tour
   Tours done 2026-11-25: `work/qa/tour` 67/67 ok, `work/qa/tour_jp` 67/67. `work/qa/manifest.tsv` = 135 sheets,
   build 2f80203c9d5e519889ee154e593105e714bc768d; chunks `work/qa/chunks/chunk_b8ef400e0d35_00{0..4}.txt`.
-  Verdicts so far `work/qa/verdicts/r1_w1.tsv` (67 first sheets + 8) and `r2_w2.tsv` (2026-11-25, worker 2: the
-  rest of chunk 000 + config): `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = 30 without a verdict
-  (s30_1..s36_3, save_sys, shop, spiral, status, techlist sheet_2: old chunk 001), 2 issues (battle, fortune
-  below). Manifest re-inited for build d7e3cfccacd9d86e7a47175741887667146802da (tour dir only: never add tour_jp,
-  its ids clash). Next: those 30 (cheap way: `sheet.py "work/qa/tour/s3*/f01[3-9]*.png" --crop 0,170,320,60
-  --cols 2 --changed 0.01` = dialogue strips, zoomed enough to read; the tours are short), then fix the issues.
-  codex exec quota returns 2026-11-26 14:14; until then verdicts are a fresh read-only pass by the worker itself.
+  Verdicts: `work/qa/verdicts/r1_w1.tsv`, `r2_w2.tsv`, `r3_w3.tsv` + `r4_w3.tsv` (worker 3, 2026-11-25: the 30
+  left; story sheet_2 frames read as 1:1 strips, noise/black frames are identical in tour_jp). Manifest re-inited
+  for build 5b32c812b56a8fa23934a566aafb8c847ebf3457 (only fortune/status/techlist/battle_prep re-toured on it; the
+  change was fortune-only code). `qa_gate.py check` = 0 without a verdict, **4 issues**: battle (unit panel
+  surname first), s34_2 (blackboard art TIM 153 Japanese), status + techlist (header below). Next: fix those, then
+  the other phase 8 items (graphics "Left" list in docs/re/graphics.md §Redraw status, stress saves, textcover,
+  inkbox). codex exec quota returns 2026-11-26 14:14; until then verdicts are a fresh read-only pass by the worker.
+  Fixed (worker 3): fortune name columns. Names are drawn into 12-px VRAM slots 20 per row, blitted 12*cells-1
+  high; rows were 72 px apart, so a name over 6 cells showed the next row's name under it. Row stride now 128
+  (build.py EXE_PATCH 0x800665B0.., 0x80066EB0..): full names, 9 cells max. Status header still open: small-font
+  月 日 型 glyphs (SYSTEM.TIM, digits beside them; sister kept them) and surname-first name (sister D27 fixed it with
+  namepairs.asm stat_draw + build.status_names + EXE_PATCH at 0x8002DBA0..; not ported: this repo has no
+  namepairs.asm, names are static pair codes).
   Fixed this session: room backgrounds carried each menu label's *unselected* look as dark Japanese baked into
   the art (hub rooms bio/hall/kyudo/music/old/staff, also behind config): `bgtext.rooms()` + `"rooms"` in
   script/bgtext.json diffuse them away and draw the label sprite's English in the glyphs' dark at the same spot
   (`at` per label, found with `tools/debug/roomshadow.py`, `--preview OUT` renders them). Re-toured, zoomed clean.
   Fixed this round (exe.PACKED + EN text): battle_prep "Add 1 more if you like." (digit drawn opaque on cell 3),
   fortune "ackF" -> "Back" and ☆★ restored (a PACKED label equal to the Japanese keeps its bytes), sound legend
-  "AutoPlay / Play" (△ slices cells 0-3, ○ cells 2-3 of 自動演奏中). Open issues: fortune vertical name columns cut at ~6 cells with stale cells after ("Kyouichi Hou"
-  + "Kureha"; find the name source/field); battle unit panel surname first (D1). "# 1 Turn" stays (第 = 1 cell).
+  "AutoPlay / Play" (△ slices cells 0-3, ○ cells 2-3 of 自動演奏中). Open: battle unit panel surname first (D1).
+  "# 1 Turn" stays (第 = 1 cell).
 - **Phase 7 review fixes (2026-11-25, `.harness/reviews/...-phase7.md`):** C1 relocated EXE strings now NUL-padded
   in spare glyph runs (+ assert, test with a dirty spare run). I1 D10 applied: build.py blanks EVENT *-kana and EXE
   `kana` (techlist shows no ruby); warp.lua presses the scene keys once hub RAM 0x801084B8 = 1 (+90 f), mash
