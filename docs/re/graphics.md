@@ -18,7 +18,10 @@ maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22
   and 6 save portraits, 7 boot 御注意 notices (`box_sets.notice`), memory-card / controller / mouse warnings,
   victory/defeat verses, 7 battle-start cards, Press Start, title reading strip 1450, chapter labels 1375-1380,
   Kenpuuchou ad strip. Layout helper: `tools/debug/inkbands.py KEY --kind K` (letter bands per row).
-- Left: spiral-cave card 0x57d000 (blue: `banner` reads red ink only), hub room/menu labels, labelled maps,
+- Room backgrounds (`"rooms"`, `bgtext.rooms()`): each room menu label's unselected look is the Japanese baked
+  into the room art in dark glyphs (the white label sprite is drawn over it only when selected). Diffused away,
+  the sprite's English drawn there in the glyphs' dark; positions `at` from `tools/debug/roomshadow.py`.
+- Left: spiral-cave card 0x57d000 (blue: `banner` reads red ink only), labelled maps,
   crossover skit shots, kanji tile sets, grade seals, in-story art, STR videos.
 
 ## New picture text (sweep number, file)

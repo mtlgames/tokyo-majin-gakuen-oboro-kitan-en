@@ -8,6 +8,7 @@ sizes stay as they were. The build replaces each TIM's pixels wherever the same 
 
     python -X utf8 tools/bgtext.py [OUT_DIR [KEY..]]   -> before/after PNG sheets (default work/gfx/bgtext, all)
 """
+import functools
 import json
 import random
 import re
@@ -30,10 +31,15 @@ def _font(name, size):
     return ImageFont.truetype(str(FONTS / name), size)
 
 
+@functools.lru_cache(maxsize=None)
+def _read(path):
+    return (ROOT / 'work/disc/tree/DATA2' / path).read_bytes()
+
+
 def find(key):
     """'SYSTEM.ARC@0x1000' (path under DATA2) -> the TIM dict."""
     path, off = key.split('@')
-    t = tim.parse((ROOT / 'work/disc/tree/DATA2' / path).read_bytes(), int(off, 16))
+    t = tim.parse(_read(path), int(off, 16))
     assert t and t['bpp'] in (4, 8), key
     return t
 
@@ -695,12 +701,90 @@ def news(blocks, keys, ja):
     return items
 
 
+def rooms(spec):
+    """[(original TIM, new pixel bytes)] for the room backgrounds in spec['rooms']: each label's unselected look is
+    the Japanese baked into the art in dark glyphs; diffuse them away (as photo()) and draw, at the same spot, the
+    English letters of the label sprite (the redrawn one, so the white selected sprite covers them exactly), in
+    the glyphs' own dark colour, softened like the art."""
+    by_pix = {}
+    for item in spec['screens']:
+        if isinstance(item.get('boxes'), (str, list)) and 'tim' in item and item['tim'].startswith('SYSTEM.ARC@'):
+            by_pix.setdefault(find(item['tim'])['pix'], item)
+    out = []
+    for name, room in spec['rooms'].items():
+        if name == '_':
+            continue
+        parts = [find(k) for k in room['pair']]
+        xs = [0, parts[0]['w'] * 2]
+        W, H = xs[1] + parts[1]['w'] * 2, parts[0]['h']
+        img = Image.new('RGB', (W, H))
+        for t, x in zip(parts, xs):
+            cols, _ = palette(t)
+            im = Image.new('RGB', (t['w'] * 2, H))
+            im.putdata([cols[i] for i in t['pix']])
+            img.paste(im, (x, 0))
+        hole, draws = Image.new('L', (W, H)), []
+        for lab in room['labels']:
+            t = find(lab['tim'])
+            _, empty = background(t)
+            w, h = t['w'] * 2, t['h']
+            ja = Image.new('L', (w, h))
+            ja.putdata([0 if v in empty else 255 for v in t['pix']])
+            _, new = redraw(by_pix[t['pix']], spec)
+            cols, _ = palette(t)
+            letters = Image.new('L', (w, h))     # the English sprite's bright letters, not its dark outline
+            letters.putdata([255 if v not in empty and sum(cols[v]) > 384 else 0 for v in new])
+            x, y = lab['at']
+            # ink: the glyphs' own dark (darkest quarter of their eroded core); the hole grown 4 px for the
+            # blurred glyph edges, else diffusion spreads their halo back in
+            core = ja.filter(ImageFilter.MinFilter(3))
+            dark = sorted((img.getpixel((x + u, y + v)) for v in range(h) for u in range(w) if core.getpixel((u, v))),
+                          key=sum)[:max(1, int(core.histogram()[255] / 4))]
+            grown = ja.filter(ImageFilter.MaxFilter(9))
+            hole.paste(grown, (x, y), grown)
+            en = Image.new('L', (W, H))
+            en.paste(letters, (x, y), letters)
+            draws.append((en.filter(ImageFilter.GaussianBlur(0.6)),
+                          tuple(sum(c[i] for c in dark) // len(dark) for i in range(3))))
+        # start the holes from the art around them (blur of the kept pixels / blur of the keep mask): diffusion
+        # alone leaves the glyphs' dark in the middle of a hole this wide
+        keep = ImageChops.invert(hole.point(lambda a: 255 if a else 0))
+        num = ImageChops.multiply(img, Image.merge('RGB', [keep] * 3)).filter(ImageFilter.GaussianBlur(8)).load()
+        den, hp, ip = keep.filter(ImageFilter.GaussianBlur(8)).load(), hole.load(), img.load()
+        for v in range(H):
+            for u in range(W):
+                if hp[u, v] and den[u, v]:
+                    ip[u, v] = tuple(min(255, c * 255 // den[u, v]) for c in num[u, v])
+        for _ in range(300):
+            img.paste(img.filter(ImageFilter.BoxBlur(1)), mask=hole)
+        changed = hole
+        for soft, ink in draws:
+            img.paste(Image.new('RGB', (W, H), ink), mask=soft)
+            changed = ImageChops.lighter(changed, soft.point(lambda a: 255 if a else 0))
+        for t, x in zip(parts, xs):
+            w = t['w'] * 2
+            cols, raw = palette(t)
+            opaque = [i for i, c in enumerate(raw) if c]     # a photo: its most common colour is art too
+            px, cache = bytearray(t['pix']), {}
+            ch, rgb = changed.crop((x, 0, x + w, H)).tobytes(), img.crop((x, 0, x + w, H)).getdata()
+            for i, c in enumerate(rgb):
+                if ch[i]:
+                    if c not in cache:
+                        cache[c] = nearest(cols, c, opaque)
+                    px[i] = cache[c]
+            if px != t['pix']:      # a strip no label reaches stays as it is
+                out.append((t, bytes(px)))
+    return out
+
+
 def patches(spec=None):
     """{original pixel bytes: new pixel bytes} for every picture in the spec."""
     spec = spec or json.loads(SPEC.read_text('utf-8'))
     out = {}
     for item in spec['screens']:
         t, new = redraw(item, spec)
+        out[t['pix']] = new
+    for t, new in rooms(spec):
         out[t['pix']] = new
     return out
 

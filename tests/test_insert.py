@@ -146,3 +146,18 @@ def test_bgtext_own_screens():
     for item in own:
         t, new = bgtext.redraw(item, spec)
         assert len(new) == len(t['pix']) and new != t['pix'], item['tim']
+
+
+def test_bgtext_rooms():
+    """Room backgrounds: the baked dark Japanese labels go (every room's main part changes, sizes kept), and the
+    label sprites they copy the English from all resolve to a redrawn screen."""
+    import bgtext
+    spec = json.loads(bgtext.SPEC.read_text('utf-8'))
+    out = {t['off']: (t, new) for t, new in bgtext.rooms(spec)}
+    for name, room in spec['rooms'].items():
+        if name == '_':
+            continue
+        main = int(room['pair'][0].split('@')[1], 16)
+        assert main in out, name
+    for t, new in out.values():
+        assert len(new) == len(t['pix']) and new != t['pix']

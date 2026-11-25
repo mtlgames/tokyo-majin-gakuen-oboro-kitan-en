@@ -7,15 +7,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   what's left: docs/re/graphics.md §Redraw status). `warp.py --out DIR --no-states` (tour dirs); first English tour
   Tours done 2026-11-25: `work/qa/tour` 67/67 ok, `work/qa/tour_jp` 67/67. `work/qa/manifest.tsv` = 135 sheets,
   build 2f80203c9d5e519889ee154e593105e714bc768d; chunks `work/qa/chunks/chunk_b8ef400e0d35_00{0..4}.txt`.
-  Verdicts so far `work/qa/verdicts/r1_w1.tsv`: the 67 first sheets (`*/sheet`, cold boot, 64 pixel-identical)
-  ok + 8 sheet_2 from chunk 000. Next: the rest of chunk 000 (hub kenpuu_load load movie_* newspaper oldbldg
-  sheet_2) and chunks 001-004 (`qa_gate.py todo ... --out-dir work/qa/chunks` lists the 60 left), then fix the
-  issues below and add `fixed` lines in a newer verdicts file. codex exec quota returns 2026-11-26 14:14; until
-  then verdicts are a fresh read-only pass by the worker itself (context: ~1.3k tokens a sheet, ~40 per worker).
+  Verdicts so far `work/qa/verdicts/r1_w1.tsv` (67 first sheets + 8) and `r2_w2.tsv` (2026-11-25, worker 2: the
+  rest of chunk 000 + config): `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = 30 without a verdict
+  (s30_1..s36_3, save_sys, shop, spiral, status, techlist sheet_2: old chunk 001), 2 issues (battle, fortune
+  below). Manifest re-inited for build d7e3cfccacd9d86e7a47175741887667146802da (tour dir only: never add tour_jp,
+  its ids clash). Next: those 30 (cheap way: `sheet.py "work/qa/tour/s3*/f01[3-9]*.png" --crop 0,170,320,60
+  --cols 2 --changed 0.01` = dialogue strips, zoomed enough to read; the tours are short), then fix the issues.
+  codex exec quota returns 2026-11-26 14:14; until then verdicts are a fresh read-only pass by the worker itself.
+  Fixed this session: room backgrounds carried each menu label's *unselected* look as dark Japanese baked into
+  the art (hub rooms bio/hall/kyudo/music/old/staff, also behind config): `bgtext.rooms()` + `"rooms"` in
+  script/bgtext.json diffuse them away and draw the label sprite's English in the glyphs' dark at the same spot
+  (`at` per label, found with `tools/debug/roomshadow.py`, `--preview OUT` renders them). Re-toured, zoomed clean.
   Fixed this round (exe.PACKED + EN text): battle_prep "Add 1 more if you like." (digit drawn opaque on cell 3),
   fortune "ackF" -> "Back" and ☆★ restored (a PACKED label equal to the Japanese keeps its bytes), sound legend
-  "AutoPlay / Play" (△ slices cells 0-3, ○ cells 2-3 of 自動演奏中). Open issues: config corner dark vertical 戻る
-  behind the redrawn labels; fortune vertical name columns cut at ~6 cells with stale cells after ("Kyouichi Hou"
+  "AutoPlay / Play" (△ slices cells 0-3, ○ cells 2-3 of 自動演奏中). Open issues: fortune vertical name columns cut at ~6 cells with stale cells after ("Kyouichi Hou"
   + "Kureha"; find the name source/field); battle unit panel surname first (D1). "# 1 Turn" stays (第 = 1 cell).
 - **Phase 7 review fixes (2026-11-25, `.harness/reviews/...-phase7.md`):** C1 relocated EXE strings now NUL-padded
   in spare glyph runs (+ assert, test with a dirty spare run). I1 D10 applied: build.py blanks EVENT *-kana and EXE
