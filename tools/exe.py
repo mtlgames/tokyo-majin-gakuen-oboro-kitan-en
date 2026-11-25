@@ -72,7 +72,12 @@ PACKED = {'EXE-80011C68': (7, 4, 2),        # 敵味方切り替え 並び替え
           'EXE-80011A7C': (2, 4),           # 決定 取り消し
           'EXE-800143E0': (2, 1, 1, 2),     # 自動 遅 速 ログ (message speed)
           'EXE-80106C60': (1, 1, 1),        # 強 弱 点
-          'EXE-80013A20': (3, 2, 3)}        # 警　告 はい いいえ = the cold-boot no-card warning
+          'EXE-80013A20': (3, 2, 3),        # 警　告 はい いいえ = the cold-boot no-card warning
+          # fortune (占う) screen: plain 'Save  Back' drew "ackF" (phase 8 tour); stars are picked by cell
+          'EXE-80013E00': (5, 3, 2, 4),     # フラグ切替 セーブ 戻る 感情変更
+          'EXE-80013DE4': (9, 2, 1, 1),     # エピローグフラグ　 なし ☆ ★
+          # sound room: △ draws cells 0-3 (自動演奏), ○ cells 2-3 (演奏)
+          'EXE-80013D68': (2, 2, 1, 2, 2, 2, 7)}  # 自動 演奏 中 停止 戻る 再生 ランダム演奏中
 
 
 WORDS = re.compile(r'[ぁ-ヶ一-鿿Ａ-Ｚａ-ｚ｡-ﾟ]')
@@ -174,7 +179,9 @@ def encode_en(m, en):
         if len(labels) != len(cells):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
         try:        # a label too wide for pairs becomes a condensed strip on its cells
-            b = b''.join(glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
+            # a label copied from the Japanese (☆ ★ symbols the font already has) keeps its Japanese bytes
+            b = b''.join(t.encode('cp932') if t in m['text'] and len(t) == c else
+                         glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
                          glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c in zip(labels, cells))
         except ValueError as e:
             raise ValueError(f'{m["id"]}: {e}') from None

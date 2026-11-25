@@ -5,9 +5,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
 - **Phase 8 so far (2026-11-25):** picture text: `tools/bgtext.py` ported, 144 sister redraws + 52 own (list and
   what's left: docs/re/graphics.md §Redraw status). `warp.py --out DIR --no-states` (tour dirs); first English tour
-  `work/qa/tour` (66/67 ok; part_end ran out of frames, now 30000) ran on a build before the own redraws: re-run
-  it, then the JP tour into `work/qa/tour_jp` (`--cue` omitted, `--no-states`), `qa_gate.py init/todo`, verdicts.
-  codex exec quota returns 2026-11-26; until then verdicts are a fresh read-only pass by the worker itself.
+  Tours done 2026-11-25: `work/qa/tour` 67/67 ok, `work/qa/tour_jp` 67/67. `work/qa/manifest.tsv` = 135 sheets,
+  build 2f80203c9d5e519889ee154e593105e714bc768d; chunks `work/qa/chunks/chunk_b8ef400e0d35_00{0..4}.txt`.
+  Verdicts so far `work/qa/verdicts/r1_w1.tsv`: the 67 first sheets (`*/sheet`, cold boot, 64 pixel-identical)
+  ok + 8 sheet_2 from chunk 000. Next: the rest of chunk 000 (hub kenpuu_load load movie_* newspaper oldbldg
+  sheet_2) and chunks 001-004 (`qa_gate.py todo ... --out-dir work/qa/chunks` lists the 60 left), then fix the
+  issues below and add `fixed` lines in a newer verdicts file. codex exec quota returns 2026-11-26 14:14; until
+  then verdicts are a fresh read-only pass by the worker itself (context: ~1.3k tokens a sheet, ~40 per worker).
+  Fixed this round (exe.PACKED + EN text): battle_prep "Add 1 more if you like." (digit drawn opaque on cell 3),
+  fortune "ackF" -> "Back" and ☆★ restored (a PACKED label equal to the Japanese keeps its bytes), sound legend
+  "AutoPlay / Play" (△ slices cells 0-3, ○ cells 2-3 of 自動演奏中). Open issues: config corner dark vertical 戻る
+  behind the redrawn labels; fortune vertical name columns cut at ~6 cells with stale cells after ("Kyouichi Hou"
+  + "Kureha"; find the name source/field); battle unit panel surname first (D1). "# 1 Turn" stays (第 = 1 cell).
 - **Phase 7 review fixes (2026-11-25, `.harness/reviews/...-phase7.md`):** C1 relocated EXE strings now NUL-padded
   in spare glyph runs (+ assert, test with a dirty spare run). I1 D10 applied: build.py blanks EVENT *-kana and EXE
   `kana` (techlist shows no ruby); warp.lua presses the scene keys once hub RAM 0x801084B8 = 1 (+90 f), mash

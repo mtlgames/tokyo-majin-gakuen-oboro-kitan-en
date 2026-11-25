@@ -28,6 +28,9 @@ WARP_KEYS = 'down down circle w900 circle'
 def scenes():
     with open(ROOT / 'tools/debug/scenes.tsv', encoding='utf-8', newline='') as f:
         rows = list(csv.DictReader(f, delimiter='\t'))
+    for r in rows:      # a lost tab shifts every column after it (part_end once had frames "30000r1+circle")
+        card = r.get('card') or '-'
+        assert r['frames'].isdigit() and (card == '-' or '=' in card), f"scenes.tsv row {r['scene']}: columns shifted"
     return {r['scene']: r for r in rows}
 
 

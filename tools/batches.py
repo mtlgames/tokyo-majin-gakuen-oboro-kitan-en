@@ -304,7 +304,8 @@ def lint(m, en, sp, names):
     i, errs, warn = m['id'], [], []
     if not en.strip():
         return [f'{i}: empty'], []
-    bad = sorted({c for c in en if not (32 <= ord(c) < 127 or c == '\n')})
+    # symbols kept from the Japanese (☆ ★ labels in exe.PACKED keep their bytes) are not English to check
+    bad = sorted({c for c in en if not (32 <= ord(c) < 127 or c == '\n' or c in m['jp'] and not c.isalnum())})
     if bad or '\t' in en:
         return [f'{i}: non-ASCII {bad}'], []
     if '*' in en:

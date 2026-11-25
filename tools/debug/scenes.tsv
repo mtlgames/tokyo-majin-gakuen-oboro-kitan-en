@@ -46,7 +46,7 @@ s35_11	ACT=1 G40=0 PART=0x69 CHAPTER=0x22	warp	16000	r1	part 69	-
 s36_1	ACT=4 G3C=0	warp	16000	r1	part 6A	-	弓道場 問題 (quiz / crossover skits)
 s36_2	ACT=4 G3C=1	warp	16000	r1	part 6B	-
 s36_3	ACT=4 G3C=2	warp	16000	r1	part 6C	-
-part_end	ACT=1 G40=0 PART=0x49 CHAPTER=0x1A	warp	30000r1+circle	mode 15	-	end of 27_2: save board (mode 3/15/14) with the 第零話 龍之刻 chapter card
+part_end	ACT=1 G40=0 PART=0x49 CHAPTER=0x1A	warp	30000	r1+circle	mode 15	-	end of 27_2: save board (mode 3/15/14) with the 第零話 龍之刻 chapter card
 gallery	ACT=2	warp	15000	-	mode 8	-	講堂 観る
 gallery_char	ACT=6 MODE=9	warp	15000	-	mode 9	-	per-character CG grid (蓬莱寺 京一 ..)
 newspaper	ACT=6 MODE=10	warp	15000	-	mode 10	-	真神新聞 page
