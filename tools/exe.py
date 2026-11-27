@@ -159,7 +159,8 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
           (0x8001158C, 0x8001158D): 6, (0x80015154, 0x80015155): 6}
 # labels the game draws left-aligned in a box the Japanese fills {addr: cells}: English centred in it (phase 8 r6
 # verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
-CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4}
+CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
+          0x80107CCC: 2, 0x80107D50: 2}     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
 
 
 def field_width(m):

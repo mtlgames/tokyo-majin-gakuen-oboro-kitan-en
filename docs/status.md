@@ -3,7 +3,21 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 7, 2026-11-27):** build **d17e8d74978b29a1d4f4b353f912f2db19068b0b** (smoke ok,
+- **Phase 8 latest (worker 8, 2026-11-27):** build **d1df77cddbed82dd72180118fd18241b28e417ad** (smoke ok,
+  check.py ok). The 13 r6 issues fixed: choices centred by a code patch (`build.CHOICE_HALF` at 0x8007D2E4: +4 px
+  when the row's last code is a half-blank pair, all of which now sit under lead byte 0x9B, `glyphs.HALF_LEAD`;
+  docs/re/windows.md Choices), Yes/No (packed set 0x80013A20: labels whose Japanese fills their cells are centred),
+  Equip tab + shop Buy (`exe.CENTRE`), spiral card title/goal (`system.encode_en` centres indented TRIAL panel
+  rows), shop plate 6-cell strip (`exe.FIELDS`), dojo sign copy in S27_2 (build swaps pictures in every ARC), three
+  stub wraps reworded (S27_2-0082/0113/0148, S34_1-0008). EN tour r10 67/67 ok (`work/qa/tour_r10.log`), manifest
+  re-inited `--build`, verdicts `work/qa/verdicts/r7_c0.tsv` (codex) + `r7_recheck.tsv`: `qa_gate.py check` =
+  135/135 current, **2 not ok: status + techlist stacked 1-cell labels "Ran/ge" (射界) and "Res/ist" (耐性) split
+  mid-word.** Next worker: fix those (rows hold 12 px each, a condensed strip fits ~3 letters: e.g. one word per
+  row, or widen the label if nothing is drawn right of 耐性: check a unit with resistances; the sister left both
+  Japanese), re-tour status/techlist, re-verdict. Then the rest below: inkbox on the other centred menus (packed
+  sets now centre when the Japanese fills its cells: battle_prep, unit list, sound, fortune buttons: zoom them),
+  stress saves, textcover, kanji tile sets 1381-1384, STR videos (non-blocking default).
+- **Phase 8 (worker 7, 2026-11-27):** build **d17e8d74978b29a1d4f4b353f912f2db19068b0b** (smoke ok,
   check.py ok). In-story art English (docs/re/graphics.md §Redraw status): school plate 17 + 1311, dojo sign 36/38,
   flyer 92 headline (`photo` now takes `angle`), grade seals 1454 FAIL/PASS/HONORS (blind: use not traced; new
   `TEXT['print']` kind). Map 29 labels and the 80x56 thumbnails kept as illegible print. EN tour r9 on this build
