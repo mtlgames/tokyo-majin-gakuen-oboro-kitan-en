@@ -6,7 +6,8 @@ script refuses to run while any line is unticked.
 - [ ] Speaker tags: an odd-length name leaves a half-cell gap before the closing bracket ("[Boy D ]", "[Fuyou ]",
   "[Akizuki ]"; scenario.encode_en pads the last pair). The sister build does the same. Fix needs the tag drawing
   traced (engine draws 【 】 from '[ ' / ' ]'); else waive.  _(phase 8 visual QA)_ Same in name variables:
-  S34_1-0008 "...By the way, Hiyuu ." ({pr00} = the 5-letter surname padded to 3 cells).
+  S34_1-0008 "...By the way, Hiyuu ." ({pr00} = the 5-letter surname padded to 3 cells). Typed names too: a
+  5-letter given name shows "AAAAA -kun", "AAAAA ...?" (stress run `work/qa/stress2`, S27_1-0189/0190).
 - [ ] S27_2-0141 - "And, if it can be so, live an ordinary life." stiff -> "And if you can, live an ordinary life."
 - [ ] S27_2-0138 / S27_3-0187 - "live strong" odd; change both together or keep
 - [ ] S27_2-0188 - 魔人 has emphasis dots: "He is, in a word, a MAJIN." (CAPS convention)

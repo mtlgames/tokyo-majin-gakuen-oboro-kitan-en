@@ -21,7 +21,7 @@ L.on_frame(function(n)
   local key = string.format('%X:%02X%02X%02X%02X', b, mem[b], mem[b + 1], mem[b + 2], mem[b + 3])
   if done[key] then return end
   done[key] = true
-  local ends, p, lim, unders = {}, b, b + 0x60000, 0
+  local ends, us, p, lim = {}, {}, b, b + 0x60000
   while p < lim and mem[p] ~= 0 do
     local bol = p == b or mem[p - 1] == 0x0A
     if bol and mem[p] == 0x3E and mem[p + 1] == 0x0D and mem[p + 2] == 0x0A then
@@ -29,12 +29,17 @@ L.on_frame(function(n)
     elseif bol and mem[p] == 0x69 and mem[p + 1] == 0x6E then   -- 'inNNN' jumps (in999 restarts the part)
       mem[p] = 0x2F
     elseif mem[p] == 0x5F and mem[p + 1] == 0x0D and mem[p + 2] == 0x0A and p > b then
-      -- a line ending '_' also ends the block (flow labels = '>' + '_' ends): 'wc_' -> 'wcc', text'_' -> text'w'
-      mem[p] = mem[p - 1] == 0x63 and 0x63 or 0x77
-      unders = unders + 1
+      us[#us + 1] = p   -- a line ending '_' also ends the block (flow labels = '>' + '_' ends)
     end
     p = p + 1
   end
-  for i = 1, #ends - 1 do mem[ends[i]] = 0x2F end   -- '/' = comment line (CR alone is not: its handler skips 2)
-  L.log(string.format('TEXTWALK %d base %X len %X ends %d unders %d', n, b, p - b, #ends, unders))
+  -- keep only the text's last block end: the last '>' unless '_'-ended blocks follow it (S27_2's emotion-input
+  -- responses sit past its last '>', which stopped the walk at 0x2685)
+  local keep_u = #us > 0 and (#ends == 0 or us[#us] > ends[#ends])
+  for i = 1, #ends - (keep_u and 0 or 1) do mem[ends[i]] = 0x2F end   -- '/' = comment line (CR alone is not)
+  for i = 1, #us - (keep_u and 1 or 0) do   -- 'wc_' -> 'wcc', text'_' -> text'w'
+    mem[us[i]] = mem[us[i] - 1] == 0x63 and 0x63 or 0x77
+  end
+  L.log(string.format('TEXTWALK %d base %X len %X ends %d unders %d keep %s', n, b, p - b, #ends, #us,
+    keep_u and '_' or '>'))
 end)

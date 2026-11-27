@@ -73,3 +73,8 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   flags (affection epilogues in S34_2 etc.). Story then makes no sense and flow-driven choices are skipped.
 - S34_2 part 5E runs a few blocks then MAJINKOU.STR (the epilogue montage, name captions + subtitles baked into the
   video: status "Waiting on the user" STR item), then 5F "The End", then the title flow re-enters part 5D (S34_1).
+- Game over: `tools/routes/gameover.txt` from `work/states/battle.sstate` made on the build under test (End Turn;
+  the enemy phase kills Kyouichi). The poem TIM loads at death, but EXE strings (Retry prompt) live in the state's
+  RAM. The poem sits right of the shrunken battle view (x 8-188, y 15-145); the JP-width Retry box reaches x ~226.
+- Walk runs (`coverrun --walk`) need ~5x the frames of a mash run (`--per 500`+ for S35/S36), else they stop
+  mid-text. A text whose last blocks end in `_` past its last `>` (S27_2) keeps that last `_` as the end instead.

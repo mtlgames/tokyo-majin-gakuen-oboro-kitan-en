@@ -1,0 +1,28 @@
+# Game over (黄泉国行之詠 poem + Retry? box) from the warped battle: run with
+#   emu.py build/tmgok_en.cue --state-in work/states/battle.sstate --route tools/routes/gameover.txt --frames 9400
+# (battle_jp.sstate + the original .cue for the Japanese). Re-make battle.sstate on the build under test first
+# (`warp.py battle --state-out`): the state's RAM holds the old build's EXE strings (the Retry prompt). Battle presses need ~20-frame holds. Kyouichi opens the
+# command menu, ends the turn from the system menu (End Turn, Yes) and the enemy phase kills him (~f8000 settled).
+60 -
+20 cross        # technique window
+60 -
+20 cross        # command menu
+60 -
+20 up
+60 -
+20 circle
+600 -
+20 cross
+40 -
+10 up
+60 -
+20 circle       # system menu (Unit List / End Turn / ...)
+100 -
+10 down
+40 -
+20 circle       # End Turn -> "End your turn?"
+2400 -
+20 circle       # Yes: enemy phase
+3000 -
+1500 -
+600 -

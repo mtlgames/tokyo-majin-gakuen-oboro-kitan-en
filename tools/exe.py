@@ -168,7 +168,9 @@ CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
           # battle system menu (table 0x800F991C): each label blitted at its Japanese width, centred by it
           # ("Retry ||]", "Give Up ||||", "Objectiv", "Gath": worker 13)
           0x80011CEC: 6, 0x80011CE0: 5, 0x80106CEC: 2, 0x80011CD4: 5, 0x80011CC8: 4, 0x80011CBC: 4,
-          0x80011CB0: 5}
+          0x80011CB0: 5,
+          # game-over 警告 box 再挑戦しますか？: sized by the string's cells, its frame covered the last letter
+          0x80011E54: 8}
 # centred on whole letters: odd 3-px shifts take new pair codes, and the spare pool runs must still hold
 # tools/namepairs.asm (build.NAMEPAIRS)
 SNAP = {0x80106CF4, 0x80106D04, 0x80106D0C, 0x80106D14, 0x80106D1C,

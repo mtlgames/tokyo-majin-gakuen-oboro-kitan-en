@@ -3,7 +3,34 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 13, 2026-11-28):** build **c4fb9a5522fc837f3fa99555200b035450c8a540** (check.py ok).
+- **Phase 8 latest (worker 14, 2026-11-28):** build **e5a57c5a1a2b26cac5332b5cc432a29e3ec44463** (check.py ok,
+  smoke ok). **Textcover done: `textcover.py work/qa/cover work/qa/cover/strings_scn.tsv` = 11882/11882, 0 waived,
+  exit 0** (scenario messages only; tables have no read log: per-group shots). Walk runs need ~5x frames
+  (`coverrun.py --walk --per 520` for S35/S36: w5, w6). `textwalk.lua` fixed: it kept the text's last `>` even when
+  `_`-ended blocks follow it (S27_2's Narutaki emotion-input responses), now it keeps the true last block end (w7).
+  Recompute: `scriptcover.py work/qa/cover --tree build/files`, then textcover (scenario text unchanged since
+  c4fb9a5, so the runs stay valid until a scenario edit).
+  **Game over reached and fixed** (was a debug-tool gap): `tools/routes/gameover.txt` from
+  `work/states/battle.sstate` (re-made on this build: EXE strings live in the state's RAM, so a state from an old
+  build shows old prompts; End Turn, the enemies kill Kyouichi). The English poem (bgtext SYSTEM.ARC@0x85800) ran
+  under the shrunken battle view and the Retry box: title/reading now in x 192-318, verse beside the box in x
+  230-318 and below it from 192 (seen clean, `work/qa/gameover_en/final.png`). The Retry box is sized by its
+  string's cells, and its frame covered the "?" of "Try again?": `exe.CENTRE` 0x80011E54 = 8 cells (JP width).
+  Victory poem (@0x7c000, same layout, not seen yet: no victory reached) moved to x 192/204-318 the same way:
+  check it when a battle is won.
+  **Battle notes:** in the technique window left/right cycle techniques (Sword Palm: Hakkei has a wider red range);
+  enemies sit up-right, out of every range seen; firing at an empty tile does nothing. System menu: after Wait,
+  cross then up then circle (Unit List / End Turn / Rally / Config / Retry / Goals / Give Up). Enemy cut-ins show
+  only the technique name bar ("Body Slam"), no SHOUT. Still no shot for shout, combo, credits.
+  **Stress saves:** names done (`tools/debug/stressnames.lua`: typed names + hero record AAAAA/AAAAAA; sheets
+  `work/qa/stress`, battle_prep blank line before "must take part." is the Japanese too); 5-letter given name gap
+  "AAAAA -kun" in polish.md. Items/money not done: bags at GS+0xEAC are per unit (reader 0x80095250: unit*40 +
+  slot*2, +1 = count), not the shop sell list; money's live address unknown (save board reads slot record +4,
+  0x80029B2C). `tools/debug/ramat.lua` dumps RAM at set frames for a search.
+  **Left in phase 8:** stress items/money (find the shared inventory + money: RAM search after selling or a battle
+  reward), shots for shout/combo/credits (`boxes.py` gate, needed by phase 9), victory poem look, kanji tile sets
+  1381-1384, STR videos (non-blocking default).
+- **Phase 8 (worker 13, 2026-11-28):** build **c4fb9a5522fc837f3fa99555200b035450c8a540** (check.py ok).
   **Caption shot** `docs/boxes/caption.png` (S29_1-0001 "Hama-rikyuu -- Mansion Interior": scriptpos POS 25 at
   f13908, drawn ~f14060; `warp.py s29_1 --every 20` catches it): `boxes.py` now misses only combo, shout, credits.
   **Fixed: battle menus' stale cells** (first real-battle look): command menu (技/道具/状態/待機/方陣技/移動, 3-cell
