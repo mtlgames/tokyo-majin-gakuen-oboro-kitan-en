@@ -67,7 +67,17 @@ runs (sister `exe.rebuild(spare=)`, pointer words repointed; code-referenced str
 - EVENT (phase 7): names over 6 B are condensed strips; a surname whose unit has no given name splits into both
   records (sister `event.encode_en`); places over 23 B are 11-code strips. Battle unit panel seen ("Houraiji
   Kyouichi" strips, surname first as in the sister).
-- Not yet ported (sister `namepairs.asm`): name-entry letter pairs, wide unit cards, packed label sets.
+- Not yet ported (sister `namepairs.asm`): wide unit cards, packed label sets.
+- **Name pairs - verified (emulator, 2026-11-28; `tools/namepairs.asm`, port of the sister's).** Entry object
+  `[[0x80108410]+0x256CC]` (same layout as the sister: cursor +0x578 0-6, surname +0x4F2 + 2c, given +0x4F9 +
+  2(c-3), six-cell +0x52A + 2c). Name screen insert 0x800809FC: char via 0x80082F24 / 0x800834F0 into sp+0x18 (grid
+  pages), hook 0x80080BB8; table pages (type +4 = 0) a3 = char, hook 0x80080DC4 (rebuilds a0 cursor, a1 = a2 = obj,
+  t0 = t1 = G+0x20000, a3). Six-cell screen 0x80081134: hooks 0x80081274 (grid) / 0x8008134C (table, char at
+  [v1]+a0). Glyph lookup 0x8001E948 composes lead >= 0xEB. Codes = the sister's, so its typed names draw here.
+  Table + code take the tails of the two largest spare pair-pool runs (`build.NAMEPAIRS`; the pool is 2892/3026 full,
+  no run holds all). Seen: "BC DE J / ␣ fk l" in RAM (`tools/debug/namecells.lua`), "ACDE-kun, huh." in dialogue
+  (`work/play/np2`). Surname cell 2 never takes a merge (sister rule: once the cursor reaches the given name, the
+  next letter starts it), so a surname holds 5 letters, a given name 6, a six-cell field 12.
 - **Name order (D1) - verified (disasm + emulator, 2026-11-25).** One caption routine 0x80040B5C (sister 0x80041664)
   builds every "surname　given" header: strcpy(sp+0x10, rec+1), strcat(gp+0x488 = 0x80106D58 "　"), strcat(rec+8),
   then draws it into VRAM. Callers: formation 0x8002DB80, status header 0x8002EA08, unit panel 0x8004D5A0 (battle,

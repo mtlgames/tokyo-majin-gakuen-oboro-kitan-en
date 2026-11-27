@@ -154,6 +154,26 @@ SYSTIM_GLYPHS = {
 }
 
 
+# bytes for tools/namepairs.asm (armips checks both): table 584 + glyph 24 + glyph code; insert code
+NAMEPAIRS = (780, 600)
+
+
+def name_pairs(exe: bytearray, region: int, code: int) -> bytes:
+    """Typed names pack two letters per cell (tools/namepairs.asm, docs/re/text.md §Name pairs): the letter-half
+    table at `region`, then armips patches the code into a copy of the EXE."""
+    import font, glyphs
+    letters = ' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+    o = region - font.EXE_BASE
+    exe[o:o + 11 * len(letters)] = bytes(sum(1 << 7 - x for x, c in enumerate(r) if c == '#')
+                                         for ch in letters for r in glyphs.LATIN[ch])
+    f = WORK / 'namepairs.exe'
+    f.write_bytes(exe)
+    subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/namepairs.asm', '-strequ', 'EXE', f.as_posix(),
+                    '-equ', 'REGION', hex(region), '-equ', 'SIZE', str(NAMEPAIRS[0]),
+                    '-equ', 'CODE', hex(code), '-equ', 'CSIZE', str(NAMEPAIRS[1])], check=True)
+    return f.read_bytes()
+
+
 def systim(path):
     import tim
     data = bytearray(path.read_bytes())
@@ -322,6 +342,14 @@ def changes(tree) -> dict:
     run = next(r for r in reversed(runs) if ((r[0] + r[1] - 4 * len(NAME_STUB)) & ~3) >= r[0])
     stub_at = (run[0] + run[1] - 4 * len(NAME_STUB)) & ~3
     run[1] = stub_at - run[0]
+    # tools/namepairs.asm (typed names, two letters per cell): table + code in the tail of a spare run
+    np_at = []
+    for size in NAMEPAIRS:
+        run = max(runs, key=lambda r: r[1])
+        at = (run[0] + run[1] - size) & ~3
+        assert at >= run[0], f'no spare glyph run holds {size} B of tools/namepairs.asm'
+        run[1] = at - run[0]
+        np_at.append(at + font.EXE_BASE)
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
     exe[stub_at:stub_at + 4 * len(NAME_STUB)] = b''.join(w.to_bytes(4, 'little') for w in NAME_STUB)
     stub_jal = (0x0C000000 | ((stub_at + font.EXE_BASE) & 0x0FFFFFFF) >> 2).to_bytes(4, 'little')
@@ -335,7 +363,7 @@ def changes(tree) -> dict:
     for pair, ch in glyphs.PAIRS.items():
         o = font.offset(int.from_bytes(ch.encode('cp932'), 'big'))
         exe[o:o + font.SIZE] = font.pack(glyphs.pair_rows(pair))
-    out[exe_str.PATH] = bytes(exe)
+    out[exe_str.PATH] = name_pairs(exe, *np_at)
     print(len(glyphs.PAIRS), 'letter pairs of', len(glyphs.POOL))
     return out
 
