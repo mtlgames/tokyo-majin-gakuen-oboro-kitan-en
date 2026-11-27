@@ -3,7 +3,17 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 10, 2026-11-28):** build **e1be50fe976ead5cd4227b6f8e15516e094c529d** (smoke ok,
+- **Phase 8 latest (worker 11, 2026-11-28):** build **91e68309c5ff55d0593af224a9a175bbfc91cea9** (smoke ok,
+  check.py ok). **Fixed: typed names two letters per cell** (`tools/namepairs.asm`, sister port with re-found hooks,
+  docs/re/text.md §Name pairs): surname 5 letters, given 6, six-cell fields 12. Seen in RAM
+  (`tools/debug/namecells.lua`) and in dialogue "ACDE-kun, huh." (`work/play/np2`). `work/states/name_entry.sstate`
+  re-made on this build (warp `--frames 30000 --state-out`: at the kanji page; R2 x3 = A-Z page, square = Del).
+  **Done tab stale cell still open, cause narrowed:** the tab label is EXE-800145A4 "  Done  " (not 0x80107CA0: a
+  padded copy of that changed nothing, reverted); in the reading entry the stale cells read "na" = the Hiragana tab's
+  strip, so the Done tab blits past its own 4-cell VRAM strip into a neighbour's. Next: find the tab-strip draw
+  (string table holding 0x800145A4's pointer) and its blit width, or shorten what the neighbour strip holds.
+  Rest of phase 8 unchanged below: stress saves, textcover, `docs/boxes.tsv`.
+- **Phase 8 (worker 10, 2026-11-28):** build **e1be50fe976ead5cd4227b6f8e15516e094c529d** (smoke ok,
   check.py ok). Name entry found and reached: script op `on` in S27_1 (lines 234/392; `or`/`oa`/`op`/`ob` = reading,
   nickname?, birthplace, birthday), new scene `name_entry` (warp + r1+circle mash; Start opens the tab bar, Done
   then needs `circle*20`, a confirm Yes/No follows). States `work/states/name_entry{,_jp}.sstate`, play sessions
@@ -13,9 +23,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   than the bottom button's, which shares string 0x80107CA0 (padding it cut the button to "Don"): point the tab's
   `lui/addiu` at 0x8008F384 to a padded copy in free space. Re-verify both once fixed (state name_entry, start, circle*20). Labels OK
   (Family/Given, Kanji/Hiragana/Katakana/A-Z 0-9/Done, Del/Back/OK/Done; polish.md still asks "Cancel" for 取消).
-  **Open, important: typed names hold only 3 full-width letters per field** (sister `namepairs.asm` two letters per
-  cell not ported; addresses must be re-found: name-entry draw 0x8008F054, setup 0x8008AD50, update 0x8008C858,
-  glyph lookup 0x8001E948). Same port makes Kenpuuchou-EN saves' 0xEB+ pair names draw (3-C 桜之杜 import).
+  (Typed names 3 letters per field: fixed by worker 11.)
   **Textcover infra:** `tools/debug/scriptpos.lua` (interpreter text pointer, docs/re/debug.md §Script interpreter) +
   `tools/debug/scriptcover.py LOGDIR` -> `cover/log.txt` TEXT keys + `work/qa/cover/strings_scn.tsv` (11,882 msgs) for
   `textcover.py`; `warp.py --probe X.lua --mash "a,b"`. First runs (`work/qa/cover`, 60k frames, mash r1+circle, old
