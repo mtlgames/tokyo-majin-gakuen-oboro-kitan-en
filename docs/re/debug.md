@@ -74,7 +74,16 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
 - S34_2 part 5E runs a few blocks then MAJINKOU.STR (the epilogue montage, name captions + subtitles baked into the
   video: status "Waiting on the user" STR item), then 5F "The End", then the title flow re-enters part 5D (S34_1).
 - Game over: `tools/routes/gameover.txt` from `work/states/battle.sstate` made on the build under test (End Turn;
-  the enemy phase kills Kyouichi). The poem TIM loads at death, but EXE strings (Retry prompt) live in the state's
+  Kyouichi survives at 42/100, the game over is the "Limit: 1 turn" goal). **Turn counter = GS+0x42E** (u8): pin it
+  with `poke.lua --var "POKE='GS+0x42e:1:1'" --var POKE_FROM=2400` and the battle goes on (turn 2 has the dogs
+  adjacent: `emu.py ... --route tools/routes/gameover.txt --frames 9400 --state-out work/states/battle_t2.sstate`).
+  Battle HP display word for Kyouichi: 0x80143B16 (this battle only). Every spiral-cave battle (`spiral` scene: Q1-Q10,
+  down + circle, circle at the 闘技之間 card) is a cast/goal preset: Q8 Kyouichi/Misato/Komaki/Daigo, Q9
+  Takamizawa/Fujisaki/Fuyou (the cast of COMBO-085 妖華三方陣), Q6 Misato/Komaki. Unit menu: circle on the active
+  unit; triangle = system menu (Unit List: square = select unit). Move: up/down/left/right walk one tile (AP), circle
+  confirms, then a facing. Technique window: left/right cycle cards (Takamizawa's 4th card "10" = Nitro, a 3-person
+  technique, not a 方陣技). The 方陣技 command never showed with the three adjacent (unknown trigger: formation shape?
+  learned flag?). The poem TIM loads at death, but EXE strings (Retry prompt) live in the state's
   RAM. The poem sits right of the shrunken battle view (x 8-188, y 15-145); the JP-width Retry box reaches x ~226.
 - Walk runs (`coverrun --walk`) need ~5x the frames of a mash run (`--per 500`+ for S35/S36), else they stop
   mid-text. A text whose last blocks end in `_` past its last `>` (S27_2) keeps that last `_` as the end instead.

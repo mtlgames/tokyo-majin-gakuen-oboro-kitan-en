@@ -3,7 +3,19 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 14, 2026-11-28):** build **e5a57c5a1a2b26cac5332b5cc432a29e3ec44463** (check.py ok,
+- **Phase 8 latest (worker 15, 2026-11-28):** build e5a57c5a (unchanged). **SHOUT shot done**: the sound room's Lines
+  row draws SHOUT records (battles show no shout text, voice only); `tools/routes/shout.txt` from a fresh
+  `sound.sstate` shows SHOUT-0064 (42 letters, the widest) inside the panel -> `docs/boxes/shout.png`. `boxes.py` now
+  misses only **combo, credits**. Game over is the battle's "Limit: 1 turn" goal (Kyouichi lives at 42 HP): turn
+  counter **GS+0x42E**, pinned with poke.lua the battle goes on (docs/re/debug.md). Re-made on this build:
+  `work/states/{sound,battle,spiral}.sstate` (the old spiral state drew the stale "Move|||" cells).
+  **COMBO not reached:** spiral Q9 (Takamizawa/Fujisaki/Fuyou = COMBO-085's cast) put adjacent, still no 方陣技 command
+  (`work/play/sp3`). Next try: RE the command-menu builder (strings 技/道具/状態/待機/方陣技/移動) for the 方陣技
+  condition, or a Kenpuuchou guide's formation shapes. **Credits** (SYSTEM 496, a cast/staff roll with profile
+  columns): reader not found; needs the true ending or the EXE reader of entry 496.
+  **Tour stale:** `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = 135/135 ok but STALE (tour ran on
+  1e6c11c9): re-run the tour (`warp.py all --cue build/tmgok_en.cue --out work/qa/tour`), `init --build`, verdicts.
+- **Phase 8 (worker 14, 2026-11-28):** build **e5a57c5a1a2b26cac5332b5cc432a29e3ec44463** (check.py ok,
   smoke ok). **Textcover done: `textcover.py work/qa/cover work/qa/cover/strings_scn.tsv` = 11882/11882, 0 waived,
   exit 0** (scenario messages only; tables have no read log: per-group shots). Walk runs need ~5x frames
   (`coverrun.py --walk --per 520` for S35/S36: w5, w6). `textwalk.lua` fixed: it kept the text's last `>` even when

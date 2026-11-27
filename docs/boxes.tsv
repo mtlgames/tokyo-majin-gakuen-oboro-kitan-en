@@ -7,7 +7,7 @@ choice	none	34	docs/boxes/choice.png	34-byte flow slot = 17 cells, centred (scen
 item	stored	36	docs/boxes/item.png	17 cells x 3 (item.ROW_CELLS); 36 = the JP rows' hanging 。 half under the frame
 techdesc	stored	34	docs/boxes/techdesc.png	16 cells x 2 (system.FIT); 34 = the one JP row's hanging 。
 combo	stored	42	docs/boxes/combo.png	21 cells x 3 (system.FIT), JP-bound: cut-in not seen yet
-shout	none	42	docs/boxes/shout.png	42-byte record = 21 cells, JP-bound: not seen yet
+shout	none	42	docs/boxes/shout.png	42-byte record = 21 cells; drawn in the sound room's Lines row (tools/routes/shout.txt: SHOUT-0064, 42 letters, ends inside the panel); battles show none
 credits	stored	40	docs/boxes/credits.png	20 cells (system.FIT), JP-bound: roll not reached yet
 trial_panel	stored	32	docs/boxes/trial.png	修行 rows 0-8, right panel, 16 cells (system.TRIAL_PANEL)
 trial_box	stored	40	docs/boxes/trial.png	修行 rows 9+, bottom box, 20 cells

@@ -1,0 +1,34 @@
+# SHOUT box (docs/boxes/shout.png): the sound room's Lines row draws SHOUT records (voice 3 Aoi Misato, line 9 =
+# SHOUT-0064, 42 letters, the widest). Battles show no shout text (voice only). Run with
+#   emu.py build/tmgok_en.cue --state-in work/states/sound.sstate --route tools/routes/shout.txt --frames 1200
+# (re-make sound.sstate on the build under test first: `warp.py sound --cue build/tmgok_en.cue --state-out`).
+# Voice row: right = next voice; Lines row: right = next line. Voices start Hero 0, Kyouichi 17, Aoi 56, Daigo 96.
+60 -
+8 down
+30 -
+8 down
+30 -
+8 up
+30 -
+8 right
+30 -
+8 right
+30 -
+8 down
+60 -
+8 right
+30 -
+8 right
+30 -
+8 right
+30 -
+8 right
+30 -
+8 right
+30 -
+8 right
+30 -
+8 right
+30 -
+8 right
+600 -
