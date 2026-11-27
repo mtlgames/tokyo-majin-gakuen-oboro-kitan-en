@@ -154,6 +154,7 @@ TEXT = {'red': lambda r, g, b: r >= 150 and g <= 70 and b <= 70, 'bright': lambd
         'light': lambda r, g, b: g >= 100 <= b, 'reddish': lambda r, g, b: r - max(g, b) >= 30,
         'white': lambda *c: min(c) >= 170, 'dark': lambda *c: max(c) <= 150, 'chalk': lambda *c: sum(c) >= 180,
         'redtext': lambda r, g, b: r >= 240 and abs(g - b) <= 8 and g < 250,    # red print on white paper + its AA
+        'print': lambda *c: max(c) <= 60,       # black strokes on grey stone / shaded paper (school plate, flyer)
         'skit': lambda *c: min(c) >= 240 or min(c) >= 105 and max(c) <= 135 and max(c) - min(c) <= 12}  # + grey shadow
 
 
@@ -384,6 +385,8 @@ def photo(item, spec):
         tb = b.get('text_box', b['box'])
         f, lh = layout(b['lines'], b.get('font', 'Anton-Regular.ttf'), b.get('size', 14), tb[2] - tb[0] + 1)
         mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
+        if 'angle' in b:    # print on a tilted sheet (flyer headline)
+            mask = mask.rotate(b['angle'], Image.BICUBIC, center=((tb[0] + tb[2]) / 2, (tb[1] + tb[3]) / 2))
         if b.get('blur', 0.6):
             mask = mask.filter(ImageFilter.GaussianBlur(b.get('blur', 0.6)))
         img.paste(Image.new('RGB', (w, h), tuple(b['ink'])), mask=mask)

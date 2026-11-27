@@ -3,7 +3,28 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 6, 2026-11-25):** build **398c3ed365dbb9aace1a301b5b4c34407bc6379f** (smoke ok,
+- **Phase 8 latest (worker 7, 2026-11-27):** build **d17e8d74978b29a1d4f4b353f912f2db19068b0b** (smoke ok,
+  check.py ok). In-story art English (docs/re/graphics.md §Redraw status): school plate 17 + 1311, dojo sign 36/38,
+  flyer 92 headline (`photo` now takes `angle`), grade seals 1454 FAIL/PASS/HONORS (blind: use not traced; new
+  `TEXT['print']` kind). Map 29 labels and the 80x56 thumbnails kept as illegible print. EN tour r9 on this build
+  67/67 ok (`work/qa/tour_r9.log`; the r8 run of 2026-11-27 had been cut off: 19 FAIL = never started).
+  Manifest re-inited `--build`: 65 of 135 sheets changed -> chunks `work/qa/chunks/chunk_8c4bf78d9a8d_00{0,1,2}.txt`,
+  verdicts by `codex exec` (works again) -> `work/qa/verdicts/r6_c{0,1,2}.tsv`: `qa_gate.py check` = 135/135 with a
+  current verdict, **13 not ok** (grep -v ok those files). **Next worker: fix these, re-tour, re-verdict:**
+  (a) choice / selection text left of centre where the JP is centred: s34_1 f015600/16200, s35_1 "Look at the
+  stele", s36_1/2/3 quiz answers, save_sys Yes/No, spiral card "Training"/"Defeat all enemies" (spiral/sheet_2
+  f013800), status + techlist "Equip" tab (2/18 px vs JP 2/0). Likely the game centres by the Japanese cell
+  count while English pair codes take fewer cells: find the centring code (pad, or patch the width it uses);
+  confirm with `inkbox.py` on the shots (this is also the phase 8 inkbox item).
+  (b) part_end/sheet_3 f020400-f025800: a dojo-sign picture still Japanese (another variant than TIMs 36/38:
+  find it in the sweep index near 36-38 or by `vramfind.py`, add a `photo` entry like 36).
+  (c) shop label "Kisaragi Ant" cut (shop/sheet_2 f014400): field width (exe.FIELDS) or a short form in glossary.
+  (d) one-word last lines ("convenient...", "Hiyuu.", "and friends....") in s27_2 f015000, part_end f015000 /
+  f019200, s34_1 f015000: rewrap / reword those lines (`tools/q.py` finds the ids).
+  Init with `work/qa/tour` only: adding `tour_jp` as a second dir adds its 135 sheets to the manifest.
+  Left in phase 8: kanji tile sets 1381-1384 (use unknown), STR videos (non-blocking default), inkbox on choice /
+  centred menus, stress saves, textcover (11k scenario lines: needs long auto-play runs with a text-read log).
+- **Phase 8 (worker 6, 2026-11-25):** build **398c3ed365dbb9aace1a301b5b4c34407bc6379f** (smoke ok,
   check.py ok, lint 0), commit 1ce6f1f. Picture text added (docs/re/graphics.md §Redraw status): hub school map
   labels (`rooms.map_day` + `grid`), spiral-cave card (`banner.ink_boxes`), 21 crossover skit shots (`"skits"`,
   `bgtext.skits()`, English from COMBO). Fixed: quiz menu "All <Cherry Blossom Gro" clipped -> "All <Blossom

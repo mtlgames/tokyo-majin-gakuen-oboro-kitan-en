@@ -31,8 +31,12 @@ maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22
 - Crossover skit shots (21 TIMs in EX2/S36_1-3, reached from the kyudo-room Quiz): `"skits"` block, expanded by
   `bgtext.skits()`: 【tag】 and Japanese rows wiped, English from COMBO-087..112 drawn at the game's rows. Marie /
   Alan shots keep their baked English dialogue (tag only).
+- In-story art (2026-11-27): school plate 17 + grey copy 1311 (`boxes`, inpaint kind `print` = max channel <= 60,
+  "ASUKA ACADEMY / HIGH SCHOOL"), dojo sign 36/38 (`photo`, "KENBUKAN"), flyer 92 headline (`photo` with the new
+  `angle`, diffusion over the tilted headline band: "8th Ouran Academy High / Culture Festival Notice"; body print
+  stays, illegible). Kept as illegible print (D5): map 29 (2-kanji blobs ~8 px, unreadable even at 7x zoom),
+  80x56 gallery thumbnails 981/1199/1200/1274/1283.
 - Left: kanji tile sets 1381-1384 and grade seals 1454 (use not found: not in the quiz's question/skit path),
-  in-story art (school plate 17/1274/1311, map 29, dojo sign 36/38, flyer 92/1283, card 981, papers 1199/1200),
   STR videos.
 
 ## New picture text (sweep number, file)
