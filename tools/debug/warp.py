@@ -76,7 +76,10 @@ def route(keys):
     return '\n'.join(lines) + '\n'
 
 
-def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None, root='work/qa/warp'):
+def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None, root='work/qa/warp',
+        probes=(), mash=None):
+    if mash:
+        sc = {**sc, 'mash': mash}
     out = ROOT / root / sc['scene']
     out.mkdir(parents=True, exist_ok=True)
     all_keys = sc['keys'] + (' ' + keys if keys else '')
@@ -84,6 +87,8 @@ def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=No
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or CUE, '--out', str(out),
            '--route', str(out / 'route.txt'), '--script', 'tools/debug/warp.lua',
            '--frames', str(frames or sc['frames']), '--shot-every', str(every), '--sheet', '--timeout', '1800']
+    for p in probes:
+        cmd += ['--script', p]
     lua_keys = keys_of(all_keys)[:1] not in ([], ['boot'])
     if lua_keys:
         cmd += ['--var', f'KEYS="{" ".join(keys_of(all_keys))}"']
@@ -119,6 +124,8 @@ if __name__ == '__main__':
     ap.add_argument('-j', type=int, default=4)
     ap.add_argument('--out', default='work/qa/warp', help='run dirs go to OUT/<scene> (a tour: work/qa/tour)')
     ap.add_argument('--no-states', action='store_true', help='`all` without regenerating work/states')
+    ap.add_argument('--probe', action='append', default=[], help='extra Lua probe (e.g. tools/debug/scriptpos.lua)')
+    ap.add_argument('--mash', help="replace the scenes' mash keys (e.g. r1+circle)")
     a = ap.parse_args()
     S = scenes()
     if a.list or not a.scene:
@@ -130,7 +137,8 @@ if __name__ == '__main__':
         sys_base(a.cue)
     with ThreadPoolExecutor(a.j) as ex:
         res = list(ex.map(lambda s: run(S[s], a.cue, a.frames, a.every,
-                                        a.state_out or (a.scene == 'all' and not a.no_states), a.sav, a.keys, a.out),
+                                        a.state_out or (a.scene == 'all' and not a.no_states), a.sav, a.keys, a.out,
+                                        a.probe, a.mash),
                           todo))
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

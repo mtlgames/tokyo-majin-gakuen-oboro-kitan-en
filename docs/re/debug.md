@@ -47,3 +47,17 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   block is first compiled when the dispatcher first runs, after the patch, so the dynarec sees the new code.
 - Dialogue advances with R1 (circle does not); `warp.py` mashes R1 after the route for scenario scenes.
 - Lua bit ops in PCSX-Redux are signed 32-bit: compare words after normalising to unsigned.
+- `--mash "a,b,c"` (warp.py) presses each key set in turn, one per 60 frames; `--probe X.lua` adds a Lua probe.
+
+## Script interpreter and text read log (2026-11-28)
+
+- The mode-0 interpreter **0x8006F560** walks the scenario script *text* itself (the ARC's text entry, CRLF lines):
+  G = [0x80108410], A = G + 0x10000; pointer = [G+0x21790] (entry base) + [[A+0x56B8] + 4*h[A+0x56DE] + 4] (label
+  block) + [A+0x56C0]. Opcode = byte - 9, jump table 0x80013FF8 (0x70 entries): line letters are commands.
+- `o` + letter (case 0x6F at 0x8006F6CC) opens an input screen: first frame 0x8008AD50(letter), then 0x8008C858 each
+  frame until done. In S27_1: `on` name, `or` reading (lines 234/392, after 名前は？ / あなたは？), `oa` (241/516),
+  `op` birthplace (958), `ob` birthday (961). Name entry draws via 0x8008F054 (削除/取消/決定/終了 labels).
+- `tools/debug/scriptpos.lua` logs `POS frame part offset bytes` whenever that pointer moves; `tools/debug/scriptcover.py
+  LOGDIR` maps offsets to message ids (by line) and writes `cover/log.txt` TEXT keys + `work/qa/cover/strings_scn.tsv`
+  for the skill's `textcover.py`. Waiting dialogue parks the pointer on its line, so each shown message is logged.
+- Name entry (scene `name_entry`): Start = Done; mashed circle types the grid char under the cursor.
