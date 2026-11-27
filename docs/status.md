@@ -13,6 +13,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Sound/fortune/battle_prep labels are left-aligned in the Japanese too (nothing to centre). Boot 警告 Yes/No not in
   the list (no tour frame located; same widget as save_sys). Add a row when a new centred box turns up.
   Left in phase 8: stress saves, textcover, kanji tile sets 1381-1384, STR videos (non-blocking default).
+  **Next worker, stress saves (plan):** (1) name entry screen never seen in English (EXE-80107C88.. "Del/Back/OK/
+  Done", polish.md asks "Cancel" for 取消): find what opens it (xref 0x80107C88 with `tools/debug/codematch.py` /
+  disasm.py; likely new game or 3-C 桜之杜 without a Kenpuuchou save), add a `name_entry` scene to scenes.tsv.
+  (2) hero name lives in the unit record (+1 surname, +8 given, 7 B each; docs/re/text.md §Name order) and in the
+  card save header (+6/+0xD): map where `_S`/`_D` keep it (diff saves before/after a name change), then make
+  `work/saves/stress_names.mcd` with the widest legal names and tour status, formation, battle panel, save board,
+  and {pm} dialogue (71 lines use {pm}). (3) money/quantities max for the shop (`EXE-800151A4` "Can hold more."
+  number position, item 7-cell field). Then textcover (warp tour runs with `textcover.lua` + `textcover.py`).
 - **Phase 8 (worker 8, 2026-11-27):** build **d1df77cddbed82dd72180118fd18241b28e417ad** (smoke ok,
   check.py ok). The 13 r6 issues fixed: choices centred by a code patch (`build.CHOICE_HALF` at 0x8007D2E4: +4 px
   when the row's last code is a half-blank pair, all of which now sit under lead byte 0x9B, `glyphs.HALF_LEAD`;
