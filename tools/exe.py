@@ -161,12 +161,23 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
 # verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
 CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
           0x80107CCC: 2, 0x80107D50: 2,     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
-          0x80014D00: 9, 0x800145A4: 4}
+          0x80014D00: 9, 0x800145A4: 4,
+          # battle command menu (技 道具 状態 待機 方陣技 移動): 3-cell strips, shorter English left the old cell
+          # showing ("Iteml", "Waitus", worker 13)
+          0x80106CF4: 3, 0x80106D04: 3, 0x80106D0C: 3, 0x80106D14: 3, 0x80106D1C: 3,
+          # battle system menu (table 0x800F991C): each label blitted at its Japanese width, centred by it
+          # ("Retry ||]", "Give Up ||||", "Objectiv", "Gath": worker 13)
+          0x80011CEC: 6, 0x80011CE0: 5, 0x80106CEC: 2, 0x80011CD4: 5, 0x80011CC8: 4, 0x80011CBC: 4,
+          0x80011CB0: 5}
+# centred on whole letters: odd 3-px shifts take new pair codes, and the spare pool runs must still hold
+# tools/namepairs.asm (build.NAMEPAIRS)
+SNAP = {0x80106CF4, 0x80106D04, 0x80106D0C, 0x80106D14, 0x80106D1C,
+        0x80011CEC, 0x80011CE0, 0x80106CEC, 0x80011CD4, 0x80011CC8, 0x80011CBC, 0x80011CB0}
 # name entry (0x8008F054): 0x8001E280 draws these into an off-screen VRAM strip that a sprite blits at the Japanese
 # width, so cells right of shorter English showed stale glyphs: pad them with blank cells (これでいいですか？, いいえ).
 # Not 終了 0x80107CA0: the bottom button blits it 2 cells wide ("Don" when padded). The tab bar's 終了 is 0x800145A4
 # ("  Done  " packed to 3 cells left the 4th cell showing the Hiragana tab's "na").
-STRIP = {0x80107CA8, 0x80107CB0, 0x80014D00, 0x800145A4}
+STRIP = {0x80107CA8, 0x80107CB0, 0x80014D00, 0x800145A4} | SNAP     # battle menus blit at the Japanese width too
 
 
 def field_width(m):
@@ -214,8 +225,10 @@ def encode_en(m, en):
         return b
     w, eol = field_width(m), '\r\n' if '\r\n' in m['text'] else '\r'
     a = int(m['id'][4:], 16)
-    if a in CENTRE and glyphs.cells(en) <= CENTRE[a]:
-        b = glyphs.centre(en, CENTRE[a])
+    if a in CENTRE:
+        # wider than the blit: a condensed strip on exactly those cells (battle system menu 集合 = 2 cells)
+        b = glyphs.centre(en, CENTRE[a], a in SNAP) if glyphs.cells(en) <= CENTRE[a] else \
+            glyphs.strip(en, CENTRE[a]).ljust(CENTRE[a], '　').encode('cp932')
         while a in STRIP and len(b) // 2 < CENTRE[a] and len(b) + 2 < m['slot']:
             b += '　'.encode('cp932')
         if len(b) >= m['slot']:

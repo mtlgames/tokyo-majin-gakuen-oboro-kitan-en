@@ -347,7 +347,8 @@ def changes(tree) -> dict:
     for size in NAMEPAIRS:
         run = max(runs, key=lambda r: r[1])
         at = (run[0] + run[1] - size) & ~3
-        assert at >= run[0], f'no spare glyph run holds {size} B of tools/namepairs.asm'
+        assert at >= run[0], (f'no spare glyph run holds {size} B of tools/namepairs.asm (runs '
+                              f'{sorted(r[1] for r in runs)[-6:]}, {len(glyphs.PAIRS)} pairs)')
         run[1] = at - run[0]
         np_at.append(at + font.EXE_BASE)
     exe = bytearray(exe_str.rebuild(exe, new, spare=runs))
