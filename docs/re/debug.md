@@ -85,5 +85,23 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   technique, not a 方陣技). The 方陣技 command never showed with the three adjacent (unknown trigger: formation shape?
   learned flag?). The poem TIM loads at death, but EXE strings (Retry prompt) live in the state's
   RAM. The poem sits right of the shrunken battle view (x 8-188, y 15-145); the JP-width Retry box reaches x ~226.
+- **Combo (方陣技), RE'd 2026-11-28:** the command menu (table 0x800F9938: Move/Skill/Combo/Item/Status/Wait) skips
+  Combo unless `gp+0x17FC` = 0x80047E88(active unit `gp+0x17F4`) is set. That walks the actor's 8 neighbour tiles for a
+  **centre unit whose character record byte 0 lacks 0x80 (an enemy: allies carry 0x90, enemies 0x40)** and +0x5A >= 2,
+  then per combo (table 0x800F9B68, 37 x 11 B: member count, generic count, 8 char ids, neighbour mask) 0x80047BD0
+  counts members (record byte 0 without 0x40, +0x5A >= 2, unit +0x270 & 0xBE = 0, char id +0x59 in the list) on the
+  centre's masked tiles; count = byte 0 -> the combo is offered. So a combo = members surrounding one enemy. Mask 0x5A
+  = the 4 "orthogonal" tiles: (x+1, y-1+o), (x-1, y-1+o), (x+1, y+o), (x-1, y+o), o = x & 1 (staggered grid; 0xFF adds
+  (x, y-1), (x, y+1), (x+-2, y)). Combo i speaks SYSTEM entry 82+i (COMBO-0(82+i)). Units: [0x80108318] stride 0x29C,
+  count [0x80108280], +4 char record, +0x258/+0x25A tile. `tools/debug/units.lua` dumps them and moves them
+  (UNITPOS); from `work/play/sp3/0017.sstate` (spiral Q9, Takamizawa's technique window) `UNITPOS='0:17:20;7:18:21'`
+  then cross, down, circle = Combo -> "Mystic Bloom Formation" (`work/states/combo_menu.sstate`), circle x3 = the
+  cut-in. Poking the char ids (0x801441ED=12, 0x80144389=13) gives combo 4 (Oribe sisters, COMBO-086).
+- **Credits roll, RE'd 2026-11-28:** the hub menu loop 0x80022978 (state `gp+0x168C`) counts idle frames in
+  `gp+0x16C4`; at 0x2A31 (~3 min, no pad-1 input) or a pad-2 press it fades to state 5 = 0x80025C0C, which loads
+  SYSTEM 496 (0x80069918) and rolls CREDITS-00 (red roles) with one profile chunk = 2 + rand() % 5 (rand 0x800B7068
+  at 0x80069A00). From a fresh `work/states/hub.sstate` the load comes at ~f10400 and text at ~f12400 (~1 min of black
+  first). `tools/debug/setreg.lua --var "SETREG='80069A00:v0:2'"` (emu.py `--debugger`) forces chunk 04. A hub state
+  made on an older build draws the roll garbled (the RAM font holds that build's pair glyphs): re-make states.
 - Walk runs (`coverrun --walk`) need ~5x the frames of a mash run (`--per 500`+ for S35/S36), else they stop
   mid-text. A text whose last blocks end in `_` past its last `>` (S27_2) keeps that last `_` as the end instead.

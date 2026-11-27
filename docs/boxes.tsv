@@ -6,9 +6,9 @@ caption	none	38	docs/boxes/caption.png	19 cells across the top (scenario.LIMIT)
 choice	none	34	docs/boxes/choice.png	34-byte flow slot = 17 cells, centred (scenario.CHOICE_MAX)
 item	stored	36	docs/boxes/item.png	17 cells x 3 (item.ROW_CELLS); 36 = the JP rows' hanging 。 half under the frame
 techdesc	stored	34	docs/boxes/techdesc.png	16 cells x 2 (system.FIT); 34 = the one JP row's hanging 。
-combo	stored	42	docs/boxes/combo.png	21 cells x 3 (system.FIT), JP-bound: cut-in not seen yet
+combo	stored	42	docs/boxes/combo.png	21 cells x 3 (system.FIT); battle cut-in, each row centred: COMBO-086-02 (42 letters) x 33-285 (combo surround set up by tools/debug/units.lua + char-id poke, docs/re/debug.md Combo); real cast: combo_085.png
 shout	none	42	docs/boxes/shout.png	42-byte record = 21 cells; drawn in the sound room's Lines row (tools/routes/shout.txt: SHOUT-0064, 42 letters, ends inside the panel); battles show none
-credits	stored	40	docs/boxes/credits.png	20 cells (system.FIT), JP-bound: roll not reached yet
+credits	stored	40	docs/boxes/credits.png	20 cells (system.FIT); roll = ~3 min idle on the hub (credits_06.png), rows centred: CREDITS-04 row 11 (40 letters) x 40-280, chunk forced by tools/debug/setreg.lua (docs/re/debug.md Credits)
 trial_panel	stored	32	docs/boxes/trial.png	修行 rows 0-8, right panel, 16 cells (system.TRIAL_PANEL)
 trial_box	stored	40	docs/boxes/trial.png	修行 rows 9+, bottom box, 20 cells
 event	px	-	docs/boxes/event.png	names / techs / places / goals: byte fields, condensed strips past pairs (event.encode_en owns the width)

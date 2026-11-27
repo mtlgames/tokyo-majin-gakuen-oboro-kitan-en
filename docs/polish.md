@@ -647,3 +647,4 @@ joke) were re-checked as Important under the updated reviewer brief; the open on
 - [ ] Takamizawa keeps "~".  _(review r028_r029)_
 - [ ] Daigo, Misato and Kyouichi voices are consistent.  _(review r028_r029)_
 - [ ] The branch variants S28_2-0041 to 0048 and 0059 to 0066 fit the context lines.  _(review r028_r029)_
+- [ ] EXE-80107D74 - 所持金 - shop "Money" label is a condensed strip; at 1x its M reads as H ("Honey"). Try a word that pairs cleanly in the field (e.g. "Cash") or widen the field.  _(worker 16 stress shot work/qa/shopmoney)_

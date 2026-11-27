@@ -77,7 +77,7 @@ def route(keys):
 
 
 def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=None, root='work/qa/warp',
-        probes=(), mash=None):
+        probes=(), mash=None, debugger=False):
     if mash:
         sc = {**sc, 'mash': mash}
     out = ROOT / root / sc['scene']
@@ -89,6 +89,8 @@ def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=No
            '--frames', str(frames or sc['frames']), '--shot-every', str(every), '--sheet', '--timeout', str(max(1800, int(frames or sc['frames']) // 20))]   # ~10k frames / 4 min at -j 3
     for p in probes:
         cmd += ['--script', p]
+    if debugger:            # exec/read/write hooks (arcreads.lua, hit.lua, setreg.lua) need the interpreter
+        cmd += ['--debugger']
     lua_keys = keys_of(all_keys)[:1] not in ([], ['boot'])
     if lua_keys:
         cmd += ['--var', f'KEYS="{" ".join(keys_of(all_keys))}"']
@@ -126,6 +128,7 @@ if __name__ == '__main__':
     ap.add_argument('--no-states', action='store_true', help='`all` without regenerating work/states')
     ap.add_argument('--probe', action='append', default=[], help='extra Lua probe (e.g. tools/debug/scriptpos.lua)')
     ap.add_argument('--mash', help="replace the scenes' mash keys (e.g. r1+circle)")
+    ap.add_argument('--debugger', action='store_true', help='interpreter, for exec hooks in --probe scripts')
     a = ap.parse_args()
     S = scenes()
     if a.list or not a.scene:
@@ -138,7 +141,7 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(a.j) as ex:
         res = list(ex.map(lambda s: run(S[s], a.cue, a.frames, a.every,
                                         a.state_out or (a.scene == 'all' and not a.no_states), a.sav, a.keys, a.out,
-                                        a.probe, a.mash),
+                                        a.probe, a.mash, a.debugger),
                           todo))
     for s, ok, tail in res:
         print(s, 'ok' if ok else 'FAIL', *tail)

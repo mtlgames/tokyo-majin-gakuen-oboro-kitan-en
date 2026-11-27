@@ -38,3 +38,5 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - references/emulator-qa.md: emu.py PCSX Lua: the first on_frame call after --state-in can still see the pre-load RAM (pointers 0): arm on_write watches only once the pointer chain reads non-zero.
 - scripts/sheet.py: --crop is in the sheet's half-size coordinates (a 512x480 PCSX shot crops as 256x240), and a crop past that edge dies with struct.error in write_png instead of a message.
 - scripts/play.py: after --back N, log.tsv keeps the undone rows (step numbers repeat) and --route prints them all, so the route replays undone presses; take the last row per step number (worker 14, tmgok).
+- references/emulator-qa.md: PCSX L.on_exec hooks fire only with emu.py --debugger (JIT off); without it they silently never run (worker 16, tmgok).
+- references/emulator-qa.md: a savestate made on an older build carries that build's RAM font: pair-glyph (letter pair) text drawn after loading it comes out as wrong pairs; re-make states after any build that reassigns pair codes before judging text (worker 16, tmgok credits).

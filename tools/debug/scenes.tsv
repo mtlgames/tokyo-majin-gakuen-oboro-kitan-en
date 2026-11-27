@@ -67,3 +67,4 @@ movie_majinkou	-	boot	14400	-	-	0xEB=1	title idle (~f12600) plays MAJINKOU.STR (
 movie_toma2	-	boot	14400	-	movie idx 1	0xEC=1	title idle plays TOMA2.STR (sys+0xEC)
 movie_toma1	-	boot	14400	-	movie idx 2	0xED=1	title idle plays TOMA1.STR (sys+0xED)
 name_entry	ACT=1 G40=0	warp	40000	r1+circle	part 48	-	S27_1 line 234 名前は？ -> script op 'on' (0x6F 'n': 0x8008AD50) name entry; circle types
+credits	-	-	25500	-	-	-	staff roll: hub left idle ~3 min (0x80022978 idle counter, docs/re/debug.md Credits); text from ~f24900

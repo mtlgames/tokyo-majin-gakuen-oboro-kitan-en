@@ -3,7 +3,30 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 15, 2026-11-28):** build e5a57c5a (unchanged). **SHOUT shot done**: the sound room's Lines
+- **Phase 8 latest (worker 16, 2026-11-28):** build e5a57c5a (unchanged; check.py ok). **`boxes.py` = 0 problems**
+  (`boxtext.py` then `boxes.py work/boxes_text.tsv docs/boxes.tsv`): combo + credits shots taken.
+  **COMBO RE'd** (docs/re/debug.md "Combo"): 方陣技 = members on the 4 orthogonal tiles of one *enemy*; command menu
+  then shows "Combo". `tools/debug/units.lua` (dump/move units) from `work/play/sp3/0017.sstate` -> Mystic Bloom
+  Formation cut-in (`docs/boxes/combo_085.png`), char-id poke -> COMBO-086-02 42 letters centred x 33-285
+  (`docs/boxes/combo.png`). State `work/states/combo_menu.sstate`. Speaker tag "[Takamiz.]" = glossary's flagged short
+  form (EVENT 6-byte record), not a bug.
+  **CREDITS reached**: ~3 min idle on the hub rolls them (0x80022978 idle counter); new scene `credits` in scenes.tsv
+  (25500 frames, text from ~f24900). Clean on a cold boot (`docs/boxes/credits_06.png`); `tools/debug/setreg.lua`
+  forces the profile chunk (CREDITS-04 row 11, 40 letters, x 40-280: `docs/boxes/credits.png`). **Stale-state trap:**
+  a state made on an older build draws credits garbled (RAM font = that build's pair glyphs): `hub.sstate` re-made.
+  **Money = GS+4** (u32): poke 99,999,999 -> shop "Money ¥ 99,999,999" fits (`work/qa/shopmoney`). Item table
+  0x800FA208 (484 x 20 B, name ptr +4; longest bag-able names ids 14, 7, 9, 60, 162...). Bag poke + money:
+  `work/states/stress_items.sstate` (shop, Buy mode). **Not done:** item-list sheets: square/hold did not switch the
+  shop to Sell (hint "◻ Sell Buy"; "Nothing to buy!" pops when stock is empty); try the unit's Item menu in battle or
+  status, or find the toggle button. GS+0xEAC bag poke showed Hiyuu's panel unchanged: check the unit order.
+  New helpers: `tools/debug/{units,setreg,hit,arcreads}.lua`, `immjal.py`, `callargs.py`; `warp.py --debugger`
+  (interpreter for exec hooks). Kanji tile sets 1381-1384 (stone 京 魔 獣 行 ... title kanji): not in any reachable
+  scene (tour, textcover, menus); treat as unused unless a tour sheet shows them (graphics.md).
+  **Left in phase 8:** item-list stress sheets; re-run the stale tour (`warp.py all --cue build/tmgok_en.cue --out
+  work/qa/tour`, now incl. `credits`), `qa_gate.py init --build build/tmgok_en.bin`, verdicts for changed sheets (own
+  fresh read-only pass or `codex exec`); victory poem look (win a battle: combo_menu state + Combo may kill); STR
+  videos (non-blocking default). Polish noted: shop "Money" label is a condensed strip whose M reads as H.
+- **Phase 8 (worker 15, 2026-11-28):** build e5a57c5a (unchanged). **SHOUT shot done**: the sound room's Lines
   row draws SHOUT records (battles show no shout text, voice only); `tools/routes/shout.txt` from a fresh
   `sound.sstate` shows SHOUT-0064 (42 letters, the widest) inside the panel -> `docs/boxes/shout.png`. `boxes.py` now
   misses only **combo, credits**. Game over is the battle's "Limit: 1 turn" goal (Kyouichi lives at 42 HP): turn
