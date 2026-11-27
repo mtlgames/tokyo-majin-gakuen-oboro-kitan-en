@@ -190,8 +190,10 @@ def encode_en(m, en):
         jp = [m['text'][sum(cells[:k]):sum(cells[:k + 1])] for k in range(len(cells))]
 
         def fit(t, c, j):
-            if len(glyphs.normalize(t)) < 2 * c and '　' not in j:     # the Japanese fills its cells: centre
-                b = glyphs.centre(t, c)                     # (save prompt Yes / No, phase 8 r6)
+            # the Japanese fills its cells: centre (save prompt Yes / No, phase 8 r6); a 【tag】 has its value
+            # drawn right after it, so it stays left ("ElementNone", r8)
+            if len(glyphs.normalize(t)) < 2 * c and '　' not in j and not j.startswith('【'):
+                b = glyphs.centre(t, c)
                 return b + glyphs.encode('  ') * (c - len(b) // 2)
             return glyphs.encode(t.ljust(2 * c))
         try:        # a label too wide for pairs becomes a condensed strip on its cells
@@ -238,6 +240,12 @@ def encode_en(m, en):
             try:
                 rowstrip = [glyphs.encode(r) if glyphs.cells(r) <= w else glyphs.strip(r, w).encode('cp932')
                             for r in en.split('\n')]
+            except ValueError as e:
+                raise ValueError(f'{m["id"]}: {e}') from None
+        elif rows[0] is None and not one and n == 2 and w == 1 and '\n' not in en:
+            # a one-word stacked label (射/界, 1 cell wide): the word turned up the two rows, unsplit
+            try:
+                rowstrip = [c.encode('cp932') for c in glyphs.rotated(en)]
             except ValueError as e:
                 raise ValueError(f'{m["id"]}: {e}') from None
         elif rows[0] is None:

@@ -3,7 +3,13 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 8, 2026-11-27):** build **d1df77cddbed82dd72180118fd18241b28e417ad** (smoke ok,
+- **Phase 8 latest (worker 9, 2026-11-27):** build **1e6c11c974961d1fbc26f664d8603a64eefd2575** (smoke ok,
+  check.py ok). `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = **135/135 ok, exit 0**. Fixed: 射界/耐性
+  stacked labels now whole words "Range"/"Resist" turned 90° up the 1-cell column (`glyphs.rotated`, exe.encode_en
+  stacked branch when the English has no \n); techlist/status detail "ElementNone" (worker 8's packed centring had
+  shifted 【属性】 right: 【tag】 labels now stay left). Verdicts `work/qa/verdicts/r8_c0.tsv`, `r8_c1.tsv` (codex).
+  Left in phase 8: inkbox on the other centred menus, stress saves, textcover, kanji tile sets 1381-1384, STR videos.
+- **Phase 8 (worker 8, 2026-11-27):** build **d1df77cddbed82dd72180118fd18241b28e417ad** (smoke ok,
   check.py ok). The 13 r6 issues fixed: choices centred by a code patch (`build.CHOICE_HALF` at 0x8007D2E4: +4 px
   when the row's last code is a half-blank pair, all of which now sit under lead byte 0x9B, `glyphs.HALF_LEAD`;
   docs/re/windows.md Choices), Yes/No (packed set 0x80013A20: labels whose Japanese fills their cells are centred),

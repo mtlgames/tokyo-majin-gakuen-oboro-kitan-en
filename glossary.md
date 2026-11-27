@@ -662,8 +662,8 @@ Speaker tags as the Japanese tag names them.
 - Phase 7 EXE short forms (flagged; fixed fields): 真旧校舎 floor-select label = "Old School EX" (49 px before the
   ◀; "True Old School" is 59 px), 旧校舎 label there = "Old School"; battle place 真旧校舎　最下層 = "True Old School:
   Bottom", 真旧校舎　Ｂ = "True Old School B" + floor (inline copies of 17 / 13 bytes); 地下%s階 = "Depth %s";
-  毘沙門天の神水 = "Bishamon Holy Water" (sister form; 7-cell item field); stacked status labels 射界 = "Ran/ge",
-  耐性 = "Res/ist" (one condensed strip per 1-cell row).
+  毘沙門天の神水 = "Bishamon Holy Water" (sister form; 7-cell item field); stacked status labels 射界 = "Range",
+  耐性 = "Resist" (whole word turned 90°, read bottom to top, down the 1-cell column: `glyphs.rotated`).
 
 - Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,

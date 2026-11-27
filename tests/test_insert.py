@@ -16,6 +16,17 @@ def test_letters_fit_half_cell():
         assert len(g) == 11 and all(r[5] == '.' for r in g), f'{c!r} inks column 5: runs into its pair neighbour'
 
 
+def test_rotated_label_meets_at_row_boundary():
+    import glyphs
+    inv = lambda c: {v: k for k, v in glyphs.PAIRS.items()}[c]
+    for word in ('Range', 'Resist'):
+        top, bottom = map(inv, glyphs.rotated(word))
+        assert '#' in top[-1] or '#' in bottom[0], f'{word}: the two rows leave a gap wider than 1 px'
+        assert all(len(r) == glyphs.CELL for r in top + bottom)
+    with pytest.raises(ValueError):
+        glyphs.rotated('Resistances')
+
+
 def test_pool_avoids_every_japanese_kanji():
     import font
     import glyphs

@@ -94,9 +94,9 @@ def pair_rows(pair) -> list:
     return [ra + rb for ra, rb in zip(a, b)]
 
 
-def _condensed(c: str, ink: int) -> list:
-    """Glyph c trimmed to its ink, inner columns OR-merged down to `ink` wide (capitals keep 4, m/w theirs, i/l
-    and punctuation 1)."""
+def _condensed(c: str, ink: int, caps: int = 4) -> list:
+    """Glyph c trimmed to its ink, inner columns OR-merged down to `ink` wide (capitals keep `caps`, m/w theirs,
+    i/l and punctuation 1)."""
     g = LATIN[c]
     cols = [x for x in range(6) if any(r[x] == '#' for r in g)]
     if not cols:
@@ -106,7 +106,7 @@ def _condensed(c: str, ink: int) -> list:
     w = x1 - x0 + 1
     if c in "il!|.,:;'":
         return ['#' if '#' in r else '.' for r in rows]
-    ink = 4 if c.isupper() else ink
+    ink = caps if c.isupper() else ink
     if w > ink and c not in 'mwMW':
         k = w - ink + 1                          # merge columns 1..k into one
         rows = [r[0] + ('#' if '#' in r[1:1 + k] else '.') + r[1 + k:] for r in rows]
@@ -129,6 +129,32 @@ def strip(text: str, max_cells: int, max_px: int = 0) -> str:
     n = -(-width // CELL)
     rows = [r.ljust(n * CELL, '.') for r in rows]
     return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(n))
+
+
+def rotated(text: str) -> list:
+    """text as a condensed strip turned 90° anticlockwise (read bottom to top) down two stacked 1-cell rows, for a
+    vertical label one cell wide (射/界). Each row shows 11 px under a blank line, so the word splits at a 1 px
+    gap between letters and that blank line stands in for it. Returns the two codes, top row first.
+    shortcut: two rows only (the only stacked labels seen); generalise if a 3-row label turns up."""
+    text = normalize(text)
+    for ink, caps in ((4, 4), (3, 4), (3, 3)):
+        glyphs = [_condensed(c, ink, caps) for c in text]
+        h = ['.'.join(g[y] for g in glyphs) for y in range(11)]
+        w = len(h[0])
+        # turned: the word's first column is the bottom row, its top row the left column
+        t = [''.join(h[x][w - 1 - y] for x in range(11)) for y in range(w)]
+        cuts = [y for y, r in enumerate(t) if '#' not in r and y <= 11 and w - y - 1 <= 11]
+        if cuts:
+            break
+    else:
+        raise ValueError(f'{text!r}: {w} px, too long for two turned rows')
+    g = min(cuts, key=lambda y: abs(y - (w - y - 1)))
+    top, bottom = t[:g], t[g + 1:]
+    ink = [x for r in t for x, p in enumerate(r) if p == '#']
+    x0, x1 = min(ink), max(ink)
+    pad = '.' * ((CELL - (x1 - x0 + 1)) // 2)                           # centred across the cell
+    return [pair_code(tuple((pad + r[x0:x1 + 1]).ljust(CELL, '.') for r in rows))
+            for rows in (['.' * 11] * (11 - len(top)) + top, bottom + ['.' * 11] * (11 - len(bottom)))]
 
 
 def normalize(text: str) -> str:
