@@ -1,0 +1,12 @@
+scene	frame	ink	rects	what
+s34_1	f015600	248,248,248	30,62,256,16 30,86,256,16 30,110,256,16 30,134,256,16	graduation choices (flow slots, CHOICE_HALF)
+s35_1	f015600	248,248,248	30,62,256,16	"Look at the stele" choice
+s36_1	f015000	248,248,248	30,62,256,16 30,86,256,16 30,110,256,16 30,134,256,16	quiz answers
+s36_2	f015000	248,248,248	30,62,256,16 30,86,256,16 30,110,256,16 30,134,256,16	quiz answers
+s36_3	f015000	248,248,248	30,62,256,16 30,86,256,16 30,110,256,16 30,134,256,16 30,158,256,16	quiz answers (5 rows)
+save_sys	f013200	248,248,248	123,116,26,11	save prompt Yes (packed 0x80013A20)
+save_sys	f015600	248,248,248	159,116,38,11	save prompt No
+spiral	f013800	0,0,0	106,19,192,11 106,118,192,11	TRIAL card title + goal row
+shop	f014400	248,248,248	255,15,24,12	shop menu Buy (exe.CENTRE)
+status	f016800	248,248,248	212,17,48,12	Equip tab (exe.CENTRE)
+techlist	f018600	248,248,248	212,17,48,12	Equip tab (exe.CENTRE)

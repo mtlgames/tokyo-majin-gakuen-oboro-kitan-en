@@ -8,7 +8,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   stacked labels now whole words "Range"/"Resist" turned 90° up the 1-cell column (`glyphs.rotated`, exe.encode_en
   stacked branch when the English has no \n); techlist/status detail "ElementNone" (worker 8's packed centring had
   shifted 【属性】 right: 【tag】 labels now stay left). Verdicts `work/qa/verdicts/r8_c0.tsv`, `r8_c1.tsv` (codex).
-  Left in phase 8: inkbox on the other centred menus, stress saves, textcover, kanji tile sets 1381-1384, STR videos.
+  Inkbox done: `tools/debug/inkcheck.py` measures every centred box in `tools/debug/inkboxes.tsv` (choices s34_1,
+  s35_1, s36_1-3; save Yes/No; spiral card title/goal; shop Buy; Equip tabs) on the EN tour, tol 3 px: 11/11 ok.
+  Sound/fortune/battle_prep labels are left-aligned in the Japanese too (nothing to centre). Boot 警告 Yes/No not in
+  the list (no tour frame located; same widget as save_sys). Add a row when a new centred box turns up.
+  Left in phase 8: stress saves, textcover, kanji tile sets 1381-1384, STR videos (non-blocking default).
 - **Phase 8 (worker 8, 2026-11-27):** build **d1df77cddbed82dd72180118fd18241b28e417ad** (smoke ok,
   check.py ok). The 13 r6 issues fixed: choices centred by a code patch (`build.CHOICE_HALF` at 0x8007D2E4: +4 px
   when the row's last code is a half-blank pair, all of which now sit under lead byte 0x9B, `glyphs.HALF_LEAD`;
