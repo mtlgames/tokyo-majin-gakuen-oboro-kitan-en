@@ -10,8 +10,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   counter **GS+0x42E**, pinned with poke.lua the battle goes on (docs/re/debug.md). Re-made on this build:
   `work/states/{sound,battle,spiral}.sstate` (the old spiral state drew the stale "Move|||" cells).
   **COMBO not reached:** spiral Q9 (Takamizawa/Fujisaki/Fuyou = COMBO-085's cast) put adjacent, still no 方陣技 command
-  (`work/play/sp3`). Next try: RE the command-menu builder (strings 技/道具/状態/待機/方陣技/移動) for the 方陣技
-  condition, or a Kenpuuchou guide's formation shapes. **Credits** (SYSTEM 496, a cast/staff roll with profile
+  (`work/play/sp3`). Next try: RE the command-menu builder for the 方陣技 condition (方陣技 strings EXE-80106C44 /
+  80106D0C, pointed to from menu tables 0x800F9860/986C and 0x800F9940; combo-name pointer table 0x800F9180-0x800F9248,
+  51 names, reader not found by immediate), or a Kenpuuchou guide's formation shapes. **Credits** (SYSTEM 496, a cast/staff roll with profile
   columns): reader not found; needs the true ending or the EXE reader of entry 496.
   **Tour stale:** `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = 135/135 ok but STALE (tour ran on
   1e6c11c9): re-run the tour (`warp.py all --cue build/tmgok_en.cue --out work/qa/tour`), `init --build`, verdicts.
