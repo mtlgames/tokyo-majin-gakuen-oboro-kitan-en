@@ -160,7 +160,12 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
 # labels the game draws left-aligned in a box the Japanese fills {addr: cells}: English centred in it (phase 8 r6
 # verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
 CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
-          0x80107CCC: 2, 0x80107D50: 2}     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
+          0x80107CCC: 2, 0x80107D50: 2,     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
+          0x80014D00: 9}
+# name entry (0x8008F054): 0x8001E280 draws these into an off-screen VRAM strip that a sprite blits at the Japanese
+# width, so cells right of shorter English showed stale glyphs: pad them with blank cells (これでいいですか？, いいえ).
+# Not 終了 0x80107CA0: the bottom button blits it 2 cells wide ("Don" when padded); its tab (0x8008F384) needs a copy.
+STRIP = {0x80107CA8, 0x80107CB0, 0x80014D00}
 
 
 def field_width(m):
@@ -210,6 +215,8 @@ def encode_en(m, en):
     a = int(m['id'][4:], 16)
     if a in CENTRE and glyphs.cells(en) <= CENTRE[a]:
         b = glyphs.centre(en, CENTRE[a])
+        while a in STRIP and len(b) // 2 < CENTRE[a] and len(b) + 2 < m['slot']:
+            b += '　'.encode('cp932')
         if len(b) >= m['slot']:
             raise ValueError(f'{m["id"]}: {len(b) + 1} bytes centred, the slot holds {m["slot"]}')
         return b

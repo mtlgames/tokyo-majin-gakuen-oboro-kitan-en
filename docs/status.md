@@ -3,7 +3,30 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 9, 2026-11-27):** build **1e6c11c974961d1fbc26f664d8603a64eefd2575** (smoke ok,
+- **Phase 8 latest (worker 10, 2026-11-28):** build **e1be50fe976ead5cd4227b6f8e15516e094c529d** (smoke ok,
+  check.py ok). Name entry found and reached: script op `on` in S27_1 (lines 234/392; `or`/`oa`/`op`/`ob` = reading,
+  nickname?, birthplace, birthday), new scene `name_entry` (warp + r1+circle mash; Start opens the tab bar, Done
+  then needs `circle*20`, a confirm Yes/No follows). States `work/states/name_entry{,_jp}.sstate`, play sessions
+  `work/play/ne1` (EN) / `nej` (JP). **Fixed:** "Is this OK?" and "No" showed stale glyph cells (0x8001E280 draws into an
+  off-screen VRAM strip blitted at the JP width): `exe.STRIP` pads them with blank cells (seen fixed, `work/play/ne2`
+  on build 3981a5d). **Open:** the Done *tab* (start bar) still shows a stale cell after "Done": its blit is wider
+  than the bottom button's, which shares string 0x80107CA0 (padding it cut the button to "Don"): point the tab's
+  `lui/addiu` at 0x8008F384 to a padded copy in free space. Re-verify both once fixed (state name_entry, start, circle*20). Labels OK
+  (Family/Given, Kanji/Hiragana/Katakana/A-Z 0-9/Done, Del/Back/OK/Done; polish.md still asks "Cancel" for 取消).
+  **Open, important: typed names hold only 3 full-width letters per field** (sister `namepairs.asm` two letters per
+  cell not ported; addresses must be re-found: name-entry draw 0x8008F054, setup 0x8008AD50, update 0x8008C858,
+  glyph lookup 0x8001E948). Same port makes Kenpuuchou-EN saves' 0xEB+ pair names draw (3-C 桜之杜 import).
+  **Textcover infra:** `tools/debug/scriptpos.lua` (interpreter text pointer, docs/re/debug.md §Script interpreter) +
+  `tools/debug/scriptcover.py LOGDIR` -> `cover/log.txt` TEXT keys + `work/qa/cover/strings_scn.tsv` (11,882 msgs) for
+  `textcover.py`; `warp.py --probe X.lua --mash "a,b"`. First runs (`work/qa/cover`, 60k frames, mash r1+circle, old
+  build 1e6c11c): S29_1 313/313, S27_3 197/221, S27_2 109/230, S27_4 116/259 (ran to its save board: the rest sit
+  behind non-default choices), S28_2 74/105, S28_1 325/1521 (too short). **Next:** per-choice forcing (write the
+  choice cursor before confirm, or mash "down,circle" variants) + longer frames, run all parts (`-j 3`, ~4 min per
+  10k frames each), then choices (CHOICE ids are in the flow entry, not the text: map them from the line before) and
+  waive what is unreachable in `docs/text_unshown.tsv`. Tables (ITEM/EVENT/EXE/...) have no read log: per-group
+  shots instead. `docs/boxes.tsv` does not exist yet (phase 9 runs `boxes.py`): write it from docs/re/windows.md.
+  Kanji tile sets 1381-1384 are stone chapter-title kanji (京 魔 獣 行 洛 封 鬼 綺 外 道 譚 法), not name entry.
+- **Phase 8 (worker 9, 2026-11-27):** build **1e6c11c974961d1fbc26f664d8603a64eefd2575** (smoke ok,
   check.py ok). `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` = **135/135 ok, exit 0**. Fixed: 射界/耐性
   stacked labels now whole words "Range"/"Resist" turned 90° up the 1-cell column (`glyphs.rotated`, exe.encode_en
   stacked branch when the English has no \n); techlist/status detail "ElementNone" (worker 8's packed centring had
