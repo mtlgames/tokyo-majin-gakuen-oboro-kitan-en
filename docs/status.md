@@ -21,7 +21,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`work/play/b17` step 8). Next: find the move confirm (hold longer? a lit tile?), end turn so the dogs close in,
   then attack with a technique for SHOUT; COMBO (方陣技) needs two party members in formation.
   **Textcover:** `tools/debug/coverrun.py` runs every s* part with scriptpos.lua, frames scaled to its message
-  count (warp.py's emu timeout now scales with frames); results below.
+  count (warp.py's emu timeout now scales with frames). Run v1 (mash r1+circle, -j 6, ~1 h, all 34 ok):
+  `scriptcover.py work/qa/cover/v1 --tree build/files` = 4987/11882; with worker 10's runs
+  (`textcover.py work/qa/cover work/qa/cover/strings_scn.tsv`) 5132/11882, 0 waived. Per part (v1): full or
+  nearly: S30_1, S31_2, S30_3, S28_2 74/105, S31_1 576/773, S30_2 723/1071; **stuck early: S27_1 29/1524, S34_2
+  20/1891** (look at their sheets in `work/qa/cover/v1/<part>`: probably a free-roam map or save board the mash
+  cannot leave), S28_1 499/1521, S36_* ~25%, S35_* ~70%. Next: those stuck parts first, then choice variants
+  (`coverrun.py --mash "r1+circle,down" --out work/qa/cover/v2`, `,down,down` v3), then waive in
+  `docs/text_unshown.tsv` only what is shown unreachable. Do not rebuild while coverrun runs (it reads build/).
 - **Phase 8 (worker 12, 2026-11-28):** build **75822cde5021518f822af6b9a78320a943a7f900** (smoke ok,
   check.py ok). **Fixed: name-entry Done tab stale cell** (`exe.CENTRE`/`STRIP` 0x800145A4: "  Done
   " packed to 3 cells, the 4th showed the Hiragana tab's "na"; now 4 cells): seen clean on the tab bar and the confirm
