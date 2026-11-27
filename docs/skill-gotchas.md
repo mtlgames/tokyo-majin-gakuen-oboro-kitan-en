@@ -36,3 +36,4 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - scripts/lua/probes: a savestate carries the old build's RAM text as well as code, so poking a code patch into a state to test it reads the old encoding; test a code + text change from a cold warp.
 - references/platform-ps1.md: PCSX-Redux + context-mode: a helper script named dis.py in a sys.path dir shadows stdlib dis and capstone import fails ('needs capstone'); name helpers distinctly.
 - references/emulator-qa.md: emu.py PCSX Lua: the first on_frame call after --state-in can still see the pre-load RAM (pointers 0): arm on_write watches only once the pointer chain reads non-zero.
+- scripts/sheet.py: --crop is in the sheet's half-size coordinates (a 512x480 PCSX shot crops as 256x240), and a crop past that edge dies with struct.error in write_png instead of a message.

@@ -3,7 +3,16 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 11, 2026-11-28):** build **91e68309c5ff55d0593af224a9a175bbfc91cea9** (smoke ok,
+- **Phase 8 latest (worker 12, 2026-11-28):** build **75822cde5021518f822af6b9a78320a943a7f900** (smoke ok,
+  check.py ok). **Fixed: name-entry Done tab stale cell** (`exe.CENTRE`/`STRIP` 0x800145A4: "  Done
+  " packed to 3 cells, the 4th showed the Hiragana tab's "na"; now 4 cells): seen clean on the tab bar and the confirm
+  (`work/play/ne3`, state `work/states/name_entry.sstate` re-made on this build). **Width gate wired:**
+  `tools/boxtext.py` -> `work/boxes_text.tsv` (17,243 rows, encoder-wrapped English, tags/indents, ruby stripped),
+  `docs/boxes.tsv` (13 groups; EVENT/EXE `px` = encoders own them), shots `docs/boxes/*.png`. `boxes.py
+  work/boxes_text.tsv docs/boxes.tsv` = every width ok, **4 shots missing: caption, combo, shout, credits** (all
+  JP-bound or one-row; caption never caught: S27_1/S29_1 warps every 30-100 frames showed none; try the scriptpos.lua
+  POS frame of a `caption` id, then shoot there). Left in phase 8: those 4 shots, stress saves, textcover.
+- **Phase 8 (worker 11, 2026-11-28):** build **91e68309c5ff55d0593af224a9a175bbfc91cea9** (smoke ok,
   check.py ok). **Fixed: typed names two letters per cell** (`tools/namepairs.asm`, sister port with re-found hooks,
   docs/re/text.md §Name pairs): surname 5 letters, given 6, six-cell fields 12. Seen in RAM
   (`tools/debug/namecells.lua`) and in dialogue "ACDE-kun, huh." (`work/play/np2`). `work/states/name_entry.sstate`
