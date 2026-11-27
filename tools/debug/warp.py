@@ -86,7 +86,7 @@ def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=No
     (out / 'route.txt').write_text(route(all_keys), encoding='utf-8')
     cmd = [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', cue or CUE, '--out', str(out),
            '--route', str(out / 'route.txt'), '--script', 'tools/debug/warp.lua',
-           '--frames', str(frames or sc['frames']), '--shot-every', str(every), '--sheet', '--timeout', '1800']
+           '--frames', str(frames or sc['frames']), '--shot-every', str(every), '--sheet', '--timeout', str(max(1800, int(frames or sc['frames']) // 20))]   # ~10k frames / 4 min at -j 3
     for p in probes:
         cmd += ['--script', p]
     lua_keys = keys_of(all_keys)[:1] not in ([], ['boot'])

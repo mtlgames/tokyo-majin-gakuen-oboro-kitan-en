@@ -3,7 +3,26 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 12, 2026-11-28):** build **75822cde5021518f822af6b9a78320a943a7f900** (smoke ok,
+- **Phase 8 latest (worker 13, 2026-11-28):** build **c4fb9a5522fc837f3fa99555200b035450c8a540** (check.py ok).
+  **Caption shot** `docs/boxes/caption.png` (S29_1-0001 "Hama-rikyuu -- Mansion Interior": scriptpos POS 25 at
+  f13908, drawn ~f14060; `warp.py s29_1 --every 20` catches it): `boxes.py` now misses only combo, shout, credits.
+  **Fixed: battle menus' stale cells** (first real-battle look): command menu (技/道具/状態/待機/方陣技/移動, 3-cell
+  strips: "Iteml", "Waitus") and system menu (table 0x800F991C: ユニット一覧..ギブアップ, each blitted at its JP width,
+  centred by it: "Retry ||]", "Give Up ||||", "Objectiv", "Gath"): `exe.CENTRE` + `exe.SNAP` (whole-letter centring,
+  no new pair codes) + `exe.STRIP`; centre falls back to a condensed strip when wider (集合 = 2 cells: "Rally");
+  条件確認 now "Goals". Seen clean: `docs/boxes/battle_menus.png` (JP compare `work/qa/b14j/final.png`).
+  **Gotcha:** new odd-shift centred codes fragment the spare glyph pool and the build then fails "no spare glyph run
+  holds 600 B of tools/namepairs.asm" (now prints the run sizes): centre with SNAP, or free pairs.
+  **Battle controls (warp `battle` on the EN build: `work/states/battle_en.sstate`; JP: `battle_jp.sstate`;
+  `work/states/battle.sstate` holds EN RAM too, not the original's):** cross = Kyouichi's technique window, cross
+  again = command menu (Skill/Item/Status/Wait, no Move for him; dpad only turns him, 2 AP). After Wait (up, circle),
+  cross = map cursor; circle on an empty tile = system menu; circle on the ally bat ("Bat Kit") = Move/Skill/...;
+  Move shows a help box (circle), then the green grid cursor, but circle on the tile up-right x3 did not confirm
+  (`work/play/b17` step 8). Next: find the move confirm (hold longer? a lit tile?), end turn so the dogs close in,
+  then attack with a technique for SHOUT; COMBO (方陣技) needs two party members in formation.
+  **Textcover:** `tools/debug/coverrun.py` runs every s* part with scriptpos.lua, frames scaled to its message
+  count (warp.py's emu timeout now scales with frames); results below.
+- **Phase 8 (worker 12, 2026-11-28):** build **75822cde5021518f822af6b9a78320a943a7f900** (smoke ok,
   check.py ok). **Fixed: name-entry Done tab stale cell** (`exe.CENTRE`/`STRIP` 0x800145A4: "  Done
   " packed to 3 cells, the 4th showed the Hiragana tab's "na"; now 4 cells): seen clean on the tab bar and the confirm
   (`work/play/ne3`, state `work/states/name_entry.sstate` re-made on this build). **Width gate wired:**
