@@ -66,6 +66,30 @@ def layout(work, files):
     return '\n'.join(out) + '\n'
 
 
+# Choice menu 0x8007D0D8 (scenario choices, quiz answers): each row starts at cell (18 - c) / 2 of c cells, plus a
+# pixel offset byte (+0x56BF + row) of 6 when c is odd. An odd-length English row ends in a half-blank pair, 3 px
+# left of centre: the offset is now 6 * (c & 1) + 4 * (last code's lead byte == glyphs.HALF_LEAD), in place of the
+# old odd/even branch (0x8007D2E4-0x8007D328; t1-t4 are free in this loop). Phase 8 r6 verdicts, 2026-11-27.
+CHOICE_HALF = [
+    (0x8007D2E4, 0x90A20000, 0x90A30000),   # lbu v1, 0(a1)          c (cells in the row)
+    (0x8007D2E8, 0x00000000, 0x3C028011),   # lui v0, 0x8011
+    (0x8007D2EC, 0x30420001, 0x8C428410),   # lw v0, -0x7BF0(v0)     menu base
+    (0x8007D2F0, 0x10400008, 0x00034840),   # sll t1, v1, 1
+    (0x8007D2F4, 0x24030006, 0x00461021),   # addu v0, v0, a2        + 0x20000
+    (0x8007D2F8, 0x3C028011, 0x00475021),   # addu t2, v0, a3        + row * 0x26
+    (0x8007D2FC, 0x8C428410, 0x01495021),   # addu t2, t2, t1
+    (0x8007D300, 0x00000000, 0x914B556D),   # lbu t3, 0x556D(t2)     lead byte of the row's last code (halfwords LE)
+    (0x8007D304, 0x00511021, 0x30630001),   # andi v1, v1, 1         odd
+    (0x8007D308, 0x00461021, 0x00036040),   # sll t4, v1, 1
+    (0x8007D30C, 0x0801F4CB, 0x396B009B),   # xori t3, t3, HALF_LEAD
+    (0x8007D310, 0xA04356BF, 0x2D6B0001),   # sltiu t3, t3, 1        half
+    (0x8007D314, 0x3C028011, 0x00031880),   # sll v1, v1, 2
+    (0x8007D318, 0x8C428410, 0x006C1821),   # addu v1, v1, t4        6 * odd
+    (0x8007D31C, 0x00000000, 0x000B5880),   # sll t3, t3, 2
+    (0x8007D320, 0x00511021, 0x006B1821),   # addu v1, v1, t3        + 4 * half (3 left the 1-px glyph gap on
+    (0x8007D324, 0x00461021, 0x00511021),   # addu v0, v0, s1          the right: inkbox 3 px vs 1 on even rows)
+    (0x8007D328, 0xA04056BF, 0xA04356BF),   # sb v1, 0x56BF(v0)
+]
 # (RAM address, original word, new word) in SLPS_020.15; mapped from the sister's EXE_PATCH by masked code match
 # (docs/re/text.md §Captions). Scene captions (fi..foc) drawn across the top instead of down the right edge.
 EXE_PATCH = [
@@ -113,7 +137,7 @@ EXE_PATCH = [
     # and the save-slot header read back from the card (overwrite view): save record + 6 surname, + 0xD given
     (0x8002BBE4, 0x24A50006, 0x24A5000D),
     (0x8002BC08, 0x24A5000D, 0x24A50006),
-]
+] + CHOICE_HALF
 # NAME_STUB(a0 rec, a1 buf): strcpy(buf, rec+8 given); if given: strcat(buf, "　" = gp+0x488 = 0x80106D58);
 # strcat(buf, rec+1 surname). The separator only after a given name: ~130 units have a surname only.
 # armips source: docs/re/text.md §Name order. Position-independent (jal to strcpy 0x800B71C8 / strcat 0x800B70A8).
@@ -183,6 +207,7 @@ def changes(tree) -> dict:
     import exe as exe_str
     import font
     import glyphs
+    assert glyphs.HALF_LEAD == 0x9B, 'CHOICE_HALF (xori t3, 0x9B) tests this lead byte'
     import item
     import scenario as sc
     import system
@@ -270,11 +295,11 @@ def changes(tree) -> dict:
             out[mod.PATH] = mod.rebuild(ents, new_t)
 
     # picture text last: the table passes above rebuild SYSTEM.ARC from the original. Pictures are swapped by pixels,
-    # so every copy in a file changes; shortcut: only files holding a spec key (all copies are there: gen_bgtext.py)
+    # so every copy changes, in every ARC (a copy in EX/S27_2.ARC of the S27_1 dojo sign stayed Japanese when only
+    # files holding a spec key were scanned; all ARCs scan in 0.2 s)
     import bgtext
     pics = bgtext.patches()
-    spec = json.loads(bgtext.SPEC.read_text('utf-8'))
-    for path in sorted({'DATA2/' + s['tim'].split('@')[0] for s in spec['screens'] + spec['skits']}):
+    for path in sorted(p.relative_to(tree).as_posix() for p in (tree / 'DATA2').rglob('*.ARC')):
         data = out.get(path) or (tree / path).read_bytes()
         out[path] = bgtext.apply(data, pics)
         assert not {t['pix'] for t in bgtext.tim.scan(out[path])} & set(pics), f'{path}: a picture kept its Japanese'
@@ -286,7 +311,7 @@ def changes(tree) -> dict:
     (ROOT / 'work/overflow.txt').write_text(''.join(e + '\n' for e in errors), 'utf-8')
     # pair-pool glyphs no pair took this build hold relocated strings (sister: the EXE string pools are full)
     runs = []
-    for c in glyphs.POOL[len(glyphs.PAIRS):]:
+    for c in glyphs.spare_codes():
         o = font.offset(int.from_bytes(c.encode('cp932'), 'big'))
         if runs and runs[-1][0] + runs[-1][1] == o:
             runs[-1][1] += font.SIZE

@@ -154,7 +154,12 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
           (0x80106B14, 0x80106B15): 4, (0x80010CE8, 0x80010CE9): 5,
           # sound-test BGM titles (warp sound): drawn from x 214, so 9 cells lose 2 px at the screen edge (the
           # Japanese 修羅之道行 ones too); 8 cells end at x 310
-          (0x80013BD4, 0x80013D50): 8}
+          (0x80013BD4, 0x80013D50): 8,
+          # shop name plate (warp shop): a fixed 6-cell box, "Kisaragi Antiques" in pairs was cut to "Kisaragi Ant"
+          (0x8001158C, 0x8001158D): 6, (0x80015154, 0x80015155): 6}
+# labels the game draws left-aligned in a box the Japanese fills {addr: cells}: English centred in it (phase 8 r6
+# verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
+CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4}
 
 
 def field_width(m):
@@ -181,11 +186,18 @@ def encode_en(m, en):
         cells, labels = PACKED[m['id']], en.split('|')
         if len(labels) != len(cells):
             raise ValueError(f'{m["id"]}: packed labels of {cells} cells, got {en!r}')
+        jp = [m['text'][sum(cells[:k]):sum(cells[:k + 1])] for k in range(len(cells))]
+
+        def fit(t, c, j):
+            if len(glyphs.normalize(t)) < 2 * c and '　' not in j:     # the Japanese fills its cells: centre
+                b = glyphs.centre(t, c)                     # (save prompt Yes / No, phase 8 r6)
+                return b + glyphs.encode('  ') * (c - len(b) // 2)
+            return glyphs.encode(t.ljust(2 * c))
         try:        # a label too wide for pairs becomes a condensed strip on its cells
             # a label copied from the Japanese (☆ ★ symbols the font already has) keeps its Japanese bytes
             b = b''.join(t.encode('cp932') if t in m['text'] and len(t) == c else
-                         glyphs.encode(t.ljust(2 * c)) if glyphs.cells(t) <= c else
-                         glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c in zip(labels, cells))
+                         fit(t, c, j) if glyphs.cells(t) <= c else
+                         glyphs.strip(t, c).ljust(c, '　').encode('cp932') for t, c, j in zip(labels, cells, jp))
         except ValueError as e:
             raise ValueError(f'{m["id"]}: {e}') from None
         if len(b) >= m['slot']:
@@ -193,6 +205,11 @@ def encode_en(m, en):
         return b
     w, eol = field_width(m), '\r\n' if '\r\n' in m['text'] else '\r'
     a = int(m['id'][4:], 16)
+    if a in CENTRE and glyphs.cells(en) <= CENTRE[a]:
+        b = glyphs.centre(en, CENTRE[a])
+        if len(b) >= m['slot']:
+            raise ValueError(f'{m["id"]}: {len(b) + 1} bytes centred, the slot holds {m["slot"]}')
+        return b
     one = not re.search('\r', m['text'])
     n = len(re.split('\r\n|\r', m['text']))
     # bytes the string may take: a fixed slot or an inline copy (NUL included) caps a strip's codes too

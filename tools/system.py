@@ -135,7 +135,12 @@ def encode_en(m, en):
         for k, r in enumerate(rows[:TRIAL_PANEL[0]]):
             if glyphs.cells(r) > TRIAL_PANEL[1]:
                 raise ValueError(f'{m["id"]}: row {k} is {glyphs.cells(r)} cells, the panel holds {TRIAL_PANEL[1]}')
-    return join.join(glyphs.encode(r) if r.strip() else r.encode('ascii') for r in rows)
+        # panel rows indented in the English (title, goal) are centred in the panel, as the Japanese ones are
+        centred = {glyphs.normalize(r).strip() for r in en.split('\n')[:TRIAL_PANEL[0]] if r[:1] == ' ' and r.strip()}
+        rows = [glyphs.centre(r, TRIAL_PANEL[1], snap=True) if k < TRIAL_PANEL[0] and r in centred else r
+                for k, r in enumerate(rows)]
+    return join.join(r if isinstance(r, bytes) else
+                     glyphs.encode(r) if r.strip() else r.encode('ascii') for r in rows)
 
 
 def roundtrip(tree=ROOT / 'work/disc/tree'):

@@ -36,6 +36,9 @@ maps (MAP.ARC CELL) and EFFECT/UNIT sprite sets: sections at the end (2026-11-22
   `angle`, diffusion over the tilted headline band: "8th Ouran Academy High / Culture Festival Notice"; body print
   stays, illegible). Kept as illegible print (D5): map 29 (2-kanji blobs ~8 px, unreadable even at 7x zoom),
   80x56 gallery thumbnails 981/1199/1200/1274/1283.
+- Copies: the build swaps a picture's pixels in every ARC under DATA2 (0.2 s). Only scanning files that hold a spec
+  key left the dojo sign's copy in EX/S27_2.ARC@0x37000 Japanese (part_end, 2026-11-27); copies of 36/38 also sit
+  in S27_3@0x1000, S27_4@0x25000/0x37000.
 - Left: kanji tile sets 1381-1384 and grade seals 1454 (use not found: not in the quiz's question/skit path),
   STR videos.
 

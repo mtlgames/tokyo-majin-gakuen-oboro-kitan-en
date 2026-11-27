@@ -58,12 +58,33 @@ POOL = _pool()
 PAIRS = {}                  # 'ab' -> borrowed kanji, in order of first use (build-time)
 
 
+# Pairs ending in a blank half ('s ') all take codes under one SJIS lead byte (the one with most pool codes): the
+# choice menu (build.CHOICE_HALF) moves a row 3 px right when its last code has this lead, which centres odd-length
+# English (the game centres by cells)
+HALF_LEAD = 0x9B
+POOLS = {True: [c for c in POOL if c.encode('cp932')[0] == HALF_LEAD],
+         False: [c for c in POOL if c.encode('cp932')[0] != HALF_LEAD]}
+USED = {True: 0, False: 0}
+
+
+def half_blank(pair) -> bool:
+    return isinstance(pair, str) and pair[1] == ' ' and pair[0] != ' '
+
+
 def pair_code(pair: str) -> str:
     if pair not in PAIRS:
-        if len(PAIRS) >= len(POOL):
-            raise ValueError(f'out of pair codes ({len(POOL)})')
-        PAIRS[pair] = POOL[len(PAIRS)]
+        h = half_blank(pair)
+        if USED[h] >= len(POOLS[h]):
+            raise ValueError(f'out of pair codes ({len(POOLS[h])}{" half-blank" if h else ""})')
+        PAIRS[pair] = POOLS[h][USED[h]]
+        USED[h] += 1
     return PAIRS[pair]
+
+
+def spare_codes() -> list:
+    """Pool codes no pair took, in code order (build: EXE string relocation and the stubs)."""
+    taken = set(PAIRS.values())
+    return [c for c in POOL if c not in taken]
 
 
 def pair_rows(pair) -> list:
@@ -136,6 +157,24 @@ def encode(text: str) -> bytes:
         for i in range(0, len(lit), 2):
             out += pair_code(lit[i:i + 2]).encode('cp932')
     return bytes(out)
+
+
+def centre(text: str, n: int = 0, snap: bool = False) -> bytes:
+    """text centred in n cells (default: its own cell count), for labels the game left-aligns in a box the Japanese
+    filled. An odd shift (3 px) draws the letters shifted, on codes of their own; snap=True rounds it to a whole
+    letter instead (no new codes). Text with tokens: plain encode()."""
+    text = normalize(text)
+    n = max(n, cells(text))
+    if TOKEN.search(text):
+        return encode(text)
+    off = (n * CELL - len(text) * 6) // 2
+    if snap:
+        off = off // 6 * 6
+    if off % 6 == 0:            # no blank cells right of the text: labels are left-aligned
+        return encode(' ' * (off // 6) + text)
+    k1 = -(-(off + len(text) * 6) // CELL)
+    rows = [('.' * off + ''.join(LATIN[c][y] for c in text)).ljust(k1 * CELL, '.') for y in range(11)]
+    return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(k1)).encode('cp932')
 
 
 def cells(text: str) -> int:

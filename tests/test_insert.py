@@ -37,6 +37,18 @@ def test_encode_pairs():
         glyphs.encode('naïve')
 
 
+def test_half_blank_pairs_and_centre():
+    import glyphs
+    # build.CHOICE_HALF finds an odd-length row by its last code's lead byte: only 'x ' pairs may use it
+    for p, c in glyphs.PAIRS.items():
+        assert (c.encode('cp932')[0] == glyphs.HALF_LEAD) == glyphs.half_blank(p), p
+    assert glyphs.encode('Yes')[-2] == glyphs.HALF_LEAD and glyphs.encode('No')[-2] != glyphs.HALF_LEAD
+    assert len(glyphs.centre('No', 3)) == 4                 # a blank cell, then 'No'
+    yes = glyphs.centre('Yes', 2)                           # shifted 3 px on codes of its own
+    assert len(yes) == 4 and yes != glyphs.encode('Yes')
+    assert glyphs.centre('Yes', 2, snap=True) == glyphs.encode('Yes')
+
+
 def test_scenario_wrap_and_overflow():
     import scenario as sc
     m = sc.Message('S27_1-0001', 'dialog', 0, 0, '京一', '', 'wc', '', [])
