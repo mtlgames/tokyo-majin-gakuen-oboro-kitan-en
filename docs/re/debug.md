@@ -61,3 +61,15 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   LOGDIR` maps offsets to message ids (by line) and writes `cover/log.txt` TEXT keys + `work/qa/cover/strings_scn.tsv`
   for the skill's `textcover.py`. Waiting dialogue parks the pointer on its line, so each shown message is logged.
 - Name entry (scene `name_entry`): Start = Done; mashed circle types the grid char under the cursor.
+- Opcode = line byte - 9 into 0x80013FF8; 93 of 112 entries = text (0x80070ED4). `/` (0x8006F610) = comment line
+  (skips to CR; dev notes like `/14マリア...`); CR (0x8006F5FC) skips 2 bytes, so a lone `\r` is NOT a no-op; `>`
+  (0x8007077C) ends the block (back to the flow, which picks the next label by flags); `i` (0x8007014C): `in` jump
+  (`in999` restarts S34_2), `ig`, `ic`, `il`. Flow labels: RAM table [A+0x56B8], word 0 = count (= the flow's u16
+  count), word 1+i = text offset; h[A+0x56DE] = current label (flow labels outnumber text blocks: S34_2 328 vs 59).
+- Coverage helpers: `scriptpos.lua` sets `MASH_OVERRIDE` while the pointer is parked on an `o?` input line, and
+  warp.lua's mash then presses `INPUT_MASH` (circle, start, circle, left, circle: one letter, Done, Yes) instead, so
+  S27_1's five input screens pass unattended. `textwalk.lua` (coverrun `--walk`) rewrites in RAM every `>` but the
+  last, and every `in` line, to `/`, so the interpreter runs the whole text from the first block entered whatever the
+  flags (affection epilogues in S34_2 etc.). Story then makes no sense and flow-driven choices are skipped.
+- S34_2 part 5E runs a few blocks then MAJINKOU.STR (the epilogue montage, name captions + subtitles baked into the
+  video: status "Waiting on the user" STR item), then 5F "The End", then the title flow re-enters part 5D (S34_1).

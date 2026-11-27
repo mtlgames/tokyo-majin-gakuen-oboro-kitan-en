@@ -90,6 +90,8 @@ them is not traced yet (likely the hub's 観る "watch" menu or attract mode). `
 | TOMA1.STR | 227 s | Gehouchou (外法帖) preview: vertical red 風水―― narration over a book (f25-f40, 8 columns); credits アスミック・エース エンタテインメント, シャウト・デザインワークス, 魔人プロジェクト; tagline 陽と陰のジュヴナイル; captions 幕末の世に吹き荒れる / 剣戟の嵐 / 宿星に導かれ / 江戸に集う / 《魔人》たち / 今語られる真神に眠る《力》の謎 / 壮大なる 東京魔人學園 伝奇絵巻 その源たる物語―― / 遙き幕末の世へ――; 監督 今井秋芳; character names with ruby (蓬莱寺京梧, 桜井小鈴, 美里藍, 醍醐雄慶); 東京魔人學園外法帖 logo; すべては、此処から始まる―― |
 | TOMA2.STR | 267 s | Kenpuuchou promo: live-action Tokyo night; credits line (f5-f13); long vertical red narration, ~10 columns (f17-f60); character names with ruby (蓬莱寺京一, 桜井小蒔, 醍醐雄矢, 美里葵); kanji terms 外法 宿星 陰陽 菩薩眼 黄龍 龍脈 鬼道 真神; 東京魔人學園剣風帖 logo |
 
+| MAJINKOU.STR | 262 s | Kenpuuchou epilogue montage, played in S34_2 (part 5E) before "The End" and as title idle: green-tinted portraits, each with a name caption (織部 雪乃 ...) and 1-2 subtitle rows of the character's line (`〔雪乃〕...`); frames `work/str/MAJINKOU-sheet*.png` |
+
 Translating them means re-encoding the STR (jPSXdec can replace frames) or leaving them; see status "Waiting on the
 user" (default: try English re-encodes in the graphics phase, logos stay per D5).
 

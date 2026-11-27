@@ -9,6 +9,7 @@ end
 local function rd16s(a) local v = mem[a] | (mem[a + 1] << 8); return v >= 0x8000 and v - 0x10000 or v end
 local function ram(a) a = a & 0x1FFFFF; return a end
 local last = nil
+INPUT_MASH = INPUT_MASH or {"circle", "start", "circle", "left", "circle"}
 L.on_frame(function(n)
   local g = rd32(0x108410)
   if g < 0x80000000 or g >= 0x80200000 then return end
@@ -20,6 +21,10 @@ L.on_frame(function(n)
   local base = rd32(ram(g + 0x21790))
   local pos = rd32(ram(tbl + 4 * idx + 4)) + rd32(A + 0x56C0)   -- byte offset in the script text entry
   if pos > 0x100000 then return end
+  -- parked on an `o<letter>` input screen (name entry etc.): warp.lua's mash uses this instead (type one char,
+  -- Start = Done, circle, the confirm defaults to No: left, circle)
+  local b0 = mem[ram(base + pos)]
+  MASH_OVERRIDE = (b0 == 0x6F) and INPUT_MASH or nil
   if pos == last then return end
   last = pos
   local st = rd32(0x108234)

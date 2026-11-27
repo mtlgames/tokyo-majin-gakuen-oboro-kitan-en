@@ -52,12 +52,14 @@ end)
 -- boot, ~f11750 on the original); HUB_SETTLE frames later the cursor takes input.
 if KEYS then
   local up, sent = nil, false
-  local mash, mi = {}, 0     -- WMASH "a,b,c": one press of each in turn (e.g. "r1+circle,r1+circle,start")
+  local mash, mi, lastm = {}, 0, nil    -- WMASH "a,b,c": one press of each in turn (e.g. "r1+circle,r1+circle,start")
   for k in string.gmatch(WMASH or "", "[^,]+") do mash[#mash + 1] = k end
   L.on_frame(function(n)
     if not L.route_done() then return end
     if sent then    -- WMASH: emu.py's --mash would start at route end, before the keys
-      if #mash > 0 then mi = mi % #mash + 1; L.press(mash[mi], 6); L.press("-", 54) end
+      local m = MASH_OVERRIDE or mash   -- set by a probe (scriptpos.lua: input screens)
+      if m ~= lastm then mi, lastm = 0, m end
+      if #m > 0 then mi = mi % #m + 1; L.press(m[mi], 6); L.press("-", 54) end
       return
     end
     if mem[0x1084B8] ~= 1 then up = nil; return end

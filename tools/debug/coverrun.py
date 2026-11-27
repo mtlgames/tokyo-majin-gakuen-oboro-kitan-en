@@ -21,7 +21,9 @@ ap.add_argument('--mash', default='r1+circle')
 ap.add_argument('--out', default='work/qa/cover/v1')
 ap.add_argument('-j', type=int, default=5)
 ap.add_argument('--per', type=int, default=70, help='frames per message (one mash press per 60 frames)')
+ap.add_argument('--walk', action='store_true', help='add tools/debug/textwalk.lua: run each text start to end')
 a = ap.parse_args()
+probes = ['--probe', 'tools/debug/scriptpos.lua'] + (['--probe', 'tools/debug/textwalk.lua'] if a.walk else [])
 
 msgs = Counter(l.split('-')[0].lower() for l in (ROOT / 'work/qa/cover/strings_scn.tsv').read_text('utf-8').split('\n')
                if l)
@@ -32,8 +34,7 @@ todo = a.scenes or sorted(msgs)
 def one(sc):
     frames = 17000 + msgs[sc] * a.per * presses
     r = subprocess.run([sys.executable, '-X', 'utf8', 'tools/debug/warp.py', sc, '--cue', 'build/tmgok_en.cue',
-                        '--frames', str(frames), '--every', '3000', '--probe', 'tools/debug/scriptpos.lua',
-                        '--mash', a.mash, '--out', a.out, '-j', '1'], cwd=ROOT, capture_output=True, text=True)
+                        '--frames', str(frames), '--every', '3000', *probes, '--mash', a.mash, '--out', a.out, '-j', '1'], cwd=ROOT, capture_output=True, text=True)
     return sc, frames, (r.stdout + r.stderr).strip().splitlines()[-1:]
 
 
