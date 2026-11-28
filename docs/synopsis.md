@@ -20,8 +20,8 @@ text): `明日香学園正門前｜｜｜放課後` = "Asuka Academy Gate -- Aft
   Kayo, 迦代, is the hero's mother) appear in the past. Night fight in an abandoned house; dawn at the Kenbukan dojo.
 - **S28 Magami 3-C daily life:** a comedy day in class 3-C (Kyouichi, Kyouko, Urami, Komaki, Maria-sensei); part 2
   Daigo and Sakuma.
-- **S29 Fuyou / Akizuki (Hama-rikyuu mansion):** Mikado's shikigami Fuyou, Masaki Akizuki (the seer, 秋月柾希; her
-  brother 薫 Kaoru), Murasame, Mikado; the Cosmo Rangers (Akai, Kurosaki, Hongou) at Shakujii Park, Nerima; scenes
+- **S29 Fuyou / Akizuki (Hama-rikyuu mansion):** Mikado's shikigami Fuyou, Masaki Akizuki (the seer, 秋月柾希:
+  really Kaoru 薫, the younger sister, who took the name when her brother Masaki fell into a coma; S29_2 reveals it), Murasame, Mikado; the Cosmo Rangers (Akai, Kurosaki, Hongou) at Shakujii Park, Nerima; scenes
   "two years ago" and "the day before"; Ryuu at the mansion courtyard.
 - **S30 Kisaragi / Akebi (Kita Ward):** Hisui Kisaragi of the Hisui ninja clan and Kisaragi Antiques; Akebi (朱日),
   a young kunoichi; genin; Umon, Daigo, Yukino; Ouran High class 3-4.

@@ -650,3 +650,28 @@ joke) were re-checked as Important under the updated reviewer brief; the open on
 - [x] EXE-80107D74 - 所持金 - shop "Money" label is a condensed strip; at 1x its M reads as H ("Honey"). Try a word that pairs cleanly in the field (e.g. "Cash") or widen the field.  _(worker 16 stress shot work/qa/shopmoney)_ **fixed (polish pass)**
 - [x] EXE-80107D1C / 80107D6C - なし / 合計 - same condensed-strip look in the shop's right panel: "None" reads "Hone", "Sum" reads "Suw" at 1x (`work/play/shb/0002.png`). Fix with Money (e.g. keep N/M 5 px wide in `glyphs._condensed`, or words that pair).  _(worker 17)_ **waived: legible at 2x; "Sum" is now "Total"; None kept (N/M condensed glyphs are engine work)**
 - [x] Status / shop warning "Defeat 7 5 more foes." - the count is drawn as wide digit cells ("7 5"); legible, but a pair-width digit draw would read better.  _(worker 17, work/play/eqx/0001.png)_ **waived: legible; digits are the engine draw**
+
+## Story pass (worker 20, reports in work/qa/story/reports/)
+
+- [x] S27_2-0143 / S27_4-0155 - Genma's farewell repeated with different wording ("too weak", "Live strong").  _(story S27)_ **fixed: "useless father who can't see you grow up", "Stay strong--"**
+- [x] S27_1-0667 - "Women... rubs my nerves" grammar.  _(story S27)_ **fixed: "rub"**
+- [x] S28_1-0117/0129/0228, S28_2-0085 - Misato's "Geez" too slangy.  _(story S28)_ **fixed: "Oh, Komaki!" / "Honestly, Komaki..."**
+- [x] S28_1-0526/0527 - Urami's Monad patter garbled.  _(story S28)_ **fixed**
+- [x] S28_1-0993 - receptionist imitating Urami drops the "~".  _(story S28)_ **fixed: "Please come again~"**
+- [x] S29_1-0297 - Pink's えェッ！！ "Whaaat?!" read as resistant; suggested "Right!!".  _(story S29)_ **waived: えェッ is surprise, "Whaaat?!" matches**
+- [x] S29_3-0094 - Murasame "Overprotective to this degree is admirable" stiff.  _(story S29)_ **fixed**
+- [x] S30_2-0528/0529 - 他人 "others" loses Akebi's hurt.  _(story S30)_ **fixed: "outsider" / "An OUTSIDER... I see."**
+- [x] S30_2-0841/0924 - "carry everything about another person" awkward.  _(story S30)_ **fixed: "shoulder all of someone else's burdens alone"**
+- [x] S30_2-0336 - Umon "Nice to meetcha!" phonetic.  _(story S30)_ **fixed: "Good to meet you!"**
+- [x] S31_1-0047 - young Mibu's promise explanatory.  _(story S31)_ **fixed**
+- [x] S31_1-0495 - "(It would've saved... my mother--)" completes the unspoken.  _(story S31)_ **fixed: "(My mother--)"**
+- [x] S32_1-0266 - "photos that look more like high schoolers".  _(story S32)_ **fixed: "show more of our school life"**
+- [x] S33_1-0306 - "the Destiny Star" gloss on 宿星 (read さだめ) interrupts Inugami.  _(story S33)_ **waived: 宿星 = Destiny Star is a glossary term; the gloss keeps it recognisable**
+- [x] S33_1-0334/0409 - Maria "Hee hee" vs her "Fufufu".  _(story S33)_ **fixed: "Fufufu"**
+- [x] S34_1-0124/0125 - Misato's "We-- / to the ... ceremony" incoherent.  _(story S34)_ **fixed: "To our--" / "graduation ceremony at Magami Academy----"**
+- [x] S34_2-0364 - Alan "walk a new life".  _(story S34)_ **fixed: "live"**
+- [x] S34_2-0524 - Ryuu "protect you all the way".  _(story S34)_ **fixed: "couldn't keep you safe"**
+- [x] S34_2-1240 - Hinano's abandoned construction.  _(story S34)_ **fixed: "{pr12}, I--"**
+- [x] S35_1-0019 - "Strength of a weak heart" obscures the contrast.  _(story S35)_ **fixed**
+- [x] S35_11-0018 - Inugami "so it's fine" softens his warning.  _(story S35)_ **fixed**
+- [x] S36_1-0067 - Komaki's quiet line got an exclamation.  _(story S36)_ **fixed**
