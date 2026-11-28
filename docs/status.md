@@ -3,6 +3,10 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-28 room menu centring:** label sprites' English shifted via `text_box` (bgtext.json) so each room's
+  options share one centre (sprite `at` + ink centre, ±0.5 px). The 戻る sprite in kyudo/old/staff is one shared
+  pixel set (pixel-keyed patches), so it is the anchor there. 3-C has no `at` (not tuned, ~1 px off). Build 9167713a,
+  warp 7 rooms checked, check ok.
 - **2026-11-28 room labels:** baked JP under the hub map + 6 room menus (bio/hall/music/kyudo/old/staff) now erased
   by patch inpainting (`tools/inpaint.py`, written by Codex; `bgtext.fill`), not diffusion (blurry blobs). Portraits
   + map logo kept out of donors by per-room `forbid` polygons (bgtext.json rooms). Results cached in `work/inpaint/`
