@@ -8542,11 +8542,10 @@
   "fixed": true
  },
  {
-  "id": "EXE-80107D28",
-  "text": "装備",
-  "slot": 16,
-  "fixed": true,
-  "copy": 8
+  "id": "EXE-80107D30",
+  "text": "装備",
+  "slot": 8,
+  "fixed": false
  },
  {
   "id": "EXE-80107D38",

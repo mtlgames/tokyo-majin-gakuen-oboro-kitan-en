@@ -3,7 +3,25 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 16, 2026-11-28):** build e5a57c5a (unchanged; check.py ok). **`boxes.py` = 0 problems**
+- **Phase 8 latest (worker 17, 2026-11-28):** build **c08c8f910b5dd651c2b68156fbbbce768934ab5d** (check.py ok, boxes.py
+  0 problems, tour re-run on it + `qa_gate.py init --build`). **Left in phase 8: only the STR videos** (status "Waiting
+  on the user" default: try English re-encodes with jPSXdec frame replace (Java 8 + ffmpeg on PATH, `tools/strframes.py`
+  decodes), MAJINKOU.STR first (the S34_2 epilogue: name captions + subtitles), then TOMA1/TOMA2 trailers; fall back to
+  leaving them, recorded in docs/decisions.md, if impractical). Then phase 9.
+  Done this session: **tour + verdicts** (11 new/changed sheets: codex via `review_agent.py codex` (the default
+  `codex:gpt-5.5:high` spec fails on this account) -> `work/qa/verdicts/r9_c0.tsv`; its 3 name_entry issues = 難しい漢字
+  in the kana reading grid, exe.KEEP_JP, ruled ok in `r9_recheck.tsv` + added to the brief's standing non-bugs).
+  **Victory poem seen clean** (`docs/boxes/victory_poem.png`; HP = char record +0x18E, dead = +0x5A 0;
+  `tools/debug/enemyhp.lua` + `tools/routes/victory.txt`, docs/re/debug.md "Victory"). **Item stress done**
+  (`work/qa/stress_items/sheet.png`, judged ok by me: Seven-Branched Sword / Ototachibana Uniform / Five Dragons
+  Talisman / South-Pointing Chariot (22) fit every list, detail and equipped slot; equip list = GS+0x13C8, item id =
+  type*20 + index-1, docs/re/debug.md "Equip list"). Fixed from it: "□× closes the details" (× covered "cl": wrap()
+  dropped leading spaces; `exe.LEAD`), shop sell header "[Mar 0/Own" (0x80107D28 = two gp words of -1 + 装備 at
+  0x80107D30: the extractor merged them, "Gear" overwrote the gp words; `exe.parse` now rejects 0xFF, id renamed
+  EXE-80107D30 "Equip", 2-cell strip), striped stale cells after "Can 0 hold more." / "Limited stock." / "owned."
+  (`exe.PAD`), item header "<Ally>Effec[icon]" (`exe.LEAD` + 4 blank cells: "<Ally>  [icon] Effect 30" like JP).
+  Polish added: condensed M/N/m read as H/H/w ("Honey", "Hone", "Suw"), "Defeat 7 5 more foes." wide digits.
+- **Phase 8 (worker 16, 2026-11-28):** build e5a57c5a (unchanged; check.py ok). **`boxes.py` = 0 problems**
   (`boxtext.py` then `boxes.py work/boxes_text.tsv docs/boxes.tsv`): combo + credits shots taken.
   **COMBO RE'd** (docs/re/debug.md "Combo"): 方陣技 = members on the 4 orthogonal tiles of one *enemy*; command menu
   then shows "Combo". `tools/debug/units.lua` (dump/move units) from `work/play/sp3/0017.sstate` -> Mystic Bloom

@@ -161,6 +161,7 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
 # verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
 CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
           0x80107CCC: 2, 0x80107D50: 2,     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
+          0x80107D30: 2,                    # shop sell header [装備 n/所持 n]: drawn clipped to 2 cells ("Equi")
           0x80014D00: 9, 0x800145A4: 4,
           # battle command menu (技 道具 状態 待機 方陣技 移動): 3-cell strips, shorter English left the old cell
           # showing ("Iteml", "Waitus", worker 13)
@@ -180,6 +181,13 @@ SNAP = {0x80106CF4, 0x80106D04, 0x80106D0C, 0x80106D14, 0x80106D1C,
 # Not 終了 0x80107CA0: the bottom button blits it 2 cells wide ("Don" when padded). The tab bar's 終了 is 0x800145A4
 # ("  Done  " packed to 3 cells left the 4th cell showing the Hiragana tab's "na").
 STRIP = {0x80107CA8, 0x80107CB0, 0x80014D00, 0x800145A4} | SNAP     # battle menus blit at the Japanese width too
+# left-aligned lines blitted at the Japanese width (stale striped cells after shorter English): blank cells up to
+# {addr: cells}. Shop gear panel: あと個持てます。 / 個数限定商品です。 / 個持っています。 (phase 8 stress_items)
+PAD = {0x800151A4: 9, 0x80015164: 9, 0x80015178: 9}
+# one-line strings whose leading spaces are kept (wrap() drops them): blank cells under an icon drawn at a fixed cell.
+# □× "closes the details" (× on cell 0); shop item header ＜味方/＜攻撃 (7-byte copy) + 用＞　　効果力 (drop icon on
+# cells 5-6 of the joined line, 効果力 on 7-9)
+LEAD = {0x80011A44, 0x80013A34}
 
 
 def field_width(m):
@@ -249,6 +257,10 @@ def encode_en(m, en):
             rows = glyphs.wrap(en, w)
         except ValueError as e:
             rows = [None, e]
+        lead = len(en) - len(en.lstrip(' '))
+        if lead and a in LEAD and len(rows) == 1 and rows[0]:
+            # wrap() drops leading spaces; these keep them to clear an icon drawn at a fixed cell
+            rows = [' ' * lead + rows[0]]
         if (len(rows) > 1 or cap and rows[0] and len(glyphs.encode(en)) > cap) and one and not VAR.search(m['text']):
             try:
                 b = glyphs.strip(en, strip_cells).encode('cp932')
@@ -283,6 +295,8 @@ def encode_en(m, en):
         p = b + '　'.encode('cp932') * pad
         if len(p) < min(m.get('copy', len(p) + 1), m['slot'] if m['fixed'] else len(p) + 1):
             b = p
+    if a in PAD:
+        b += '　'.encode('cp932') * max(0, PAD[a] - len(b) // 2)
     if len(b) >= m.get('copy', len(b) + 1):
         raise ValueError(f'{m["id"]}: {len(b) + 1} bytes, code copies {m["copy"]} (inline initialiser)')
     if len(b) >= m['slot'] and m['fixed']:
@@ -395,8 +409,9 @@ def parse(exe, debug=False):
         except UnicodeDecodeError:
             return None
         # CRLF rows are on-screen text here (装備袋が一杯です！ dialogs); a bare LF marks a printf line
+        # 0xFF (cp932 U+F8F3) is never text: gp words of -1 before 装備 0x80107D30 (shop header) read as one string
         if not (FULL.search(s) and not HALF_KANA.search(s) or _kana(s)) \
-                or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f-]', s) \
+                or re.search(r'[\0-\x09\x0b\x0c\x0e-\x1f\x7f-]', s) \
                 or ('\n' in s.replace('\r\n', '')) != debug:
             return None
         return s

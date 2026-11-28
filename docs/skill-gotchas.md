@@ -40,3 +40,5 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - scripts/play.py: after --back N, log.tsv keeps the undone rows (step numbers repeat) and --route prints them all, so the route replays undone presses; take the last row per step number (worker 14, tmgok).
 - references/emulator-qa.md: PCSX L.on_exec hooks fire only with emu.py --debugger (JIT off); without it they silently never run (worker 16, tmgok).
 - references/emulator-qa.md: a savestate made on an older build carries that build's RAM font: pair-glyph (letter pair) text drawn after loading it comes out as wrong pairs; re-make states after any build that reassigns pair codes before judging text (worker 16, tmgok credits).
+- scripts/review_agent.py: the codex default spec `codex:gpt-5.5:high` fails on a ChatGPT-account codex ("model is not supported"); plain `codex` (its default model) works (worker 17, tmgok).
+- scripts/play.py: shots are 642x482 (2x); `sheet.py --crop` on them takes those 2x coordinates, unlike emu.py's PCSX shots (worker 17, tmgok).

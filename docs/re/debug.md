@@ -97,6 +97,15 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   (UNITPOS); from `work/play/sp3/0017.sstate` (spiral Q9, Takamizawa's technique window) `UNITPOS='0:17:20;7:18:21'`
   then cross, down, circle = Combo -> "Mystic Bloom Formation" (`work/states/combo_menu.sstate`), circle x3 = the
   cut-in. Poking the char ids (0x801441ED=12, 0x80144389=13) gives combo 4 (Oribe sisters, COMBO-086).
+- **Victory (poem), 2026-11-28:** HP = character record **+0x18E** (u16); dead = record +0x5A = 0. From
+  `work/states/combo_menu.sstate`: `emu.py build/tmgok_en.cue --state-in work/states/combo_menu.sstate --route
+  tools/routes/victory.txt --frames 6000 --script tools/debug/enemyhp.lua --var ENEMY_HP=0 --var KILL_EXCEPT=7` (every
+  enemy but the combo's centre unit 7 marked dead, the combo kills it) -> "Song of Victory" poem ~f3900
+  (`docs/boxes/victory_poem.png`), then the spiral Q list. HP 0 alone does not kill (the battle goes on).
+- **Equip list (status 装備変更), 2026-11-28:** 0x80030604 lists GS+0x13C8: 24 x {weapon type, 1-based index in that
+  type}, shown when type = the character's record +0x32 (Hiyuu 8 = gauntlets, type 0 = swords: index = item id + 1).
+  Poke both (and the record's type, 0x8014381E for Hiyuu) to stock any weapon (`work/qa/stress_items`). GS+0xEAC
+  (bags by type, 20 x {?, count}) is the shop's stock, not the equip list.
 - **Credits roll, RE'd 2026-11-28:** the hub menu loop 0x80022978 (state `gp+0x168C`) counts idle frames in
   `gp+0x16C4`; at 0x2A31 (~3 min, no pad-1 input) or a pad-2 press it fades to state 5 = 0x80025C0C, which loads
   SYSTEM 496 (0x80069918) and rolls CREDITS-00 (red roles) with one profile chunk = 2 + rand() % 5 (rand 0x800B7068

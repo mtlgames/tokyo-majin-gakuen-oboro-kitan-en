@@ -36,6 +36,9 @@ Standing non-bugs, `ok`:
 - logos kept Japanese by ruling D5: 東京魔人學園 / 朧綺譚 / 剣風帖 / 外法帖 title logos, the 朧綺譚 plaque, company
   logos; character profile plates (vertical kanji name with the romaji already on them);
 - STR videos (title-idle movies MAJINKOU / TOMA1 / TOMA2): Japanese baked into the video, left for now;
+- name entry: the kana / kanji grids and the reading-index grid (its 難しい漢字 "rare kanji" cell included) stay
+  Japanese (`exe.KEEP_JP`: typing reads the code under the cursor; Kanji mode picks kanji by Japanese reading);
+  the A-Z mode is the English path;
 - dialogue text drawn as two-letter glyph pairs (the font is pair-encoded): letter spacing inside a word can vary
   by a pixel;
 - hub-room labels, chapter cards and notices are redrawn pictures (script/bgtext.json): judge them like text.

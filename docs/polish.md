@@ -648,3 +648,5 @@ joke) were re-checked as Important under the updated reviewer brief; the open on
 - [ ] Daigo, Misato and Kyouichi voices are consistent.  _(review r028_r029)_
 - [ ] The branch variants S28_2-0041 to 0048 and 0059 to 0066 fit the context lines.  _(review r028_r029)_
 - [ ] EXE-80107D74 - 所持金 - shop "Money" label is a condensed strip; at 1x its M reads as H ("Honey"). Try a word that pairs cleanly in the field (e.g. "Cash") or widen the field.  _(worker 16 stress shot work/qa/shopmoney)_
+- [ ] EXE-80107D1C / 80107D6C - なし / 合計 - same condensed-strip look in the shop's right panel: "None" reads "Hone", "Sum" reads "Suw" at 1x (`work/play/shb/0002.png`). Fix with Money (e.g. keep N/M 5 px wide in `glyphs._condensed`, or words that pair).  _(worker 17)_
+- [ ] Status / shop warning "Defeat 7 5 more foes." - the count is drawn as wide digit cells ("7 5"); legible, but a pair-width digit draw would read better.  _(worker 17, work/play/eqx/0001.png)_
