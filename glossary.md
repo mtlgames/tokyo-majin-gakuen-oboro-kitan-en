@@ -400,7 +400,8 @@ Speaker tags as the Japanese tag names them.
 | 桜ヶ丘 | Sakuragaoka | 桜ヶ丘中央病院 = Sakuragaoka Central Hospital |
 | 増上寺 | Zoujouji Temple |  |
 | 新聞部 | Newspaper Club |  |
-| 霊研 | Occult Club | 霊研究会 |
+| 霊研 | Occult Club | 霊研究会; full name オカルト研究会 = Occult Research Society (shared with the NDS project) |
+| ルパン (アン子) | Magami's Phantom Thief Lupin | 真神の快盗ルパン (shared with the NDS project) |
 | 剣道部 | Kendo Club |  |
 | 弓道部 | Archery Club |  |
 | レスリング部 | Wrestling Club |  |
@@ -675,7 +676,7 @@ Speaker tags as the Japanese tag names them.
 - Captions (one line across the top, 38 letters, measured): "Place -- Sub-place" for ｜｜｜ (or ｜｜), e.g.
   "Magami Academy -- Class 3-C", "Class 3-C -- After School", "Shinjuku Ward -- Central Park". 正門(前) = Main
   Gate, 校門(前) = School Gate, 区 = Ward. One Japanese caption = one English everywhere (p28). Caption terms:
-  オカルト研究会 = Occult Club, 廃屋 = Abandoned House, 廃ビル = Abandoned Building, 工事現場 = Construction Site,
+  オカルト研究会 = Occult Research Society (EXE map label keeps Occult Club, space), 廃屋 = Abandoned House, 廃ビル = Abandoned Building, 工事現場 = Construction Site,
   真神学園通学路 = Road to Magami Academy, ツリー前 = By the Tree, カフェテラス = Cafe Terrace, 渡り廊下 = Covered
   Walkway, 参道 = Approach Path, 鳥居前 = At the Torii, 病室 = Sickroom.
 - A ruby reading that replaces a name (天野さん«かのじょ» = "her") may say the reading; the check accepts it.
