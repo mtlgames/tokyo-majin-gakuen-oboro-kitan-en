@@ -3,12 +3,28 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release: next (phase 8 done 2026-11-28 by worker 18: the STR videos were its last item).
-- **Phase 9 to do:** tick or settle `docs/polish.md` (481 open lines); the build changed after the last tour (only
-  MAJINKOU.STR, worker 18), so re-run the tour on the final build (`warp.py all --cue build/tmgok_en.cue --out
-  work/qa/tour`), `qa_gate.py init --build build/tmgok_en.bin`, verdicts for changed sheets (own fresh read-only pass
-  or `review_agent.py codex`); story-pass verdicts still current; `textcover.py`, `boxes.py`, `jp_left.py`; README
-  hashes; `tools/release.py`. Building now needs Java 8+ and jPSXdec (`tools/jpsxdec/`, AGENTS.md); the first build
-  after a clone re-encodes MAJINKOU.STR (~4 min, cached in work/str_en).
+- **Phase 9 to do (worker 19 left off here, 2026-11-28):**
+  1. **Story pass was never run** (no `work/qa/story/`, no story-reviewer brief in docs/; the old note "story-pass
+     verdicts still current" was wrong). Done-when needs it: write a chapter writer (`work/qa/story/chapters/*.txt`,
+     `>> id | speaker | JP` / `EN`, story order from `docs/synopsis.md`), `qa_gate.py init work/qa/story/manifest.tsv
+     work/qa/story/chapters --glob "*.txt"`, copy `$SKILL/assets/story-reviewer-brief.md` to docs/, review each
+     chapter (own fresh read-only pass or `review_agent.py codex`), verdicts in `work/qa/story/verdicts/`, Minors to
+     polish.md (then settle them: `tools/polish_dump.py`, `polish_tick.py`).
+  2. Build changed (polish fixes): re-run the tour (`warp.py all --cue build/tmgok_en.cue --out work/qa/tour`),
+     `qa_gate.py init --build build/tmgok_en.bin`, verdicts for changed sheets.
+  3. `textcover.py`, `boxes.py` (`boxtext.py` first), `jp_left.py`; README hashes; **write `tools/release.py`**
+     (none yet; pipeline.md §Release lists its steps; PS1 xdelta examples in sibling repos, e.g.
+     `../tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/tools/release.py`).
+  Building needs Java 8+ and jPSXdec (`tools/jpsxdec/`, AGENTS.md); the first build after a clone re-encodes
+  MAJINKOU.STR (~4 min, cached in work/str_en).
+- **Phase 9 (worker 19, 2026-11-28): polish.md settled, 0 open lines** (481 ticked: fixed or `waived: reason`).
+  ~140 English fixes merged via `batches.py check/merge` (work/tl/pol1-7; S27-S34 dialogue, SHOUT/COMBO, EVENT/EXE
+  names, ITEM descs, CREDITS-04 row). Build **7dedc9cf6afaed9909a6c1ae9c5eb3f9aa1c63ca** (check.py ok, techcheck 0;
+  not smoke-tested or toured yet). **Pair-code budget:** the font has 2847 full pair codes; HEAD used 2823, the
+  fixes needed 2885, so 10 EXE/EVENT renames were reverted (now 2835/2847). Check any new English with
+  `tools/paircount.py` (`--top N` = ids holding the most single-use pairs; condensed-strip labels cost most).
+  New helpers: `polish_dump.py` (open lines + JP/EN), `polish_bare.py` (bare numbers -> ids), `polish_tick.py`
+  (decisions TSV -> ticks; re-tick supported), `paircount.py`, `en_at.py` (English at a git rev, to revert).
 - **Phase 8 last (worker 18, 2026-11-28):** **MAJINKOU.STR in English** (D13): `tools/strsub.py` decodes the epilogue
   montage (jPSXdec), times the 27 name captions / 81 typed subtitles / credit cards (`script/str/MAJINKOU.tsv`, hand-
   fixed rects, JP transcribed + English; most lines are Kenpuuchou first-meeting lines found verbatim in the sister
