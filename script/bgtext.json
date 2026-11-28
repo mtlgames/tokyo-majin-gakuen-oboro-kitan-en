@@ -15,10 +15,10 @@
    {"box": [166, 48, 312, 200], "text_box": [170, 54, 312, 200], "lines": ["This game cannot", "be played with", "a mouse.", "", "Please insert a", "controller to play."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 21, "px": 15, "inpaint": "dark", "ink": [0, 0, 0]}
   ],
   "notice": [
-   {"box": [158, 12, 306, 52], "lines": ["NOTICE"], "font": "Anton-Regular.ttf", "size": 30, "inpaint": "redtext", "ink": [255, 0, 0]},
-   {"box": [154, 63, 307, 90], "lines": ["No Oboro Kitan system data", "was found."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 12, "px": 13, "inpaint": "redtext", "ink": [255, 0, 0]},
-   {"box": [171, 99, 307, 154], "lines": ["This game loads on its own:", "unless a memory card with", "system data is inserted at", "the start, you cannot pick up", "where you left off."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 11, "px": 11, "inpaint": "redtext", "ink": [255, 0, 0]},
-   {"box": [171, 160, 307, 194], "lines": ["If you have Oboro Kitan", "system data, insert the", "memory card now."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 11, "px": 11, "inpaint": "redtext", "ink": [255, 0, 0]}
+   {"box": [158, 12, 306, 52], "lines": ["NOTICE"], "font": "Anton-Regular.ttf", "size": 30, "inpaint": "redtext", "ink": [255, 0, 0], "base": [255, 255, 255]},
+   {"box": [154, 63, 307, 90], "lines": ["No Oboro Kitan system data", "was found."], "font": "LiberationSansNarrow-Bold.ttf", "lh": 14, "px": 14, "inpaint": "redtext", "ink": [255, 0, 0], "base": [255, 255, 255]},
+   {"box": [171, 99, 307, 161], "lines": ["This game loads on its own:", "unless a memory card with", "system data is inserted at", "the start, you cannot pick up", "where you left off."], "font": "LiberationSansNarrow-Regular.ttf", "lh": 13, "px": 12, "inpaint": "redtext", "ink": [255, 0, 0], "base": [255, 255, 255]},
+   {"box": [171, 162, 307, 206], "text_box": [171, 166, 307, 206], "lines": ["If you have Oboro Kitan", "system data, insert the", "memory card now."], "font": "LiberationSansNarrow-Regular.ttf", "lh": 13, "px": 12, "inpaint": "redtext", "ink": [255, 0, 0], "base": [255, 255, 255]}
   ]
  },
  "card_style": {
@@ -25223,9 +25223,9 @@
   {"tim": "SYSTEM.ARC@0x143000", "ja": "外伝六話 厄日", "portrait": {"head": "Side Story 6", "title": "Unlucky Day"}},
   {"tim": "SYSTEM.ARC@0x148000", "ja": "外伝七話 痕", "portrait": {"head": "Side Story 7", "title": "Scars"}},
   {"tim": "SYSTEM.ARC@0x39c1000", "ja": "スタートボタンを押して下さい (title, vertical between two yin-yang marks)", "boxes": [
-   {"box": [2, 52, 111, 218], "lines": ["PRESS", "THE", "START", "BUTTON"], "font": "Anton-Regular.ttf", "size": 24, "gap": 6, "ink": [232, 24, 24]}]},
+   {"box": [2, 50, 111, 205], "lines": ["PRESS", "THE", "START", "BUTTON"], "font": "LiberationSansNarrow-Bold.ttf", "size": 24, "gap": 8, "ink": [232, 24, 24], "base": [255, 255, 255]}]},
   {"tim": "SYSTEM.ARC@0x39ca800", "ja": "とうきょうまじんがくえんおぼろきたん (title reading under the logo)", "boxes": [
-   {"box": [0, 0, 247, 19], "lines": ["Tokyo Majin Gakuen Oboro Kitan"], "font": "LiberationSansNarrow-Bold.ttf", "size": 15}]},
+   {"box": [0, 0, 247, 19], "lines": ["Tokyo Majin Gakuen Oboro Kitan"], "font": "texgyrepagella-bold.otf", "size": 15, "ink": [41, 41, 41], "base": [255, 255, 255]}]},
   {"tim": "SYSTEM.ARC@0x3937000", "ja": "龍之刻 (chapter label)", "boxes": [{"box": [0, 0, 165, 52], "lines": ["Hour of", "the Dragon"], "font": "Anton-Regular.ttf", "size": 21}]},
   {"tim": "SYSTEM.ARC@0x3939800", "ja": "真心", "boxes": [{"box": [0, 0, 109, 52], "lines": ["True", "Heart"], "font": "Anton-Regular.ttf", "size": 21}]},
   {"tim": "SYSTEM.ARC@0x393b800", "ja": "雨月 (vertical)", "boxes": [{"box": [0, 0, 53, 108], "lines": ["Moon-", "light", "and", "Rain"], "font": "Anton-Regular.ttf", "size": 18}]},

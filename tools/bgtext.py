@@ -133,13 +133,13 @@ def render(lines, fonts, box, size, top=None, gap=0):
     return mask
 
 
-def paint(cols, px, mask, ink, allowed, edge_from=0):
-    """Mask alpha blends ink over black; each pixel takes the nearest allowed palette colour."""
+def paint(cols, px, mask, ink, allowed, edge_from=0, base=(0, 0, 0)):
+    """Mask alpha blends ink over base (black); each pixel takes the nearest allowed palette colour."""
     cache = {}
     for i, a in enumerate(mask.tobytes()):
         if a <= edge_from:
             continue
-        rgb = tuple(c * a // 255 for c in ink)
+        rgb = tuple((c * a + z * (255 - a)) // 255 for c, z in zip(ink, base))
         if rgb not in cache:
             cache[rgb] = nearest(cols, rgb, allowed)
         px[i] = cache[rgb]
@@ -169,14 +169,15 @@ def text_pixels(cols, px, w, box, kind):
                   if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
 
 
-def small(lines, box, size, font, lh, align='l', px=11):
+def small(lines, box, size, font, lh, align='l', px=11, smooth=False):
     """Small text (help pages) unsmoothed, a fixed line pitch, top line's caps from the box top: smoothing turns
-    11 px letters to mush once mapped to the palette."""
+    11 px letters to mush once mapped to the palette, unless the palette holds the ink-to-paper ramp (smooth)."""
     f = _font(font, px)
     x0, y0, x1, y1 = box
     mask = Image.new('L', size, 0)
     d = ImageDraw.Draw(mask)
-    d.fontmode = '1'
+    if not smooth:
+        d.fontmode = '1'
     for k, text in enumerate(lines):
         width = f.getlength(text)
         assert width <= x1 - x0 + 1, (text, width)
@@ -274,7 +275,8 @@ def redraw(item, spec):
                     f = _font(b['font'], b.get('px', 11))
                     ink_h = (len(b['lines']) - 1) * b['lh'] + f.getbbox('Hg')[3] - f.getbbox('H')[1]
                     tb = (tb[0], tb[1] + (tb[3] - tb[1] + 1 - ink_h) // 2, tb[2], tb[3])
-                mask = small(b['lines'], tb, (w, h), b['font'], b['lh'], b.get('align', 'l'), b.get('px', 11))
+                mask = small(b['lines'], tb, (w, h), b['font'], b['lh'], b.get('align', 'l'), b.get('px', 11),
+                             'base' in b)
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
             else:
@@ -298,7 +300,9 @@ def redraw(item, spec):
                 for i, a in enumerate(edge.tobytes()):
                     if a:
                         px[i] = dark
-            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('shadow') else 0)
+            # base: the paper colour smoothed edges blend into (red print on white), default black
+            paint(cols, px, mask, ink, [clear] + opaque, edge_from=39 if b.get('outline') or b.get('shadow') else 0,
+                  base=tuple(b.get('base', (0, 0, 0))))
     elif 'card' in item:
         c = item['card'] if isinstance(item['card'], dict) else spec['cards'][item['card']]     # dict: this game's own
         style = spec['card_style']

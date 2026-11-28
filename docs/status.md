@@ -3,6 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-28 post-release (D14):** cleaner fonts on boot notice (7 arts), Press Start (clear of yin-yang), title
+  reading strip. Title checked in emulator (`work/qa/title/final.png`); notice via bgtext sheet only. **v1.0 zip is now
+  stale**: rebuild (close DuckStation first, it locks build/tmgok_en.bin) + `tools/release.py` if the owner wants it.
 - **Phase 9 (worker 21, 2026-11-28): release zip built.** `release/Tokyo_Majin_Gakuen_Oboro_Kitan_EN_v1.0.zip`
   (sha1 e45952466461164d2ce225811bf766c8754c2238; xdelta 50,376,501 B, re-applied to the original = build
   **01670b700f589580b1dcd9b2d9796a940b35fb39**, patched CRC32 E2D68A5F). Gates: check, smoke, jp, gate (tour r10 143/143
