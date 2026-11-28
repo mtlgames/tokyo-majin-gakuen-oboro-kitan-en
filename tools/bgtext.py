@@ -17,6 +17,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -731,11 +732,31 @@ def news(blocks, keys, ja):
     return items
 
 
+def fill(img, hole, polys):
+    """img with the hole (L mask) inpainted (tools/inpaint.py) from art outside it and outside the forbid polygons
+    (portraits, the map logo; each grown 4 px). Cached in work/inpaint by input hash: the map takes ~1 min."""
+    import hashlib
+    from scipy import ndimage
+    from inpaint import inpaint
+    ban = Image.new('L', img.size)
+    for p in polys:
+        ImageDraw.Draw(ban).polygon([tuple(v) for v in p], fill=255)
+    forbid = ndimage.distance_transform_edt(np.array(ban) == 0) <= 4
+    src, holes = np.array(img), np.array(hole) > 0
+    key = hashlib.sha1(src.tobytes() + holes.tobytes() + forbid.tobytes() +
+                       (ROOT / 'tools/inpaint.py').read_bytes()).hexdigest()[:16]
+    path = ROOT / 'work/inpaint' / f'{key}.png'
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        Image.fromarray(inpaint(src, holes, forbid)).save(path)
+    return Image.open(path).convert('RGB')
+
+
 def rooms(spec):
     """[(original TIM, new pixel bytes)] for the room backgrounds in spec['rooms']: each label's unselected look is
-    the Japanese baked into the art in dark glyphs; diffuse them away (as photo()) and draw, at the same spot, the
+    the Japanese baked into the art in dark glyphs; erase them and draw, at the same spot, the
     English letters of the label sprite (the redrawn one, so the white selected sprite covers them exactly), in
-    the glyphs' own dark colour, softened like the art."""
+    the glyphs' own dark colour, softened like the art. The glyphs are erased by fill() (patch inpainting)."""
     by_pix = {}
     for item in spec['screens']:
         if isinstance(item.get('boxes'), (str, list)) and 'tim' in item and item['tim'].startswith('SYSTEM.ARC@'):
@@ -777,18 +798,9 @@ def rooms(spec):
             en.paste(letters, (x, y), letters)
             draws.append((en.filter(ImageFilter.GaussianBlur(0.6)),
                           tuple(sum(c[i] for c in dark) // len(dark) for i in range(3))))
-        # start the holes from the art around them (blur of the kept pixels / blur of the keep mask): diffusion
-        # alone leaves the glyphs' dark in the middle of a hole this wide
-        keep = ImageChops.invert(hole.point(lambda a: 255 if a else 0))
-        num = ImageChops.multiply(img, Image.merge('RGB', [keep] * 3)).filter(ImageFilter.GaussianBlur(8)).load()
-        den, hp, ip = keep.filter(ImageFilter.GaussianBlur(8)).load(), hole.load(), img.load()
-        for v in range(H):
-            for u in range(W):
-                if hp[u, v] and den[u, v]:
-                    ip[u, v] = tuple(min(255, c * 255 // den[u, v]) for c in num[u, v])
-        for _ in range(300):
-            img.paste(img.filter(ImageFilter.BoxBlur(1)), mask=hole)
-        changed = hole
+        before = np.array(img)
+        img = fill(img, hole, room.get('forbid', []))
+        changed = ImageChops.lighter(hole, Image.fromarray((np.array(img) != before).any(2).astype(np.uint8) * 255))
         for soft, ink in draws:
             img.paste(Image.new('RGB', (W, H), ink), mask=soft)
             changed = ImageChops.lighter(changed, soft.point(lambda a: 255 if a else 0))

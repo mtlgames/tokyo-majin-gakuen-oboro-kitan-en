@@ -3,6 +3,10 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-28 room labels:** baked JP under the hub map + 6 room menus (bio/hall/music/kyudo/old/staff) now erased
+  by patch inpainting (`tools/inpaint.py`, written by Codex; `bgtext.fill`), not diffusion (blurry blobs). Portraits
+  + map logo kept out of donors by per-room `forbid` polygons (bgtext.json rooms). Results cached in `work/inpaint/`
+  (first build ~2 min, map ~54 s). Warp hub + 6 rooms checked, build 1636f481 (deterministic), check ok. v1.0 zip stale.
 - **2026-11-28 post-release (D14):** cleaner fonts on boot notice (7 arts), Press Start (clear of yin-yang), title
   reading strip. Title checked in emulator (`work/qa/title/final.png`); notice via bgtext sheet only. Rebuilt: build sha1
   92d426d9, smoke ok; hung PCSX PID 26340 killed. **v1.0 zip is now stale**: `tools/release.py` if the owner wants it.
