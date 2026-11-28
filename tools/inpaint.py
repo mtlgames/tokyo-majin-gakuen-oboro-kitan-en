@@ -319,7 +319,8 @@ def _photo_guide(original, excluded):
     return guide
 
 
-def _blend_photo(original, guide, hole, forbidden):
+def _blend_photo(original, guide, hole, forbidden, gradient_weight=1.0, anchor_weight=0.01,
+                 horizontal_weight=1.0):
     """Match donor gradients to permitted photographic boundary colors."""
     y, x = np.nonzero(hole)
     n = len(y)
@@ -327,23 +328,24 @@ def _blend_photo(original, guide, hole, forbidden):
     ids[y, x] = np.arange(n)
     # A weak source-only anchor also makes holes wholly inside a forbidden
     # region well posed when no photographic boundary is directly adjacent.
-    diagonal = np.full(n, 0.01)
-    rhs = guide[y, x].astype(np.float64) * 0.01
+    diagonal = np.full(n, anchor_weight)
+    rhs = guide[y, x].astype(np.float64) * anchor_weight
     rows, cols, entries = [], [], []
     for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+        weight = horizontal_weight if dx else 1.0
         yy, xx = y + dy, x + dx
         inside = (yy >= 0) & (yy < hole.shape[0]) & (xx >= 0) & (xx < hole.shape[1])
         yy, xx = np.clip(yy, 0, hole.shape[0] - 1), np.clip(xx, 0, hole.shape[1] - 1)
         allowed = inside & (hole[yy, xx] | ~forbidden[yy, xx])
-        diagonal[allowed] += 1
-        rhs[allowed] += guide[y[allowed], x[allowed]] - guide[yy[allowed], xx[allowed]]
+        diagonal[allowed] += weight
+        rhs[allowed] += weight * gradient_weight * (guide[y[allowed], x[allowed]] - guide[yy[allowed], xx[allowed]])
         unknown = allowed & hole[yy, xx]
         rows.extend(np.flatnonzero(unknown))
         cols.extend(ids[yy[unknown], xx[unknown]])
-        entries.extend(-np.ones(unknown.sum()))
+        entries.extend(np.full(unknown.sum(), -weight))
         known = allowed & ~hole[yy, xx]
         assert not forbidden[yy[known], xx[known]].any()
-        rhs[known] += original[yy[known], xx[known]]
+        rhs[known] += weight * original[yy[known], xx[known]]
     rows.extend(np.arange(n))
     cols.extend(np.arange(n))
     entries.extend(diagonal)
@@ -406,8 +408,135 @@ def _linear_photo_inpaint(original, effective, excluded, return_reliability=Fals
     return (out, reliability) if return_reliability else out
 
 
+def shift_fill(original, hole, excluded, options, trace=None):
+    """Transfer coherent same-band texture, then match its boundary colors.
+
+    Each connected hole is split at configured scene bands. Donor translations
+    must cover the whole fragment plus its gradient stencil with clean source
+    pixels. Score on a known surrounding ring, with optional row perspective
+    and repeating-pattern period. No generated pixels ever become donors.
+    """
+    src = original.astype(np.float64)
+    height, width = hole.shape
+    guide = src.copy()
+    field_y, field_x = np.indices(hole.shape)
+    bands = options.get('bands', [{}])
+    assigned = np.zeros_like(hole)
+    for band in bands:
+        lo, hi = band.get('rows', [0, height])
+        region = hole.copy()
+        region[:lo] = False
+        region[hi:] = False
+        if (assigned & region).any():
+            raise ValueError('Shift bands must not overlap within the hole')
+        labels, count = ndi.label(region)
+        pending = [labels == label for label in range(1, count + 1)]
+        while pending:
+            target = pending.pop(0)
+            # Include one pixel beyond the target for donor gradients at seams.
+            support = ndi.binary_dilation(target)
+            sy, sx = np.nonzero(support)
+            ring = ndi.binary_dilation(target, iterations=4) & ~excluded
+            ry, rx = np.nonzero(ring)
+            best = None
+            max_dx = band.get('max_dx', 120)
+            for dx in range(-max_dx, max_dx + 1):
+                center_dy = round(band.get('slope', 0) * dx)
+                drift = band.get('max_dy', 3)
+                for dy in range(center_dy - drift, center_dy + drift + 1):
+                    yy, xx = sy + dy, sx + dx
+                    xmin, xmax = band.get('source_x', [0, width])
+                    if (yy.min() < 0 or yy.max() >= height or xx.min() < 0 or xx.max() >= width
+                            or xx.min() < xmin or xx.max() >= xmax
+                            or excluded[yy, xx].any()):
+                        continue
+                    qy, qx = ry + dy, rx + dx
+                    valid = (qy >= 0) & (qy < height) & (qx >= 0) & (qx < width)
+                    valid[valid] &= ~excluded[qy[valid], qx[valid]]
+                    if valid.sum() < max(8, len(ry) * 0.6):
+                        continue
+                    delta = src[qy[valid], qx[valid]] - src[ry[valid], rx[valid]]
+                    # Allow a constant color correction but penalize both its
+                    # size and mismatched structure. Poisson handles the offset.
+                    mean = delta.mean(0)
+                    score = np.mean((delta - mean) ** 2) + 0.3 * np.mean(mean ** 2)
+                    score += 0.001 * dx ** 2 + 3 * (dy - center_dy) ** 2
+                    period = band.get('period', 0)
+                    if period:
+                        phase = abs(dx / period - round(dx / period))
+                        score += 500 * phase ** 2
+                    if best is None or score < best[0]:
+                        best = score, dy, dx
+            if best is None:
+                y, x = np.nonzero(target)
+                if x.max() - x.min() < 8:
+                    raise ValueError(f'No clean shift donor for band {lo}:{hi}, x={x.min()}:{x.max()}')
+                # A portrait can leave only a narrow clean same-row corridor.
+                # Split across it rather than reaching into a different band.
+                left = target.copy()
+                left[:, (x.min() + x.max()) // 2 + 1:] = False
+                pending[:0] = [left, target & ~left]
+                continue
+            score, dy, dx = best
+            y, x = np.nonzero(target)
+            guide[y, x] = src[y + dy, x + dx]
+            field_y[y, x], field_x[y, x] = y + dy, x + dx
+            assigned |= target
+            if trace is not None:
+                trace.append(dict(rows=[lo, hi], box=[int(x.min()), int(y.min()), int(x.max()) + 1,
+                                                     int(y.max()) + 1], dx=dx, dy=dy, score=round(score, 2)))
+    if not np.array_equal(assigned, hole):
+        raise ValueError('Shift bands must cover the whole hole')
+    # Extend each selected patch's true gradients across the hole boundary;
+    # guide=original outside would instead encode the pasted color seam.
+    # When both the original and its clean donor are exactly black, keep that
+    # flat region fixed. Tiny Poisson color drift there quantizes to visible
+    # red/green pixels in the room's CLUT (the black roof above the sky).
+    black = hole & (original == 0).all(2) & (guide == 0).all(2)
+    active = hole & ~black
+    if not active.any():
+        return original.copy()
+    return _blend_shift(src, guide, active, excluded & ~black, field_y, field_x)
+
+
+def _blend_shift(original, guide, hole, excluded, field_y, field_x):
+    y, x = np.nonzero(hole)
+    ids = np.full(hole.shape, -1, dtype=np.int32)
+    ids[y, x] = np.arange(len(y))
+    diagonal = np.full(len(y), 0.001)
+    rhs = guide[y, x] * 0.001
+    rows, cols, values = [], [], []
+    for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+        yy, xx = y + dy, x + dx
+        inside = (yy >= 0) & (yy < hole.shape[0]) & (xx >= 0) & (xx < hole.shape[1])
+        yy, xx = np.clip(yy, 0, hole.shape[0] - 1), np.clip(xx, 0, hole.shape[1] - 1)
+        allowed = inside & (hole[yy, xx] | ~excluded[yy, xx])
+        diagonal[allowed] += 1
+        donor_y, donor_x = field_y[y, x], field_x[y, x]
+        gradient = original[donor_y, donor_x] - original[
+            np.clip(donor_y + dy, 0, hole.shape[0] - 1), np.clip(donor_x + dx, 0, hole.shape[1] - 1)]
+        # Average the two transported gradients where different patches meet.
+        neighbor = hole[yy, xx]
+        ny, nx = field_y[yy[neighbor], xx[neighbor]], field_x[yy[neighbor], xx[neighbor]]
+        gradient[neighbor] = (gradient[neighbor] + original[ny - dy, nx - dx] - original[ny, nx]) / 2
+        rhs[allowed] += gradient[allowed]
+        unknown = allowed & neighbor
+        rows.extend(np.flatnonzero(unknown))
+        cols.extend(ids[yy[unknown], xx[unknown]])
+        values.extend(-np.ones(unknown.sum()))
+        known = allowed & ~neighbor
+        rhs[known] += original[yy[known], xx[known]]
+    rows.extend(np.arange(len(y)))
+    cols.extend(np.arange(len(y)))
+    values.extend(diagonal)
+    system = sparse.coo_matrix((values, (rows, cols)), shape=(len(y), len(y))).tocsc()
+    out = original.astype(np.uint8)
+    out[hole] = np.uint8(np.clip(np.rint(spsolve(system, rhs)), 0, 255))
+    return out
+
+
 def inpaint(original: np.ndarray, hole: np.ndarray,
-            forbid: np.ndarray | None = None, seed=218) -> np.ndarray:
+            forbid: np.ndarray | None = None, seed=218, method='patch', shift=None) -> np.ndarray:
     """Deterministic source-only inpainting; inputs are never modified.
 
     original: uint8 HxWx3 RGB image.
@@ -416,19 +545,29 @@ def inpaint(original: np.ndarray, hole: np.ndarray,
         the editable area, and may overlap hole. Every complete donor patch,
         including pixels used by seam blending, avoids both exclusions.
     seed: passed to a local numpy Generator; global RNG state is untouched.
+    method: 'patch' (default), 'smooth', or 'shift'. Smooth uses anisotropic harmonic
+        interpolation (horizontal weight 8, vertical 1), matching boundary
+        colors without donor texture or row/column switching. Intended for
+        blurry room photos with horizontal bands.
+    shift: options for 'shift': scene bands with rows [start, end), optional
+        source_x limits, horizontal period, perspective slope (dy/dx), and
+        max_dx/max_dy search bounds. Transfers original texture with clean
+        gradient stencils, then Poisson-blends its gradients at the boundary.
 
-    Detailed backgrounds use the approved exemplar/PatchMatch method.
+    With method='patch', detailed backgrounds use exemplar/PatchMatch.
     Out-of-focus backgrounds add photographic direction/color guidance,
     gradient blending, and reliable row/column interpolation. Selection uses
     only the high-frequency detail of permitted background pixels. All
     texture, interpolation and blending sources exclude forbidden pixels.
 
     Returns uint8 HxWx3, byte-identical outside the expanded hole. Raises
-    ValueError when no wholly permitted donor patch exists. This function
+    ValueError when no permitted source exists (a whole patch for 'patch'). This function
     has no image-specific coordinates, file I/O, or console output.
     """
     original = np.asarray(original)
     hole = np.asarray(hole)
+    if method not in ('patch', 'smooth', 'shift'):
+        raise ValueError(f'Unknown inpaint method: {method}')
     if original.dtype != np.uint8 or original.ndim != 3 or original.shape[2] != 3:
         raise ValueError('original must be a uint8 HxWx3 array')
     if min(original.shape[:2]) < 1 or hole.shape != original.shape[:2] or hole.dtype != bool:
@@ -445,6 +584,14 @@ def inpaint(original: np.ndarray, hole: np.ndarray,
     excluded = effective | forbid
     if excluded.all():
         raise ValueError('No permitted source pixels remain')
+    if method == 'shift':
+        return shift_fill(original, effective, excluded, shift or {})
+    if method == 'smooth':
+        # Preserve the photo's horizontal bands instead of diffusing a bright
+        # lower edge upward into a dark band. A tiny photo-only anchor keeps
+        # holes wholly inside forbid well posed without tinting interiors.
+        return _blend_photo(original, _photo_guide(original, excluded), effective, excluded,
+                            gradient_weight=0.0, anchor_weight=1e-6, horizontal_weight=8.0)
     smooth = _background_detail(original, excluded) < 4.5
     # Only border-touching targets need a working margin. Padding is never
     # eligible as source, and is discarded before returning the result.

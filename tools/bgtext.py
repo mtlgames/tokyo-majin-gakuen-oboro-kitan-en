@@ -744,9 +744,10 @@ def news(blocks, keys, ja):
     return items
 
 
-def fill(img, hole, polys):
+def fill(img, hole, polys, method='patch', shift=None):
     """img with the hole (L mask) inpainted (tools/inpaint.py) from art outside it and outside the forbid polygons
-    (portraits, the map logo; each grown 4 px). Cached in work/inpaint by input hash: the map takes ~1 min."""
+    (portraits, the map logo; each grown 4 px). Optional smooth/shift methods for room photos.
+    Cached in work/inpaint by input hash and method: the map takes ~1 min."""
     import hashlib
     from scipy import ndimage
     from inpaint import inpaint
@@ -756,11 +757,12 @@ def fill(img, hole, polys):
     forbid = ndimage.distance_transform_edt(np.array(ban) == 0) <= 4
     src, holes = np.array(img), np.array(hole) > 0
     key = hashlib.sha1(src.tobytes() + holes.tobytes() + forbid.tobytes() +
-                       (ROOT / 'tools/inpaint.py').read_bytes()).hexdigest()[:16]
+                       (ROOT / 'tools/inpaint.py').read_bytes() + method.encode('ascii') +
+                       json.dumps(shift, sort_keys=True).encode('ascii')).hexdigest()[:16]
     path = ROOT / 'work/inpaint' / f'{key}.png'
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        Image.fromarray(inpaint(src, holes, forbid)).save(path)
+        Image.fromarray(inpaint(src, holes, forbid, method=method, shift=shift)).save(path)
     return Image.open(path).convert('RGB')
 
 
@@ -768,7 +770,8 @@ def rooms(spec):
     """[(original TIM, new pixel bytes)] for the room backgrounds in spec['rooms']: each label's unselected look is
     the Japanese baked into the art in dark glyphs; erase them and draw, at the same spot, the
     English letters of the label sprite (the redrawn one, so the white selected sprite covers them exactly), in
-    the glyphs' own dark colour, softened like the art. The glyphs are erased by fill() (patch inpainting)."""
+    the glyphs' own dark colour, softened like the art. The glyphs are erased by fill() (patch inpainting,
+    or the room's opt-in 'smooth' interpolation / 'shift' texture transfer)."""
     by_pix = {}
     for item in spec['screens']:
         if isinstance(item.get('boxes'), (str, list)) and 'tim' in item and item['tim'].startswith('SYSTEM.ARC@'):
@@ -799,19 +802,21 @@ def rooms(spec):
             letters = Image.new('L', (w, h))     # the English sprite's bright letters, not its dark outline
             letters.putdata([255 if v not in empty and sum(cols[v]) > 384 else 0 for v in new])
             x, y = lab['at']
-            # ink: the glyphs' own dark (darkest quarter of their eroded core); the hole grown 4 px for the
-            # blurred glyph edges, else diffusion spreads their halo back in
+            # Ink: the glyphs' own dark (darkest quarter of their eroded core).
+            # Default mask grows 4 px; shift may retain a tighter outline plus
+            # inpaint's 2 px safety dilation, preserving intervening photo detail.
             core = ja.filter(ImageFilter.MinFilter(3))
             dark = sorted((img.getpixel((x + u, y + v)) for v in range(h) for u in range(w) if core.getpixel((u, v))),
                           key=sum)[:max(1, int(core.histogram()[255] / 4))]
-            grown = ja.filter(ImageFilter.MaxFilter(9))
+            pad = room.get('shift', {}).get('mask_pad', 4) if room.get('fill') == 'shift' else 4
+            grown = ja.filter(ImageFilter.MaxFilter(2 * pad + 1))
             hole.paste(grown, (x, y), grown)
             en = Image.new('L', (W, H))
             en.paste(letters, (x, y), letters)
             draws.append((en.filter(ImageFilter.GaussianBlur(0.6)),
                           tuple(sum(c[i] for c in dark) // len(dark) for i in range(3))))
         before = np.array(img)
-        img = fill(img, hole, room.get('forbid', []))
+        img = fill(img, hole, room.get('forbid', []), method=room.get('fill', 'patch'), shift=room.get('shift'))
         changed = ImageChops.lighter(hole, Image.fromarray((np.array(img) != before).any(2).astype(np.uint8) * 255))
         for soft, ink in draws:
             img.paste(Image.new('RGB', (W, H), ink), mask=soft)
@@ -819,7 +824,11 @@ def rooms(spec):
         for t, (x, y) in zip(parts, grid):
             w = t['w'] * 2
             cols, raw = palette(t)
-            opaque = [i for i, c in enumerate(raw) if c]     # a photo: its most common colour is art too
+            # These photos already use transparent black as background. The
+            # smooth/shift fill must retain it: excluding it quantizes
+            # black to dark red/green, making the hole visible as a tinted box.
+            used = set(t['pix']) if room.get('fill') in ('smooth', 'shift') else set()
+            opaque = [i for i, c in enumerate(raw) if c or i in used]
             px, cache = bytearray(t['pix']), {}
             box = (x, y, x + w, y + t['h'])
             ch, rgb = changed.crop(box).tobytes(), img.crop(box).getdata()

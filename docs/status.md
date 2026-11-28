@@ -3,6 +3,27 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-29 hall / kyudo structural fill (uncommitted):** owner rejected hall's previous smooth smear;
+  both rooms now opt into `fill: shift` in bgtext.json. `inpaint.shift_fill` transfers original texture by
+  connected mask fragment / scene band, using ring SSD, bounded horizontal shifts, perspective slope and a
+  17px seat-period preference. Narrow fragments split when no clean donor fits. Whole donor gradient stencils
+  exclude every hole and portrait; a Poisson solve matches colors while retaining the transferred texture.
+  Hall: seats / pale band / wooden wall; kyudo: sloping eave / small sky strips / teal net. `mask_pad: 1` plus
+  inpaint's 2px dilation covers the outlined glyphs' blur/shadow while preserving more intervening photo.
+  Existing black CLUT entries remain eligible; matching original/donor black is pinned against Poisson tint.
+  `tools/debug/roomfill.py OUT [ROOM..]` now also writes effective-mask overlays and donor JSON traces;
+  `--shift-config FILE` accepts draft room options without changing the main spec. All bio/music/old/staff/map_day
+  background hashes match `work/qa/room-fill-after/stages/hashes.json` exactly.
+  4x triptychs (original JP | previous smooth | shift): `work/qa/room-fill-shift/{hall,kyudo}-comparison.png`;
+  `{hall,kyudo}-background-comparison.png` shows fills without English. Stages, masks and donor traces are in
+  `work/qa/room-fill-shift/stages/`. Previous smooth artifacts remain in `work/qa/room-fill-after/`.
+  Normal build **bd5d5fb8f25e190051e2f813e7210be8345d58c1** (`build/tmgok_en.bin/.cue`); check: 33 passed,
+  11 slow tests deselected, techcheck 0 mismatches. Hall/kyudo cold-boot warps and smoke passed; full frames
+  in `work/qa/warp/room_{hall,kyudo}/f013200.png`, copied with 4x zooms to `work/qa/room-fill-shift/`.
+  Controller + independent visual QA: seat shapes/gaps restored, pale band/wall level, eave slope continuous,
+  sky/net texture retained, no obvious JP shadows or block seams. Verdicts **2 ok, 0 issues** in
+  `work/qa/room-fill-shift/verdicts.tsv`.
+  No separate build files, no commit, docs/decisions.md untouched; published release zip remains stale.
 - **2026-11-28 room menu font:** label sprites (`"spaced": true` in bgtext.json) drawn in Narrow Regular, letters
   placed by ink 1 px apart + 1 px embolden (`spaced()`, as portrait cards): bold TTF glued r/t and gave uneven stems.
   Blossom Grove px 11 to fit 82 px. Build 03e7b916, warp occult/old checked, check ok.

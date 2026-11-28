@@ -303,11 +303,27 @@
   }
  },
  "rooms": {
-  "_": "room backgrounds (256 px TIM + 64 px strip): each label's unselected look is baked in as dark Japanese at 'at' (pair coords, tools/debug/roomshadow.py); bgtext.rooms() erases it by patch inpainting (tools/inpaint.py; 'forbid' = polygons never copied from: portrait silhouettes, inspected by hand, and the map logo) and draws the label sprite's English there in the glyphs' dark. 3-C and occult: none visible (dark art)",
+  "_": "room backgrounds: bgtext.rooms() erases baked dark Japanese at 'at', then draws the English sprite's dark counterpart. 'fill' defaults to patch; smooth interpolates colors; shift transfers clean original texture by scene bands and Poisson-blends its gradients. shift.mask_pad grows the sprite outline before inpaint's extra 2px dilation; bands use half-open rows/source_x, optional horizontal period and perspective slope dy/dx. 'forbid' excludes portraits/logo from all donors and blending anchors. 3-C/occult: no visible baked labels.",
   "bio": {"forbid": [[[130, 6], [154, 10], [174, 32], [174, 77], [193, 89], [217, 100], [244, 121], [252, 178], [254, 224], [104, 224], [92, 157], [92, 119], [107, 103], [110, 88], [94, 68], [89, 40]]], "pair": ["SYSTEM.ARC@0x38a9800", "SYSTEM.ARC@0x38b8000"], "labels": [{"tim": "SYSTEM.ARC@0x38a6800", "at": [214, 16]}, {"tim": "SYSTEM.ARC@0x38a7800", "at": [214, 43]}, {"tim": "SYSTEM.ARC@0x38a8800", "at": [213, 71]}]},
-  "hall": {"forbid": [[[150, 17], [187, 19], [207, 39], [214, 108], [235, 125], [272, 159], [273, 181], [250, 202], [225, 211], [235, 224], [115, 224], [117, 204], [91, 203], [66, 178], [62, 141], [64, 122], [51, 108], [51, 85], [68, 70], [108, 69], [113, 93], [102, 114], [117, 107], [119, 48], [129, 26]]], "pair": ["SYSTEM.ARC@0x38be000", "SYSTEM.ARC@0x38cc800"], "labels": [{"tim": "SYSTEM.ARC@0x38bc000", "at": [220, 20]}, {"tim": "SYSTEM.ARC@0x38bd000", "at": [219, 45]}]},
+  "hall": {
+   "fill": "shift",
+   "shift": {"mask_pad": 1, "bands": [
+    {"rows": [0, 38], "slope": 0.04, "period": 17, "source_x": [100, 300]},
+    {"rows": [38, 65], "max_dy": 0, "source_x": [210, 320]},
+    {"rows": [65, 224], "max_dy": 0, "source_x": [210, 320]}
+   ]},
+   "forbid": [[[150, 17], [187, 19], [207, 39], [214, 108], [235, 125], [272, 159], [273, 181], [250, 202], [225, 211], [235, 224], [115, 224], [117, 204], [91, 203], [66, 178], [62, 141], [64, 122], [51, 108], [51, 85], [68, 70], [108, 69], [113, 93], [102, 114], [117, 107], [119, 48], [129, 26]]], "pair": ["SYSTEM.ARC@0x38be000", "SYSTEM.ARC@0x38cc800"], "labels": [{"tim": "SYSTEM.ARC@0x38bc000", "at": [220, 20]}, {"tim": "SYSTEM.ARC@0x38bd000", "at": [219, 45]}]},
   "music": {"forbid": [[[147, 18], [180, 19], [201, 31], [210, 55], [214, 107], [228, 130], [234, 181], [242, 224], [104, 224], [105, 174], [105, 124], [114, 101], [117, 64], [124, 35]]], "pair": ["SYSTEM.ARC@0x38d2800", "SYSTEM.ARC@0x38e1000"], "labels": [{"tim": "SYSTEM.ARC@0x38d0800", "at": [221, 18]}, {"tim": "SYSTEM.ARC@0x38d1800", "at": [223, 43]}]},
-  "kyudo": {"forbid": [[[143, 22], [174, 25], [197, 43], [199, 112], [224, 123], [247, 144], [268, 174], [259, 193], [224, 224], [116, 224], [92, 190], [89, 165], [100, 133], [124, 112], [108, 85], [107, 46]]], "pair": ["SYSTEM.ARC@0x38e7800", "SYSTEM.ARC@0x38f6000"], "labels": [{"tim": "SYSTEM.ARC@0x38e5000", "at": [218, 23]}, {"tim": "SYSTEM.ARC@0x38e6000", "at": [216, 49]}, {"tim": "SYSTEM.ARC@0x38e7000", "at": [216, 80]}]},
+  "kyudo": {
+   "fill": "shift",
+   "shift": {"mask_pad": 1, "bands": [
+    {"rows": [0, 45], "slope": -0.10},
+    {"rows": [45, 57], "max_dx": 64, "max_dy": 10, "source_x": [210, 320]},
+    {"rows": [57, 69], "max_dx": 64, "max_dy": 10, "source_x": [210, 320]},
+    {"rows": [69, 77], "max_dx": 64, "max_dy": 10, "source_x": [210, 320]},
+    {"rows": [77, 224], "source_x": [210, 320]}
+   ]},
+   "forbid": [[[143, 22], [174, 25], [197, 43], [199, 112], [224, 123], [247, 144], [268, 174], [259, 193], [224, 224], [116, 224], [92, 190], [89, 165], [100, 133], [124, 112], [108, 85], [107, 46]]], "pair": ["SYSTEM.ARC@0x38e7800", "SYSTEM.ARC@0x38f6000"], "labels": [{"tim": "SYSTEM.ARC@0x38e5000", "at": [218, 23]}, {"tim": "SYSTEM.ARC@0x38e6000", "at": [216, 49]}, {"tim": "SYSTEM.ARC@0x38e7000", "at": [216, 80]}]},
   "old": {"forbid": [[[144, 0], [182, 0], [200, 17], [200, 68], [202, 80], [237, 94], [263, 118], [266, 173], [244, 224], [42, 224], [39, 193], [49, 157], [65, 118], [84, 99], [109, 85], [107, 72], [126, 64], [121, 36], [119, 14]]], "pair": ["SYSTEM.ARC@0x38fd000", "SYSTEM.ARC@0x390b800"], "labels": [{"tim": "SYSTEM.ARC@0x38fa000", "at": [22, 16]}, {"tim": "SYSTEM.ARC@0x38fa800", "at": [19, 44]}, {"tim": "SYSTEM.ARC@0x38fb800", "at": [20, 68]}, {"tim": "SYSTEM.ARC@0x38fc800", "at": [16, 95]}]},
   "staff": {"forbid": [[[141, 7], [174, 9], [198, 24], [209, 60], [211, 89], [218, 112], [221, 153], [222, 224], [80, 224], [79, 199], [85, 174], [93, 141], [97, 117], [103, 99], [112, 89], [115, 68], [116, 38], [124, 18]]], "pair": ["SYSTEM.ARC@0x3924800", "SYSTEM.ARC@0x3933000"], "labels": [{"tim": "SYSTEM.ARC@0x3923000", "at": [223, 19]}, {"tim": "SYSTEM.ARC@0x3924000", "at": [224, 47]}]},
   "map_day": {"forbid": [[[347, 312], [511, 312], [511, 479], [347, 479]]], "pair": ["SYSTEM.ARC@0x37f3800", "SYSTEM.ARC@0x3804000", "SYSTEM.ARC@0x3814800", "SYSTEM.ARC@0x3823000"], "grid": [[0, 0], [256, 0], [0, 256], [256, 256]], "labels": [{"tim": "SYSTEM.ARC@0x37d2000", "at": [24, 62]}, {"tim": "SYSTEM.ARC@0x37d4000", "at": [23, 107]}, {"tim": "SYSTEM.ARC@0x37dc800", "at": [343, 27]}, {"tim": "SYSTEM.ARC@0x37de000", "at": [341, 58]}, {"tim": "SYSTEM.ARC@0x37d6800", "at": [26, 319]}, {"tim": "SYSTEM.ARC@0x37d8800", "at": [21, 364]}, {"tim": "SYSTEM.ARC@0x37da800", "at": [20, 409]}]}
