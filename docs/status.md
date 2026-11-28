@@ -2,8 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress (phase 7 done 2026-11-25, its review fixed the same day).
-- **Phase 8 latest (worker 17, 2026-11-28):** build **c08c8f910b5dd651c2b68156fbbbce768934ab5d** (check.py ok, boxes.py
+- **Phase:** 9. Release: next (phase 8 done 2026-11-28 by worker 18: the STR videos were its last item).
+- **Phase 9 to do:** tick or settle `docs/polish.md` (481 open lines); the build changed after the last tour (only
+  MAJINKOU.STR, worker 18), so re-run the tour on the final build (`warp.py all --cue build/tmgok_en.cue --out
+  work/qa/tour`), `qa_gate.py init --build build/tmgok_en.bin`, verdicts for changed sheets (own fresh read-only pass
+  or `review_agent.py codex`); story-pass verdicts still current; `textcover.py`, `boxes.py`, `jp_left.py`; README
+  hashes; `tools/release.py`. Building now needs Java 8+ and jPSXdec (`tools/jpsxdec/`, AGENTS.md); the first build
+  after a clone re-encodes MAJINKOU.STR (~4 min, cached in work/str_en).
+- **Phase 8 last (worker 18, 2026-11-28):** **MAJINKOU.STR in English** (D13): `tools/strsub.py` decodes the epilogue
+  montage (jPSXdec), times the 27 name captions / 81 typed subtitles / credit cards (`script/str/MAJINKOU.tsv`, hand-
+  fixed rects, JP transcribed + English; most lines are Kenpuuchou first-meeting lines found verbatim in the sister
+  repo's script, English reused with this glossary's names), renders English (typed at the JP pace, fades with the
+  portrait, names slide in) and re-encodes 3405 frames with whole-frame `<replace>` (qscale 1-3; partial-replace
+  halved contrast). build.py includes it (stamp-cached). Build **f2c4ff156de850e4f5bfd4e30297b360b626f2da** (check.py
+  ok). Played in game start to end via `warp.py movie_majinkou --frames 29000` (`work/qa/strmovie`): English captions
+  and credits, no stall. **TOMA1/TOMA2 left Japanese** (D13, promo trailers). New test
+  `tests/test_tools.py::test_str_*` (captions fit the screen). Known cosmetic: on a name's slide-in frames (~6 per
+  name) the stroke removal smudges the portrait edge; names that overlap the portrait edge leave a faint dark notch.
+- **Phase 8 (worker 17, 2026-11-28):** build **c08c8f910b5dd651c2b68156fbbbce768934ab5d** (check.py ok, boxes.py
   0 problems, tour re-run on it + `qa_gate.py init --build`). **Left in phase 8: only the STR videos** (status "Waiting
   on the user" default: try English re-encodes with jPSXdec frame replace (Java 8 + ffmpeg on PATH, `tools/strframes.py`
   decodes), MAJINKOU.STR first (the S34_2 epilogue: name captions + subtitles), then TOMA1/TOMA2 trailers; fall back to
@@ -381,8 +397,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0x0C-0x11F (all 0xFF loads fine). 3-C 桜之杜 and 剣風帖ロード need a Kenpuuchou save (`BISLPS-01432_NN`); the warp
   reaches S34 without one. Mode 13 untested (black when entered from the hub).
 - **Waiting on the user:**
-  - (non-blocking) TOMA1/TOMA2.STR trailers have Japanese baked into the video (narration, captions, credits);
-    MAJINKOU.STR (title idle, also on Kenpuuchou) has character-name captions. Default: try English re-encodes
-    (jPSXdec frame replace) in the graphics phase, keep logos per D5; fall back to leaving them if impractical.
+  - (non-blocking, settled by default D13) MAJINKOU.STR re-encoded in English; TOMA1/TOMA2.STR promo trailers left
+    Japanese. Say if the trailers should be done too (`tools/strsub.py` would need vertical-narration support).
   - (non-blocking) Battle-map signs: default translate the two legible banners (boxing gym, construction site),
     leave ambient shop signs and graffiti as the sister/NDS repos did.

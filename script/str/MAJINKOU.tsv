@@ -1,0 +1,113 @@
+id	kind	start	end	x	y	w	h	ja	en
+MAJINKOU-002	name	109	134	137	104	36	15	出演	Cast
+MAJINKOU-003	name	173	289	207	103	77	16	美里　葵	Aoi Misato
+MAJINKOU-004	sub	174	204	21	169	131	24	【美里】ありがとう、\n心配してくれて・・・。	[Misato] Thank you...\nfor worrying about me...
+MAJINKOU-005	sub	207	232	21	169	99	9	【美里】やさしいのね・・・。	[Misato] You're so kind...
+MAJINKOU-006	sub	240	273	21	169	153	9	【美里】うふふふ。だからかな―――。	[Misato] Hee hee hee. Maybe that's why--
+MAJINKOU-007	sub	297	325	21	169	144	24	【小蒔】へへへッ、\n転校生クン、はじめまして。	[Komaki] Heh heh heh.\nNice to meet you, Transfer-kun.
+MAJINKOU-008	name	304	421	202	104	96	15	桜井　小蒔	Komaki Sakurai
+MAJINKOU-009	sub	332	361	21	169	103	9	【小蒔】ボク、桜井　小蒔。	[Komaki] I'm Komaki Sakurai.
+MAJINKOU-010	sub	364	397	21	169	126	24	【小蒔】花の桜に、井戸の井。\n小さいに、種蒔きの蒔。	[Komaki] "Sakurai" as in cherry blossom,\n"Komaki" as in sowing seeds.
+MAJINKOU-011	rub	426	481	21	160	161	18	【京一】俺は、蓬莱寺　京一。	[Kyouichi] I'm Kyouichi Houraiji.
+MAJINKOU-012	name	432	552	182	104	120	16	蓬莱寺　京一	Kyouichi Houraiji
+MAJINKOU-013	sub	483	533	21	169	154	24	【京一】まァ、縁あって同じクラスに\nなったんだ、仲良くしようぜ。	[Kyouichi] Fate put us in the same class,\nso let's get along.
+MAJINKOU-014	sub	574	598	21	169	119	9	【杏子】あたし、遠野杏子。	[Kyouko] I'm Kyouko Tohno.
+MAJINKOU-015	name	585	684	196	103	96	16	遠野　杏子	Kyouko Tohno
+MAJINKOU-016	sub	601	632	21	169	127	24	【杏子】みんなからは、アン子って\n呼ばれてんだ。	[Kyouko] Everybody just\ncalls me Anko.
+MAJINKOU-017	sub	635	662	21	169	143	9	【杏子】新聞部の部長をやってるの。	[Kyouko] I run the newspaper club.
+MAJINKOU-018	sub	695	728	21	169	161	24	【裏密】あァ～、この人、もしかして～、\n今日きた転校生～？	[Urami] Oh~ Could this be~\nthe transfer student who came today~?
+MAJINKOU-019	name	702	815	182	103	101	16	裏密　ミサ	Misa Urami
+MAJINKOU-020	sub	736	763	21	169	93	9	【裏密】うふふふ～。	[Urami] Hee hee hee~
+MAJINKOU-021	sub	769	794	21	169	157	24	【裏密】あたし～、魔界の愛の伝導師～\nミサちゃんです～。	[Urami] I'm the evangelist of love\nfrom the demon realm~ Misa-chan~
+MAJINKOU-022	sub	822	840	21	169	116	9	【醍醐】俺は、醍醐雄矢。	[Daigo] I'm Yuuya Daigo.
+MAJINKOU-023	name	833	931	192	102	96	16	醍醐　雄矢	Yuuya Daigo
+MAJINKOU-024	sub	842	874	21	169	120	24	【醍醐】レスリング部の部長を\nしている。	[Daigo] I'm captain of\nthe wrestling club.
+MAJINKOU-025	sub	876	901	21	169	144	9	【醍醐】それにしても、凄い技だな。	[Daigo] That's some technique, though.
+MAJINKOU-026	sub	903	925	21	169	147	24	【醍醐】昔、古武道で似たような技を\n見たことがあるが―――。	[Daigo] I once saw something like it\nin old-style martial arts--
+MAJINKOU-027	sub	951	976	128	169	179	9	【雨紋】オレ様は、ただ―――	[Umon] I just--
+MAJINKOU-028	name	976	1077	15	102	112	16	雨紋　雷人	Raito Umon
+MAJINKOU-029	sub	978	1014	128	169	179	24	【雨紋】自分の生まれ育ったこの街を\nこの手で守りたかった―――。	[Umon] wanted to protect my hometown\nwith my own two hands--
+MAJINKOU-030	sub	1022	1065	128	169	187	9	【雨紋】ただ、それだけさ。	[Umon] That's all.
+MAJINKOU-031	sub	1084	1107	128	169	134	9	【高見沢】いらっしゃいませ～。	[Takamizawa] Welcome~!
+MAJINKOU-032	name	1093	1209	15	102	115	17	高見沢　舞子	Maiko Takamizawa
+MAJINKOU-033	sub	1110	1137	128	169	165	9	【高見沢】は～い、ご用は何ですか～？	[Takamizawa] Hi~ What can I do for you~?
+MAJINKOU-034	sub	1145	1197	128	169	153	24	【高見沢】あはァ、お友達がたくさん。\n舞子、うッれしい～。	[Takamizawa] Ah-ha, so many friends.\nMaiko's sooo happy~
+MAJINKOU-035	sub	1214	1241	128	169	125	24	【藤咲】ねェ・・・あたしもさ、\nあの・・・。	[Fujisaki] Say... could I...\num...
+MAJINKOU-036	name	1223	1340	15	102	128	15	藤咲　亜里沙	Arisa Fujisaki
+MAJINKOU-037	sub	1243	1284	128	169	117	24	【藤咲】あんたたちの仲間に\n入れてくれない？	[Fujisaki] ...join your group\ntoo?
+MAJINKOU-038	sub	1286	1326	128	169	163	9	【藤咲】ねッ、いいでしょ？	[Fujisaki] Come on, okay?
+MAJINKOU-039	sub	1347	1375	128	169	140	24	【紫暮】俺の名は、鎧扇寺学園３年、\n紫暮兵庫。	[Shigure] I'm Hyougo Shigure,\nthird-year at Gaisenji.
+MAJINKOU-040	name	1358	1472	26	102	95	16	紫暮　兵庫	Hyougo Shigure
+MAJINKOU-041	sub	1378	1404	128	169	163	9	【紫暮】空手部の主将をしている・・・。	[Shigure] Captain of the karate club...
+MAJINKOU-042	sub	1412	1442	128	169	136	9	【紫暮】俺も、武道家の端くれだ。	[Shigure] I'm a martial artist too.
+MAJINKOU-043	sub	1445	1451	128	169	84	24	【紫暮】拳を交える事で\n無	[Shigure] By trading blows,\nI'll prove--
+MAJINKOU-044	sub	1476	1502	128	169	154	9	【比良坂】わたし・・・ね、夢があるの。	[Hirasaka] You know... I have a dream.
+MAJINKOU-045	name	1486	1603	15	103	116	16	比良坂　紗代	Sayo Hirasaka
+MAJINKOU-046	sub	1505	1529	128	169	138	9	【比良坂】あのね、何だとおもう？	[Hirasaka] Guess what it is?
+MAJINKOU-047	sub	1537	1588	128	169	103	24	【比良坂】へへへ・・・、\n笑わないでね。	[Hirasaka] Ehehe...\ndon't laugh, okay?
+MAJINKOU-048	sub	1616	1623	128	169	116	9	【如月】・・・・・・・・・。	[Kisaragi] .........
+MAJINKOU-049	name	1625	1734	22	102	98	17	如月　翡翠	Hisui Kisaragi
+MAJINKOU-050	sub	1626	1660	128	169	167	24	【如月】これは、僕が決着をつけなければ\nならない事件だ。	[Kisaragi] This is a case\nI must settle myself.
+MAJINKOU-051	sub	1671	1708	128	169	144	24	【如月】僕の中を流れる飛水の血が、\n僕に命じるんだよ。	[Kisaragi] The Hisui blood in my veins\ncommands it.
+MAJINKOU-052	sub	1711	1720	128	169	148	24	【如月】主の眠りと、この地の清流を\n汚す	[Kisaragi] "Strike down all who defile\nour lord's sleep--
+MAJINKOU-053	sub	1745	1754	14	169	191	9	【アラン】ＯＨ！　ＮＯ！！	[Alan] OH! NO!!
+MAJINKOU-054	name	1755	1865	189	104	116	16	アラン・蔵人	Alan Kuroudo
+MAJINKOU-055	sub	1762	1830	14	169	191	24	【アラン】どーしてボクとハニーの\n邪魔するデースか？	[Alan] Why you get in the way\nof me and my honey?
+MAJINKOU-056	sub	1838	1846	14	169	191	9	【アラン】オーッ、そんなコワ	[Alan] Ohh, such scary--
+MAJINKOU-057	sub	1873	1904	14	169	138	24	【雛乃】皆様のことは、小蒔様から\n伺っております。	[Hinano] Komaki-sama has told me\nall about you.
+MAJINKOU-058	name	1882	1997	195	103	98	16	織部　雛乃	Hinano Oribe
+MAJINKOU-059	sub	1906	1939	14	169	152	24	【雛乃】また後ほど、あらためて\nご挨拶に参りますので―――。	[Hinano] I will come greet you\nproperly later--
+MAJINKOU-060	sub	1942	1975	14	169	140	9	【雛乃】失礼いたします。	[Hinano] Please excuse me.
+MAJINKOU-061	sub	2006	2030	14	169	126	24	【雪乃】オレは・・・・・・、\nお前が気にいったんだ。	[Yukino] I...\nI like you.
+MAJINKOU-062	name	2017	2128	194	103	98	16	織部　雪乃	Yukino Oribe
+MAJINKOU-063	sub	2038	2066	14	169	108	9	【雪乃】オレも連れてきな。	[Yukino] Take me along too.
+MAJINKOU-064	sub	2074	2108	14	169	119	24	【雪乃】こんな木刀野郎より、\nオレの薙刀のほうが、	[Yukino] My naginata's way more use\nthan this wooden-sword clown,
+MAJINKOU-065	sub	2135	2156	14	169	90	9	【マリィ】マリィモ―――	[Marie] Marie too--
+MAJINKOU-066	name	2145	2252	166	104	138	14	マリィ・クレア	Marie Claire
+MAJINKOU-067	sub	2163	2193	14	169	126	9	【マリィ】マリィモ一緒ニ行ク。	[Marie] Marie go with you too.
+MAJINKOU-068	sub	2201	2244	14	169	146	24	【マリィ】オ願イッ！！\nマリィモ連レテイッテ！！	[Marie] Please!!\nTake Marie with you!!
+MAJINKOU-069	sub	2257	2294	14	169	172	24	【紅井】こうして日夜、正義のために闘い\n続けても、なかなか理解されない。	[Akai] We fight for justice day and night,\nbut people just don't get it.
+MAJINKOU-070	name	2271	2383	172	102	112	36	紅井　猛\n（コスモレッド）	Takeshi Akai\n(Cosmo Red)
+MAJINKOU-071	sub	2302	2356	14	169	173	9	【紅井】正義の味方もツライぜッ。	[Akai] Being a hero of justice is tough!
+MAJINKOU-072	sub	2390	2420	14	169	152	24	【本郷】ショーは、子供たちに\n愛と勇気と友情――――――	[Hongou] The show teaches kids\nlove, courage and friendship------
+MAJINKOU-073	name	2401	2515	172	102	112	36	本郷　桃香\n（コスモピンク）	Momoka Hongou\n(Cosmo Pink)
+MAJINKOU-074	sub	2423	2455	14	169	193	24	【本郷】そして、正義を教えるための\nものなのよッ。	[Hongou] ...and justice!
+MAJINKOU-075	sub	2462	2498	14	169	193	24	【本郷】わたしたちは、\n本物のヒーローなのッ！！	[Hongou] We are\nreal heroes!!
+MAJINKOU-076	sub	2522	2542	14	169	90	9	【黒崎】そうだ―――。	[Kurosaki] That's right--
+MAJINKOU-077	name	2533	2646	178	102	106	36	黒崎　隼人\n（コスモブラック）	Hayato Kurosaki\n(Cosmo Black)
+MAJINKOU-078	sub	2544	2573	14	169	117	24	【黒崎】人々の笑顔は\nこのオレたちが護る。	[Kurosaki] We're the ones who\nprotect people's smiles.
+MAJINKOU-079	sub	2575	2611	14	169	175	24	【黒崎】世のため人のため、命を懸けて闘う\nコスモレンジャー。	[Kurosaki] Risking our lives for all,\nwe are the Cosmo Rangers.
+MAJINKOU-080	sub	2617	2628	14	169	81	24	【黒崎】ふッ・・・。\nやっぱ	[Kurosaki] Heh...\nMan, I really am--
+MAJINKOU-081	sub	2668	2691	127	169	187	9	【霧島】僕も自分の街が、好きです。	[Kirishima] I like my own town too.
+MAJINKOU-082	name	2679	2781	30	103	95	16	霧島　諸羽	Moroha Kirishima
+MAJINKOU-083	sub	2699	2726	127	169	187	9	【霧島】だから―――	[Kirishima] That's why--
+MAJINKOU-084	sub	2728	2760	127	169	187	24	【霧島】僕も自分の力で\n自分の街を――――――	[Kirishima] With my own strength,\nmy town------
+MAJINKOU-085	sub	2768	2776	128	169	187	9	【霧島】自分の大切なものを護	[Kirishima] To protect what I hold de--
+MAJINKOU-086	sub	2790	2810	127	169	124	24	【舞園】頂いたファンレターや、\nスタッフの方々から、	[Maizono] In the fan letters I got,\nand from the staff,
+MAJINKOU-087	name	2800	2908	20	103	117	15	舞園　さやか	Sayaka Maizono
+MAJINKOU-088	sub	2812	2849	127	169	167	24	【舞園】私の歌を聴いて病気が治ったとか、\n勇気が湧いてきたとか・・・。	[Maizono] I heard my songs cured illness,\nor gave people courage...
+MAJINKOU-089	sub	2857	2894	127	169	127	24	【舞園】それを聞いて、\n始めて気づいたんです。	[Maizono] Hearing that, I realized\nit for the first time.
+MAJINKOU-090	sub	2916	2936	127	169	113	24	【劉】そうや、自己紹介が\nまだやったなッ！！	[Ryuu] Oh right,\nain't done my intro yet!!
+MAJINKOU-091	name	2928	3040	37	104	74	16	劉　弦月	Ryuu Shenyue
+MAJINKOU-092	sub	2952	2984	127	169	146	24	【劉】わいの名は、\n劉　弦月。	[Ryuu] The name's\nRyuu Shenyue.
+MAJINKOU-093	sub	2986	3018	127	169	148	24	【劉】今年の春に、知り合いを頼って\n留学してきたんや。	[Ryuu] Came here this spring to study,\ncountin' on someone I know.
+MAJINKOU-094	sub	3051	3112	127	169	155	24	【壬生】人を殺すことしか\n―――能のない男さ。	[Mibu] Just a man good for nothing\n--but killing.
+MAJINKOU-095	name	3061	3171	29	104	96	15	壬生　紅葉	Kureha Mibu
+MAJINKOU-096	sub	3114	3143	127	169	148	9	【壬生】もう一度だけいおう。	[Mibu] I'll say it only once more.
+MAJINKOU-097	sub	3145	3157	127	169	147	9	【壬生】これが、僕の選んだ・・・、	[Mibu] This is the path I chose...
+MAJINKOU-098	sub	3173	3235	127	169	146	24	【村雨】こともあろうに、\nイカサマ呼ばわりかい？	[Murasame] And of all things,\nyou call me a cheat?
+MAJINKOU-099	name	3187	3303	34	103	96	16	村雨　祇孔	Shikou Murasame
+MAJINKOU-100	sub	3243	3284	127	169	167	24	【村雨】・・・へッ、この千代田\n皇神の、村雨　祇孔―――	[Murasame] ...Heh, I'm Shikou Murasame\nof Chiyoda Sumegami--
+MAJINKOU-101	sub	3286	3291	127	169	93	9	【村雨】生まれてこの方	[Murasame] Never once in my--
+MAJINKOU-102	sub	3312	3373	127	169	164	24	【御門】我が御門家は、代々、東方に散る\n陰陽師を束ねる、東の棟梁。	[Mikado] For generations, my family has\nled the onmyouji of the east.
+MAJINKOU-103	name	3322	3434	29	103	96	16	御門　晴明	Haruaki Mikado
+MAJINKOU-104	sub	3376	3406	127	169	155	24	【御門】私はその\n八十八代目の当主です。	[Mikado] And I am\nits 88th head.
+MAJINKOU-105	sub	3414	3423	127	169	130	9	【御門】・・・・・・そうですね	[Mikado] ......Indeed.
+MAJINKOU-106	sub	3452	3477	127	169	182	24	【芙蓉】十二神将がひとり―――\n天后、芙蓉にございます。	[Fuyou] Of the Twelve Heavenly Generals,\nI am Fuyou, the Tenkou.
+MAJINKOU-107	name	3464	3566	50	103	44	16	芙蓉	Fuyou
+MAJINKOU-108	sub	3486	3540	127	169	182	9	【芙蓉】以後、お見知り置きを・・・。	[Fuyou] I look forward to knowing you...
+MAJINKOU-109	big	3587	3614	43	182	190	38	【美里】私、美里葵っていいます。	[Misato] My name is Aoi Misato.
+MAJINKOU-110	big	3616	3651	43	182	210	38	【美里】美里は、美しいにふる里の里。\n葵は、葵草の葵―――	[Misato] Misato: "beautiful hometown."\nAoi: the hollyhock--
+MAJINKOU-111	big	3653	3672	43	182	175	38	【美里】これからよろしくね。	[Misato] I hope we get along.
+MAJINKOU-112	name	3690	3747	87	84	147	50	製作\n株式会社SHOUT!DESIGNWORKS\n魔人プロジェクト	Production\nSHOUT! DESIGNWORKS Inc.\nMajin Project
+MAJINKOU-113	name	3784	3844	101	96	109	35	発売\n株式会社アスミック	Publisher\nAsmik Corp.

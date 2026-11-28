@@ -16,7 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original disc: `rom/Tokyo Majin Gakuen - Oboro Kitan (Japan).bin/.cue` (single MODE2/2352 track; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: `tools/pcsx/` = PCSX-Redux nightly 32344.20261121.17 (`fetch_emu.py pcsx`, distrib.app dev-win-x64 manifest; gitignored). BIOS `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Savestates: `work/states/`.
-- Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (github.com/Lameguy64/mkpsxiso v2.30), `tools/armips/armips.exe` (v0.11.0), xdelta3 on PATH (scoop).
+- Disc tools: `tools/mkpsxiso/mkpsxiso-2.30-win64/{dumpsxiso,mkpsxiso}.exe` (github.com/Lameguy64/mkpsxiso v2.30), `tools/armips/armips.exe` (v0.11.0), xdelta3 on PATH (scoop), `tools/jpsxdec/jpsxdec_v2.0/` (github.com/m35/jpsxdec v2.0 zip, Java 8+; build.py re-encodes MAJINKOU.STR with it via `tools/strsub.py`, cached in work/str_en).
 - Extracted disc: `work/disc/tree/` + `work/disc/layout.xml` (dumpsxiso; regenerable).
 - Text: `script/` (JSON per file/block). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 - Reference translation: the NDS remake "Tokyo Majin Gakuen Kenpuuchou" fan translation covers this game's content (rom/overrides.md); see `docs/re/prior-work.md`.

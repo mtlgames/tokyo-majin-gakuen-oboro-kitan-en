@@ -92,8 +92,18 @@ them is not traced yet (likely the hub's 観る "watch" menu or attract mode). `
 
 | MAJINKOU.STR | 262 s | Kenpuuchou epilogue montage, played in S34_2 (part 5E) before "The End" and as title idle: green-tinted portraits, each with a name caption (織部 雪乃 ...) and 1-2 subtitle rows of the character's line (`〔雪乃〕...`); frames `work/str/MAJINKOU-sheet*.png` |
 
-Translating them means re-encoding the STR (jPSXdec can replace frames) or leaving them; see status "Waiting on the
-user" (default: try English re-encodes in the graphics phase, logos stay per D5).
+**MAJINKOU done (D13, 2026-11-28):** `tools/strsub.py` (jPSXdec v2.0 in `tools/jpsxdec/`, Java 8+):
+`decode` (3935 frames, 15 fps, 320x224 -> `work/str_en/MAJINKOU_frames/`), `scan` (caption timing: names = bright
+strokes y 96-126; subtitles = strokes above their 7x7 median in y 166-196, split into pages where the ink dips),
+`crops` (zoomed sheets to transcribe), `render`, `build` (whole-frame `<replace>` per changed frame; `<partial-replace>`
+halved the new blocks' contrast). Layout: name caption beside the portrait (white, fades), subtitles typed in at y 169
+(row 2 at 184) under the portrait, x 21/14 (portrait left) or 127/128 (right); the closing Misato scene uses bigger
+rows at y 188/208 with ruby (`big`); `rub` = a row with ruby above it. English subtitles type at the JP's pace (share
+of the JP row's inked width), over the JP median-filtered away and darkened; names lose only their strokes (15x15 20th
+percentile background) so the portrait edge stays. Rects in `script/str/MAJINKOU.tsv` are hand-fixed (picture specks
+widen the scan): `scan` refuses to overwrite it. build.py calls `strsub.english()`, cached by a stamp of the TSV + tool.
+The lines are Kenpuuchou first-meeting lines: most match the sister repo's script verbatim (English reused).
+TOMA1/TOMA2 stay Japanese (D13).
 
 ## SYSTEM.TIM (VRAM UI sheet, 256x256 4bpp)
 

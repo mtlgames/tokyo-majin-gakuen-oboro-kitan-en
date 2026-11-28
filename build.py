@@ -325,6 +325,8 @@ def changes(tree) -> dict:
         assert not {t['pix'] for t in bgtext.tim.scan(out[path])} & set(pics), f'{path}: a picture kept its Japanese'
 
     out[SYSTIM] = systim(tree / SYSTIM)
+    import strsub                          # English captions re-encoded into the epilogue video (jPSXdec, cached)
+    out['MAJINKOU.STR'] = strsub.english('MAJINKOU')
 
     if errors:
         print(f'{len(errors)} messages left Japanese (overflow, full list work/overflow.txt):', *errors[:20], sep='\n  ')

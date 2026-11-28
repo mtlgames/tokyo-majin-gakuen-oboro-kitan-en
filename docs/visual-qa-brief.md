@@ -35,7 +35,8 @@ Standing non-bugs, `ok`:
 - anything identical in the original's sheet;
 - logos kept Japanese by ruling D5: 東京魔人學園 / 朧綺譚 / 剣風帖 / 外法帖 title logos, the 朧綺譚 plaque, company
   logos; character profile plates (vertical kanji name with the romaji already on them);
-- STR videos (title-idle movies MAJINKOU / TOMA1 / TOMA2): Japanese baked into the video, left for now;
+- STR videos TOMA1 / TOMA2 (promo trailers): Japanese baked into the video, left by D13. MAJINKOU (epilogue
+  montage) is English now: any Japanese name, subtitle or credit left in it IS a bug; its 東京魔人學園 logo is not;
 - name entry: the kana / kanji grids and the reading-index grid (its 難しい漢字 "rare kanji" cell included) stay
   Japanese (`exe.KEEP_JP`: typing reads the code under the cursor; Kanji mode picks kanji by Japanese reading);
   the A-Z mode is the English path;

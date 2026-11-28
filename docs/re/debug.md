@@ -71,7 +71,7 @@ chapter enters the way it does in game (27_1 plays its red vertical prologue). O
   S27_1's five input screens pass unattended. `textwalk.lua` (coverrun `--walk`) rewrites in RAM every `>` but the
   last, and every `in` line, to `/`, so the interpreter runs the whole text from the first block entered whatever the
   flags (affection epilogues in S34_2 etc.). Story then makes no sense and flow-driven choices are skipped.
-- S34_2 part 5E runs a few blocks then MAJINKOU.STR (the epilogue montage, name captions + subtitles baked into the
+- S34_2 part 5E runs a few blocks then MAJINKOU.STR (the epilogue montage, name captions + subtitles baked into the video, English since D13; was
   video: status "Waiting on the user" STR item), then 5F "The End", then the title flow re-enters part 5D (S34_1).
 - Game over: `tools/routes/gameover.txt` from `work/states/battle.sstate` made on the build under test (End Turn;
   Kyouichi survives at 42/100, the game over is the "Limit: 1 turn" goal). **Turn counter = GS+0x42E** (u8): pin it
