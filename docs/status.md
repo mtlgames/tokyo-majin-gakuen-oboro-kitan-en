@@ -2,20 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress (polish.md done by worker 19; story pass, tour, release.py left).
-- **Phase 9 to do (worker 19 left off here, 2026-11-28):**
-  1. **Story pass was never run** (no `work/qa/story/`, no story-reviewer brief in docs/; the old note "story-pass
-     verdicts still current" was wrong). Done-when needs it: write a chapter writer (`work/qa/story/chapters/*.txt`,
-     `>> id | speaker | JP` / `EN`, story order from `docs/synopsis.md`), `qa_gate.py init work/qa/story/manifest.tsv
-     work/qa/story/chapters --glob "*.txt"`, copy `$SKILL/assets/story-reviewer-brief.md` to docs/, review each
-     chapter (own fresh read-only pass or `review_agent.py codex`), verdicts in `work/qa/story/verdicts/`, Minors to
-     polish.md (then settle them: `tools/polish_dump.py`, `polish_tick.py`).
-  2. Build changed (polish fixes): re-run the tour (`warp.py all --cue build/tmgok_en.cue --out work/qa/tour`),
-     `qa_gate.py init --build build/tmgok_en.bin`, verdicts for changed sheets.
-  3. `textcover.py`, `boxes.py` (`boxtext.py` first), `jp_left.py`; README hashes; **write `tools/release.py`**
-     (none yet; pipeline.md §Release lists its steps; PS1 xdelta examples in sibling repos, e.g.
-     `../tokyo-mono-hara-shi-karasu-no-mori-gakuen-kitan-en/tools/release.py`).
-  Building needs Java 8+ and jPSXdec (`tools/jpsxdec/`, AGENTS.md); the first build after a clone re-encodes
+- **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **Phase 9 (worker 21, 2026-11-28): release zip built.** `release/Tokyo_Majin_Gakuen_Oboro_Kitan_EN_v1.0.zip`
+  (sha1 e45952466461164d2ce225811bf766c8754c2238; xdelta 50,376,501 B, re-applied to the original = build
+  **01670b700f589580b1dcd9b2d9796a940b35fb39**, patched CRC32 E2D68A5F). Gates: check, smoke, jp, gate (tour r10 143/143
+  + story 10/10), cover **11906/11906** 0 waived, boxes 0, polish 0 open, readme. Cover: the story pass moved script
+  offsets, so worker 20's w8 re-ran 9 parts and w9 (`coverrun.py --walk`, --per 300; S35/S36 --per 520) the other 12
+  edited parts on this build. **Build step not re-run by release.py**: a hung PCSX-Redux from w8 (s28_1, 0 CPU) held
+  build/tmgok_en.bin open and auto mode refused to kill it; instead build.py's own output (build/files + xml from HEAD)
+  was mkpsxiso'd to build/verify.bin = same SHA-1 01670b70 (deleted). If PID 26340 still runs, kill it before the next
+  build. Not done: `gh release create` (owner only).
+- **Phase 9 (worker 20, 2026-11-28): story pass done.** `tools/story.py` writes `work/qa/story/chapters/S27..S36.txt`
+  (one per episode, `## part` headers); `tools/story_review.py CH.. --round N` runs `review_agent.py codex` per
+  chapter with docs/story-reviewer-brief.md (settled calls listed there), reports `work/qa/story/reports/CH.rN.md`,
+  `--verdicts` writes `verdicts/CH.rN.tsv` (ok after an issue = fixed). 4 rounds: ~50 Critical/Important lines fixed
+  (Maria's "not as your teacher", Higa's slang, Alan's "ze", lynching -> gang beating, puns...), Minors in polish.md
+  (all ticked). `qa_gate.py check work/qa/story/...` = 10/10. Build **01670b70** (text final). New: `tools/release.py`
+  (check, build, smoke, jp, gate, cover, boxes, polish, readme, patch, zip; `--steps`), `tools/jp_build.py`
+  (leftover JP inside extracted text, 0 on the build), `tools/vqa_review.py` (visual-QA chunks via codex with
+  images), README filled, `docs/release-readme.txt` (zip README template, hashes filled by release.py).
+- **Any text edit after v1.0** re-runs `tools/release.py` (all steps; text edits shift script offsets, so re-run
+  `coverrun.py --walk` for the edited parts first). Building needs Java 8+ and jPSXdec (`tools/jpsxdec/`, AGENTS.md); the first build after a clone re-encodes
   MAJINKOU.STR (~4 min, cached in work/str_en).
 - **Phase 9 (worker 19, 2026-11-28): polish.md settled, 0 open lines** (481 ticked: fixed or `waived: reason`).
   ~140 English fixes merged via `batches.py check/merge` (work/tl/pol1-7; S27-S34 dialogue, SHOUT/COMBO, EVENT/EXE
@@ -413,6 +420,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0x0C-0x11F (all 0xFF loads fine). 3-C 桜之杜 and 剣風帖ロード need a Kenpuuchou save (`BISLPS-01432_NN`); the warp
   reaches S34 without one. Mode 13 untested (black when entered from the hub).
 - **Waiting on the user:**
+  - (non-blocking) v1.0 zip ready in `release/` (local, gitignored); publishing (`gh release create`) is yours.
   - (non-blocking, settled by default D13) MAJINKOU.STR re-encoded in English; TOMA1/TOMA2.STR promo trailers left
     Japanese. Say if the trailers should be done too (`tools/strsub.py` would need vertical-narration support).
   - (non-blocking) Battle-map signs: default translate the two legible banners (boxing gym, construction site),
