@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: next (phase 8 done 2026-11-28 by worker 18: the STR videos were its last item).
+- **Phase:** 9. Release in progress (polish.md done by worker 19; story pass, tour, release.py left).
 - **Phase 9 to do (worker 19 left off here, 2026-11-28):**
   1. **Story pass was never run** (no `work/qa/story/`, no story-reviewer brief in docs/; the old note "story-pass
      verdicts still current" was wrong). Done-when needs it: write a chapter writer (`work/qa/story/chapters/*.txt`,
