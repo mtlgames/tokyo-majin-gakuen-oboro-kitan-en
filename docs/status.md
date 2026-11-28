@@ -3,6 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-29 v1.0 zip rebuilt** at HEAD df396bd (D15 + room menus): build 7777e0c9, zip 2977da79. S28 story
+  re-review r4 ok (D15 lines); VQA waived (graphics hotfix, owner). Cover 11906/11906 after s28_1 v1+w8 re-runs:
+  after a re-run, run `tools/debug/scriptcover.py work/qa/cover --tree build/files` before textcover (POS -> TEXT).
 - **2026-11-29 old shoulder correction (uncommitted):** the initial shift fill below cut into Daigo's jacket
   where the baked `る` crosses its edge. Old alone now supplies an explicit foreground outline / ink mask /
   jacket donor offset (+16, -6). `inpaint._restore_foreground` restores intact mask-padding pixels exactly,
