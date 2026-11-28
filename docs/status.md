@@ -3,6 +3,32 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-29 old shoulder correction (uncommitted):** the initial shift fill below cut into Daigo's jacket
+  where the baked `る` crosses its edge. Old alone now supplies an explicit foreground outline / ink mask /
+  jacket donor offset (+16, -6). `inpaint._restore_foreground` restores intact mask-padding pixels exactly,
+  then blends clean jacket gradients over the actual glyph, using only portrait boundary colors.
+  The 155 changed final pixels are confined to x=79..95, y=101..114; everything outside that outline matches
+  the previous shift result. Original portrait pixels outside the ink repair match exactly with consistent
+  PS1 RGB decoding. Bio (owner-approved), hall/kyudo/music/staff/map_day hashes all unchanged.
+  Refreshed `work/qa/room-fill-shift2/old-{comparison,background-comparison,final-frame,final-zoom}.png`;
+  `old-shoulder-comparison.png` = original | bad shift | corrected, 4x. Prior stages in `pre-shoulder/`.
+  Build **7777e0c9f2e9457e19521139a46ed68be09c0199** (2026-11-29 00:49:26 local); room_old cold warp + smoke
+  passed. Check: **34 passed**, 11 slow tests deselected, techcheck 0 mismatches; new portrait-overlap regression
+  test demonstrated failure before the fix. Independent shoulder review: **1 ok, 0 issues**,
+  `work/qa/room-fill-shift2/shoulder-verdict.tsv`. No commit; docs/decisions.md untouched.
+- **2026-11-29 bio / old structural fill (uncommitted):** both rooms now opt into the existing `fill: shift`.
+  Biology uses three window/cabinet bands, shallow perspective slopes and a 49px window-period preference;
+  old uses six roof/facade bands with steeper slopes and left-side donors. Original-stage comparison confirms
+  old's thin horizontal streaks were patch-fill artifacts. Those streaks and bio's light Load rectangle are gone.
+  Only `script/bgtext.json` settings changed; shared fill code, portraits and label positions are untouched.
+  `work/qa/room-fill-shift2/{before,stages}/hashes.json` confirms hall/kyudo/music/staff/map_day byte-identical.
+  Original JP | patch | shift 4x triptychs: `work/qa/room-fill-shift2/{bio,old}-comparison.png`; background-only
+  versions: `{bio,old}-background-comparison.png`; cold-boot captures/zooms: `{bio,old}-final-{frame,zoom}.png`.
+  Build **1ed1f29a968ac426769a06b79e1cec7967ec9a95** (2026-11-29 00:40:32 local); both room warps and smoke passed.
+  Check: 33 passed, 11 slow tests deselected, techcheck 0 mismatches. Initial visual QA reported
+  **2 ok, 0 issues**, `work/qa/room-fill-shift2/verdicts.tsv`, but missed the shoulder regression corrected above.
+  Full-game tour not repeated.
+  No commit; docs/decisions.md untouched. Published release zip remains stale.
 - **2026-11-29 hall / kyudo structural fill (uncommitted):** owner rejected hall's previous smooth smear;
   both rooms now opt into `fill: shift` in bgtext.json. `inpaint.shift_fill` transfers original texture by
   connected mask fragment / scene band, using ring SSD, bounded horizontal shifts, perspective slope and a

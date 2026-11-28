@@ -105,3 +105,24 @@ def test_shift_does_not_tint_matching_black_roof():
     result = inpaint(src, hole, method='shift', shift={'bands': [{'max_dy': 0}]})
     assert np.all(result[20:33, 70:94] == 0)
     assert result[40:48, 72:92].min() > 100
+
+
+def test_shift_repairs_ink_on_portrait_without_cutting_its_outline():
+    y, x = np.indices((64, 96))
+    clean = np.full((64, 96, 3), (50, 25, 10), dtype=np.uint8)
+    portrait = (x >= 48) & (y >= 20)
+    clean[portrait] = np.repeat((180 - (x[portrait] - 48) * 2)[:, None], 3, axis=1)
+    hole = np.zeros(y.shape, dtype=bool)
+    hole[26:38, 38:58] = True
+    src = clean.copy()
+    src[28:35, 48:55] = 0  # glyph lies on the light shoulder, not just behind it
+    options = {'bands': [{'max_dy': 0}]}
+    baseline = inpaint(src, hole, portrait, method='shift', shift=options)
+    options['foreground'] = [{
+        'outline': [[48, 20], [95, 20], [95, 63], [48, 63]],
+        'ink': [[48, 28], [54, 28], [54, 34], [48, 34]],
+        'donor': [0, 16],
+    }]
+    result = inpaint(src, hole, portrait, method='shift', shift=options)
+    assert np.max(abs(result[portrait].astype(int) - clean[portrait].astype(int))) <= 1
+    assert np.array_equal(result[~portrait], baseline[~portrait])

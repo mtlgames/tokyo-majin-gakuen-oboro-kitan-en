@@ -1,9 +1,10 @@
 """Source-only exemplar/PatchMatch inpainting (numpy, Pillow, scipy), written by Codex for the room backgrounds'
 baked labels (bgtext.rooms): inpaint(original, hole, forbid=None, seed=218). The original is the only texture
-source; forbid keeps portraits / logos out of the donors.
+source; forbid keeps portraits / logos out of background donors. Explicit shift
+foreground repairs use only the annotated portrait's own clean texture.
 """
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from scipy import sparse
 from scipy.sparse.linalg import spsolve
@@ -494,9 +495,48 @@ def shift_fill(original, hole, excluded, options, trace=None):
     # red/green pixels in the room's CLUT (the black roof above the sky).
     black = hole & (original == 0).all(2) & (guide == 0).all(2)
     active = hole & ~black
-    if not active.any():
-        return original.copy()
-    return _blend_shift(src, guide, active, excluded & ~black, field_y, field_x)
+    result = (original.copy() if not active.any() else
+              _blend_shift(src, guide, active, excluded & ~black, field_y, field_x))
+    return _restore_foreground(original, result, hole, options.get('foreground', []))
+
+
+def _restore_foreground(original, result, hole, regions):
+    """Restore mask padding on a portrait; repair actual ink from its own texture.
+
+    Explicit foreground outlines are separate from background donor exclusions.
+    Only ink inside that outline and the effective hole is reconstructed. The
+    rest of the portrait is restored exactly; the background solve is unchanged.
+    """
+    height, width = hole.shape
+
+    def polygon(points):
+        mask = Image.new('L', (width, height))
+        ImageDraw.Draw(mask).polygon([tuple(p) for p in points], fill=255)
+        return np.array(mask) > 0
+
+    for region in regions:
+        foreground = polygon(region['outline'])
+        result[foreground & hole] = original[foreground & hole]
+        ink = polygon(region['ink']) & foreground & hole
+        if not ink.any():
+            continue
+        dx, dy = region['donor']
+        y, x = np.nonzero(ndi.binary_dilation(ink))
+        sy, sx = y + dy, x + dx
+        if (sy.min() < 0 or sy.max() >= height or sx.min() < 0 or sx.max() >= width
+                or hole[sy, sx].any()):
+            raise ValueError('Foreground donor stencil must be in bounds and free of label holes')
+        fy, fx = np.indices(hole.shape)
+        y, x = np.nonzero(ink)
+        if not foreground[y + dy, x + dx].all():
+            raise ValueError('Foreground repair donors must stay on the portrait')
+        fy[ink], fx[ink] = y + dy, x + dx
+        guide = original.astype(float)
+        guide[ink] = original[y + dy, x + dx]
+        # Only intact portrait colors anchor this solve, never the background.
+        repaired = _blend_shift(original.astype(float), guide, ink, ~foreground, fy, fx)
+        result[ink] = repaired[ink]
+    return result
 
 
 def _blend_shift(original, guide, hole, excluded, field_y, field_x):
@@ -553,12 +593,14 @@ def inpaint(original: np.ndarray, hole: np.ndarray,
         source_x limits, horizontal period, perspective slope (dy/dx), and
         max_dx/max_dy search bounds. Transfers original texture with clean
         gradient stencils, then Poisson-blends its gradients at the boundary.
+        Optional foreground regions restore intact portrait pixels in the hole;
+        each has outline/ink polygons and a clean portrait donor [dx, dy].
 
     With method='patch', detailed backgrounds use exemplar/PatchMatch.
     Out-of-focus backgrounds add photographic direction/color guidance,
     gradient blending, and reliable row/column interpolation. Selection uses
     only the high-frequency detail of permitted background pixels. All
-    texture, interpolation and blending sources exclude forbidden pixels.
+    background texture, interpolation and blending sources exclude forbidden pixels.
 
     Returns uint8 HxWx3, byte-identical outside the expanded hole. Raises
     ValueError when no permitted source exists (a whole patch for 'patch'). This function
