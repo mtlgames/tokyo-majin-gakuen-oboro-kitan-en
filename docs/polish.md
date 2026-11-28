@@ -658,7 +658,14 @@ joke) were re-checked as Important under the updated reviewer brief; the open on
 - [x] S28_1-0117/0129/0228, S28_2-0085 - Misato's "Geez" too slangy.  _(story S28)_ **fixed: "Oh, Komaki!" / "Honestly, Komaki..."**
 - [x] S28_1-0526/0527 - Urami's Monad patter garbled.  _(story S28)_ **fixed**
 - [x] S28_1-0993 - receptionist imitating Urami drops the "~".  _(story S28)_ **fixed: "Please come again~"**
-- [x] S29_1-0297 - Pink's えェッ！！ "Whaaat?!" read as resistant; suggested "Right!!".  _(story S29)_ **waived: えェッ is surprise, "Whaaat?!" matches**
+- [x] S29_1-0297 - Pink's えェッ！！ "Whaaat?!" read as resistant; suggested "Right!!".  _(story S29)_ **fixed: "Right!!" (round 2 flagged it Important: she then leads them off, 0300-0301)**
+- [x] S27_3-0129/0131 - Sanokusa's 運命/命運 wordplay: round 1 wanted it explained ("Read Unmei backwards" didn't work), round 3 wanted it dropped for a plain threat.  _(story S27 r3)_ **waived: kept the round-1 fix ("Swap the two characters of <Unmei>, fate, and you get <Meiun>: the fate of lives--"); the kanji pun is the line's point and reviewers split**
+- [x] S27_1-1086/1262 "Inside it, that one is still..."; S27_1-0431 vs S27_2-0141 Genma callback wording; S27_3-0159 added "Damn it".  _(story S27 r4, verdict ok)_ **waived: Minor on an ok chapter; reopening S27 for wording costs another full review round. Candidates for a v1.1**
+- [x] S34_2-0140/0141 Daigo "you, at least, forever"; S34_2-0790 "Days that had meant nothing"; S34_2-0890 "Sly dog".  _(story S34 r4, verdict ok)_ **waived: same, v1.1 candidates**
+- [x] S27_1-0318/0319, S27_3-0013/0014 - Narutaki's hesitation restart; "go astray. Into something not human".  _(story S27 r2)_ **fixed**
+- [x] S28_1-0664/0665, 0599/1196 - Maria's worry advice clinical; "peek at Maria-sensei's face".  _(story S28 r2)_ **fixed**
+- [x] S29_1-0011/0064 Murasame "ya"; S29_3-0313/0344 Ryuu's trailing "~".  _(story S29 r2)_ **fixed**
+- [x] S34_1-0085/0087 Komaki's panda request; S34_2-0808 "Because you..."; S34_2-1623-1625 Maria's pride.  _(story S34 r2)_ **fixed**
 - [x] S29_3-0094 - Murasame "Overprotective to this degree is admirable" stiff.  _(story S29)_ **fixed**
 - [x] S30_2-0528/0529 - 他人 "others" loses Akebi's hurt.  _(story S30)_ **fixed: "outsider" / "An OUTSIDER... I see."**
 - [x] S30_2-0841/0924 - "carry everything about another person" awkward.  _(story S30)_ **fixed: "shoulder all of someone else's burdens alone"**

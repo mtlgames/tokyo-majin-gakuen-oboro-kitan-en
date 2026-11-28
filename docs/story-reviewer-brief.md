@@ -17,6 +17,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
   the build, so don't judge line breaks. Speakers are the JP tags; their English names are in the glossary table.
 - Style rulings (glossary top, D11): anime-fansub address terms kept as romaji (-kun, -chan, Senpai, sensei, nee-chan),
   given-name-first names, technique names as the glossary gives them. Not an issue: these kept forms.
+- Settled calls (earlier rounds, don't re-flag): S27_3-0129/0131 Sanokusa's 運命/命運 pun stays spelled out
+  ("Swap the two characters of <Unmei>, fate, ...").
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what
