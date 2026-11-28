@@ -3,6 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-11-28 room menu font:** label sprites (`"spaced": true` in bgtext.json) drawn in Narrow Regular, letters
+  placed by ink 1 px apart + 1 px embolden (`spaced()`, as portrait cards): bold TTF glued r/t and gave uneven stems.
+  Blossom Grove px 11 to fit 82 px. Build 03e7b916, warp occult/old checked, check ok.
 - **2026-11-28 room menu centring:** label sprites' English shifted via `text_box` (bgtext.json) so each room's
   options share one centre (sprite `at` + ink centre, ±0.5 px). The 戻る sprite in kyudo/old/staff is one shared
   pixel set (pixel-keyed patches), so it is the anchor there. 3-C has no `at` (not tuned, ~1 px off). Build 9167713a,

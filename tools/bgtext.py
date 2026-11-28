@@ -29,8 +29,36 @@ FONTS = ROOT / 'font'
 SCALE = 1.15            # NDS sizes are for a 256 px screen; the PS1 one is 320
 
 
+@functools.lru_cache(maxsize=None)
 def _font(name, size):
     return ImageFont.truetype(str(FONTS / name), size)
+
+
+@functools.lru_cache(maxsize=None)
+def _glyph(ch, f):
+    """(ink left offset, ink width incl. the 1 px embolden) of ch drawn 1-bit."""
+    g = Image.new('1', (40, 40), 0)
+    gd = ImageDraw.Draw(g)
+    gd.fontmode = '1'
+    gd.text((10, 10), ch, font=f, fill=1)
+    b = g.getbbox()
+    return (b[0] - 10, b[2] - b[0] + 1) if b else (0, 2)     # space: 2 px (+ the 1 px gaps)
+
+
+def spaced_len(s, f):
+    return sum(_glyph(ch, f)[1] + 1 for ch in s) - 1
+
+
+def spaced(d, x, y, text, f):
+    """Regular weight, 1-bit, each letter placed by its own ink 1 px after the last one's; embolden() after makes
+    every stem 2 px and every gap 1 px: the bold TTF unsmoothed gives uneven stems and glued letters."""
+    for ch in text:
+        d.text((x - _glyph(ch, f)[0], y), ch, font=f, fill=255)
+        x += _glyph(ch, f)[1] + 1
+
+
+def embolden(mask):
+    return ImageChops.lighter(mask, ImageChops.offset(mask, 1, 0))
 
 
 @functools.lru_cache(maxsize=None)
@@ -170,9 +198,10 @@ def text_pixels(cols, px, w, box, kind):
                   if x + dx <= x1 and y + dy <= y1 and sum(cols[px[(y + dy) * w + x + dx]]) <= 40}
 
 
-def small(lines, box, size, font, lh, align='l', px=11, smooth=False):
+def small(lines, box, size, font, lh, align='l', px=11, smooth=False, space=False):
     """Small text (help pages) unsmoothed, a fixed line pitch, top line's caps from the box top: smoothing turns
-    11 px letters to mush once mapped to the palette, unless the palette holds the ink-to-paper ramp (smooth)."""
+    11 px letters to mush once mapped to the palette, unless the palette holds the ink-to-paper ramp (smooth).
+    space: letters placed by ink and emboldened, spaced() (menu labels)."""
     f = _font(font, px)
     x0, y0, x1, y1 = box
     mask = Image.new('L', size, 0)
@@ -180,11 +209,15 @@ def small(lines, box, size, font, lh, align='l', px=11, smooth=False):
     if not smooth:
         d.fontmode = '1'
     for k, text in enumerate(lines):
-        width = f.getlength(text)
+        width = spaced_len(text, f) if space else f.getlength(text)
         assert width <= x1 - x0 + 1, (text, width)
         x = {'l': x0, 'c': x0 + (x1 - x0 + 1 - width) / 2, 'r': x1 + 1 - width}[align]
-        d.text((round(x), y0 + k * lh - f.getbbox('H')[1]), text, font=f, fill=255)
-    return mask
+        y = y0 + k * lh - f.getbbox('H')[1]
+        if space:
+            spaced(d, round(x), y, text, f)
+        else:
+            d.text((round(x), y), text, font=f, fill=255)
+    return embolden(mask) if space else mask
 
 
 def inpaint(px, w, h, gone, bad=frozenset()):
@@ -277,7 +310,7 @@ def redraw(item, spec):
                     ink_h = (len(b['lines']) - 1) * b['lh'] + f.getbbox('Hg')[3] - f.getbbox('H')[1]
                     tb = (tb[0], tb[1] + (tb[3] - tb[1] + 1 - ink_h) // 2, tb[2], tb[3])
                 mask = small(b['lines'], tb, (w, h), b['font'], b['lh'], b.get('align', 'l'), b.get('px', 11),
-                             'base' in b)
+                             'base' in b, b.get('spaced', False))
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
             else:
@@ -536,25 +569,7 @@ def portrait(item, spec):
                 break
         rgb[y][x] = tuple(sum(c[i] for c in near) // len(near) for i in range(3))
     c = item['portrait'] if isinstance(item['portrait'], dict) else spec['cards'][item['portrait']]
-    # Regular weight, 1-bit, each letter placed by its own ink 1 px after the last one's (after the 1 px embolden
-    # below), so every stem is 2 px and every gap 1 px: the bold TTF unsmoothed gave uneven stems and glued letters.
-    ink = {}
-
-    def glyph(ch, f):       # (ink left offset, ink width incl. embolden)
-        if (ch, f) not in ink:
-            g = Image.new('1', (40, 40), 0)
-            gd = ImageDraw.Draw(g)
-            gd.fontmode = '1'
-            gd.text((10, 10), ch, font=f, fill=1)
-            b = g.getbbox()
-            ink[ch, f] = (b[0] - 10, b[2] - b[0] + 1) if b else (0, 2)     # space: 2 px (+ the 1 px gaps)
-        return ink[ch, f]
-
-    def adv(ch, f):
-        return glyph(ch, f)[1] + 1
-
-    def length(s, f):
-        return sum(adv(ch, f) for ch in s) - 1
+    length = spaced_len     # spaced(): letters 1 px apart by ink, emboldened below
 
     def lines(f):       # 'save': the card's own line breaks for this screen
         return c['save'].split('\n') if 'save' in c else wrap(c['title'], f, w - 6, lambda s: length(s, f))
@@ -571,10 +586,7 @@ def portrait(item, spec):
     d = ImageDraw.Draw(mask)
     d.fontmode = '1'
     for text, f, lh in rows:
-        x = (w - length(text, f)) // 2
-        for ch in text:
-            d.text((x - glyph(ch, f)[0], y), ch, font=f, fill=1)
-            x += adv(ch, f)
+        spaced(d, (w - length(text, f)) // 2, y, text, f)
         y += lh
     m = mask.load()
     on = {(x, y) for y in range(h) for x in range(w) if m[x, y]}
