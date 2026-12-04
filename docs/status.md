@@ -3,6 +3,13 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-12-04 gaiden unlock / save research:** the content rooms' Kenpuuchou-save gates are documented
+  (Japanese guide + EXE: 3-C needs chapter >= 23, 旧校舎 >= 2, 生物室/オカルト研 any save; 第零話 needs final-chapter
+  data, 疵 needs Christmas-with-Maria data) and `tools/debug/unlock_card.py` builds `work/saves/unlock_all.mcd`
+  (final-chapter `BISLPS-01432_00` + `_S` + Oboro system data with the 3 movies). Verified in the emulator: 3-C plays
+  S34_1, 生物室 dispatches 0x48 and plays S27_1, 疵 (0x5A) plays, 旧校舎 and オカルト研 open. Details
+  `docs/re/saves.md`. Use `tokyo-majin-gakuen-kenpuuchou-psx/work/qa/gfx2/26_1` for the save: `portraits/save26`
+  loads as chapter 25 and the episodes never dispatch.
 - **2026-11-29 v1.0 zip rebuilt** at HEAD df396bd (D15 + room menus): build 7777e0c9, zip 2977da79. S28 story
   re-review r4 ok (D15 lines); VQA waived (graphics hotfix, owner). Cover 11906/11906 after s28_1 v1+w8 re-runs:
   after a re-run, run `tools/debug/scriptcover.py work/qa/cover --tree build/files` before textcover (POS -> TEXT).
@@ -481,8 +488,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Debug-tool gaps (phase 8):** game over not reached: the spiral-cave battle (scene `battle`) ignores mashed
   circle/start/triangle/square, so drive a battle with `play.py` or find the party HP in RAM. Unmapped: the
   `BISLPS-02015_D` save (fixture with one: `work/saves/with_D.mcd`) and the gallery / story unlock flags in system data
-  0x0C-0x11F (all 0xFF loads fine). 3-C 桜之杜 and 剣風帖ロード need a Kenpuuchou save (`BISLPS-01432_NN`); the warp
-  reaches S34 without one. Mode 13 untested (black when entered from the hub).
+  0x0C-0x11F (all 0xFF loads but later room changes draw broken CGs; only 0xEB-0xED = 1 is safe). Mode 13 untested
+  (black when entered from the hub).
 - **Waiting on the user:**
   - (non-blocking) v1.0 zip ready in `release/` (local, gitignored); publishing (`gh release create`) is yours.
   - (non-blocking, settled by default D13) MAJINKOU.STR re-encoded in English; TOMA1/TOMA2.STR promo trailers left

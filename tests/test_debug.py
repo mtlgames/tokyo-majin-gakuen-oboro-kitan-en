@@ -13,6 +13,19 @@ sys.path.insert(0, str(ROOT / 'tools/debug'))
 CUE = ROOT / 'rom/Tokyo Majin Gakuen - Oboro Kitan (Japan).cue'
 
 
+def test_unlock_card_blocks(tmp_path):
+    """unlock_card.py: put()/file_of() round-trip, continuation frames, and the system-data edit."""
+    import save
+    import unlock_card
+    data = bytes(i & 0xFF for i in range(0x4000))          # 2 blocks
+    card = bytearray(save.blank())
+    unlock_card.put(card, b'BISLPS-01432_00', data)
+    assert unlock_card.file_of(card, b'BISLPS-01432_00') == data
+    assert [card[0x80 + (b - 1) * 0x80] for b in (1, 2)] == [0x51, 0x53]
+    assert unlock_card.put(card, b'BISLPS-02015_S', b'\x01' * 0x2000) == [3]   # first free block
+    assert unlock_card.find(card, b'BISLPS-01432_00') == 1
+
+
 def test_save_selftest():
     import save
     save.selftest()
