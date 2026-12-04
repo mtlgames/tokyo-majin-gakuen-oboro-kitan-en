@@ -33,6 +33,7 @@ Known issues: none known; see [Issues](../../issues).
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md` | Rulings with their reasons; current progress and open bugs. |
+| `docs/play-guide.md` | Player guide: rooms, menus, the Kenpuuchou save the gaiden chapters need, troubleshooting. |
 | `docs/fonts.md` | Fonts used and their licences. |
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |

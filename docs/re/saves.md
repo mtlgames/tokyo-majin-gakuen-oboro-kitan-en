@@ -1,5 +1,7 @@
 # Content unlock: the 剣風帖 (Kenpuuchou) save, and the unlock-everything card (2026-12-04)
 
+Player-facing version of this (menus, step by step, troubleshooting): `docs/play-guide.md`.
+
 Most of the fan disc is gated on a **Tokyo Majin Gakuen: Kenpuuchou (SLPS-01432) save** being on the card.
 This file records the conditions (Japanese guide + EXE), the memory-card layout, `tools/debug/unlock_card.py`,
 and what was verified in the emulator.

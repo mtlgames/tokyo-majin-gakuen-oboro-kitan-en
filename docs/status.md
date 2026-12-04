@@ -9,7 +9,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (final-chapter `BISLPS-01432_00` + `_S` + Oboro system data with the 3 movies). Verified in the emulator: 3-C plays
   S34_1, 生物室 dispatches 0x48 and plays S27_1, 疵 (0x5A) plays, 旧校舎 and オカルト研 open. Details
   `docs/re/saves.md`. Use `tokyo-majin-gakuen-kenpuuchou-psx/work/qa/gfx2/26_1` for the save: `portraits/save26`
-  loads as chapter 25 and the episodes never dispatch.
+  loads as chapter 25 and the episodes never dispatch. Player guide: `docs/play-guide.md` (rooms, menus, step by
+  step, troubleshooting).
 - **2026-11-29 v1.0 zip rebuilt** at HEAD df396bd (D15 + room menus): build 7777e0c9, zip 2977da79. S28 story
   re-review r4 ok (D15 lines); VQA waived (graphics hotfix, owner). Cover 11906/11906 after s28_1 v1+w8 re-runs:
   after a re-run, run `tools/debug/scriptcover.py work/qa/cover --tree build/files` before textcover (POS -> TEXT).
