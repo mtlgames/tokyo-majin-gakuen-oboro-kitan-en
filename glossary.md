@@ -669,7 +669,8 @@ Speaker tags as the Japanese tag names them.
 - Historical people given name first: Ieyasu Tokugawa, Musashi Miyamoto, Kiyoyasu Matsudaira; 聖徳太子 = Prince Shoutoku.
 - Address forms: 美里ちゃん = Misato-chan, ミサちゃん = Misa-chan, アン子ちゃん = Anko-chan, 雨紋クン = Umon-kun,
   醍醐君 = Daigo-kun, 犬神センセー = Inugami-sensei; a student's bare センセ/せんせー to a teacher = "Sensei".
-- ネエちゃん / お姉ちゃん as a noun for women (not an address) = English ("babes", "older girls").
+- ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling
+  2026-12-06 in the Kenpuuchou PS1 repo, D35 there; replaces "babes"/"older girls"); オネェ様 = "onee-sama".
 - Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").
