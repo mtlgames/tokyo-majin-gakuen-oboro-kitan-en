@@ -672,6 +672,7 @@ Speaker tags as the Japanese tag names them.
 - ネエちゃん / ネーちゃん / お姉ちゃん as a noun for women = "nee-chan(s)", same as the address (user ruling
   2026-12-06 in the Kenpuuchou PS1 repo, D35 there; replaces "babes"/"older girls"); オネェ様 = "onee-sama".
 - Kyouko's drawn-out ～ is dropped (only Urami and Takamizawa keep "~"). Urami's うふふ～ = "Hee hee~".
+- Maria's laugh (user ruling 2026-12-09, NDS D25): フフフ / フフフッ = "Fufufu", フフ = "Fufu", ウフフ = "Ufufu".
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").
 - Captions (one line across the top, 38 letters, measured): "Place -- Sub-place" for ｜｜｜ (or ｜｜), e.g.
