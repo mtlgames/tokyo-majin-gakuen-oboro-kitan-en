@@ -67,7 +67,7 @@ def keys_of(keys):
 
 def route(keys):
     """boot.txt plus keys when they start with `boot` (a key name presses it, then 20 frames; wN waits N frames);
-    else hub.txt alone: warp.lua presses the keys (var KEYS) once the hub is up in RAM."""
+    else hub.txt alone: warp.lua presses the keys (var HUB_KEYS) once the hub is up in RAM."""
     keys = keys_of(keys)
     base = 'boot' if keys[:1] == ['boot'] else 'hub'
     lines = (ROOT / f'tools/routes/{base}.txt').read_text(encoding='utf-8').splitlines()
@@ -93,7 +93,7 @@ def run(sc, cue=None, frames=None, every=600, state_out=False, sav=None, keys=No
         cmd += ['--debugger']
     lua_keys = keys_of(all_keys)[:1] not in ([], ['boot'])
     if lua_keys:
-        cmd += ['--var', f'KEYS="{" ".join(keys_of(all_keys))}"']
+        cmd += ['--var', f'HUB_KEYS="{" ".join(keys_of(all_keys))}"']  # not KEYS: emu.py's prelude has a local KEYS
     for v in sc['vars'].split() if sc['vars'] != '-' else []:
         cmd += ['--var', v]
     if sc['mash'] != '-':

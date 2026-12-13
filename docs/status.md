@@ -493,11 +493,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (black when entered from the hub).
 - **Waiting on the user:**
   - (blocking release) 2026-12-13 v1.0 rebuild stopped at the QA gate; `release/` still holds the stale 2026-11-29
-    zip. release.py now also runs patchaudit, story `qa_gate init`, the `.build` check. Open, each needs a call:
-    tour `work/qa/manifest.tsv` 143 sheets stale (ran on build 01670b70, now cd7929b7: re-tour or waive);
-    story pass S27-S34, S36 changed since their verdicts (cross-repo sync commits; re-review); textcover 25
-    strings never shown (S32_1 etc.: re-run cover scenes); patchaudit carries 54 MB (48.3 MB re-encoded
-    MAJINKOU.STR, D13) over the 16 MB limit plus 7 MB verbatim: raising `MAX_CARRY_MB` is the owner's ruling.
+    zip. D18 (owner): `MAX_CARRY_MB` = 54 (patch carries 53.3 MB, 48.3 MB of it MAJINKOU.STR); re-run all QA.
+    In progress (build cd7929b7): full tour `warp.py all --out work/qa/tour` (old one in work/qa/archive/), story
+    new round (10 chapters, todo in work/qa/story/chunks), textcover re-runs `work/qa/cover/r1` (walk: s27_1
+    s28_1 s32_1 s34_2 s36_2 for the 25 never-shown strings). The "7 MB verbatim" patchaudit failure was false:
+    the skill's patchaudit.py reads 16 MiB chunks (not a multiple of 2352) and its per-sector counts drift after
+    the first chunk, onto unchanged neighbours of re-encoded sectors. With CHUNK aligned, 3 sectors remained
+    (xdelta rebuilt them from earlier added bytes); release.py encodes with `-N` now and the aligned audit passes.
+    The skill's patchaudit.py still needs the CHUNK fix before release.py passes. Warp `KEYS` var renamed
+    `HUB_KEYS` (emu.py's prelude now has a local KEYS table; every hub warp died at its line 97).
     boxes, polish, readme pass. Publishing (`gh release create`) is yours.
   - (non-blocking, settled by default D13) MAJINKOU.STR re-encoded in English; TOMA1/TOMA2.STR promo trailers left
     Japanese. Say if the trailers should be done too (`tools/strsub.py` would need vertical-narration support).

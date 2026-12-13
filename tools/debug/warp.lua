@@ -47,10 +47,10 @@ L.on_frame(function(n)
     overridden = true
   end
 end)
--- KEYS (warp.py, hub scenes): pressed once the hub is up, not at a fixed frame, so a build whose data loads at
+-- HUB_KEYS (warp.py, hub scenes): pressed once the hub is up, not at a fixed frame, so a build whose data loads at
 -- another speed still lands on the same room. 0x801084B8 goes 0 -> 1 when the school map loads (RAM diff of a cold
 -- boot, ~f11750 on the original); HUB_SETTLE frames later the cursor takes input.
-if KEYS then
+if HUB_KEYS then
   local up, sent = nil, false
   local mash, mi, lastm = {}, 0, nil    -- WMASH "a,b,c": one press of each in turn (e.g. "r1+circle,r1+circle,start")
   for k in string.gmatch(WMASH or "", "[^,]+") do mash[#mash + 1] = k end
@@ -66,7 +66,7 @@ if KEYS then
     up = up or n
     if n - up < (HUB_SETTLE or 90) then return end
     L.log(string.format("f%d hub ready: keys", n))
-    for k in KEYS:gmatch("%S+") do
+    for k in HUB_KEYS:gmatch("%S+") do
       local w = k:match("^w(%d+)$")
       if w then L.press("-", tonumber(w)) else L.press(k, 6); L.press("-", 20) end
     end

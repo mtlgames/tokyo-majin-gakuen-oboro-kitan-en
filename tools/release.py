@@ -32,7 +32,9 @@ VERSION = "1.0"
 SLUG = "Tokyo_Majin_Gakuen_Oboro_Kitan_EN"
 ORIG = ROOT / "rom/Tokyo Majin Gakuen - Oboro Kitan (Japan).bin"
 BUILT = ROOT / "build/tmgok_en.bin"
-MAX_CARRY_MB = 16  # what the patch may carry of its own (patchaudit.py); raise only with an owner ruling in docs/decisions.md
+# What the patch may carry of its own (patchaudit.py). D18: re-encoded movies with English captions are allowed; v1.0
+# carries 53.3 MB, 48.3 MB of it MAJINKOU.STR (D13). Raise only with a new owner ruling in docs/decisions.md.
+MAX_CARRY_MB = 54
 PLACEHOLDER = re.compile(r"<(Game title|platform|publisher|year|repo|file|size|sha1|game|ext)>|<[A-Z][a-z]+ / ")
 STEPS = "check build smoke jp gate cover boxes polish readme patch zip".split()
 
@@ -121,7 +123,8 @@ def main():
         patch.unlink(missing_ok=True)
         size = str(max(ORIG.stat().st_size, BUILT.stat().st_size))
         xd = shutil.which("xdelta3") or sys.exit("xdelta3 not on PATH")
-        run([xd, "-e", "-9", "-f", "-B", size, "-s", ORIG, BUILT, patch])
+        # -N: no copies from earlier target bytes; with them xdelta rebuilt 3 sectors of original data from added bytes
+        run([xd, "-e", "-9", "-N", "-f", "-B", size, "-s", ORIG, BUILT, patch])
         run([xd, "-d", "-f", "-B", size, "-s", ORIG, patch, back])
         b, a = sums(BUILT), sums(back)
         back.unlink()
