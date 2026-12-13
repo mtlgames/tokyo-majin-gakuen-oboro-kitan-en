@@ -492,7 +492,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   0x0C-0x11F (all 0xFF loads but later room changes draw broken CGs; only 0xEB-0xED = 1 is safe). Mode 13 untested
   (black when entered from the hub).
 - **Waiting on the user:**
-  - (non-blocking) v1.0 zip ready in `release/` (local, gitignored); publishing (`gh release create`) is yours.
+  - (blocking release) 2026-12-13 v1.0 rebuild stopped at the QA gate; `release/` still holds the stale 2026-11-29
+    zip. release.py now also runs patchaudit, story `qa_gate init`, the `.build` check. Open, each needs a call:
+    tour `work/qa/manifest.tsv` 143 sheets stale (ran on build 01670b70, now cd7929b7: re-tour or waive);
+    story pass S27-S34, S36 changed since their verdicts (cross-repo sync commits; re-review); textcover 25
+    strings never shown (S32_1 etc.: re-run cover scenes); patchaudit carries 54 MB (48.3 MB re-encoded
+    MAJINKOU.STR, D13) over the 16 MB limit plus 7 MB verbatim: raising `MAX_CARRY_MB` is the owner's ruling.
+    boxes, polish, readme pass. Publishing (`gh release create`) is yours.
   - (non-blocking, settled by default D13) MAJINKOU.STR re-encoded in English; TOMA1/TOMA2.STR promo trailers left
     Japanese. Say if the trailers should be done too (`tools/strsub.py` would need vertical-narration support).
   - (non-blocking) Battle-map signs: default translate the two legible banners (boxing gym, construction site),

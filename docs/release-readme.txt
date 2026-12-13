@@ -15,6 +15,7 @@ Your own dump of the Japanese disc as a single-track BIN/CUE (MODE2/2352):
   MD5   {omd5}
   SHA-1 {osha1}
 
+Redump: http://redump.org/discs/quicksearch/SLPS-02015/
 Other dumps (a different revision, an ISO, a multi-file rip, an already patched copy) will not work.
 
 How to patch
@@ -30,6 +31,18 @@ How to patch
   SHA-1 {psha1}
 
 Play it in a PlayStation emulator (tested in PCSX-Redux; DuckStation and Mednafen/Beetle PSX read the same BIN/CUE).
+
+Playing
+-------
+- First boot without a memory card: after the notice screen the game asks whether to start without system data,
+  with No selected. Press left, then circle.
+- The side stories in three rooms and the club room on the school map need a Tokyo Majin Gakuen: Kenpuuchou
+  (SLPS-01432) save on the same memory card; without one they only print a warning (the original game works the
+  same way).
+
+Known issues
+------------
+None known. Check the issues page below before reporting.
 
 Bugs and corrections
 --------------------

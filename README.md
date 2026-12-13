@@ -23,6 +23,25 @@ helps most.
 
 Known issues: none known; see [Issues](../../issues).
 
+## Playing
+
+- **Base disc:** `Tokyo Majin Gakuen - Oboro Kitan (Japan).bin` + `.cue`, a single MODE2/2352 track
+  ([Redump: SLPS-02015](http://redump.org/discs/quicksearch/SLPS-02015/)): 746,381,328 bytes, CRC32 `80AE1317`,
+  MD5 `1f6380555361d5c98954baa258677184`, SHA-1 `7573423e91e91bcc39e2d5a9b1f79433a9f0651c`. Other dumps will not
+  patch. The patched disc's checksums are in the release README.
+- **Tested in** PCSX-Redux; DuckStation and Mednafen/Beetle PSX read the same BIN/CUE.
+- **Cold boot without a memory card:** after the notice screen the game asks whether to start without system data,
+  with No selected. Press left, then circle.
+- **Side stories:** three rooms and the club room on the school map read a **Tokyo Majin Gakuen: Kenpuuchou
+  (SLPS-01432)** save on the same memory card; without one they only print a warning (the original game works the
+  same way). See [the play guide](docs/play-guide.md).
+
+## Credits
+
+Translation, tools and patch: minhnhattonthat. Names and terms follow the English fan translation of the Nintendo DS
+remake Tokyo Majin Gakuen Kenpuuchou where it covers this game's content. Tools: mkpsxiso, armips, jPSXdec, xdelta3,
+PCSX-Redux.
+
 ## What's here
 
 | Path | What it is |
