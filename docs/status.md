@@ -494,9 +494,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user:**
   - (blocking release) 2026-12-13 v1.0 rebuild stopped at the QA gate; `release/` still holds the stale 2026-11-29
     zip. D18 (owner): `MAX_CARRY_MB` = 54 (patch carries 53.3 MB, 48.3 MB of it MAJINKOU.STR); re-run all QA.
-    In progress (build cd7929b7): full tour `warp.py all --out work/qa/tour` (old one in work/qa/archive/), story
-    new round (10 chapters, todo in work/qa/story/chunks), textcover re-runs `work/qa/cover/r1` (walk: s27_1
-    s28_1 s32_1 s34_2 s36_2 for the 25 never-shown strings). The "7 MB verbatim" patchaudit failure was false:
+    Build cd7929b7: full tour re-run (69 scenes ok, 143 sheets, new round; vqa todo work/qa/chunks, 5 chunks;
+    old tour in work/qa/archive/), story new round (10 chapters, todo work/qa/story/chunks). Textcover 11909/11909
+    after walk re-runs `work/qa/cover/r1` (s27_1 s28_1 s32_1 s34_2 s36_2). Needs: vqa + story verdicts. The "7 MB verbatim" patchaudit failure was false:
     the skill's patchaudit.py reads 16 MiB chunks (not a multiple of 2352) and its per-sector counts drift after
     the first chunk, onto unchanged neighbours of re-encoded sectors. With CHUNK aligned, 3 sectors remained
     (xdelta rebuilt them from earlier added bytes); release.py encodes with `-N` now and the aligned audit passes.
