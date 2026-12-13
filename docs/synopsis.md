@@ -30,7 +30,7 @@ text): `明日香学園正門前｜｜｜放課後` = "Asuka Academy Gate -- Aft
 - **S32 Kirishima / Maizono (Shinjuku):** Moroha Kirishima, Sayaka Maizono (idol singer), Kyouko and the newspaper
   club, Kyouichi, Daigo, Ryuu, Shigure.
 - **S33 Maria / Inugami:** opens in a European mountain village in 1504 (Maria's past as a vampire); the Magami
-  rooftop; Sakuragaoka Central Hospital courtyard at night; Narita Airport lobby; Kariya Kurusu (来須狩夜), Takako
+  rooftop; Sakuragaoka Central Hospital courtyard at night; Narita Airport lobby; Karuya Kurusu (来須狩夜), Takako
   Iwayama. Maria's and Inugami's true natures are known by now (post-game episode), but keep each scene's own
   reveal where the script makes it.
 - **S34 Graduation:** class 3-C on graduation day, behind the gym, the rooftop, the main gate; the whole cast.

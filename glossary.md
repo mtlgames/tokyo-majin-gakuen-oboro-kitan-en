@@ -593,7 +593,7 @@ Speaker tags as the Japanese tag names them.
 | 鳴瀧冬吾 | Tougo Narutaki |  |
 | 莎草覚 | Satoru Sanokusa |  |
 | 莎草 | Sanokusa |  |
-| 来須狩夜 | Kariya Kurusu |  |
+| 来須狩夜 | Karuya Kurusu | ruby 狩夜«かるや» (S33_1-0428), as NDS 狩夜 = Karuya |
 | 来須 | Kurusu |  |
 | 神夷 | Kamui |  |
 | 朱日 | Akebi |  |
@@ -698,6 +698,7 @@ One spelling per character and kana, identical in all three repos. Count follows
 | anyone | あはは / あははは | Ahaha / Ahahaha (count kept) |
 | Daigo, Inugami, Kyouichi, Amon, Benii, Kirishima, Yukino, Murasame, Narutaki, Kisaragi, Mikado, Akizuki, Mibu, Komaki, Kurosaki, Magatsu | はは / ははは / ハハハ | Haha / Hahaha (joined) |
 | Higa, Liu (中国人青年) | はは / ははは / ハハハ | Ha ha / Ha ha ha (spaced) |
+| Hodoro, Douma, anyone | ひひ / ひひひ | Hee hee / Hee hee hee (count kept; D20) |
 
 - Recaps (Old School "story so far", 15 cells): inverted order is fine to fit ("To Magami Academy in Shinjuku /
   transfers {pn} {pm}.").

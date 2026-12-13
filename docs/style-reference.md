@@ -54,7 +54,7 @@ Japanese, no purple prose.
 | Tougo Narutaki (鳴瀧) | Kenbukan head, calm adult, 私, ～ね / ～といい | measured, quiet authority, polite to the young; no contractions in solemn lines |
 | Satoru Sanokusa (莎草) | twisted classmate, nihilist sneer (～ぜ, ～さ, 傀儡) | sneering, cold menace; "puppets", "fate" |
 | Akebi (朱日) | lonely young kunoichi, polite feminine (あなた, ～わ) | quiet, sincere, slightly formal; calls Kisaragi "Kisaragi-kun" |
-| Kariya Kurusu (来須) | hunter of monsters, rough (オレ, 貴様, ～ねェ) | tough, terse, sardonic; "I'll hunt you down!" |
+| Karuya Kurusu (来須) | hunter of monsters, rough (オレ, 貴様, ～ねェ) | tough, terse, sardonic; "I'll hunt you down!" |
 | Kamui (神夷) | Genma's rough comrade, 俺, ～ぜ, ～な, 小僧 | gruff, cocky veteran; "kid" for 小僧 |
 | Kidoushuu (九角, the 五角) | archaic villain speech | formal, menacing, archaic |
 
