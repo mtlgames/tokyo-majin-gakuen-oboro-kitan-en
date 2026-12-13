@@ -3,6 +3,12 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-12-14 v1.0 release gate passed** (`work/qa/release_r9.log`): text cover 11909/11909 (cover runs w10-w12:
+  `--walk --per 300` plus `--mash "r1+circle,down"` on the 7 parts whose offsets moved), tour 69/69, VQA 143/143,
+  story gate (D20 delta) ok, boxes 0. Patch 48.6 MB, carries 53.3 MB (limit 54); patchaudit ok only with the
+  skill's `CHUNK = 2352 * 2048 * 4` fix (a `1 << 24` chunk misaligns 2352-byte blocks: false "6.4 MB verbatim").
+  Zip `release/Tokyo_Majin_Gakuen_Oboro_Kitan_EN_v1.0.zip` sha1 37702d60. Not published. NDS polish-4 lines: none
+  apply here (one そうね match, other scene).
 - **2026-12-13 D19 newspaper names sideways** (build 36919292): bgtext `angle` 90/270 = laid out along the column,
   turned, ink centred across it (own canvas, so a column split over two TIMs works). 15 mastheads "MAGAMI/NEWS" and
   the headlines HOURAIJI RUNS RIOT, HOURAIJI'S BIG BLUNDER, SAKURAI TAKES THE WIN, MAGAMI ACADEMY COLLAPSES run
