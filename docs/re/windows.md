@@ -12,7 +12,7 @@ COMBO / TECHDESC / ITEM marker then fills the raised width too).
 | Dialogue box, rows with or after a tag | 20 - (2 + name cells) cells per row, 2 rows per box, up to 3 boxes (style cap) | `scenario.encode_en` | measured: S29_1-0007 / -0012 (【Mikado】 15 cells shown on both rows, the 16th clipped; row 2's indent lines up under the tag) |
 | Narration (no tag) | 20 cells per row (x 36-276), 2 rows | same | measured: S33_1-0001..3 (20 cells shown, 21st clipped; W and m distinct) |
 | Page arrow | x 283-289 on the last row: never covers a 20-cell row | - | measured |
-| Speaker tag | drawn 【name】 (the EXE's 【 】 strings, kept Japanese); an odd-length name leaves a half-cell gap before 】 | glossary Speakers | measured (【Fuyou 】); fix the gap in phase 7 (pad glyph) |
+| Speaker tag | drawn 【name】 (the EXE's 【 】 strings, kept Japanese); an odd-length name ends in a `glyphs.tag_end()` cell (last letter + 】, a HALF_LEAD code) and the engine then skips its 】 cell (`build.TAG_END`), row 2 hangs one cell further left | glossary Speakers | fixed 2026-12-13 (was 【Fuyou 】, a half-cell gap); name variables ({prNN} "Hiyuu .") and typed names keep the half cell |
 | Scene caption (`fi..foc`) | 19 cells, one row across the top (EXE_PATCH) | `scenario.LIMIT` | measured: S29_1-0001, 38 letters at x 20-248 |
 | Torture line | all printable ASCII renders; runs of spaces collapse (wrap splits words) | glyphs | measured: S29_1-0002 |
 | JP calibration | every Japanese dialogue/narration row fits 20 cells (tag = name + 2); 31 rows over only by counting prNN as 7 cells | - | checked over all 16,488 rows |

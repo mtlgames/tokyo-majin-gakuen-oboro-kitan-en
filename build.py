@@ -90,6 +90,26 @@ CHOICE_HALF = [
     (0x8007D324, 0x00461021, 0x00511021),   # addu v0, v0, s1          the right: inkbox 3 px vs 1 on even rows)
     (0x8007D328, 0xA04056BF, 0xA04356BF),   # sb v1, 0x56BF(v0)
 ]
+# Dialogue speaker tag 0x80070CA0: 【 drawn, the name's codes copied cell by cell, then 】: a grid cell (+0x156EA,
+# column +0x156CC) and the drawn string 0x80107AD4 (jal 0x8001E280). An odd-length name used to end in a half-blank
+# pair, a half-cell gap before 】 ("[Fuyou ]"); it now ends in a glyphs.tag_end() cell ("u]", a HALF_LEAD code), and
+# after one the 】 is skipped: no column step, no drawn string (the text's first cell overwrites the grid's 】).
+# Room for the test: the column's sign extension dropped (it is small), the row read into t4, "】" = gp + 0x1204.
+TAG_END = [
+    (0x80070E68, 0x24027A81, 0x906B56E8),   # lbu t3, 0x56E8(v1)     lead byte of the name's last code
+    (0x80070E6C, 0xA46256EA, 0x24027A81),   # addiu v0, zero, 0x7A81 】
+    (0x80070E70, 0x94A356CC, 0x396B009B),   # xori t3, t3, HALF_LEAD
+    (0x80070E74, 0x3C048010, 0x11600013),   # beqz t3, 0x80070EC4    tag_end(): skip the rest
+    (0x80070E78, 0x24630001, 0xA46256EA),   # sh v0, 0x56EA(v1)      (delay slot) grid 】
+    (0x80070E7C, 0xA4A356CC, 0x94A356CC),   # lhu v1, 0x56CC(a1)     column
+    (0x80070E80, 0x00031C00, 0x84AC56CA),   # lh t4, 0x56CA(a1)      row
+    (0x80070E84, 0x84A556CA, 0x24630001),   # addiu v1, v1, 1
+    (0x80070E88, 0x00031C03, 0xA4A356CC),   # sh v1, 0x56CC(a1)
+    (0x80070E8C, 0x00051080, 0x000C1080),   # sll v0, t4, 2
+    (0x80070E90, 0x00451021, 0x004C1021),   # addu v0, v0, t4
+    (0x80070E98, 0x00451021, 0x004C1021),   # addu v0, v0, t4        21 * row (0x80070E94 sll v0, v0, 2 kept)
+    (0x80070EB8, 0x24847AD4, 0x27841204),   # addiu a0, gp, 0x1204   "】" (was lui a0, 0x8010 at E74 + this)
+]
 # (RAM address, original word, new word) in SLPS_020.15; mapped from the sister's EXE_PATCH by masked code match
 # (docs/re/text.md §Captions). Scene captions (fi..foc) drawn across the top instead of down the right edge.
 EXE_PATCH = [
@@ -137,7 +157,7 @@ EXE_PATCH = [
     # and the save-slot header read back from the card (overwrite view): save record + 6 surname, + 0xD given
     (0x8002BBE4, 0x24A50006, 0x24A5000D),
     (0x8002BC08, 0x24A5000D, 0x24A50006),
-] + CHOICE_HALF
+] + CHOICE_HALF + TAG_END
 # NAME_STUB(a0 rec, a1 buf): strcpy(buf, rec+8 given); if given: strcat(buf, "　" = gp+0x488 = 0x80106D58);
 # strcat(buf, rec+1 surname). The separator only after a given name: ~130 units have a surname only.
 # armips source: docs/re/text.md §Name order. Position-independent (jal to strcpy 0x800B71C8 / strcat 0x800B70A8).
@@ -227,7 +247,8 @@ def changes(tree) -> dict:
     import exe as exe_str
     import font
     import glyphs
-    assert glyphs.HALF_LEAD == 0x9B, 'CHOICE_HALF (xori t3, 0x9B) tests this lead byte'
+    assert glyphs.HALF_LEAD == 0x9B, 'CHOICE_HALF and TAG_END (xori t3, 0x9B) test this lead byte'
+    assert exe_str.GP + 0x1204 == 0x80107AD4, 'TAG_END: addiu a0, gp, 0x1204 = "】"'
     import item
     import scenario as sc
     import system

@@ -7,7 +7,7 @@ script refuses to run while any line is unticked.
   "[Akizuki ]"; scenario.encode_en pads the last pair). The sister build does the same. Fix needs the tag drawing
   traced (engine draws 【 】 from '[ ' / ' ]'); else waive.  _(phase 8 visual QA)_ Same in name variables:
   S34_1-0008 "...By the way, Hiyuu ." ({pr00} = the 5-letter surname padded to 3 cells). Typed names too: a
-  5-letter given name shows "AAAAA -kun", "AAAAA ...?" (stress run `work/qa/stress2`, S27_1-0189/0190). **waived: cosmetic half-cell; tag/name padding is pair encoding (2 letters a cell), fixing needs a 1-letter cell glyph set; sister build ships the same**
+  5-letter given name shows "AAAAA -kun", "AAAAA ...?" (stress run `work/qa/stress2`, S27_1-0189/0190). **fixed for speaker tags (2026-12-13): the last letter shares a cell with 】 (`glyphs.tag_end`) and the engine skips its own 】 cell after one (`build.TAG_END`); room greetings too. Still waived for name variables and typed names (a variable's padded last pair is followed by the line's own text: fixing needs a 1-letter cell glyph set)**
 - [x] S27_2-0141 - "And, if it can be so, live an ordinary life." stiff -> "And if you can, live an ordinary life." **fixed (polish pass)**
 - [x] S27_2-0138 / S27_3-0187 - "live strong" odd; change both together or keep **fixed: "stay strong" in both**
 - [x] S27_2-0188 - 魔人 has emphasis dots: "He is, in a word, a MAJIN." (CAPS convention) **fixed: CAPS**

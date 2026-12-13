@@ -50,9 +50,10 @@ def test_encode_pairs():
 
 def test_half_blank_pairs_and_centre():
     import glyphs
-    # build.CHOICE_HALF finds an odd-length row by its last code's lead byte: only 'x ' pairs may use it
+    # build.CHOICE_HALF finds an odd-length row by its last code's lead byte: only 'x ' pairs (and the speaker tags'
+    # tag_end() cells, never in a choice) may use it
     for p, c in glyphs.PAIRS.items():
-        assert (c.encode('cp932')[0] == glyphs.HALF_LEAD) == glyphs.half_blank(p), p
+        assert (c.encode('cp932')[0] == glyphs.HALF_LEAD) == (glyphs.half_blank(p) or p in glyphs.TAG_ENDS), p
     assert glyphs.encode('Yes')[-2] == glyphs.HALF_LEAD and glyphs.encode('No')[-2] != glyphs.HALF_LEAD
     assert len(glyphs.centre('No', 3)) == 4                 # a blank cell, then 'No'
     yes = glyphs.centre('Yes', 2)                           # shifted 3 px on codes of its own
@@ -67,6 +68,21 @@ def test_scenario_wrap_and_overflow():
     assert len(lines) == 2 * 2 and lines[0].startswith(b'[ ') and lines[-1].endswith(b'wc')
     with pytest.raises(ValueError):
         sc.encode_en(m, 'word ' * 200, {})
+
+
+def test_speaker_tag_end():
+    # an odd-length name ends in a HALF_LEAD tag_end() cell, after which build.TAG_END draws no 】 cell: row 2 hangs
+    # one cell further left, the wrap width (so the rows' pairs) is unchanged
+    import glyphs
+    import scenario as sc
+    odd = glyphs.tag('Fuyou')
+    assert len(odd) == 6 and odd[-2] == glyphs.HALF_LEAD and odd[:4] == glyphs.encode('Fuyou')[:4]
+    assert glyphs.tag('Kyouichi') == glyphs.encode('Kyouichi')
+    assert glyphs.tag_cells('Fuyou') == 4 and glyphs.tag_cells('Kyouichi') == 6
+    m = sc.Message('S27_1-0001', 'dialog', 0, 0, '芙蓉', '', 'wc', '', [])
+    lines = sc.encode_en(m, 'word ' * 12, {'芙蓉': 'Fuyou'})
+    fw = '　'.encode('cp932')
+    assert lines[0].startswith(b'[ ' + odd + b' ]') and lines[1].startswith(fw * 4) and lines[1][8:10] != fw
 
 
 def test_exe_pools_hold_no_code():

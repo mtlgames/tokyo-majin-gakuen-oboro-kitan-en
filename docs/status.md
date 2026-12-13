@@ -3,6 +3,25 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-12-13 VQA round on cd7929b7: the 19 flagged sheets fixed** (build e9cc20e9): (1) S30_1-0009 reworded to 2
+  rows ("...were hit too..."). (2) Speaker tags: an odd-length name ends in a `glyphs.tag_end()` cell (last letter +
+  2-px 】, HALF_LEAD code taken from the pool's short runs so namepairs.asm still fits) and `build.TAG_END` (tag
+  writer 0x80070E68) skips the engine's 】 cell after one; row 2 hangs one cell left, wrap width unchanged (same
+  pairs). Name variables / typed names keep the half cell (polish.md). (3) Room greetings (`exe.GREET`): 【 】 font
+  glyphs + `glyphs.tag`, text wrapped beside the tag, row 2 indented under it; 80010724 / 80010A28 reworded to fit
+  2 rows. (4) Save card header: drawn by a 2/3-width converter (0x8001E488: 3 px -> 2, (p0|p1), p2), so Latin letters
+  get 3 px; the 名前 label now uses its own 3-px letters (`glyphs.micro`, `exe.MICRO`); "Tatsuma" T is right now (the
+  strip's T was the Γ), m and the condensed "tsu" cell stay crushed (3 px a letter is the converter's limit).
+  (5) Name entry: 取消 "Cancel" condensed into its 2 blitted cells (`exe.CENTRE`); the hero's default given name
+  splits at letters, Ta|tsu|ma (`event.HERO`), no letter cut by the boxed cells. (6) MAJINKOU.TSV: 007 starts at
+  293 (typing began before the scan's start), new 011a 【京一】ん・・・？/よォ、転校生 (424-453, "Hm...? / Hey, new guy.",
+  sister S01_1-0238) with 011 from 454, new 089a (Maizono, 2896-2903, sister S16_1-0842); a scan for subtitle-band
+  ink outside every row found only these. Patch carry 53.4 MB (was 53.3; limit 54; xdelta 48.6 MB;
+  sector-aligned patchaudit copy: no original data). (7) Newspaper: body box 13 top 79 -> 78 (row 78
+  between the headline and body boxes kept JP pixels). Not changed: Old School menu labels centred (the 2026-11-28
+  room-menu centring is deliberate), choice pair spacing "Yu an ge" (pair encoding). Tour re-run on e9cc20e9 (69 scenes
+  ok, previous tour in work/qa/archive/tour-cd7929b7), all 143 sheets changed: VQA todo
+  `work/qa/chunks/chunk_8cc1dee28a80_000..004.txt`. Story re-review needed for S30_1-0009 and the two greetings.
 - **2026-12-04 gaiden unlock / save research:** the content rooms' Kenpuuchou-save gates are documented
   (Japanese guide + EXE: 3-C needs chapter >= 23, 旧校舎 >= 2, 生物室/オカルト研 any save; 第零話 needs final-chapter
   data, 疵 needs Christmas-with-Maria data) and `tools/debug/unlock_card.py` builds `work/saves/unlock_all.mcd`
@@ -465,7 +484,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      in exe.PACKED (80010CD0, 80013D68, 80013E00, 80013E84, 80013E9C, 80013DE4: translated padded per label like the
      sister's "TeamStatDown"; verify on screen or add to PACKED); 80013EEC digit table + 問 (probably KEEP_JP);
      quiz numbering 801078F4/FC, 80107900/04, 80106D5C (★ dropped); hub-room 【name】 greetings 800106E4-80010C84
-     written "[Kyouichi] ..." (check the renderer); 149 WIDEN notes (EXE fields JP-bound).
+     written "[Kyouichi] ..." (done 2026-12-13: exe.GREET); 149 WIDEN notes (EXE fields JP-bound).
      Phase 7 items found in phase 5: blank kana readings (D10, EVENT *-kana + EXE `kana`), status header full name
      given-first (sister D27), speaker-tag pad glyph for odd-length names.
   3. Phase 8: TRIAL-03/04/06/10/17/22/40 rows 13+ have blank cells where the game draws button icons; the English
@@ -494,8 +513,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user:**
   - (blocking release) 2026-12-13 v1.0 rebuild stopped at the QA gate; `release/` still holds the stale 2026-11-29
     zip. D18 (owner): `MAX_CARRY_MB` = 54 (patch carries 53.3 MB, 48.3 MB of it MAJINKOU.STR); re-run all QA.
-    Build cd7929b7: full tour re-run (69 scenes ok, 143 sheets, new round; vqa todo work/qa/chunks, 5 chunks;
-    old tour in work/qa/archive/), story new round (10 chapters, todo work/qa/story/chunks). Textcover 11909/11909
+    Build e9cc20e9 (VQA fixes above): full tour re-run, vqa todo work/qa/chunks/chunk_8cc1dee28a80_*, 5 chunks; story new round (10 chapters, todo work/qa/story/chunks). Textcover 11909/11909
     after walk re-runs `work/qa/cover/r1` (s27_1 s28_1 s32_1 s34_2 s36_2). Needs: vqa + story verdicts. The "7 MB verbatim" patchaudit failure was false:
     the skill's patchaudit.py reads 16 MiB chunks (not a multiple of 2352) and its per-sector counts drift after
     the first chunk, onto unchanged neighbours of re-encoded sectors. With CHUNK aligned, 3 sectors remained

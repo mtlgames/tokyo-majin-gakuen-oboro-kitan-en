@@ -62,11 +62,28 @@ def rebuild(ents, new, force=False):
 LIMIT = {'surname': 6, 'given': 6, 'nickname': 12, 'tech': 22, 'place': 23, 'goal': 16}
 
 
-def _name(en):
-    """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field (sister)."""
+# the hero's default name (緋勇 龍麻): the name-entry screen draws each cell in a box of its own, so a strip cut
+# mid-letter showed "Ta'" and ":sv"; these split at letters instead (Ta|tsu|ma)
+HERO = {'EVENT-0520', 'EVENT-0521'}
+
+
+def _name(en, hero=False):
+    """A name as letter pairs, or as a condensed strip when pairs need more than the 6-byte field (sister); a hero
+    name too long for pairs gets a cell per syllable-sized chunk (the extra letters in the middle cells, condensed)."""
     import glyphs
     b = glyphs.encode(en)
-    return b if len(b) <= LIMIT['surname'] else glyphs.strip(en, LIMIT['surname'] // 2).encode('cp932')
+    k = LIMIT['surname'] // 2
+    if len(b) <= LIMIT['surname']:
+        return b
+    if hero:
+        extra = sorted(range(k), key=lambda j: abs(2 * j - (k - 1)))[:len(en) % k]        # centre-out
+        sizes = [len(en) // k + (j in extra) for j in range(k)]
+        chunks = [en[sum(sizes[:j]):sum(sizes[:j + 1])] for j in range(k)]
+        try:
+            return b''.join(glyphs.encode(c) if len(c) <= 2 else glyphs.strip(c, 1).encode('cp932') for c in chunks)
+        except ValueError:
+            pass                    # a chunk too wide for its cell: one strip after all
+    return glyphs.strip(en, k).encode('cp932')
 
 
 def encode_en(m, en):
@@ -89,7 +106,7 @@ def encode_en(m, en):
         a, b = en.split('|')
         return _name(b), _name(a)
     try:
-        return _name(en)
+        return _name(en, m['id'] in HERO)
     except ValueError:
         if m['field'] == 'surname':
             for k in reversed([k for k, c in enumerate(en) if c in ' -']):

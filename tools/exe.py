@@ -43,6 +43,11 @@ DATA = ((0x800F9660, 0x800F9696), (0x800F9698, 0x800F96BE))
 # never drawn: the dialogue speaker tag is strcmp'd against these 37 names (sister 0x800776B0), so each must equal the
 # scenario tag's bytes; build.py fills them from the glossary Speakers table (sister 0x80104C18 + 0x2F38)
 SPEAKERS = (0x80107B50, 0x80107C70)
+# drawn only through the save card header's 2/3-width converter (glyphs.micro): 名前 (header builds 0x80027C88,
+# 0x8002B70C, 0x8002BBC0, each drawn by 0x8001E198)
+MICRO = {0x80106B58}
+# hub-room greetings: 【name】text, then \r and full-width spaces that hang row 2 under the text, as story dialogue
+GREET = (0x800106E4, 0x80010CD0)
 # stay Japanese whatever script/en holds: name-entry kana/A-Z grids (typing reads the code under the cursor), the two
 # digit tables, the birthday grid (full-width-space columns)
 KEEP_JP = ((0x800145E0, 0x80014940), (0x80013EBC, 0x80013EC0), (0x8001518C, 0x80015190),
@@ -161,6 +166,7 @@ FIELDS = {(0x80107A34, 0x80107AC4): 7,
 # verdicts: save prompt はい / いいえ boxes, status 装備変更 tab)
 CENTRE = {0x80107CA8: 2, 0x80107CB0: 3, 0x800119D4: 4,
           0x80107CCC: 2, 0x80107D50: 2,     # shop 購入 "Buy" (r7: 23/28 px vs JP 23/22)
+          0x80107C90: 2,                    # name entry 取消: the bottom button blits 2 cells ("Canc")
           0x80107D30: 2,                    # shop sell header [装備 n/所持 n]: drawn clipped to 2 cells ("Equi")
           0x80014D00: 9, 0x800145A4: 4,
           # battle command menu (技 道具 状態 待機 方陣技 移動): 3-cell strips, shorter English left the old cell
@@ -244,6 +250,18 @@ def encode_en(m, en):
         if len(b) >= m['slot']:
             raise ValueError(f'{m["id"]}: {len(b) + 1} bytes centred, the slot holds {m["slot"]}')
         return b
+    if GREET[0] <= a < GREET[1]:
+        # "[Name] text" -> the font's 【 】 around the name (as the story tag, glyphs.tag), the text wrapped beside it in
+        # the dialogue box's 2 rows of 20 cells (the one-row Japanese greetings share the box)
+        import scenario
+        name, body = re.fullmatch(r'\[([^\]]+)\] (.+)', en, re.S).groups()
+        tag_cells = glyphs.tag_cells(name)
+        rows = glyphs.wrap(body, scenario.ROW_CELLS - tag_cells)
+        if len(rows) > scenario.MAX_ROWS:
+            raise ValueError(f'{m["id"]}: needs {len(rows)} rows, the greeting box holds {scenario.MAX_ROWS}')
+        close = '' if tag_cells == 1 + glyphs.cells(name) else '】'
+        return ('【'.encode('cp932') + glyphs.tag(name) + close.encode('cp932') + glyphs.encode(rows[0]) +
+                b''.join((eol + '　' * tag_cells).encode('cp932') + glyphs.encode(r) for r in rows[1:]))
     one = not re.search('\r', m['text'])
     n = len(re.split('\r\n|\r', m['text']))
     # bytes the string may take: a fixed slot or an inline copy (NUL included) caps a strip's codes too
@@ -287,7 +305,8 @@ def encode_en(m, en):
             raise ValueError(f'{m["id"]}: {rows[1]}')
     if rowstrip is None and len(rows) > n:
         raise ValueError(f'{m["id"]}: needs {len(rows)} rows, holds {n}')
-    b = eol.encode().join(rowstrip or [glyphs.encode(r) for r in rows])
+    b = glyphs.tag(en) if SPEAKERS[0] <= a < SPEAKERS[1] else glyphs.micro(en) if a in MICRO else \
+        eol.encode().join(rowstrip or [glyphs.encode(r) for r in rows])
     # the Japanese label's trailing blank cells separate it from what code draws next ("名前　" + name): keep
     # them when the field and the bytes allow
     pad = len(m['text']) - len(m['text'].rstrip('　'))

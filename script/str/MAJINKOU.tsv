@@ -4,11 +4,12 @@ MAJINKOU-003	name	173	289	207	103	77	16	美里　葵	Aoi Misato
 MAJINKOU-004	sub	174	204	21	169	131	24	【美里】ありがとう、\n心配してくれて・・・。	[Misato] Thank you...\nfor worrying about me...
 MAJINKOU-005	sub	207	232	21	169	99	9	【美里】やさしいのね・・・。	[Misato] You're so kind...
 MAJINKOU-006	sub	240	273	21	169	153	9	【美里】うふふふ。だからかな―――。	[Misato] Hee hee hee. Maybe that's why--
-MAJINKOU-007	sub	297	325	21	169	144	24	【小蒔】へへへッ、\n転校生クン、はじめまして。	[Komaki] Heh heh heh.\nNice to meet you, Transfer-kun.
+MAJINKOU-007	sub	293	325	21	169	144	24	【小蒔】へへへッ、\n転校生クン、はじめまして。	[Komaki] Heh heh heh.\nNice to meet you, Transfer-kun.
 MAJINKOU-008	name	304	421	202	104	96	15	桜井　小蒔	Komaki Sakurai
 MAJINKOU-009	sub	332	361	21	169	103	9	【小蒔】ボク、桜井　小蒔。	[Komaki] I'm Komaki Sakurai.
 MAJINKOU-010	sub	364	397	21	169	126	24	【小蒔】花の桜に、井戸の井。\n小さいに、種蒔きの蒔。	[Komaki] "Sakurai" as in cherry blossom,\n"Komaki" as in sowing seeds.
-MAJINKOU-011	rub	426	481	21	160	161	18	【京一】俺は、蓬莱寺　京一。	[Kyouichi] I'm Kyouichi Houraiji.
+MAJINKOU-011a	sub	424	453	21	169	131	24	【京一】ん・・・？\nよォ、転校生	[Kyouichi] Hm...?\nHey, new guy.
+MAJINKOU-011	rub	454	481	21	160	161	18	【京一】俺は、蓬莱寺　京一。	[Kyouichi] I'm Kyouichi Houraiji.
 MAJINKOU-012	name	432	552	182	104	120	16	蓬莱寺　京一	Kyouichi Houraiji
 MAJINKOU-013	sub	483	533	21	169	154	24	【京一】まァ、縁あって同じクラスに\nなったんだ、仲良くしようぜ。	[Kyouichi] Fate put us in the same class,\nso let's get along.
 MAJINKOU-014	sub	574	598	21	169	119	9	【杏子】あたし、遠野杏子。	[Kyouko] I'm Kyouko Tohno.
@@ -87,6 +88,7 @@ MAJINKOU-086	sub	2790	2810	127	169	124	24	【舞園】頂いたファンレタ�
 MAJINKOU-087	name	2800	2908	20	103	117	15	舞園　さやか	Sayaka Maizono
 MAJINKOU-088	sub	2812	2849	127	169	167	24	【舞園】私の歌を聴いて病気が治ったとか、\n勇気が湧いてきたとか・・・。	[Maizono] I heard my songs cured illness,\nor gave people courage...
 MAJINKOU-089	sub	2857	2894	127	169	127	24	【舞園】それを聞いて、\n始めて気づいたんです。	[Maizono] Hearing that, I realized\nit for the first time.
+MAJINKOU-089a	sub	2896	2903	127	169	127	24	【舞園】自分の歌には、\n不思議な《力》があるって・・・。	[Maizono] That my songs have\na mysterious <Power>...
 MAJINKOU-090	sub	2916	2936	127	169	113	24	【劉】そうや、自己紹介が\nまだやったなッ！！	[Ryuu] Oh right,\nain't done my intro yet!!
 MAJINKOU-091	name	2928	3040	37	104	74	16	劉　弦月	Ryuu Shenyue
 MAJINKOU-092	sub	2952	2984	127	169	146	24	【劉】わいの名は、\n劉　弦月。	[Ryuu] The name's\nRyuu Shenyue.

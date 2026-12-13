@@ -107,7 +107,8 @@ def encode_ja(m: Message) -> list:
 
 
 # Measured in the marker build (docs/re/windows.md, 2026-11-22): text shows from x 36 to 276 (20 cells, the 21st is
-# clipped; the page arrow sits at 283-289). A tag row starts after 【name】 (18 + 12 * name cells px) and the next row
+# clipped; the page arrow sits at 283-289). A tag row starts after 【name】 (18 + 12 * name cells px; 12 less for an
+# odd-length name, which draws no 】 cell: glyphs.tag) and the next row
 # is indented by as many full-width spaces as the tag has cells, so every dialogue row holds 20 - (2 + name cells).
 ROW_CELLS = 20
 MAX_ROWS = 2
@@ -125,11 +126,13 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
         body = glyphs.encode(en)
         return [b'fi' + body + b'foc' + m.eol.encode()] if m.kind == 'caption' else \
             [m.code.encode() + body + b'le' + m.eol.encode()]
-    tag, tag_cells = b'', 0
+    tag, tag_cells, indent = b'', 0, 0
     if m.kind == 'dialog':
         name = speakers.get(m.speaker)
-        tag = b'[ ' + (glyphs.encode(name) if name else m.speaker.encode('cp932')) + b' ]'
+        tag = b'[ ' + (glyphs.tag(name) if name else m.speaker.encode('cp932')) + b' ]'
         tag_cells = 2 + (glyphs.cells(name) if name else len(m.speaker))
+        # an odd-length name draws no 】 cell (glyphs.tag): row 2 lines up one cell left, the wrap is kept (same pairs)
+        indent = glyphs.tag_cells(name) if name else tag_cells
     try:
         rows = glyphs.wrap(en, ROW_CELLS - tag_cells)
     except ValueError as e:
@@ -140,7 +143,7 @@ def encode_en(m: Message, en: str, speakers: dict) -> list:
     more = (m.end if re.fullmatch(r'w\d+c', m.end) else 'wc').encode()
     out = []
     for k, row in enumerate(rows):
-        head = tag if k % MAX_ROWS == 0 else (FW_SPACE * tag_cells).encode('cp932')
+        head = tag if k % MAX_ROWS == 0 else (FW_SPACE * indent).encode('cp932')
         tail = (m.end + m.eol).encode() if k == len(rows) - 1 else b'r' if k % MAX_ROWS < MAX_ROWS - 1 else more
         out.append(head + glyphs.encode(row) + tail)
     return out

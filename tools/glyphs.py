@@ -65,20 +65,71 @@ HALF_LEAD = 0x9B
 POOLS = {True: [c for c in POOL if c.encode('cp932')[0] == HALF_LEAD],
          False: [c for c in POOL if c.encode('cp932')[0] != HALF_LEAD]}
 USED = {True: 0, False: 0}
+END_CODES = set()           # HALF_LEAD codes the tag_end() cells took (out of USED order)
 
 
 def half_blank(pair) -> bool:
     return isinstance(pair, str) and pair[1] == ' ' and pair[0] != ' '
 
 
+TAG_ENDS = set()            # tag_end() cells: HALF_LEAD codes too, which build.TAG_END tests
+
+
+def tag_end(c: str) -> tuple:
+    """The cell for an odd-length speaker name's last letter with the closing bracket right after it: 】's full-height
+    shape, 2 px wide (ink at 6-7), so 4 px stay clear before the text's first cell (a 3 px ']' left 3: "[Fuyou]For")."""
+    bracket = ['##'] + ['.#'] * 9 + ['##']
+    rows = tuple(a + b + '....' for a, b in zip(LATIN[c], bracket))
+    TAG_ENDS.add(rows)
+    return rows
+
+
+def tag(name: str) -> bytes:
+    """A speaker name inside a 【 】 tag. An odd-length name ends in a tag_end() cell (a HALF_LEAD code), after which
+    the engine draws no 】 cell (build.TAG_END): no half-cell gap before the bracket."""
+    name = normalize(name)
+    if len(name) % 2 == 0:
+        return encode(name)
+    return encode(name[:-1]) + pair_code(tag_end(name[-1])).encode('cp932')
+
+
+def tag_cells(name: str) -> int:
+    """Cells of 【name】 as drawn: the 】 cell is dropped after a tag_end()."""
+    return 2 + cells(name) - len(normalize(name)) % 2
+
+
 def pair_code(pair: str) -> str:
     if pair not in PAIRS:
-        h = half_blank(pair)
-        if USED[h] >= len(POOLS[h]):
-            raise ValueError(f'out of pair codes ({len(POOLS[h])}{" half-blank" if h else ""})')
-        PAIRS[pair] = POOLS[h][USED[h]]
-        USED[h] += 1
+        end = pair in TAG_ENDS
+        h = half_blank(pair) or end
+        pool, code = POOLS[h], None
+        if end:     # from the pool's shortest runs of adjacent glyphs: the long ones stay whole (build: namepairs.asm)
+            code = next((c for c in _end_order() if c not in END_CODES and c not in pool[:USED[h]]), None)
+            END_CODES.add(code)
+        else:
+            while USED[h] < len(pool) and pool[USED[h]] in END_CODES:
+                USED[h] += 1
+            if USED[h] < len(pool):
+                code = pool[USED[h]]
+                USED[h] += 1
+        if code is None:
+            raise ValueError(f'out of pair codes ({len(pool)}{" half-blank" if h else ""})')
+        PAIRS[pair] = code
     return PAIRS[pair]
+
+
+def _end_order(_cache=[]):
+    """HALF_LEAD codes for tag_end(): the shortest runs of adjacent font glyphs first, each from its back."""
+    if not _cache:
+        runs = []
+        for c in POOLS[True]:
+            o = font.offset(int.from_bytes(c.encode('cp932'), 'big'))
+            if runs and runs[-1][-1][0] + font.SIZE == o:
+                runs[-1].append((o, c))
+            else:
+                runs.append([(o, c)])
+        _cache += [c for r in sorted(runs, key=len) for _, c in reversed(r)]
+    return _cache
 
 
 def spare_codes() -> list:
@@ -129,6 +180,28 @@ def strip(text: str, max_cells: int, max_px: int = 0) -> str:
     n = -(-width // CELL)
     rows = [r.ljust(n * CELL, '.') for r in rows]
     return ''.join(pair_code(tuple(r[k * CELL:(k + 1) * CELL] for r in rows)) for k in range(n))
+
+
+# The save card header (名前 + hero name, LV, time) goes through a 2/3-width converter (0x8001E488: each 3 px of a
+# glyph row -> (p0|p1), p2), so a Latin letter keeps 3 px and N reads as H, m as a block ("Hame"). Its label gets 3-px
+# letters of its own, rows 2-8. shortcut: only the "Name" label's letters; add more if another header label needs them
+MICRO = {'N': ['#.#', '##.', '###', '.##', '#.#', '#.#', '#.#'],
+         'a': ['', '', '##.', '..#', '###', '#.#', '###'],
+         'm': ['', '', '##.', '###', '#.#', '#.#', '#.#'],
+         'e': ['', '', '.#.', '#.#', '###', '#..', '.##'],
+         ' ': [''] * 7}
+
+
+def micro(text: str) -> bytes:
+    """text in MICRO letters on codes of its own: each letter's 3 px on columns 0, 2, 4 of its 6, which the
+    converter keeps as they are (a full-size draw would show them spaced out)."""
+    text += ' ' * (len(text) % 2)
+
+    def half(c):
+        return [(r[0] + '.' + r[1] + '.' + r[2] + '.') if r else '......'
+                for r in [''] * 2 + MICRO[c] + [''] * 2]
+    return b''.join(pair_code(tuple(a + b for a, b in zip(half(text[k]), half(text[k + 1])))).encode('cp932')
+                    for k in range(0, len(text), 2))
 
 
 def rotated(text: str) -> list:
