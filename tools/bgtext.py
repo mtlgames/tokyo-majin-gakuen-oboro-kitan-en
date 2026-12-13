@@ -313,11 +313,21 @@ def redraw(item, spec):
                              'base' in b, b.get('spaced', False))
                 mask.paste(0, (0, 0, w, y0))        # clip to the box: the rest belongs to the TIM above / below
                 mask.paste(0, (0, y1 + 1, w, h))
+            elif b.get('angle') in (90, 270):   # sideways down a column (D19): laid out along it, then turned
+                tb = b.get('text_box', b['box'])
+                tw, th = tb[3] - tb[1] + 1, tb[2] - tb[0] + 1
+                f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tw)
+                side = render(b['lines'], [(f, lh)] * len(b['lines']), (0, 0, tw - 1, th - 1), (tw, th),
+                              gap=b.get('gap', 0))
+                bb = side.getbbox()     # ink centred across the column: line heights hold empty space under caps
+                side = side.transform(side.size, Image.AFFINE, (1, 0, 0, 0, 1, bb[1] - (th - bb[3] + bb[1]) // 2))
+                mask = Image.new('L', (w, h), 0)    # own canvas: a column split over two TIMs runs off this one
+                mask.paste(side.transpose(Image.ROTATE_90 if b['angle'] == 90 else Image.ROTATE_270), tb[:2])
             else:
                 tb = b.get('text_box', b['box'])
                 f, lh = layout(b['lines'], b.get('font', 'texgyrepagella-bold.otf'), b.get('size', 16), tb[2] - tb[0] + 1)
                 mask = render(b['lines'], [(f, lh)] * len(b['lines']), tb, (w, h), gap=b.get('gap', 0))
-            if 'angle' in b:    # degrees anticlockwise about the text box centre (print on a tilted card)
+            if b.get('angle', 0) % 90:  # degrees anticlockwise about the text box centre (print on a tilted card)
                 tb = b.get('text_box', b['box'])
                 mask = mask.rotate(b['angle'], Image.BICUBIC, center=((tb[0] + tb[2]) / 2, (tb[1] + tb[3]) / 2))
                 mask = mask.point(lambda a: 255 if a >= 128 else 0)     # turned edges blur: keep strokes thin

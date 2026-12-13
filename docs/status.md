@@ -3,6 +3,12 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **2026-12-13 D19 newspaper names sideways** (build 2936cce9): bgtext `angle` 90/270 = laid out along the column,
+  turned, ink centred across it (own canvas, so a column split over two TIMs works). 15 mastheads "MAGAMI/NEWS" and
+  the headlines HOURAIJI RUNS RIOT, HOURAIJI'S BIG BLUNDER, SAKURAI TAKES THE WIN, MAGAMI ACADEMY COLLAPSES run
+  unbroken down their columns (2 lines, size 32-38). Other headlines keep stacked hyphenation; "AOYA-/MA" (30-px
+  sub-column) left: sideways would be ~10 px. newspaper/sheet_2 re-reviewed ok; carry 53.3 MB. The other
+  141 sheets are stale only by build id (no other picture changed).
 - **2026-12-13 VQA round on cd7929b7: the 19 flagged sheets fixed** (build e9cc20e9): (1) S30_1-0009 reworded to 2
   rows ("...were hit too..."). (2) Speaker tags: an odd-length name ends in a `glyphs.tag_end()` cell (last letter +
   2-px 】, HALF_LEAD code taken from the pool's short runs so namepairs.asm still fits) and `build.TAG_END` (tag

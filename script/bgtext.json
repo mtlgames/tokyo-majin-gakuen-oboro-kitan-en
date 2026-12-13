@@ -4415,7 +4415,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       397,
       46,
@@ -4428,9 +4429,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -4585,7 +4584,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -4596,7 +4596,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       293,
       48,
@@ -4604,10 +4604,8 @@
       255
      ],
      "lines": [
-      "HOU-",
-      "RAIJI",
-      "RUNS",
-      "RIOT"
+      "HOURAIJI",
+      "RUNS RIOT"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -4719,7 +4717,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -4730,7 +4729,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       293,
       0,
@@ -4738,10 +4737,8 @@
       46
      ],
      "lines": [
-      "HOU-",
-      "RAIJI",
-      "RUNS",
-      "RIOT"
+      "HOURAIJI",
+      "RUNS RIOT"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -5756,7 +5753,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -5769,9 +5767,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -7103,7 +7099,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -7116,9 +7113,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -8425,7 +8420,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -8438,9 +8434,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -9817,7 +9811,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -9830,9 +9825,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -11172,7 +11165,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -11185,9 +11179,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -11341,7 +11333,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -11352,7 +11345,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       298,
       48,
@@ -11360,11 +11353,8 @@
       255
      ],
      "lines": [
-      "SAKU-",
-      "RAI",
-      "TAKES",
-      "THE",
-      "WIN"
+      "SAKURAI",
+      "TAKES THE WIN"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -11479,7 +11469,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -11490,7 +11481,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       298,
       0,
@@ -11498,11 +11489,8 @@
       46
      ],
      "lines": [
-      "SAKU-",
-      "RAI",
-      "TAKES",
-      "THE",
-      "WIN"
+      "SAKURAI",
+      "TAKES THE WIN"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -12650,7 +12638,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -12663,9 +12652,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -14070,7 +14057,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -14083,9 +14071,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -15564,7 +15550,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -15577,9 +15564,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -16976,7 +16961,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -16989,9 +16975,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -18326,7 +18310,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       400,
       46,
@@ -18339,9 +18324,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -19706,7 +19689,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -19719,9 +19703,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -21001,7 +20983,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -21014,9 +20997,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -22478,7 +22459,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       398,
       46,
@@ -22491,9 +22473,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -22649,7 +22629,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -22660,7 +22641,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       297,
       48,
@@ -22668,11 +22649,8 @@
       255
      ],
      "lines": [
-      "HOU-",
-      "RAIJI'S",
-      "BIG",
-      "BLUN-",
-      "DER"
+      "HOURAIJI'S",
+      "BIG BLUNDER"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -22792,7 +22770,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 38,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -22803,7 +22782,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       297,
       0,
@@ -22811,11 +22790,8 @@
       48
      ],
      "lines": [
-      "HOU-",
-      "RAIJI'S",
-      "BIG",
-      "BLUN-",
-      "DER"
+      "HOURAIJI'S",
+      "BIG BLUNDER"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -23855,7 +23831,8 @@
      ]
     },
     {
-     "size": 20,
+     "size": 32,
+     "angle": 270,
      "box": [
       401,
       46,
@@ -23868,9 +23845,7 @@
       0
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "",
+      "MAGAMI",
       "NEWS"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
@@ -24024,7 +23999,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 32,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -24035,7 +24011,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       301,
       48,
@@ -24043,11 +24019,8 @@
       255
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "ACADEMY",
-      "COL-",
-      "LAPSES"
+      "MAGAMI ACADEMY",
+      "COLLAPSES"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
@@ -24163,7 +24136,8 @@
      ]
     },
     {
-     "size": 22,
+     "size": 32,
+     "angle": 270,
      "fill": [
       8,
       8,
@@ -24174,7 +24148,7 @@
       232,
       232
      ],
-     "gap": 8,
+     "gap": 4,
      "box": [
       301,
       0,
@@ -24182,11 +24156,8 @@
       49
      ],
      "lines": [
-      "MA-",
-      "GAMI",
-      "ACADEMY",
-      "COL-",
-      "LAPSES"
+      "MAGAMI ACADEMY",
+      "COLLAPSES"
      ],
      "font": "LiberationSansNarrow-Bold.ttf",
      "text_box": [
