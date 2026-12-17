@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (zip built and verified, worker 21; publishing is the owner's call).
+- **Phase:** 9. Release published (v1.0 GitHub release on the private repo, 2026-12-17; zip rebuilt with play-guide.md + unlock_all.mcd, sha1 5e851066).
 - **2026-12-14 v1.0 release gate re-passed on 6d02b61** (`work/qa/release_r10.log`): after the D21/D22/D23 sweeps,
   NDS/PS1 carries (S28_1-1125/S33_1-0370 "live strong lives", S34_2-1323 "Heroes of justice") and story round 14.
   Cover 11909/11909 (w17/w18 on s27_1 s29_2 s30_2), tour fails=0, VQA 143/143, patch 48.6 MB carries 53.3 MB.

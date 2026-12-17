@@ -139,11 +139,13 @@ def main():
         rd = rel / "README.txt"
         rd.write_text((ROOT / "docs/release-readme.txt").read_text(encoding="utf-8").format(**fields),
                       encoding="utf-8", newline="\r\n")
+        guide = ROOT / "docs/play-guide.md"
+        card = ROOT / "work/saves/unlock_all.mcd"
         with zipfile.ZipFile(zpath, "w", zipfile.ZIP_STORED) as zf:
-            for p in (patch, rd):
+            for p in (patch, rd, guide, card):
                 zf.write(p, p.name)
         with zipfile.ZipFile(zpath) as zf:
-            assert sorted(zf.namelist()) == sorted([patch.name, rd.name]), zf.namelist()
+            assert sorted(zf.namelist()) == sorted([patch.name, rd.name, guide.name, card.name]), zf.namelist()
         print("release:", zpath, sums(zpath)["sha1"])
 
 

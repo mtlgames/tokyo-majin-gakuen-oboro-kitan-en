@@ -38,7 +38,9 @@ Playing
   with No selected. Press left, then circle.
 - The side stories in three rooms and the club room on the school map need a Tokyo Majin Gakuen: Kenpuuchou
   (SLPS-01432) save on the same memory card; without one they only print a warning (the original game works the
-  same way).
+  same way). The release zip includes unlock_all.mcd, a ready-made memory card with such a save (final chapter,
+  all movies unlocked): put it in memory card slot 1 and see play-guide.md for the rooms, menus and
+  troubleshooting.
 
 Known issues
 ------------
